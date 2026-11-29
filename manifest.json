@@ -80,6 +80,22 @@
       "wordCount": 1182,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-11-29"
+    },
+    {
+      "workId": "ocr-ps-ovid-consolatio-ad-liviam",
+      "phiId": "LAT0959.015",
+      "author": "Pseudo-Ovid",
+      "title": "Consolatio ad Liviam",
+      "path": "works/ps-ovid-consolatio-ad-liviam.json",
+      "diplomaticDir": "diplomatic/consol",
+      "editionYear": 1879,
+      "editor": "Emil Baehrens",
+      "sourceUrl": "https://archive.org/details/poetaelatinimino12baeh",
+      "pages": "104-121",
+      "rowCount": 474,
+      "wordCount": 3011,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-11-29"
     }
   ]
 }

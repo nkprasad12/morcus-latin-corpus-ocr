@@ -26,3 +26,4 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 | *Disticha Catonis* (+ Appendix, Monosticha, Ex Columbano) | `LAT1351.001` | Baehrens 1881 (PLM III, pp. 214–240) | 462 | 2,939 | 99.79% | Human-reviewed (2026-11-29) |
 | Incertus, *Laus Pisonis* | `LAT0911.001` | Baehrens 1879 (PLM I, pp. 225–236) | 261 | 1,685 | 100.0% | Human-reviewed (2026-11-29) |
 | Pseudo-Ovid, *Nux* | `LAT0959.013` | Baehrens 1879 (PLM I, pp. 90–96) | 182 | 1,182 | 99.45% | Human-reviewed (2026-11-29) |
+| Pseudo-Ovid, *Consolatio ad Liviam* | `LAT0959.015` | Baehrens 1879 (PLM I, pp. 104–121) | 474 | 3,011 | 99.37% | Human-reviewed (2026-11-29) |

@@ -1,0 +1,103 @@
+{
+  "work": "consol",
+  "works": [
+    "ocr-ps-ovid-consolatio-ad-liviam"
+  ],
+  "counts": {
+    "total_lines": 474,
+    "agreed": 471,
+    "s4_auto": 0,
+    "adj_A": 1,
+    "adj_B": 2,
+    "adj_OWN": 0,
+    "adj_UNSURE": 0,
+    "adj_MISSING": 0,
+    "picked_H": 0,
+    "picked_O": 3
+  },
+  "agree_pct": 99.37,
+  "planted_s1": {
+    "right": 6,
+    "total": 6,
+    "wrong": 0,
+    "unsure": 0,
+    "details": [
+      {
+        "id": "p105-02",
+        "page": "p105",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p109-02",
+        "page": "p109",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p110-01",
+        "page": "p110",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p111-01",
+        "page": "p111",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p113-01",
+        "page": "p113",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p119-01",
+        "page": "p119",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      }
+    ]
+  },
+  "morceus_oov": {
+    "total_unique": 1851,
+    "oov_count": 18,
+    "oov": [
+      "Dalmata",
+      "Halcyonum",
+      "Hectora",
+      "Isargus",
+      "Liquitur",
+      "Qum",
+      "Sicambros",
+      "adhorruit",
+      "colentum",
+      "exeruisse",
+      "implerunt",
+      "inlacrimans",
+      "praeeunte",
+      "quoiquam",
+      "reducem",
+      "rosida",
+      "tamenetsi",
+      "uictricia"
+    ],
+    "total_tokens": 3011
+  },
+  "dispute_cards": 3,
+  "agreed_qa_cards": 25,
+  "human_review": {
+    "reviewed_at": "2026-11-29",
+    "disputes_reviewed": 3,
+    "human_overrides": [],
+    "agreed_qa_reviewed": 25,
+    "agreed_qa_accepted": 25
+  }
+}
