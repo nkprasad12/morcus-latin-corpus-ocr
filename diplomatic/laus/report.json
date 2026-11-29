@@ -1,0 +1,54 @@
+{
+  "work": "laus",
+  "works": [
+    "ocr-laus-pisonis"
+  ],
+  "counts": {
+    "total_lines": 261,
+    "agreed": 261,
+    "s4_auto": 0,
+    "adj_A": 0,
+    "adj_B": 0,
+    "adj_OWN": 0,
+    "adj_UNSURE": 0,
+    "adj_MISSING": 0,
+    "picked_H": 0,
+    "picked_O": 0
+  },
+  "agree_pct": 100.0,
+  "planted_s1": null,
+  "planted_s1_note": "Adjudication skipped because blind Pass A and Pass B agreed on 100.0% (261/261) of lines.",
+  "morceus_oov": {
+    "total_unique": 1201,
+    "oov_count": 17,
+    "oov": [
+      "Calpi",
+      "Calpo",
+      "Exere",
+      "bissenis",
+      "bissenos",
+      "chelyn",
+      "chelys",
+      "colentum",
+      "decuere",
+      "desset",
+      "ecfracta",
+      "focilat",
+      "inesset",
+      "inest",
+      "obcaecat",
+      "pinseret",
+      "succutit"
+    ],
+    "total_tokens": 1685
+  },
+  "dispute_cards": 0,
+  "agreed_qa_cards": 25,
+  "human_review": {
+    "reviewed_at": "2026-11-29",
+    "disputes_reviewed": 0,
+    "human_overrides": [],
+    "agreed_qa_reviewed": 25,
+    "agreed_qa_accepted": 25
+  }
+}

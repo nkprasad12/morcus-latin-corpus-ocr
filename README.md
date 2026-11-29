@@ -24,3 +24,4 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 | Nemesianus, *Eclogae* I–IV | `LAT1337.001` | Baehrens 1881 (PLM III, pp. 176–190) | 319 | 2,135 | 100.0% | Human-reviewed (2026-11-29) |
 | Nemesianus, *Cynegetica* | `LAT1337.002` | Baehrens 1881 (PLM III, pp. 190–202) | 325 | 1,999 | 100.0% | Human-reviewed (2026-11-29) |
 | *Disticha Catonis* (+ Appendix, Monosticha, Ex Columbano) | `LAT1351.001` | Baehrens 1881 (PLM III, pp. 214–240) | 462 | 2,939 | 99.79% | Human-reviewed (2026-11-29) |
+| Incertus, *Laus Pisonis* | `LAT0911.001` | Baehrens 1879 (PLM I, pp. 225–236) | 261 | 1,685 | 100.0% | Human-reviewed (2026-11-29) |

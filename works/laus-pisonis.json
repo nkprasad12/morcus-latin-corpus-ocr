@@ -1,0 +1,1073 @@
+{
+  "workId": "ocr-laus-pisonis",
+  "phiId": "LAT0911.001",
+  "author": "Incertus (Laus Pisonis)",
+  "title": "Laus Pisonis",
+  "language": "la",
+  "edition": {
+    "editor": "Emil Baehrens",
+    "title": "Poetae Latini Minores, Vol. I",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1879,
+    "pages": "225-236",
+    "sourceUrl": "https://archive.org/details/poetaelatinimino12baeh",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-11-29",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 100.0,
+    "disputes": 0,
+    "agreedQaSampleSize": 25
+  },
+  "textParts": [
+    "line"
+  ],
+  "rows": [
+    [
+      "1",
+      "Vnde prius coepti surgat mihi carminis ordo"
+    ],
+    [
+      "2",
+      "Quosue canam titulos, dubius feror. hinc tua, Piso,"
+    ],
+    [
+      "3",
+      "Nobilitas ueterisque citant sublimia Calpi"
+    ],
+    [
+      "4",
+      "Nomina, Romanas inter fulgentia gentes;"
+    ],
+    [
+      "5",
+      "Hinc tua me uirtus rapit et miranda per omnes"
+    ],
+    [
+      "6",
+      "Vita modos: quae, si desset tibi forte creato"
+    ],
+    [
+      "7",
+      "Nobilitas, eadem pro nobilitate fuisset."
+    ],
+    [
+      "8",
+      "Nam quid imaginibus, quid auitis fulta triumphis"
+    ],
+    [
+      "9",
+      "Atria, quid pleni numeroso consule fasti"
+    ],
+    [
+      "10",
+      "Profuerint, cui uita labat? perit omnis in illo"
+    ],
+    [
+      "11",
+      "Gentis honos, cuius laus est in origine sola."
+    ],
+    [
+      "12",
+      "At tu, qui tantis animum natalibus aequas,"
+    ],
+    [
+      "13",
+      "Et partem tituli, non summam, ponis in illis,"
+    ],
+    [
+      "14",
+      "Ipse canendus eris: nam quid memorare necesse est,"
+    ],
+    [
+      "15",
+      "Vt domus a Calpo nomen Calpurnia ducat"
+    ],
+    [
+      "16",
+      "Claraque Pisonis tulerit cognomina prima,"
+    ],
+    [
+      "17",
+      "Humida callosa cum pinseret hordea dextra?"
+    ],
+    [
+      "18",
+      "Nec si cuncta uelim breuiter decurrere possim;"
+    ],
+    [
+      "19",
+      "Et prius aethereae moles circumuaga flammae"
+    ],
+    [
+      "20",
+      "Annua bissenis reuocabit mensibus astra,"
+    ],
+    [
+      "21",
+      "Quam mihi priscorum titulos operosaque bella"
+    ],
+    [
+      "22",
+      "Contigerit memorare patrum. sed bellica fama"
+    ],
+    [
+      "23",
+      "Armorumque labor ueteres decuere Quirites,"
+    ],
+    [
+      "24",
+      "Atque illos cecinere sui per carmina uates."
+    ],
+    [
+      "25",
+      "Nos quoque pacata Pisonem laude nitentem"
+    ],
+    [
+      "26",
+      "Exaequamus auis. nec enim, si bella quierunt,"
+    ],
+    [
+      "27",
+      "Occidit et uirtus: licet exercere togatae"
+    ],
+    [
+      "28",
+      "Munia militiae, licet et sine sanguinis haustu"
+    ],
+    [
+      "29",
+      "Mitia legitimo sub iudice bella mouere."
+    ],
+    [
+      "30",
+      "Hinc quoque seruati contingit gloria ciuis,"
+    ],
+    [
+      "31",
+      "Altaque uictricis intexunt limina palmae."
+    ],
+    [
+      "32",
+      "Quin age maiorum, iuuenis facunde, tuorum"
+    ],
+    [
+      "33",
+      "Scande super titulos et auitae laudis honores"
+    ],
+    [
+      "34",
+      "Armorumque decus praecede forensibus actis."
+    ],
+    [
+      "35",
+      "Sic etiam magno iam tunc Cicerone iubente"
+    ],
+    [
+      "36",
+      "Laurea facundis, cesserunt arma togatis."
+    ],
+    [
+      "37",
+      "Sed quae Pisonum claros uisura triumphos"
+    ],
+    [
+      "38",
+      "Olim turba uias impleuerat agmine denso,"
+    ],
+    [
+      "39",
+      "Ardua nunc eadem stipat fora, cum tua maestos"
+    ],
+    [
+      "40",
+      "Defensura reos uocem facundia mittit."
+    ],
+    [
+      "41",
+      "Seu trepidos ad iura decem citat hasta uirorum"
+    ],
+    [
+      "42",
+      "Et firmare iubet centeno iudice causas,"
+    ],
+    [
+      "43",
+      "Seu capitale nefas operosa diluis arte,"
+    ],
+    [
+      "44",
+      "Laudibus ipsa tuis resonant fora. dum rapis una"
+    ],
+    [
+      "45",
+      "Iudicis affectum possessaque pectora tentas,"
+    ],
+    [
+      "46",
+      "Victus sponte sua sequitur quocumque uocasti:"
+    ],
+    [
+      "47",
+      "Flet si flere iubes, gaudet gaudere coactus"
+    ],
+    [
+      "48",
+      "Et te dante capit iudex, quam non habet, iram."
+    ],
+    [
+      "49",
+      "Sic auriga solet feruentia Thessalus ora"
+    ],
+    [
+      "50",
+      "Mobilibus frenis in aperto flectere campo,"
+    ],
+    [
+      "51",
+      "Qui modo non solum rabido permittit habenas"
+    ],
+    [
+      "52",
+      "Quadrupedi, sed calce citat, modo succutit alte"
+    ],
+    [
+      "53",
+      "Flexibiles rictus et nunc ceruice rotata"
+    ],
+    [
+      "54",
+      "Incipit effusos in gyrum carpere cursus."
+    ],
+    [
+      "55",
+      "Quis non attonitus iudex tua respicit ora?"
+    ],
+    [
+      "56",
+      "Quis regit ipse suam, nisi per tua pondera, mentem?"
+    ],
+    [
+      "57",
+      "Nam tu, siue libet pariter cum grandine nimbos"
+    ],
+    [
+      "58",
+      "Densaque uibrata iaculari fulmina lingua,"
+    ],
+    [
+      "59",
+      "Seu iuuat astrictas in nodum cogere uoces"
+    ],
+    [
+      "60",
+      "Et dare subtili uiuacia uerba catenae,"
+    ],
+    [
+      "61",
+      "Vim Laertiadae, breuitatem uincis Atridae;"
+    ],
+    [
+      "62",
+      "Dulcia seu mauis liquidoque fluentia cursu"
+    ],
+    [
+      "63",
+      "Verba nec incluso sed aperto pingere flore,"
+    ],
+    [
+      "64",
+      "Inclita Nestorei cedit tibi gratia mellis."
+    ],
+    [
+      "65",
+      "Nec te, Piso, tamen populo sub iudice sola"
+    ],
+    [
+      "66",
+      "Mirantur fora; sed numerosa laude senatus"
+    ],
+    [
+      "67",
+      "Excipit et meritas reddit tibi curia uoces."
+    ],
+    [
+      "68",
+      "Quis digne referat, qualis tibi luce sub illa"
+    ],
+    [
+      "69",
+      "Gloria contigerit, qua tu recinente senatu,"
+    ],
+    [
+      "70",
+      "Cum tua bissenos numeraret purpura fasces,"
+    ],
+    [
+      "71",
+      "Caesareum grato cecinisti pectore numen?"
+    ],
+    [
+      "72",
+      "Quodsi iam ualidae mihi robur mentis inesset"
+    ],
+    [
+      "73",
+      "Et solidus primos impleret spiritus annos,"
+    ],
+    [
+      "74",
+      "Auderem uoces per carmina nostra referre,"
+    ],
+    [
+      "75",
+      "Piso, tuas: sed fessa labat mihi pondere ceruix"
+    ],
+    [
+      "76",
+      "Et tremefacta cadunt succiso poplite membra."
+    ],
+    [
+      "77",
+      "Sic nec olorinos audet Pandionis ales"
+    ],
+    [
+      "78",
+      "Parua referre sonos nec, si uelit improba, possit;"
+    ],
+    [
+      "79",
+      "Sic et aedonia superantur uoce cicadae,"
+    ],
+    [
+      "80",
+      "Stridula cum rabido faciunt conuicia soli."
+    ],
+    [
+      "81",
+      "Quare age, Calliope, posita grauitate forensi,"
+    ],
+    [
+      "82",
+      "Limina Pisonis mecum pete: plura supersunt,"
+    ],
+    [
+      "83",
+      "Quae laudare uelis inuenta penatibus ipsis."
+    ],
+    [
+      "84",
+      "Huc etiam tota concurrit ab urbe iuuentus"
+    ],
+    [
+      "85",
+      "Auditura uirum, siquando iudice fesso"
+    ],
+    [
+      "86",
+      "Turbida prolatis tacuerunt iurgia rebus."
+    ],
+    [
+      "87",
+      "Tunc etenim leuibus ueluti proludit in armis,"
+    ],
+    [
+      "88",
+      "Compositisque suas exercet litibus artes."
+    ],
+    [
+      "89",
+      "Quin etiam facilis Romano profluit ore"
+    ],
+    [
+      "90",
+      "Graecia, Cecropiaeque sonat grauis aemulus urbi."
+    ],
+    [
+      "91",
+      "Testis, Acidalia quae condidit alite muros,"
+    ],
+    [
+      "92",
+      "Euboicam referens facunda Neapolis arcem."
+    ],
+    [
+      "93",
+      "Qualis, io superi, qualis nitor oris amoenis"
+    ],
+    [
+      "94",
+      "Vocibus! hinc solido fulgore micantia uerba"
+    ],
+    [
+      "95",
+      "Impleuere locos, hinc exornata figuris"
+    ],
+    [
+      "96",
+      "Aduolat excusso uelox sententia torno."
+    ],
+    [
+      "97",
+      "Magna quidem uirtus erat, et si sola fuisset,"
+    ],
+    [
+      "98",
+      "Eloquio sanctum modo permulcere senatum,"
+    ],
+    [
+      "99",
+      "Exonerare pios modo, nunc onerare nocentes;"
+    ],
+    [
+      "100",
+      "Sed super ista mouet plenus grauitate serena"
+    ],
+    [
+      "101",
+      "Vultus et insigni praestringit imagine uisus."
+    ],
+    [
+      "102",
+      "Talis inest habitus, qualem nec dicere maestum"
+    ],
+    [
+      "103",
+      "Nec fluidum, laeta sed tetricitate decorum"
+    ],
+    [
+      "104",
+      "Possumus: ingenitae stat nobilitatis in illo"
+    ],
+    [
+      "105",
+      "Pulcher honos et digna suis natalibus ora."
+    ],
+    [
+      "106",
+      "Additur huc et iusta fides et plena pudoris"
+    ],
+    [
+      "107",
+      "Libertas animusque mala ferrugine purus,"
+    ],
+    [
+      "108",
+      "Ipsaque possesso mens est opulentior auro."
+    ],
+    [
+      "109",
+      "Quis tua cultorum, iuuenis facunde, tuorum"
+    ],
+    [
+      "110",
+      "Limina pauper adit, quem non animosa beatum"
+    ],
+    [
+      "111",
+      "Excipit et subito iuuat indulgentia censu?"
+    ],
+    [
+      "112",
+      "Quodque magis dono fuerit pretiosius omni,"
+    ],
+    [
+      "113",
+      "Diligis ex aequo, nec te fortuna colentum"
+    ],
+    [
+      "114",
+      "Natalesue mouent: probitas spectatur in illis."
+    ],
+    [
+      "115",
+      "Nulla superborum patiuntur dicta iocorum,"
+    ],
+    [
+      "116",
+      "Nullius subitos affert iniuria risus:"
+    ],
+    [
+      "117",
+      "Vnus amicitiae summos tenor ambit et imos."
+    ],
+    [
+      "118",
+      "Rara domus tenuem non aspernatur amicum"
+    ],
+    [
+      "119",
+      "Raraque non humilem calcat fastosa clientem;"
+    ],
+    [
+      "120",
+      "Illi casta licet, licet et sine crimine constet"
+    ],
+    [
+      "121",
+      "Vita, tamen probitas cum paupertate iacebit;"
+    ],
+    [
+      "122",
+      "Et lateri nullus comitem circumdare quaerit,"
+    ],
+    [
+      "123",
+      "Quem dat purus amor, sed quem tulit impia merces;"
+    ],
+    [
+      "124",
+      "Nec quisquam uero pretium largitur amico,"
+    ],
+    [
+      "125",
+      "Quem regat ex aequo uicibusque regatur ab illo,"
+    ],
+    [
+      "126",
+      "Sed miserum parua stipe focilat, ut pudibundos"
+    ],
+    [
+      "127",
+      "Exercere sales inter conuiuia possit."
+    ],
+    [
+      "128",
+      "Ista procul labes, procul haec fortuna refugit,"
+    ],
+    [
+      "129",
+      "Piso, tuam, uenerande, domum: tu mitis et acri"
+    ],
+    [
+      "130",
+      "Asperitate carens positoque per omnia fastu"
+    ],
+    [
+      "131",
+      "Inter ut aequales unus numeraris amicos,"
+    ],
+    [
+      "132",
+      "Obsequiumque doces et amorem quaeris amando."
+    ],
+    [
+      "133",
+      "Cuncta domus uaria cultorum personat arte,"
+    ],
+    [
+      "134",
+      "Cuncta mouet studium; nec enim tibi dura clientum"
+    ],
+    [
+      "135",
+      "Turba rudisue placet, misero quae freta labore"
+    ],
+    [
+      "136",
+      "Nil nisi summoto nouit praecedere uulgo;"
+    ],
+    [
+      "137",
+      "Sed uirtus numerosa iuuat. tu pronus in omne"
+    ],
+    [
+      "138",
+      "Pectora ducis opus, seu te grauiora uocarunt"
+    ],
+    [
+      "139",
+      "Seu leuiora iuuant. nec enim facundia semper"
+    ],
+    [
+      "140",
+      "Adducta cum fronte placet: nec semper in armis"
+    ],
+    [
+      "141",
+      "Bellica turba manet, nec tota classicus horror"
+    ],
+    [
+      "142",
+      "Nocte dieque gemit, nec semper Gnosius arcum"
+    ],
+    [
+      "143",
+      "Destinat, exempto sed laxat cornua neruo,"
+    ],
+    [
+      "144",
+      "Et galea miles caput et latus ense resoluit."
+    ],
+    [
+      "145",
+      "Ipsa uices natura subit uariataque cursus"
+    ],
+    [
+      "146",
+      "Ordinat, inuersis et frontibus explicat annum."
+    ],
+    [
+      "147",
+      "Non semper fluidis adopertus nubibus aether"
+    ],
+    [
+      "148",
+      "Aurea terrificis obcaecat sidera nimbis:"
+    ],
+    [
+      "149",
+      "Cessat hiems, madidos et siccat uere capillos;"
+    ],
+    [
+      "150",
+      "Ver fugit aestates; aestatum terga lacessit"
+    ],
+    [
+      "151",
+      "Pomifer autumnus, niuibus cessurus et undis."
+    ],
+    [
+      "152",
+      "Ignea quin etiam superum pater arma recondit"
+    ],
+    [
+      "153",
+      "Et Ganymedeae repetens conuiuia mensae"
+    ],
+    [
+      "154",
+      "Pocula sumit ea, qua gessit fulmina, dextra."
+    ],
+    [
+      "155",
+      "Temporibus seruire decet: qui tempora certis"
+    ],
+    [
+      "156",
+      "Ponderibus pensauit, eum si bella uocabunt,"
+    ],
+    [
+      "157",
+      "Miles erit; si pax, positis toga uestiet armis."
+    ],
+    [
+      "158",
+      "Hunc fora pacatum, bellantem castra decebunt."
+    ],
+    [
+      "159",
+      "Felix illa dies totumque canenda per aeuum,"
+    ],
+    [
+      "160",
+      "Quae tibi, uitales cum primum traderet auras,"
+    ],
+    [
+      "161",
+      "Contulit innumeras intra tua pectora dotes."
+    ],
+    [
+      "162",
+      "Mira subest grauitas inter fora, mirus omissa"
+    ],
+    [
+      "163",
+      "Paulisper grauitate lepos. si carmina forte"
+    ],
+    [
+      "164",
+      "Nectere ludenti iuuit fluitantia uersu,"
+    ],
+    [
+      "165",
+      "Aonium facilis deducit pagina carmen;"
+    ],
+    [
+      "166",
+      "Siue chelyn digitis et eburno uerbere pulsas,"
+    ],
+    [
+      "167",
+      "Dulcis Apollinea sequitur testudine cantus"
+    ],
+    [
+      "168",
+      "Et te credibile est Phoebo didicisse magistro."
+    ],
+    [
+      "169",
+      "Ne pudeat pepulisse lyram, cum pace serena"
+    ],
+    [
+      "170",
+      "Publica securis exultent otia terris,"
+    ],
+    [
+      "171",
+      "Ne pudeat: Phoebea chelys sic creditur illis"
+    ],
+    [
+      "172",
+      "Pulsari manibus, quibus et contenditur arcus;"
+    ],
+    [
+      "173",
+      "Sic mouisse fides saeuus narratur Achilles,"
+    ],
+    [
+      "174",
+      "Quamuis mille rates Priameius ureret heros"
+    ],
+    [
+      "175",
+      "Et grauis obstreperet modulatis bucina neruis:"
+    ],
+    [
+      "176",
+      "Illo dulce melos Nereius extudit heros"
+    ],
+    [
+      "177",
+      "Pollice, terribilis quo Pelias iuerat hasta."
+    ],
+    [
+      "178",
+      "Arma tuis etiam si forte rotare lacertis"
+    ],
+    [
+      "179",
+      "Inque gradum clausis libuit consistere membris"
+    ],
+    [
+      "180",
+      "Et uitare simul, simul et captare petentem:"
+    ],
+    [
+      "181",
+      "Mobilitate pedum celeres super orbibus orbes"
+    ],
+    [
+      "182",
+      "Plectis et obliquis fugientem cursibus urges;"
+    ],
+    [
+      "183",
+      "Et nunc uiuaci scrutaris pectora dextra,"
+    ],
+    [
+      "184",
+      "Nunc latus aduersum necopino percutis ictu."
+    ],
+    [
+      "185",
+      "Nec tibi mobilitas minor est, si forte uolantem"
+    ],
+    [
+      "186",
+      "Aut geminare pilam iuuat aut reuocare cadentem"
+    ],
+    [
+      "187",
+      "Et non sperato fugientem reddere gestu."
+    ],
+    [
+      "188",
+      "Haeret in haec populus spectacula, totaque ludos"
+    ],
+    [
+      "189",
+      "Turba repente suos iam sudabunda relinquit."
+    ],
+    [
+      "190",
+      "Te si forte iuuat studiorum pondere fessum"
+    ],
+    [
+      "191",
+      "Non languere tamen lususque mouere per artem,"
+    ],
+    [
+      "192",
+      "Callidiore modo tabula uariatur aperta"
+    ],
+    [
+      "193",
+      "Calculus et uitreo peraguntur milite bella,"
+    ],
+    [
+      "194",
+      "Vt niueus nigros, nunc et niger alliget albos."
+    ],
+    [
+      "195",
+      "Sed tibi quis non terga dedit? quis te duce cessit"
+    ],
+    [
+      "196",
+      "Calculus? aut quis non periturus perdidit hostem?"
+    ],
+    [
+      "197",
+      "Mille modis acies tua dimicat: ille petentem"
+    ],
+    [
+      "198",
+      "Dum fugit, ipse rapit; longo uenit ille recessu,"
+    ],
+    [
+      "199",
+      "Qui stetit in speculis; hic se committere rixae"
+    ],
+    [
+      "200",
+      "Audet et in praedam uenientem decipit hostem;"
+    ],
+    [
+      "201",
+      "Ancipites subit ille moras similisque ligato"
+    ],
+    [
+      "202",
+      "Obligat ipse duos; hic ad maiora mouetur,"
+    ],
+    [
+      "203",
+      "Vt citus ecfracta prorumpat in agmina mandra"
+    ],
+    [
+      "204",
+      "Clausaque deiecto populetur moenia uallo."
+    ],
+    [
+      "205",
+      "Interea sectis quamuis acerrima surgant"
+    ],
+    [
+      "206",
+      "Praelia militibus, plena tamen ipse phalange"
+    ],
+    [
+      "207",
+      "Aut tantum pauco spoliata milite uincis,"
+    ],
+    [
+      "208",
+      "Et tibi captiua resonat manus utraque turba."
+    ],
+    [
+      "209",
+      "Sed prius emenso Titan uergetur Olympo,"
+    ],
+    [
+      "210",
+      "Quam mea tot laudes decurrere carmina possint."
+    ],
+    [
+      "211",
+      "Felix et longa iuuenis dignissime uita"
+    ],
+    [
+      "212",
+      "Eximiumque tuae gentis decus, accipe nostri"
+    ],
+    [
+      "213",
+      "Certus et hoc ueri complectere pignus amoris."
+    ],
+    [
+      "214",
+      "Quod si digna tua minus est mea pagina laude,"
+    ],
+    [
+      "215",
+      "At uoluisse sat est: animum, non carmina iacto."
+    ],
+    [
+      "216",
+      "Tu modo laetus ades: forsan meliora canemus"
+    ],
+    [
+      "217",
+      "Et uires dabit ipse fauor, dabit ipsa feracem"
+    ],
+    [
+      "218",
+      "Spes animum: dignare tuos aperire Penates,"
+    ],
+    [
+      "219",
+      "Hoc solum petimus. nec enim me diuitis auri"
+    ],
+    [
+      "220",
+      "Imperiosa fames et habendi saeua libido"
+    ],
+    [
+      "221",
+      "Impulerunt, sed laudis amor. iuuat, optime, tecum"
+    ],
+    [
+      "222",
+      "Degere cumque tuis uirtutibus omne per aeuum"
+    ],
+    [
+      "223",
+      "Carminibus certare meis: sublimior ibo,"
+    ],
+    [
+      "224",
+      "Si famae mihi pandis iter, si detrahis umbram."
+    ],
+    [
+      "225",
+      "Abdita quid prodest generosi uena metalli,"
+    ],
+    [
+      "226",
+      "Si cultore caret? quid inerti condita portu,"
+    ],
+    [
+      "227",
+      "Si ductoris eget, ratis efficit, omnia quamuis"
+    ],
+    [
+      "228",
+      "Armamenta gerat teretique fluentia malo"
+    ],
+    [
+      "229",
+      "Possit ab excusso dimittere uela rudenti?"
+    ],
+    [
+      "230",
+      "Ipse per Ausonias Aeneia carmina gentes"
+    ],
+    [
+      "231",
+      "Qui sonat, ingenti qui nomine pulsat Olympum"
+    ],
+    [
+      "232",
+      "Maeoniumque senem Romano prouocat ore,"
+    ],
+    [
+      "233",
+      "Forsitan illius nemoris latuisset in umbra,"
+    ],
+    [
+      "234",
+      "Quod canit, et sterili tantum cantasset auena"
+    ],
+    [
+      "235",
+      "Ignotus populis, si Maecenate careret."
+    ],
+    [
+      "236",
+      "Qui tamen haut uni patefecit limina uati"
+    ],
+    [
+      "237",
+      "Nec sua Vergilio permisit somnia soli:"
+    ],
+    [
+      "238",
+      "Maecenas tragico quatientem pulpita gestu"
+    ],
+    [
+      "239",
+      "Erexit Varium, Maecenas alta tonantis"
+    ],
+    [
+      "240",
+      "Eruit et populis ostendit Troica Macri"
+    ],
+    [
+      "241",
+      "Carmina Romanis etiam resonantia chordis,"
+    ],
+    [
+      "242",
+      "Ausoniamque chelyn gracilis patefecit Horati."
+    ],
+    [
+      "243",
+      "O decus, in totum merito uenerabilis aeuum,"
+    ],
+    [
+      "244",
+      "Pierii tutela chori, quo praeside tuti"
+    ],
+    [
+      "245",
+      "Non umquam uates inopi timuere senectae,"
+    ],
+    [
+      "246",
+      "Quod si quis nostris precibus locus, et mea uota"
+    ],
+    [
+      "247",
+      "Si mentem subiere tuam, memorabilis olim"
+    ],
+    [
+      "248",
+      "Tu mihi Maecenas tereti cantabere uersu."
+    ],
+    [
+      "249",
+      "Possumus aeternae nomen committere famae,"
+    ],
+    [
+      "250",
+      "Si tamen hoc ulli de se promittere fas est"
+    ],
+    [
+      "251",
+      "Et deus ultor abest; superest animosa uoluntas"
+    ],
+    [
+      "252",
+      "Ipsaque nescio quid mens excellentius audet."
+    ],
+    [
+      "253",
+      "Tu nanti protende manum: tu, Piso, latentem"
+    ],
+    [
+      "254",
+      "Exere. nos humilis domus, at sincera, parentum"
+    ],
+    [
+      "255",
+      "Et tenuis fortuna sua caligine celat."
+    ],
+    [
+      "256",
+      "Possumus impositis caput exonerare tenebris"
+    ],
+    [
+      "257",
+      "Et lucem spectare nouam, si quid modo laetus"
+    ],
+    [
+      "258",
+      "Annuis et nostris subscribis, candide, uotis."
+    ],
+    [
+      "259",
+      "Est mihi, crede, meis animus constantior annis,"
+    ],
+    [
+      "260",
+      "Quamuis nunc iuuenile decus mihi pingere malas"
+    ],
+    [
+      "261",
+      "Coeperit et nondum uicesima uenerit aestas."
+    ]
+  ]
+}

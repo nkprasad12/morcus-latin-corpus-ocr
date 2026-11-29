@@ -48,6 +48,22 @@
       "wordCount": 2939,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-11-29"
+    },
+    {
+      "workId": "ocr-laus-pisonis",
+      "phiId": "LAT0911.001",
+      "author": "Incertus (Laus Pisonis)",
+      "title": "Laus Pisonis",
+      "path": "works/laus-pisonis.json",
+      "diplomaticDir": "diplomatic/laus",
+      "editionYear": 1879,
+      "editor": "Emil Baehrens",
+      "sourceUrl": "https://archive.org/details/poetaelatinimino12baeh",
+      "pages": "225-236",
+      "rowCount": 261,
+      "wordCount": 1685,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-11-29"
     }
   ]
 }
