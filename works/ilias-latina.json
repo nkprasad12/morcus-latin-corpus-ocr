@@ -1,0 +1,4328 @@
+{
+  "workId": "ocr-ilias-latina",
+  "phiId": "LAT0890.001",
+  "author": "Baebius Italicus",
+  "title": "Ilias Latina",
+  "language": "la",
+  "edition": {
+    "editor": "Emil Baehrens",
+    "title": "Poetae Latini Minores, Vol. III",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1881,
+    "pages": "7-59",
+    "sourceUrl": "https://archive.org/details/poetaelatinimino34baeh",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-11-29",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.35,
+    "disputes": 7,
+    "humanOverrides": 1,
+    "agreedQaSampleSize": 53,
+    "pageCoverage": "53/53 (100%)"
+  },
+  "textParts": [
+    "line"
+  ],
+  "rows": [
+    [
+      "1",
+      "Iram pande mihi Pelidae, Diua, superbi,"
+    ],
+    [
+      "2",
+      "Tristia quae miseris iniecit funera Grais"
+    ],
+    [
+      "3",
+      "Atque animas fortes heroum tradidit orco,"
+    ],
+    [
+      "4",
+      "Latrantumque dedit rostris uolucrumque trahendos"
+    ],
+    [
+      "5",
+      "Illorum exsangues inhumatis ossibus artus."
+    ],
+    [
+      "6",
+      "Confiebat enim summi sententia regis,"
+    ],
+    [
+      "7",
+      "Ut primum tulerant discordi pectore pugnas"
+    ],
+    [
+      "8",
+      "Sceptriger Atrides et bello clarus Achilles."
+    ],
+    [
+      "9",
+      "Quis deus hos ira tristi contendere iussit?"
+    ],
+    [
+      "10",
+      "Latonae et magni proles Iouis. ille Pelasgum"
+    ],
+    [
+      "11",
+      "Infestus regi pestem in praetoria misit"
+    ],
+    [
+      "12",
+      "Inplicuitque graui Danaorum corpora morbo."
+    ],
+    [
+      "13",
+      "Nam quondam Chryses, sollemni tempora uitta"
+    ],
+    [
+      "14",
+      "Inplicitus, raptae fleuit solatia natae"
+    ],
+    [
+      "15",
+      "Inuisosque dies inuisaque tempora noctis"
+    ],
+    [
+      "16",
+      "Egit et assiduis impleuit questibus auras."
+    ],
+    [
+      "17",
+      "Postquam nulla dies animum maerore leuabat"
+    ],
+    [
+      "18",
+      "Nullaque lenibant patrios solatia fletus,"
+    ],
+    [
+      "19",
+      "Castra petit Danaum genibusque affusus Atridae"
+    ],
+    [
+      "20",
+      "Per superos regnique decus miserabilis orat,"
+    ],
+    [
+      "21",
+      "Ut sibi causa suae reddatur nata salutis."
+    ],
+    [
+      "22",
+      "Dona simul praefert. uincuntur fletibus eius"
+    ],
+    [
+      "23",
+      "Myrmidones reddique patri Chryseida censent."
+    ],
+    [
+      "24",
+      "Sed negat Atrides Chrysenque excedere castris"
+    ],
+    [
+      "25",
+      "Despecta pietate iubet; ferus ossibus imis"
+    ],
+    [
+      "26",
+      "Haeret amor, spernitque preces damnosa libido."
+    ],
+    [
+      "27",
+      "Contemptus repetit Phoebeia templa sacerdos"
+    ],
+    [
+      "28",
+      "Squalidaque infestis maerens secat unguibus ora"
+    ],
+    [
+      "29",
+      "Dilaceratque comas annosaque pectora plangit."
+    ],
+    [
+      "30",
+      "Mox ubi depositi gemitus lacrimaeque quierunt,"
+    ],
+    [
+      "31",
+      "Fatidici sacras compellat uocibus aras:"
+    ],
+    [
+      "32",
+      "'Quid coluisse mihi tua numina, Delphice, prodest"
+    ],
+    [
+      "33",
+      "Aut castam multos uitam duxisse per annos?"
+    ],
+    [
+      "34",
+      "Quidue iuuat sacros posuisse altaribus ignes,"
+    ],
+    [
+      "35",
+      "Si tuus externo iam spernor ab hoste sacerdos?"
+    ],
+    [
+      "36",
+      "En, haec desertae redduntur dona senectae?"
+    ],
+    [
+      "37",
+      "Si gratus tibi sum, sim te sub uindice tutus."
+    ],
+    [
+      "38",
+      "Aut si qua, ut luerem sub acerbo crimine poenam,"
+    ],
+    [
+      "39",
+      "Inscius admisi, cur o tua dextera cessat?"
+    ],
+    [
+      "40",
+      "Posce sacros arcus, in me tua derige tela:"
+    ],
+    [
+      "41",
+      "Auctor mortis erit certe deus. ecce merentem"
+    ],
+    [
+      "42",
+      "Fige patrem: cur nata luit peccata parentis"
+    ],
+    [
+      "43",
+      "Atque hostis duri patitur miseranda cubile?'"
+    ],
+    [
+      "44",
+      "Dixit; at ille sui uatis prece motus acerbis"
+    ],
+    [
+      "45",
+      "Luctibus infestat Danaos pestemque per omnes"
+    ],
+    [
+      "46",
+      "Inmittit populos: uulgus ruit undique Graium,"
+    ],
+    [
+      "47",
+      "Vixque rogis superest tellus, uix ignibus arbor,"
+    ],
+    [
+      "48",
+      "Derat ager tumulis. iam noctis sidera nonae"
+    ],
+    [
+      "49",
+      "Transierant decimusque dies patefecerat orbem,"
+    ],
+    [
+      "50",
+      "Cum Danaum proceres in coetum clarus Achilles"
+    ],
+    [
+      "51",
+      "Conuocat et causas hortatur pestis iniquae"
+    ],
+    [
+      "52",
+      "Edere Thestoriden. tunc Calchas numina diuum"
+    ],
+    [
+      "53",
+      "Consulit et causam pariter finemque malorum"
+    ],
+    [
+      "54",
+      "Inuenit; effarique uerens ope tutus Achillis"
+    ],
+    [
+      "55",
+      "Haec ait: 'infesti placemus numina Phoebi"
+    ],
+    [
+      "56",
+      "Reddamusque pio castam Chryseida patri,"
+    ],
+    [
+      "57",
+      "Si uolumus Danai portus intrare salutis'."
+    ],
+    [
+      "58",
+      "Dixerat; exarsit subito uiolentia regis:"
+    ],
+    [
+      "59",
+      "Thestoriden dictis primum compellat amaris"
+    ],
+    [
+      "60",
+      "Mendacemque uocat; tum magnum incusat Achillem"
+    ],
+    [
+      "61",
+      "Inque uicem ducis inuicti conuicia suffert."
+    ],
+    [
+      "62",
+      "Confremuere omnes. tandem clamore represso"
+    ],
+    [
+      "63",
+      "Cogitur inuisos aeger dismittere amores"
+    ],
+    [
+      "64",
+      "Intactamque pio reddit Chryseida patri,"
+    ],
+    [
+      "65",
+      "Multaque dona super; quam cunctis notus Ulixes"
+    ],
+    [
+      "66",
+      "Inpositam puppi patrias deuexit ad arces"
+    ],
+    [
+      "67",
+      "Atque iterum ad Danaum classes sua uela retorsit."
+    ],
+    [
+      "68",
+      "Protinus infesti placantur numina Phoebi."
+    ],
+    [
+      "69",
+      "Non tamen Atridae Chryseidis excidit ardor:"
+    ],
+    [
+      "70",
+      "Maeret et amissos deceptus luget amores."
+    ],
+    [
+      "71",
+      "Mox rapta magnum Briseide priuat Achillem"
+    ],
+    [
+      "72",
+      "Solaturque suos alienis ignibus ignes."
+    ],
+    [
+      "73",
+      "At ferus Aeacides nudato protinus ense"
+    ],
+    [
+      "74",
+      "Tendit in Atriden et, ni sibi reddat honestae"
+    ],
+    [
+      "75",
+      "Munera militiae, letum crudele minatur;"
+    ],
+    [
+      "76",
+      "Nec minus ille parat contra defendere sese."
+    ],
+    [
+      "77",
+      "Quod nisi casta manu Pallas tenuisset Achillem,"
+    ],
+    [
+      "78",
+      "Turpem caecus amor famam liquisset in aeuum"
+    ],
+    [
+      "79",
+      "Gentibus Argolicis. contempta uoce minisque"
+    ],
+    [
+      "80",
+      "...",
+      {
+        "lacuna": true
+      }
+    ],
+    [
+      "81",
+      "Inuocat aequoreae Pelides numina matris,"
+    ],
+    [
+      "82",
+      "Ne se Plistheniden contra patiatur inultum."
+    ],
+    [
+      "83",
+      "At Thetis audita nati prece deserit undas"
+    ],
+    [
+      "84",
+      "Castraque Myrmidonum iuxta petit et monet, armis"
+    ],
+    [
+      "85",
+      "Abstineat dextra, e congressuque inde per auras"
+    ],
+    [
+      "86",
+      "Emicat aethereas et in aurea sidera fertur."
+    ],
+    [
+      "87",
+      "Tunc genibus regis sparsis affusa capillis"
+    ],
+    [
+      "88",
+      "'Pro nato ueni genetrix en ad tua supplex"
+    ],
+    [
+      "89",
+      "Numina, summe parens! ulciscere meque meumque"
+    ],
+    [
+      "90",
+      "Pignus ab Atrida. quodsi permittitur illi,"
+    ],
+    [
+      "91",
+      "Ut flammas inpune mei uiolarit Achillis,"
+    ],
+    [
+      "92",
+      "Turpiter occiderit superata libidine uirtus.'"
+    ],
+    [
+      "93",
+      "Iuppiter huic contra 'tristis depone querellas,"
+    ],
+    [
+      "94",
+      "Magni diua maris, mecum labor iste manebit."
+    ],
+    [
+      "95",
+      "Tu solare tui maerentia pectora nati'."
+    ],
+    [
+      "96",
+      "Dixit; at illa leuis caeli delapsa per auras"
+    ],
+    [
+      "97",
+      "Litus adit patrium gratasque sororibus undas."
+    ],
+    [
+      "98",
+      "Offensa est Iuno 'tantum'que ait, 'optime coniunx,"
+    ],
+    [
+      "99",
+      "Doride nata ualet, tantum debetur Achilli,"
+    ],
+    [
+      "100",
+      "Ut mihi, quae coniunx dicor tua quaeque sororis"
+    ],
+    [
+      "101",
+      "Dulce fero nomen, dilectos fundere Achiuos"
+    ],
+    [
+      "102",
+      "Et Troum renouare uelis in praelia uires?"
+    ],
+    [
+      "103",
+      "Haec tu dona refers nobis? sic diligor a te?'"
+    ],
+    [
+      "104",
+      "Talibus incusat dictis irata Tonantem"
+    ],
+    [
+      "105",
+      "Inque uicem summi patitur conuicia regis."
+    ],
+    [
+      "106",
+      "Tandem interposito lis Ignipotente resedit,"
+    ],
+    [
+      "107",
+      "Et dapibus diui curant sua corpora largis."
+    ],
+    [
+      "108",
+      "Interea sol emenso decedit Olympo,"
+    ],
+    [
+      "109",
+      "Conciliumque simul genitor dimittit ab aula;"
+    ],
+    [
+      "110",
+      "Inde petunt thalamos iocundaque dona quietis."
+    ],
+    [
+      "111",
+      "Nox erat et toto fulgebant sidera mundo"
+    ],
+    [
+      "112",
+      "Humanumque genus requies diuumque tenebat,"
+    ],
+    [
+      "113",
+      "Cum pater omnipotens somnum uocat atque ita fatur:"
+    ],
+    [
+      "114",
+      "'Vade age per tenues auras, lenissime diuum,"
+    ],
+    [
+      "115",
+      "Argolicique ducis celeri pete castra uolatu;"
+    ],
+    [
+      "116",
+      "Dumque tuo premitur sopitus pondere dulci,"
+    ],
+    [
+      "117",
+      "Haec illi mandata refer: cum crastina primum"
+    ],
+    [
+      "118",
+      "Extulerit Titana dies noctemque fugarit,"
+    ],
+    [
+      "119",
+      "Cogat in arma uiros incautumque occupet hostem.'"
+    ],
+    [
+      "120",
+      "Nec mora: somnus abit leuibusque per aera pennis"
+    ],
+    [
+      "121",
+      "Deuolat in thalamos Agamemnonis: ille sopore"
+    ],
+    [
+      "122",
+      "Corpus inundatum leni prostratus habebat."
+    ],
+    [
+      "123",
+      "Ad quem sic loquitur curarum operumque leuator:"
+    ],
+    [
+      "124",
+      "'Rex Danaum Atride, uigila et mandata Tonantis,"
+    ],
+    [
+      "125",
+      "Quae tibi missa simul delatus ab aethere porto,"
+    ],
+    [
+      "126",
+      "Accipe: cum primum Titan emerserit undis,"
+    ],
+    [
+      "127",
+      "Fortibus arma iube socios aptare lacertis"
+    ],
+    [
+      "128",
+      "Et petere Iliacos instructo milite campos.'"
+    ],
+    [
+      "129",
+      "Dixit et has repetit per quas modo uenerat auras."
+    ],
+    [
+      "130",
+      "Interea lucem terris dedit ignea lampas."
+    ],
+    [
+      "131",
+      "Conuocat adtonitus uisis Pelopeius heros"
+    ],
+    [
+      "132",
+      "In coetum proceres remque omnibus ordine pandit."
+    ],
+    [
+      "133",
+      "Cuncti promittunt socias in praelia uires"
+    ],
+    [
+      "134",
+      "Hortanturque duces; quorum rex fortia dictis"
+    ],
+    [
+      "135",
+      "Pectora conlaudat gratesque agit omnibus aequas."
+    ],
+    [
+      "136",
+      "Hic tum Thersites, quo non deformior alter"
+    ],
+    [
+      "137",
+      "Venerat ad Troiam linguaue proteruior, ultra"
+    ],
+    [
+      "138",
+      "Bella gerenda negat patriasque hortatur ad oras"
+    ],
+    [
+      "139",
+      "Vertere iter; quem consiliis inlustris Ulixes"
+    ],
+    [
+      "140",
+      "Correptum dictis sceptro percussit eburno."
+    ],
+    [
+      "141",
+      "Tum uero ardescit conceptis litibus ira:"
+    ],
+    [
+      "142",
+      "Vix telis caruere manus, ad sidera clamor"
+    ],
+    [
+      "143",
+      "Tollitur, et cunctos pugnandi corripit ardor."
+    ],
+    [
+      "144",
+      "Tandem sollertis prudentia Nestoris aeuo"
+    ],
+    [
+      "145",
+      "Compressam miti sedauit pondere turbam"
+    ],
+    [
+      "146",
+      "Admonuitque duces dictis, responsa recordans"
+    ],
+    [
+      "147",
+      "Temporis illius, quo uisus in Aulide serpens"
+    ],
+    [
+      "148",
+      "Consumpsit uolucrum bis quattuor arbore fetus"
+    ],
+    [
+      "149",
+      "Atque ipsam inualido pugnantem corpore contra"
+    ],
+    [
+      "150",
+      "Addidit extremo natorum funere matrem."
+    ],
+    [
+      "151",
+      "Tum sic deinde: 'senex remoror, remoramini, Achiui:"
+    ],
+    [
+      "152",
+      "In decimo labor est, Calchas quem dixerat, anno,"
+    ],
+    [
+      "153",
+      "Quo cadet ec Danaum uictricibus Ilion armis.'"
+    ],
+    [
+      "154",
+      "Assensere omnes, laudatur Nestoris aetas,"
+    ],
+    [
+      "155",
+      "Conciliumque simul dimittitur; arma parari"
+    ],
+    [
+      "156",
+      "Dux omnis iubet atque aptari corpora pugnae."
+    ],
+    [
+      "157",
+      "Postera lux tacitas ut primum dispulit umbras"
+    ],
+    [
+      "158",
+      "Et nitidum Titan radiis caput extulit undis,"
+    ],
+    [
+      "159",
+      "Protinus armari socios iubet acer Atrides"
+    ],
+    [
+      "160",
+      "Et petere Iliacos instructo milite campos."
+    ],
+    [
+      "161",
+      "Vos mihi nunc, Musae (quid enim non ordine nostis?),"
+    ],
+    [
+      "162",
+      "Nomina clara ducum clarosque referte parentes"
+    ],
+    [
+      "163",
+      "Et dulces patrias: nam sunt haec munera uestra."
+    ],
+    [
+      "164",
+      "Dicamus, quot quisque rates ad Pergama duxit,"
+    ],
+    [
+      "165",
+      "Et coeptum peragamus opus, sitque auctor Apollo"
+    ],
+    [
+      "166",
+      "Aspiretque libens operi per singula nostro."
+    ],
+    [
+      "167",
+      "Peneleus princeps et bello Leitus acer"
+    ],
+    [
+      "168",
+      "Arcesilaus atrox Prothoenorque Cloniusque"
+    ],
+    [
+      "169",
+      "Boeoti decies quinas egere carinas"
+    ],
+    [
+      "170",
+      "Et tumidos ualido pulsarunt remige fluctus."
+    ],
+    [
+      "171",
+      "Inde Mycenaeis Agamemnon moenibus ortus,"
+    ],
+    [
+      "172",
+      "Quem sibi delegit bellatrix Graecia regem,"
+    ],
+    [
+      "173",
+      "Centum egit plenas armato milite puppes."
+    ],
+    [
+      "174",
+      "Et bis tricenis Menelai nauibus ardor"
+    ],
+    [
+      "175",
+      "Insequitur totidemque ferox Agapenoris ira."
+    ],
+    [
+      "176",
+      "Quos iuxta fidus sollerti pectore Nestor"
+    ],
+    [
+      "177",
+      "Consilioque potens gemina cum prole suorum"
+    ],
+    [
+      "178",
+      "It ter tricenis munitus in arma carinis."
+    ],
+    [
+      "179",
+      "At Schedius uirtute potens et Epistrophus ingens"
+    ],
+    [
+      "180",
+      "Gloria Myrmidonum, saeui duo robora belli,"
+    ],
+    [
+      "181",
+      "Longa quaterdenis sulcarunt aequora proris."
+    ],
+    [
+      "182",
+      "Et bis uicenas Polypoetes atque Leonteus"
+    ],
+    [
+      "183",
+      "Instruxere rates, ornatas milite forti."
+    ],
+    [
+      "184",
+      "Euryalus Sthenelusque . . . . et fortis in armis"
+    ],
+    [
+      "185",
+      "Tydides ualido pulsantes remige fluctus"
+    ],
+    [
+      "186",
+      "Bis quadragenas onerarunt milite puppes."
+    ],
+    [
+      "187",
+      "Ascalaphusque potens et Ialmenus, acer uterque,"
+    ],
+    [
+      "188",
+      "Ter denas ualido complerunt remige naues."
+    ],
+    [
+      "189",
+      "Et bis uicenas Locrum fortissimus Aiax"
+    ],
+    [
+      "190",
+      "Instruxit puppes totidemque Euhaemone natus."
+    ],
+    [
+      "191",
+      "Quos iuxta Graium murus comitatur Achilles,"
+    ],
+    [
+      "192",
+      "Cum quinquaginta materna per aequora uectus."
+    ],
+    [
+      "193",
+      "Thessalici iuuenes Phidippus et Antiphus ibant"
+    ],
+    [
+      "194",
+      "Altaque ter denis sulcarunt aequora proris."
+    ],
+    [
+      "195",
+      "Et tribus assumptis ratibus secat aequora Nireus,"
+    ],
+    [
+      "196",
+      "Tlepolemusque nouem Rhodius, quos uiribus acer"
+    ],
+    [
+      "197",
+      "Eumelus sequitur, minus una naue profectus"
+    ],
+    [
+      "198",
+      "Quam duxit Telamone satus Salaminius Aiax."
+    ],
+    [
+      "199",
+      "At Prothous Magnes Tenthredone natus et una"
+    ],
+    [
+      "200",
+      "Euboeae magnis Elephenor finibus ortus"
+    ],
+    [
+      "201",
+      "Dulichiusque Meges, animisque insignis et armis,"
+    ],
+    [
+      "202",
+      "Aetola de gente Thoas Andraemone natus,"
+    ],
+    [
+      "203",
+      "Hi quadragenas omnes duxere carinas."
+    ],
+    [
+      "204",
+      "Et bis sex Ithaci naues sollertia duxit;"
+    ],
+    [
+      "205",
+      "Quem sequitur totidem ratibus Telamonius Aiax,"
+    ],
+    [
+      "206",
+      "Egregia uirtute potens; simul horrida Guneus"
+    ],
+    [
+      "207",
+      "Ire bis undenis tendebat in arma carinis."
+    ],
+    [
+      "208",
+      "Idomeneus et Meriones, Cretaeus uterque,"
+    ],
+    [
+      "209",
+      "Bis quadragenis muniti nauibus ibant."
+    ],
+    [
+      "210",
+      "Et totidem puppes clara de gente Menestheus"
+    ],
+    [
+      "211",
+      "Duxit Athenaeus, quot uiribus addit Achilles."
+    ],
+    [
+      "212",
+      "Amphimachusque ferox et Thalpius, Elide nati,"
+    ],
+    [
+      "213",
+      "Et clara uirtute Polyxenus atque Diores."
+    ],
+    [
+      "214",
+      "Hi bis uicenas onerarunt milite naues."
+    ],
+    [
+      "215",
+      "Protesilaus agit totidem fortisque Podarces"
+    ],
+    [
+      "216",
+      "Instructas puppes, quot duxit Oileos Aiax."
+    ],
+    [
+      "217",
+      "Et septem Poeante satus dat in arma carinas."
+    ],
+    [
+      "218",
+      "Quem sequitur iuxta Podalirius atque Machaon,"
+    ],
+    [
+      "219",
+      "Altaque ter denis sulcarunt aequora proris."
+    ],
+    [
+      "220",
+      "His ducibus Graiae Troiana ad litora puppes"
+    ],
+    [
+      "221",
+      "Bis septem uenere minus quam mille ducentae."
+    ],
+    [
+      "222",
+      "Iamque citam appulerant classem camposque tenebant,"
+    ],
+    [
+      "223",
+      "Cum pater ad Priamum mittit Saturnius Irim,"
+    ],
+    [
+      "224",
+      "Quae doceat fortes uenisse ad bella Pelasgos."
+    ],
+    [
+      "225",
+      "Nec mora: continuo iussu capit arma parentis"
+    ],
+    [
+      "226",
+      "Priamides Hector totamque in praelia pubem"
+    ],
+    [
+      "227",
+      "Festinare iubet portisque agit agmen apertis."
+    ],
+    [
+      "228",
+      "Cui fulgens auro cassis iuuenile tegebat"
+    ],
+    [
+      "229",
+      "Omni parte caput, munibat pectora thorax,"
+    ],
+    [
+      "230",
+      "Et clipeus laeuam, dextram decorauerat hasta"
+    ],
+    [
+      "231",
+      "Ornabatque latus mucro; simul alta nitentes"
+    ],
+    [
+      "232",
+      "Crura tegunt ocreae, quales decet Hectoris esse."
+    ],
+    [
+      "233",
+      "Hunc sequitur forma melior nec fortis in armis"
+    ],
+    [
+      "234",
+      "Belli causa Paris, patriae funesta ruina;"
+    ],
+    [
+      "235",
+      "Deiphobusque Helenusque simul fortisque Polites,"
+    ],
+    [
+      "236",
+      "Et sacer Aeneas, Veneris certissima proles,"
+    ],
+    [
+      "237",
+      "Archilochusque Acamasque ferox Antenore creti."
+    ],
+    [
+      "238",
+      "Nec non et proles generosa Lycaonis ibat"
+    ],
+    [
+      "239",
+      "Pandarus et magnae Glaucus uirtutis in armis;"
+    ],
+    [
+      "240",
+      "Amphiusque et Adrastus et Asius atque Pylaeus."
+    ],
+    [
+      "241",
+      "Ibat et Amphimachus Nastesque, insignis uterque,"
+    ],
+    [
+      "242",
+      "Magnanimique duces Hodiusque et Epistrophus ingens"
+    ],
+    [
+      "243",
+      "Euphemusque ferox clarusque aetate Pyraechmes;"
+    ],
+    [
+      "244",
+      "Cum quibus et Mesthles atque Antiphus et bonus armis"
+    ],
+    [
+      "245",
+      "Hippothousque Acamasque iuere et Pirous una,"
+    ],
+    [
+      "246",
+      "Alcinooque sati Chromiusque atque Ennomus, ambo"
+    ],
+    [
+      "247",
+      "Florentes aetate uiri, quos Phorcus et ingens"
+    ],
+    [
+      "248",
+      "Ascanius sequitur, simul et Iouis inclita proles"
+    ],
+    [
+      "249",
+      "Sarpedon claraque satus tellure Pylaemen."
+    ],
+    [
+      "250",
+      "His se defendit ducibus Neptunia Troia,"
+    ],
+    [
+      "251",
+      "Uicissetque dolos Danaum, ni fata fuissent."
+    ],
+    [
+      "252",
+      "Iamque duae stabant acies fulgentibus armis,"
+    ],
+    [
+      "253",
+      "Cum Paris, exitium Troiae funestaque flamma,"
+    ],
+    [
+      "254",
+      "Armatum aduerso Menelaum ex agmine cernit"
+    ],
+    [
+      "255",
+      "Seque uelut uiso perterritus angue recepit"
+    ],
+    [
+      "256",
+      "Ad socios amens; quem postquam turpiter Hector"
+    ],
+    [
+      "257",
+      "Confusum terrore uidet, 'o dedecus' inquit"
+    ],
+    [
+      "258",
+      "'Aeternum patriae generisque infamia nostri,"
+    ],
+    [
+      "259",
+      "Terga refers? at non dubitabas hospitis olim"
+    ],
+    [
+      "260",
+      "Expugnare toros, cuius nunc defugis arma"
+    ],
+    [
+      "261",
+      "Uimque times! ubi sunt artes, ubi cognita nobis"
+    ],
+    [
+      "262",
+      "Ludorum quondam uario in certamine mens est?"
+    ],
+    [
+      "263",
+      "Hic animos ostende tuos: nihil adiuuat arma"
+    ],
+    [
+      "264",
+      "Nobilitas formae: duro Mars milite gaudet."
+    ],
+    [
+      "265",
+      "Dum iaceas in amore tuo, nos bella geremus"
+    ],
+    [
+      "266",
+      "Scilicet et nostrum fundemus in hoste cruorem!"
+    ],
+    [
+      "267",
+      "Aequius aduersis tecum concurret in armis"
+    ],
+    [
+      "268",
+      "Impiger Atrides: spectet Danaumque Phrygumque"
+    ],
+    [
+      "269",
+      "Depositis populus telis, uos foedere iuncto"
+    ],
+    [
+      "270",
+      "Aduersas conferte manus, decernite ferro.'"
+    ],
+    [
+      "271",
+      "Dixit. quem contra paucis Priameius heros"
+    ],
+    [
+      "272",
+      "'Quid nimis indignis' inquit 'me uocibus urgues,"
+    ],
+    [
+      "273",
+      "O patriae, germane, decus? nam nec mihi coniunx"
+    ],
+    [
+      "274",
+      "Priuaque luxuria est potior uirtutis honore;"
+    ],
+    [
+      "275",
+      "Nec uires temptare uiri dextramque recuso,"
+    ],
+    [
+      "276",
+      "Dummodo uictorem coniunx cum pace sequatur.'"
+    ],
+    [
+      "277",
+      "Dicta refert Hector; placuit sententia Grais."
+    ],
+    [
+      "278",
+      "Protinus accitur Priamus, sacrisque peractis"
+    ],
+    [
+      "279",
+      "Foedera iunguntur; post haec decedit uterque"
+    ],
+    [
+      "280",
+      "Depositis populus telis, campusque patescit."
+    ],
+    [
+      "281",
+      "Interea toto procedit ab agmine Troum"
+    ],
+    [
+      "282",
+      "Pulcher Alexander, clipeoque insignis et hasta."
+    ],
+    [
+      "283",
+      "Quem contra paribus fulgens Menelaus in armis"
+    ],
+    [
+      "284",
+      "Constitit et 'tecum mihi sint certamina' dixit;"
+    ],
+    [
+      "285",
+      "'Nec longum nostra laetabere coniuge, quae te"
+    ],
+    [
+      "286",
+      "Mox raptum ire gemet, tantummodo Iuppiter adsit.'"
+    ],
+    [
+      "287",
+      "Dixit et aduersum se concitat acer in hostem."
+    ],
+    [
+      "288",
+      "Ille uirum forti uementem reppulit ictu"
+    ],
+    [
+      "289",
+      "Seque gradu celeri recipit longeque frementem"
+    ],
+    [
+      "290",
+      "Hastam deinde iacit, quam deuitauit Atrides."
+    ],
+    [
+      "291",
+      "Inque uicem misso fixisset corpora telo"
+    ],
+    [
+      "292",
+      "Praedonis Phrygii, ni uastum ferrea pectus"
+    ],
+    [
+      "293",
+      "Texisset lorica uiri septemplice tergo."
+    ],
+    [
+      "294",
+      "Insequitur iuxta clamor; tum aduersus uterque"
+    ],
+    [
+      "295",
+      "Constitit et galeam galea terit et pede plantam"
+    ],
+    [
+      "296",
+      "Coniungit, stridetque mucro mucrone corusco."
+    ],
+    [
+      "297",
+      "[Corpus collectum tegitur fulgentibus armis.]"
+    ],
+    [
+      "298",
+      "Non aliter fortes nitida de coniuge tauri"
+    ],
+    [
+      "299",
+      "Bella gerunt uastisque replent mugitibus auras."
+    ],
+    [
+      "300",
+      "Utque diu rigido captabant corpora ferro,"
+    ],
+    [
+      "301",
+      "Tum memor Atrides raptae sibi coniugis instat"
+    ],
+    [
+      "302",
+      "Dardaniumque premit iuuenem mox ense rigente;"
+    ],
+    [
+      "303",
+      "Cedentemque retro dum desuper appetit hostem,"
+    ],
+    [
+      "304",
+      "Splendidus extremas galeae percussus ad oras"
+    ],
+    [
+      "305",
+      "Dissiluit mucro; gemuerunt agmina Graium."
+    ],
+    [
+      "306",
+      "Tum uero ardescit, quamuis manus ense carebat,"
+    ],
+    [
+      "307",
+      "Et iuuenem arrepta prosternit casside uictor"
+    ],
+    [
+      "308",
+      "Ad sociosque trahit; et ni caligine caeca"
+    ],
+    [
+      "309",
+      "Texisset Cytherea uirum subiectaque mento"
+    ],
+    [
+      "310",
+      "Fortia rupisset laxatis uincula nodis,"
+    ],
+    [
+      "311",
+      "Ultimus ille dies Paridi foret. abstrahit auro"
+    ],
+    [
+      "312",
+      "Fulgentem galeam secum Menelaus et ardens"
+    ],
+    [
+      "313",
+      "In medios mittit proceres rursumque recurrit"
+    ],
+    [
+      "314",
+      "Et magnam ualidis contorsit uiribus hastam"
+    ],
+    [
+      "315",
+      "In cladem Phrygii, sua quem Uenus eripit hosti"
+    ],
+    [
+      "316",
+      "Et secum in thalamos defert testudine cultos."
+    ],
+    [
+      "317",
+      "Ipsa dehinc Helenam muris arcessit ab altis"
+    ],
+    [
+      "318",
+      "Dardanioque suos Paridi deducit amores."
+    ],
+    [
+      "319",
+      "Quem tali postquam conspexit uoce locuta est"
+    ],
+    [
+      "320",
+      "'Uenisti, mea flamma, Paris, superatus ab armis"
+    ],
+    [
+      "321",
+      "Coniugis antiqui? uidi puduitque uidere,"
+    ],
+    [
+      "322",
+      "Arreptum cum te traheret uiolentus Atrides"
+    ],
+    [
+      "323",
+      "Iliacoque tuos foedaret puluere crines."
+    ],
+    [
+      "324",
+      "Nostraque (me miseram!) timui ne Doricus ensis"
+    ],
+    [
+      "325",
+      "Oscula dissiceret; toto mihi mente reuincta"
+    ],
+    [
+      "326",
+      "Fugerat ore color, sanguisque reliquerat artus."
+    ],
+    [
+      "327",
+      "Quis tibi cum saeuo contendere suasit Atrida?"
+    ],
+    [
+      "328",
+      "An nondum uaga fama tuas peruenit ad aures"
+    ],
+    [
+      "329",
+      "De uirtute uiri? moneo, ne rursus inique"
+    ],
+    [
+      "330",
+      "Illius tua fata uelis committere dextrae.'"
+    ],
+    [
+      "331",
+      "Dixit, tum largis perfudit fletibus ora."
+    ],
+    [
+      "332",
+      "Tristis Alexander 'non me superauit Atrides,"
+    ],
+    [
+      "333",
+      "O meus ardor' ait, 'sed castae Palladis ira."
+    ],
+    [
+      "334",
+      "Mox illum nostris succumbere turpiter armis"
+    ],
+    [
+      "335",
+      "Aspicies, aderitque meo Cytherea labori.'"
+    ],
+    [
+      "336",
+      "Post haec amplexu per mutua corpora iuncto"
+    ],
+    [
+      "337",
+      "Incubuit membris Cygneidos; illa soluto"
+    ],
+    [
+      "338",
+      "Accepit flammas gremio Troiaeque suasque."
+    ],
+    [
+      "339",
+      "Interea toto Menelaus in agmine Troum"
+    ],
+    [
+      "340",
+      "Quaerit Alexandrum uictorque huc fertur et illuc."
+    ],
+    [
+      "341",
+      "Quem frater socias acuens in bella cateruas"
+    ],
+    [
+      "342",
+      "Adiuuat et forti pulsos Phrygas increpat ore"
+    ],
+    [
+      "343",
+      "Seruarique iubet leges Helenamque reposcit."
+    ],
+    [
+      "344",
+      "Cumque inter sese proceres certamen haberent,"
+    ],
+    [
+      "345",
+      "Concilium omnipotens habuit regnator Olympi,"
+    ],
+    [
+      "346",
+      "Foederaque intento turbauit Pandarus arcu,"
+    ],
+    [
+      "347",
+      "Te, Menelae, petens; laterique uolatile telum"
+    ],
+    [
+      "348",
+      "Incidit et tunicam ferro squamisque rigentem"
+    ],
+    [
+      "349",
+      "Dissecat: excedit pugna tremebundus Atrides"
+    ],
+    [
+      "350",
+      "Castraque tuta petit; quem doctus ab arte paterna"
+    ],
+    [
+      "351",
+      "Paeoniis curat iuuenis Podalirius herbis;"
+    ],
+    [
+      "352",
+      "Atque iterum in caedes horrendaque praelia uisit."
+    ],
+    [
+      "353",
+      "Armauit fortes Agamemnonis ira Pelasgos,"
+    ],
+    [
+      "354",
+      "Et dolor in pugnam cunctos communis agebat."
+    ],
+    [
+      "355",
+      "Bellum ingens oritur, multumque utrimque cruoris"
+    ],
+    [
+      "356",
+      "Funditur et totis sternuntur corpora campis;"
+    ],
+    [
+      "357",
+      "Inque uicem Troumque cadunt Danaumque cateruae."
+    ],
+    [
+      "358",
+      "Nec requies datur ulla uiris; sonat undique Mauors,"
+    ],
+    [
+      "359",
+      "Telorumque uolant cunctis e partibus imbres."
+    ],
+    [
+      "360",
+      "Occidit Antilochi rigido demersus ad umbras"
+    ],
+    [
+      "361",
+      "Ense Thalysiades optataque lumina linquit."
+    ],
+    [
+      "362",
+      "Inde manu forti Graiorum terga prementem"
+    ],
+    [
+      "363",
+      "Occupat Anthemione satum Telamonius Aiax"
+    ],
+    [
+      "364",
+      "Et praedurato transfixit pectora telo:"
+    ],
+    [
+      "365",
+      "Purpuream uomit ille animam, cum sanguine misso"
+    ],
+    [
+      "366",
+      "Ora rigat moriens. tum magnis Antiphus hastam"
+    ],
+    [
+      "367",
+      "Uiribus aduersum conisus corpore toto"
+    ],
+    [
+      "368",
+      "Torquet in Aiacem: telum derrauit ab hoste"
+    ],
+    [
+      "369",
+      "Inque hostem cecidit transfixitque inguine Leucon:"
+    ],
+    [
+      "370",
+      "Concidit infelix prostratus uulnere tristi"
+    ],
+    [
+      "371",
+      "Et carpit uirides moribundus dentibus herbas."
+    ],
+    [
+      "372",
+      "Impiger Atrides casu commotus amici"
+    ],
+    [
+      "373",
+      "Democoonta petit teloque aduersa trabali"
+    ],
+    [
+      "374",
+      "Tempora transadigit uaginaque horridus ensem"
+    ],
+    [
+      "375",
+      "Eripit; ille suis moriens resupinus in armis"
+    ],
+    [
+      "376",
+      "Concidit et terram moribundo uertice pulsat."
+    ],
+    [
+      "377",
+      "Iamque Amarynciden saxi deiecerat ictu"
+    ],
+    [
+      "378",
+      "Pirous Imbrasides dederatque silentibus umbris;"
+    ],
+    [
+      "379",
+      "Dumque auidus praedae iuuenem spoliare parabat,"
+    ],
+    [
+      "380",
+      "Desuper hasta uenit dextra librata Thoantis,"
+    ],
+    [
+      "381",
+      "Perque uiri scapulas annosaque pectora transit."
+    ],
+    [
+      "382",
+      "In uultus ruit ille suos calidumque cruorem"
+    ],
+    [
+      "383",
+      "Ore uomit stratusque super sua palpitat arma."
+    ],
+    [
+      "384",
+      "Sanguine Dardanii manabant undique campi,"
+    ],
+    [
+      "385",
+      "Manabant amnes passim; pugnatur ubique"
+    ],
+    [
+      "386",
+      "[Inmixtis ardens amborum exercitus armis]"
+    ],
+    [
+      "387",
+      "Et modo Troianis uirtus, modo crescit Achiuis,"
+    ],
+    [
+      "388",
+      "Laetaque per uarios petitur uictoria casus."
+    ],
+    [
+      "389",
+      "Hic postquam Danaum longe cedentia uidit"
+    ],
+    [
+      "390",
+      "Agmina Tydides tumidumque increscere Martem,"
+    ],
+    [
+      "391",
+      "In medias acies, qua plurimus imminet hostis,"
+    ],
+    [
+      "392",
+      "Inruit et uersas prosternit caede phalanges:"
+    ],
+    [
+      "393",
+      "Huc illuc ensemque ferox hastamque coruscat."
+    ],
+    [
+      "394",
+      "Bellica Pallas adest flagrantiaque ignibus arma"
+    ],
+    [
+      "395",
+      "Adiuuat atque animos iuueni uiresque ministrat."
+    ],
+    [
+      "396",
+      "Atque boum ueluti uiso grege saeua leaena,"
+    ],
+    [
+      "397",
+      "Quam stimulat ieiuna fames, ruit agmina contra"
+    ],
+    [
+      "398",
+      "Et prostrata necat uesano corpora dente:"
+    ],
+    [
+      "399",
+      "Sic ruit in medios hostes Calydonius heros,"
+    ],
+    [
+      "400",
+      "Virginis armigerae monitis et numine tutus."
+    ],
+    [
+      "401",
+      "Conuersi dant terga Phryges; fugientibus ille"
+    ],
+    [
+      "402",
+      "Instat et exstructos morientum calcat aceruos."
+    ],
+    [
+      "403",
+      "Dumque furit sternitque uiros, uidet ecce Daretis"
+    ],
+    [
+      "404",
+      "Aduerso stantes fremibundus in agmine natos,"
+    ],
+    [
+      "405",
+      "Phegeaque Idaeumque simul; quem cuspide Phegeus"
+    ],
+    [
+      "406",
+      "Occupat ante graui, sed uulnera depulit umbo,"
+    ],
+    [
+      "407",
+      "Uitatumque solo ferrum stetit: haut mora, totis"
+    ],
+    [
+      "408",
+      "Ingentem torquet Tydides uiribus hastam"
+    ],
+    [
+      "409",
+      "Transadigitque uiri pectus; pars cuspidis ante"
+    ],
+    [
+      "410",
+      "Eminet, et prodit scapulis pars altera fossis."
+    ],
+    [
+      "411",
+      "Hunc ubi fundentem calidum de pectore flumen"
+    ],
+    [
+      "412",
+      "Uersantemque oculos animamque per ora uomentem"
+    ],
+    [
+      "413",
+      "Conspexit frater, stricto celer aduolat ense"
+    ],
+    [
+      "414",
+      "Germanique cupit fatorum existere uindex."
+    ],
+    [
+      "415",
+      "Sed neque uim saeui nec fortia sustinet arma"
+    ],
+    [
+      "416",
+      "Tydidae contraque tamen defendere temptat."
+    ],
+    [
+      "417",
+      "Ut uolucris, derepta sui cum corpora nati"
+    ],
+    [
+      "418",
+      "Accipitrem laniare uidet nec tendere contra"
+    ],
+    [
+      "419",
+      "Auxilium nec ferre suo ualet anxia nato,"
+    ],
+    [
+      "420",
+      "Quodque potest, leuibus plangit sua pectora pennis:"
+    ],
+    [
+      "421",
+      "Sic hostem Idaeus germani caede superbum"
+    ],
+    [
+      "422",
+      "Spectat atrox miseroque nequit succurrere fratri;"
+    ],
+    [
+      "423",
+      "Et nisi cessisset, dextra cecidisset eadem."
+    ],
+    [
+      "424",
+      "Nec minus in Teucros armis furit alter Atrides"
+    ],
+    [
+      "425",
+      "Insequiturque acies et ferro funera miscet."
+    ],
+    [
+      "426",
+      "Obuius huic fatis occurrit ductus iniquis"
+    ],
+    [
+      "427",
+      "Infelix Hodius, quem uastae cuspidis ictu"
+    ],
+    [
+      "428",
+      "Sternit et ingenti scapulas transuerberat hasta."
+    ],
+    [
+      "429",
+      "Hinc ferit Idomeneus aduersa parte ruentem"
+    ],
+    [
+      "430",
+      "Maeoniden Phaestum; cuius post funera Atrides"
+    ],
+    [
+      "431",
+      "E Strophio genitum Stygias demittit ad umbras."
+    ],
+    [
+      "432",
+      "Meriones Phereclum uibrata perculit hasta,"
+    ],
+    [
+      "433",
+      "Pedaeumque Meges; tum uastis horridus armis"
+    ],
+    [
+      "434",
+      "Eurypylus gladio metuentem Hypsenora fundit"
+    ],
+    [
+      "435",
+      "Et pariter uita iuuenem spoliauit et armis."
+    ],
+    [
+      "436",
+      "Parte alia uolitat sinuoso Pandarus arcu"
+    ],
+    [
+      "437",
+      "Tydidenque oculis inmensa per agmina quaerit."
+    ],
+    [
+      "438",
+      "Quem postquam Troum sternentem corpora uidit,"
+    ],
+    [
+      "439",
+      "Horrida contento derexit spicula cornu"
+    ],
+    [
+      "440",
+      "Et summas humeri destrinxit acumine partes."
+    ],
+    [
+      "441",
+      "Tum uero ardescit iuuenis Calydonius ira"
+    ],
+    [
+      "442",
+      "In mediasque acies animosi more leonis"
+    ],
+    [
+      "443",
+      "Fertur et Astynoum magnumque in Hypirona tendit:"
+    ],
+    [
+      "444",
+      "Cominus hunc gladio, iaculo ferit eminus illum."
+    ],
+    [
+      "445",
+      "Inde premit Polyidon Abantaque cuspide forti"
+    ],
+    [
+      "446",
+      "Et notum bello Xanthum uastumque Thoonem."
+    ],
+    [
+      "447",
+      "Post hos infestos Chromiumque et Echemona telo"
+    ],
+    [
+      "448",
+      "Proturbat celeri pariterque ad Tartara mittit."
+    ],
+    [
+      "449",
+      "Tu quoque Tydidae prostratus, Pandare, dextra"
+    ],
+    [
+      "450",
+      "Occidis, infelix, accepto uulnere tristi,"
+    ],
+    [
+      "451",
+      "Dextera qua naris fronti coniungitur imae."
+    ],
+    [
+      "452",
+      "Dissipat et cerebrum galeae cum parte reuulsum"
+    ],
+    [
+      "453",
+      "Ossaque confossi spargit Tydeius ensis."
+    ],
+    [
+      "454",
+      "Iamque manum Aeneas simul et Calydonius heros"
+    ],
+    [
+      "455",
+      "Contulerant iactisque inter se cominus hastis"
+    ],
+    [
+      "456",
+      "Undique rimabant inimico corpora ferro"
+    ],
+    [
+      "457",
+      "Et modo cedebant retro, modo deinde coibant."
+    ],
+    [
+      "458",
+      "Postquam utrique diu steterant nec uulnera magnus"
+    ],
+    [
+      "459",
+      "Qua daret infesto Tydides ense uidebat,"
+    ],
+    [
+      "460",
+      "Saxum ingens, medio quod forte iacebat in agro,"
+    ],
+    [
+      "461",
+      "Bis seni quod uix iuuenes tellure mouerent,"
+    ],
+    [
+      "462",
+      "Sustulit et magno conamine misit in hostem."
+    ],
+    [
+      "463",
+      "Ille ruit prostratus humi cum fortibus armis;"
+    ],
+    [
+      "464",
+      "Quem Uenus aethereas genetrix delapsa per auras"
+    ],
+    [
+      "465",
+      "Excipit et nigra corpus caligine texit."
+    ],
+    [
+      "466",
+      "Non tulit Oenides animis nebulasque per ipsas"
+    ],
+    [
+      "467",
+      "Fertur et in Uenerem flagrantibus irruit armis"
+    ],
+    [
+      "468",
+      "Et neque quem demens ferro petat inspicit ante"
+    ],
+    [
+      "469",
+      "Caelestemque manum mortali uulnerat hasta."
+    ],
+    [
+      "470",
+      "Icta petit caelum terris Cytherea relictis"
+    ],
+    [
+      "471",
+      "Atque ibi sidereae queritur sua uulnera matri."
+    ],
+    [
+      "472",
+      "Dardanium Aenean seruat Troianus Apollo"
+    ],
+    [
+      "473",
+      "Accenditque animos iterumque ad bella reducit."
+    ],
+    [
+      "474",
+      "Undique consurgunt acies et puluere caelum"
+    ],
+    [
+      "475",
+      "Conditur horrendisque sonat clamoribus aether."
+    ],
+    [
+      "476",
+      "Hic alius rapido deiectus in aequora curru"
+    ],
+    [
+      "477",
+      "Proteritur pedibusque simul calcatur equorum;"
+    ],
+    [
+      "478",
+      "Atque alius uolucri traiectus pectora telo"
+    ],
+    [
+      "479",
+      "Quadrupedis tergo pronus ruit; illius ense"
+    ],
+    [
+      "480",
+      "Deiectum longe caput a ceruice cucurrit;"
+    ],
+    [
+      "481",
+      "Hic iacet exanimis fuso super arma cerebro:"
+    ],
+    [
+      "482",
+      "Sanguine manat humus, campi sudore madescunt."
+    ],
+    [
+      "483",
+      "Emicat interea Ueneris pulcherrima proles"
+    ],
+    [
+      "484",
+      "Densaque Graiorum premit agmina nudaque late"
+    ],
+    [
+      "485",
+      "Terga metit gladio funestaque praelia miscet."
+    ],
+    [
+      "486",
+      "Nec cessat spes una Phrygum fortissimus Hector"
+    ],
+    [
+      "487",
+      "Sternere caede uiros atque agmina uertere Graium."
+    ],
+    [
+      "488",
+      "Ut lupus in campis pecudes cum uidit apertis,"
+    ],
+    [
+      "489",
+      "Non actor gregis ipse comes, non horrida terret"
+    ],
+    [
+      "490",
+      "Turba canum; fremit esuriens et neglegit omnes"
+    ],
+    [
+      "491",
+      "In mediosque greges auidus ruit: haut secus Hector"
+    ],
+    [
+      "492",
+      "Inuadit Danaos et territat ense cruento."
+    ],
+    [
+      "493",
+      "Deficiunt Graiorum acies, Phryges acrius instant"
+    ],
+    [
+      "494",
+      "Adtolluntque animos: geminat uictoria uires."
+    ],
+    [
+      "495",
+      "Ut uidit socios infesto cedere Marti"
+    ],
+    [
+      "496",
+      "Rex Danaum, sublimis equo uolat agmina circum"
+    ],
+    [
+      "497",
+      "Hortaturque duces animosque in praelia firmat."
+    ],
+    [
+      "498",
+      "Mox ipse in medios audax se proripit hostes"
+    ],
+    [
+      "499",
+      "Oppositasque acies stricto diuerberat ense."
+    ],
+    [
+      "500",
+      "Ut Libycus cum forte leo procul agmina uidit"
+    ],
+    [
+      "501",
+      "Laeta boum passim uirides errare per herbas,"
+    ],
+    [
+      "502",
+      "Adtollit ceruice iubas sitiensque cruoris"
+    ],
+    [
+      "503",
+      "In mediam erecto contendit pectore turbam:"
+    ],
+    [
+      "504",
+      "Sic ferus Atrides aduersos fertur in hostes"
+    ],
+    [
+      "505",
+      "Infestasque Phrygum proturbat cuspide turmas."
+    ],
+    [
+      "506",
+      "Uirtus clara ducis uires accendit Achiuum,"
+    ],
+    [
+      "507",
+      "Et spes exacuit languentia militis arma:"
+    ],
+    [
+      "508",
+      "Funduntur Teucri, Danai laetantur ouantes."
+    ],
+    [
+      "509",
+      "Tandem hic Aenean inmisso tendere curru"
+    ],
+    [
+      "510",
+      "Conspicit Atrides strictoque occurrere ferro"
+    ],
+    [
+      "511",
+      "Conparat et iaculum, quantas furor ipse mouebat,"
+    ],
+    [
+      "512",
+      "Uiribus intorquet, quod detulit error ab illo"
+    ],
+    [
+      "513",
+      "Pectus in aurigae stomachoque infigitur alto:"
+    ],
+    [
+      "514",
+      "Ille ruens ictu media inter lora rotasque"
+    ],
+    [
+      "515",
+      "Uoluitur et uitam calido cum sanguine fundit."
+    ],
+    [
+      "516",
+      "Ingemit Aeneas curruque animosus ab alto"
+    ],
+    [
+      "517",
+      "Desilit et ualido Crethonaque cominus ictu"
+    ],
+    [
+      "518",
+      "Orsilochumque ferit, quorum post funera uictus"
+    ],
+    [
+      "519",
+      "Paphlagonum ductor Menelai concidit armis,"
+    ],
+    [
+      "520",
+      "Antilochique Mydon; post hos Iouis inclita proles"
+    ],
+    [
+      "521",
+      "Sarpedon subiit funestaque praelia miscet."
+    ],
+    [
+      "522",
+      "Quem contra infelix non aequis dimicat armis"
+    ],
+    [
+      "523",
+      "Tlepolemus magno satus Hercule, sed neque uires"
+    ],
+    [
+      "524",
+      "Hunc seruare patris nec tot potuere labores,"
+    ],
+    [
+      "525",
+      "Quin caderet tenuemque daret de corpore uitam."
+    ],
+    [
+      "526",
+      "Saucius egreditur medio certamine belli"
+    ],
+    [
+      "527",
+      "Sarpedon, fraudisque subit commentor Ulixes"
+    ],
+    [
+      "528",
+      "Et septem iuuenum pulcherrima corpora fundit."
+    ],
+    [
+      "529",
+      "Hinc pugnat patriae columen Mauortius Hector,"
+    ],
+    [
+      "530",
+      "Illinc Tydides: sternuntur utrimque uirorum"
+    ],
+    [
+      "531",
+      "Corpora per campos et sanguine prata rigantur;"
+    ],
+    [
+      "532",
+      "Pugnat bellipotens casta cum Pallade Mauors"
+    ],
+    [
+      "533",
+      "Ingentemque mouet clipeum, quem sancta uirago"
+    ],
+    [
+      "534",
+      "Egit et extrema percussum cuspide caedit"
+    ],
+    [
+      "535",
+      "Attonitumque simul caelum petere inde coegit;"
+    ],
+    [
+      "536",
+      "Hic ille aethereo queritur sua uulnera regi"
+    ],
+    [
+      "537",
+      "Saucius et magni genitoris iurgia suffert."
+    ],
+    [
+      "538",
+      "Interea magnis Acamantem uiribus Aiax"
+    ],
+    [
+      "539",
+      "Interimit, uastumque capit Menelaus Adrastum"
+    ],
+    [
+      "540",
+      "Et rapit ad classes manibus post terga reuinctis,"
+    ],
+    [
+      "541",
+      "Ut uiuo ducat laetos ex hoste triumphos."
+    ],
+    [
+      "542",
+      "Incumbunt Danai, cedit Troiana iuuentus"
+    ],
+    [
+      "543",
+      "Tergaque nuda tegit; sensit Mauortius Hector,"
+    ],
+    [
+      "544",
+      "Pro Danais pugnare deos ualidasque suorum"
+    ],
+    [
+      "545",
+      "Uirginis armigerae subduci numine uires,"
+    ],
+    [
+      "546",
+      "Continuoque petit muros Hecubamque uocari"
+    ],
+    [
+      "547",
+      "Imperat et diuae placari numina suadet."
+    ],
+    [
+      "548",
+      "Protinus elatas innuptae Palladis arces"
+    ],
+    [
+      "549",
+      "Iliades subeunt: festis altaria sertis"
+    ],
+    [
+      "550",
+      "Exornant caeduntque sacras ex more bidentes."
+    ],
+    [
+      "551",
+      "Dumque preces Hecube supplex ad templa Mineruae"
+    ],
+    [
+      "552",
+      "Pro caris genetrix natis et coniuge fundit,"
+    ],
+    [
+      "553",
+      "Interea Glaucus stricto decernere ferro"
+    ],
+    [
+      "554",
+      "Cum Diomede parat nomenque genusque roganti,"
+    ],
+    [
+      "555",
+      "Qui sit et unde, ferus magnis cum uiribus hastam"
+    ],
+    [
+      "556",
+      "Mittere temptabat, temptanti Aetolius heros"
+    ],
+    [
+      "557",
+      "'Quo ruis?' exclamat 'quae te, scelerate, furentem"
+    ],
+    [
+      "558",
+      "Mens agit inparibus mecum concurrere telis?"
+    ],
+    [
+      "559",
+      "Hospitis arma uides, Ueneris qui uulnere dextram"
+    ],
+    [
+      "560",
+      "Perculit et summo pupugit certamine Martem."
+    ],
+    [
+      "561",
+      "Pone truces animos infestaque tela coherce'."
+    ],
+    [
+      "562",
+      "Post haec inter se posito certamine pugnae"
+    ],
+    [
+      "563",
+      "Commutant clipeos inimicaque praelia lincunt."
+    ],
+    [
+      "564",
+      "Colloquium petit interea fidissima coniunx"
+    ],
+    [
+      "565",
+      "Hectoris Andromache paruumque ad pectora natum"
+    ],
+    [
+      "566",
+      "Astyanacta tenet; cuius dum maximus heros"
+    ],
+    [
+      "567",
+      "Oscula cara petit, subito perterritus infans"
+    ],
+    [
+      "568",
+      "Conuertit timidos materna ad pectora uultus"
+    ],
+    [
+      "569",
+      "Terribilemque fugit galeam cristasque comantes."
+    ],
+    [
+      "570",
+      "Utque caput iuuenis posito detexerat aere,"
+    ],
+    [
+      "571",
+      "Protinus infantem geminis amplectitur ulnis"
+    ],
+    [
+      "572",
+      "Attollensque manus 'precor, o pater optime' dixit,"
+    ],
+    [
+      "573",
+      "'Ut meus hic, pro quo tua numina natus adoro,"
+    ],
+    [
+      "574",
+      "Uirtutes patrias primis imitetur ab annis'."
+    ],
+    [
+      "575",
+      "Haec ait et portis acies petit acer apertis;"
+    ],
+    [
+      "576",
+      "Una deinde Paris. postquam in certamina uentum est,"
+    ],
+    [
+      "577",
+      "Protinus in medium procedit maximus Hector"
+    ],
+    [
+      "578",
+      "Graiorumque duces inuictis prouocat armis."
+    ],
+    [
+      "579",
+      "Nec mora: continuo fraudis commentor Ulixes"
+    ],
+    [
+      "580",
+      "Et ferus Idomeneus et notus gente paterna"
+    ],
+    [
+      "581",
+      "Meriones Graiumque simul dux acer Atrides"
+    ],
+    [
+      "582",
+      "Aiacesque duo clari et speciosus in armis"
+    ],
+    [
+      "583",
+      "Eurypylus magnoque Thoas Andraemone natus"
+    ],
+    [
+      "584",
+      "Quique manum Ueneris uiolauit uulnere tristi"
+    ],
+    [
+      "585",
+      "Procedunt; aberat nam Troum terror Achilles"
+    ],
+    [
+      "586",
+      "Et cithara dulci durum lenibat amorem."
+    ],
+    [
+      "587",
+      "Ergo ubi deiectis auratam regis Atridae"
+    ],
+    [
+      "588",
+      "Sortibus in galeam magnus processerat Aiax,"
+    ],
+    [
+      "589",
+      "Principio iactis committunt praelia telis,"
+    ],
+    [
+      "590",
+      "Mox rigidos stringunt enses et fortibus armis"
+    ],
+    [
+      "591",
+      "Decernunt partesque oculis rimantur apertas"
+    ],
+    [
+      "592",
+      "Et modo terga petunt, duros modo fortibus ictus"
+    ],
+    [
+      "593",
+      "Depellunt clipeis; ingens ad sidera clamor"
+    ],
+    [
+      "594",
+      "Tollitur et uastis inpletur uocibus aether."
+    ],
+    [
+      "595",
+      "Non sic setigeri exacuunt feruoribus iras"
+    ],
+    [
+      "596",
+      "Pectoribusque fremunt uastis, modo dentibus uncis"
+    ],
+    [
+      "597",
+      "Alterni librant cladis et uulnera miscent:"
+    ],
+    [
+      "598",
+      "Fortia terga tremunt spumantque fera ora uicissim,"
+    ],
+    [
+      "599",
+      "Fumiferae nubes concrescunt, fulgura et ignes"
+    ],
+    [
+      "600",
+      "Iactantur magnoque inplentur murmure siluae."
+    ],
+    [
+      "601",
+      "[Talis Priamides similisque Eacides armis.]"
+    ],
+    [
+      "602",
+      "Tandem animis armisque furens Telamonius Aiax"
+    ],
+    [
+      "603",
+      "Insignem bello petit Hectora, quaque patescit"
+    ],
+    [
+      "604",
+      "Nuda uiri ceruix, fulgentem derigit hastam:"
+    ],
+    [
+      "605",
+      "Ille ictum celeri praeuidit callidus actu"
+    ],
+    [
+      "606",
+      "Tergaque summisit ferrumque umbone repellit."
+    ],
+    [
+      "607",
+      "Sed leuis extremas clipei perlabitur oras"
+    ],
+    [
+      "608",
+      "Cuspis et exiguo ceruicem uulnere libat."
+    ],
+    [
+      "609",
+      "Acrius inpugnans rursus consurgit in hostem"
+    ],
+    [
+      "610",
+      "Priamides nec iam ferro Telamone creatum,"
+    ],
+    [
+      "611",
+      "Sed magno saxi iactu petit; at ferus Aiax"
+    ],
+    [
+      "612",
+      "Ingentem clipeo septemplice reppulit ictum"
+    ],
+    [
+      "613",
+      "Et iuuenem saxo percussum sternit eodem."
+    ],
+    [
+      "614",
+      "Quem leuat exceptum Grais inimicus Apollo,"
+    ],
+    [
+      "615",
+      "Integrat atque animum; iam rursus ad arma coibant"
+    ],
+    [
+      "616",
+      "Stringebantque iterum gladios, cum fessus in undas"
+    ],
+    [
+      "617",
+      "Coeperat igniferos Titan inmergere currus"
+    ],
+    [
+      "618",
+      "Noxque subire polum: iuxta mittuntur, utrosque"
+    ],
+    [
+      "619",
+      "Qui dirimant a caede uiros; nec segnius illi"
+    ],
+    [
+      "620",
+      "Deponunt animos. tum bello maximus Hector"
+    ],
+    [
+      "621",
+      "['Quae te terra uirum, qui te genuere parentes?"
+    ],
+    [
+      "622",
+      "Uiribus es proles generosa atque inclita' dixit."
+    ],
+    [
+      "623",
+      "At contra referre parat Telamonius Aiax"
+    ],
+    [
+      "624",
+      "'Hesione de matre uides Telamone creatum;"
+    ],
+    [
+      "625",
+      "Nobilis est domus et fama generosa propago'."
+    ],
+    [
+      "626",
+      "Hector ut Hesionae nomen casusque recordat]"
+    ],
+    [
+      "627",
+      "'Absistamus' ait, 'nam uis communis utrique est';"
+    ],
+    [
+      "628",
+      "Et prior Aiacem deaurato munerat ense"
+    ],
+    [
+      "629",
+      "Inque uicem, quo se bellator cinxerat Aiax,"
+    ],
+    [
+      "630",
+      "Accipit insignem uario caelamine balteum."
+    ],
+    [
+      "631",
+      "Post haec extemplo Troum Danaumque cateruae"
+    ],
+    [
+      "632",
+      "Discedunt, caelumque tegit nox atra tenebris."
+    ],
+    [
+      "633",
+      "Inplentur dapibus largis Bacchique liquore"
+    ],
+    [
+      "634",
+      "Atque auidi placido tradunt sua corpora somno."
+    ],
+    [
+      "635",
+      "Postera cum primum stellas Aurora fugarat,"
+    ],
+    [
+      "636",
+      "In coetum uenere Phryges; tum maximus Hector"
+    ],
+    [
+      "637",
+      "Cum sociis memorans hesternae funera caedis"
+    ],
+    [
+      "638",
+      "Suadet ut inuictis Helene reddatur Achiuis"
+    ],
+    [
+      "639",
+      "Praedaque quae duros Menelai mulceat ignes;"
+    ],
+    [
+      "640",
+      "Idque placet cunctis. tum saeuo missus Atridae"
+    ],
+    [
+      "641",
+      "Pertulit Idaeus Troum mandata; neque ille"
+    ],
+    [
+      "642",
+      "Aut animum praedae aut dictis accommodat aures,"
+    ],
+    [
+      "643",
+      "Ultro etiam castris Idaeum excedere iussit."
+    ],
+    [
+      "644",
+      "Paruit is monitis iterumque ad castra reuersus"
+    ],
+    [
+      "645",
+      "Troica contemptum duro se reddit ab hoste."
+    ],
+    [
+      "646",
+      "Interea Danai confusa caede suorum"
+    ],
+    [
+      "647",
+      "Ingentes struxere pyras collectaque passim"
+    ],
+    [
+      "648",
+      "Fortia tradiderunt sociorum corpora flammis;"
+    ],
+    [
+      "649",
+      "Tum renouant fossas et uallum robore cingunt."
+    ],
+    [
+      "650",
+      "Ut nitidum Titan radiis patefecerat orbem,"
+    ],
+    [
+      "651",
+      "Conuocat in coetum superos Iouis et monet omnis,"
+    ],
+    [
+      "652",
+      "Ne contra sua dicta uelint contendere diui."
+    ],
+    [
+      "653",
+      "Ipse per aethereas caeli delabitur auras"
+    ],
+    [
+      "654",
+      "Umbrosisque simul consedit montibus Idae;"
+    ],
+    [
+      "655",
+      "Inde acies uidet Iliacas dextraque potenti"
+    ],
+    [
+      "656",
+      "Sustinet auratas aequato pondere lances"
+    ],
+    [
+      "657",
+      "Fataque dura Phrygum casusque expendit Achiuum"
+    ],
+    [
+      "658",
+      "Et Graium clades grauibus praeponderat armis."
+    ],
+    [
+      "659",
+      "Interea Danaos ingenti concitus ira"
+    ],
+    [
+      "660",
+      "Priamides agit et totis grauis imminet aruis,"
+    ],
+    [
+      "661",
+      "Unum quippe decus Phrygiae; turbantur Achiui"
+    ],
+    [
+      "662",
+      "Doricaque ingenti complentur castra tumultu."
+    ],
+    [
+      "663",
+      "Hortatur socios muris inclusus Atrides"
+    ],
+    [
+      "664",
+      "Languentesque animos iuuenum in certamina firmat."
+    ],
+    [
+      "665",
+      "Princeps Tydides ardentibus emicat armis,"
+    ],
+    [
+      "666",
+      "Per mediosque hostes inmani turbine fertur."
+    ],
+    [
+      "667",
+      "Hic illi occurrit fatis Agelaus iniquis,"
+    ],
+    [
+      "668",
+      "Telum inmane manu quatiens, quem maximus heros"
+    ],
+    [
+      "669",
+      "Occupat et duro medium transuerberat ense."
+    ],
+    [
+      "670",
+      "Hinc Phrygas Aiacis uastis protectus in armis"
+    ],
+    [
+      "671",
+      "Teucer agit spargitque leues in terga sagittas."
+    ],
+    [
+      "672",
+      "Gorgythiona ferum letali uulnere fundit,"
+    ],
+    [
+      "673",
+      "Mox alias acies petit aurigamque superbi"
+    ],
+    [
+      "674",
+      "Hectoris obtruncat. quem saxo Troius heros"
+    ],
+    [
+      "675",
+      "Occupat excussoque extentum proterit arcu:"
+    ],
+    [
+      "676",
+      "Ast illum fidi rapiunt de caede sodales"
+    ],
+    [
+      "677",
+      "Prostratumque leuant. ruit undique turbidus Hector"
+    ],
+    [
+      "678",
+      "Aduersaque acies inuersas cuspide terret."
+    ],
+    [
+      "679",
+      "Sic rursus Danai turbati caede suorum"
+    ],
+    [
+      "680",
+      "Conuertunt, iterumque leues in castra cateruae"
+    ],
+    [
+      "681",
+      "Confugiunt portasque obiecto robore firmant."
+    ],
+    [
+      "682",
+      "At Phryges obsidunt inclusos aggere Graios"
+    ],
+    [
+      "683",
+      "Excubituque premunt muros flammisque coronant."
+    ],
+    [
+      "684",
+      "Cetera per campos sternunt sua corpora pubes"
+    ],
+    [
+      "685",
+      "Indulgentque mero curasque animosque resoluunt."
+    ],
+    [
+      "686",
+      "Attoniti Danaum proceres discrimine tanto"
+    ],
+    [
+      "687",
+      "Nec dapibus releuant animos nec corpora curant,"
+    ],
+    [
+      "688",
+      "Sed miseri sua fata gemunt. *tamen hoste repulso*"
+    ],
+    [
+      "689",
+      "Legatos mittunt dextramque hortantur Achillis,"
+    ],
+    [
+      "690",
+      "Ut ferat auxilium miseris. Thetideius heros"
+    ],
+    [
+      "691",
+      "Nec Danaum capit aure preces nec munera regis"
+    ],
+    [
+      "692",
+      "Ulla referre cupit; non illum redditus ignis"
+    ],
+    [
+      "693",
+      "Aut intacta suo Briseis corpore mouit:"
+    ],
+    [
+      "694",
+      "Irrita legati referunt responsa Pelasgis."
+    ],
+    [
+      "695",
+      "[Et dapibus curant animos lenique sopore.]"
+    ],
+    [
+      "696",
+      "Ulterius tenebrae tarde labentibus astris"
+    ],
+    [
+      "697",
+      "Restabatque super tacitae pars tertia noctis,"
+    ],
+    [
+      "698",
+      "Cum Danaum iussu castris Aetolius heros"
+    ],
+    [
+      "699",
+      "Egreditur sociumque sibi delegit Ulixem,"
+    ],
+    [
+      "700",
+      "Qui secum tutae sublustri noctis in umbra"
+    ],
+    [
+      "701",
+      "Scrutetur studio, quae sit fiducia Troum"
+    ],
+    [
+      "702",
+      "Quidue agitent quantasue parent in praelia uires."
+    ],
+    [
+      "703",
+      "Dumque iter horrendum loca per non nota pauentes"
+    ],
+    [
+      "704",
+      "Carpebant, uenit ecce Dolon, quem Troia pubes"
+    ],
+    [
+      "705",
+      "Miserat, ut Danaum sollerti pectore uires"
+    ],
+    [
+      "706",
+      "Perspiceret sensusque ducum plebisque referret."
+    ],
+    [
+      "707",
+      "Quem procul ut uidit socius Diomedis Ulixes,"
+    ],
+    [
+      "708",
+      "Abdiderunt occultantes sua corpora furtim"
+    ],
+    [
+      "709",
+      "Post densos frutices, dum spe percussus inani"
+    ],
+    [
+      "710",
+      "Tros Eumediades cursu praecederet illos,"
+    ],
+    [
+      "711",
+      "Ne facile oppressus gressum in sua castra referret."
+    ],
+    [
+      "712",
+      "Post ubi transierat fidens animoque manuque,"
+    ],
+    [
+      "713",
+      "Prosiluere uiri iuuenemque euadere cursu"
+    ],
+    [
+      "714",
+      "Conantem capiunt ferroque manuque minantur."
+    ],
+    [
+      "715",
+      "Ille timore pauens 'uitam concedite' dixit:"
+    ],
+    [
+      "716",
+      "'Hoc unum satis est; quodsin perstatis in ira,"
+    ],
+    [
+      "717",
+      "Quanta ex morte mea capietis praemia laudis?"
+    ],
+    [
+      "718",
+      "At si cur ueniam tacitis exquiritis umbris:"
+    ],
+    [
+      "719",
+      "Maxima Troia mihi currum promisit Achillis,"
+    ],
+    [
+      "720",
+      "Si uestras cepisset opes. haec dona secutus"
+    ],
+    [
+      "721",
+      "In dubios casus, coram quod cernitis ipsi,"
+    ],
+    [
+      "722",
+      "Infelix cecidi. nunc uos per numina diuum,"
+    ],
+    [
+      "723",
+      "Per mare, per Ditis fluctus obtestor opaci,"
+    ],
+    [
+      "724",
+      "Ne rapere hanc animam crudeli caede uelitis."
+    ],
+    [
+      "725",
+      "Haec pro concessa referetis dona salute:"
+    ],
+    [
+      "726",
+      "Consilium Priami totam remque ordine gentis"
+    ],
+    [
+      "727",
+      "Expediam Phrygiae'. postquam quid Troia pararet"
+    ],
+    [
+      "728",
+      "Cognouere uiri, fauces mucrone recluso"
+    ],
+    [
+      "729",
+      "Pertundunt iuueni: post haec tentoria Rhesi"
+    ],
+    [
+      "730",
+      "Intrant atque ipsum somno uinoque sepultum"
+    ],
+    [
+      "731",
+      "Obtruncant spoliantque armis fusosque per herbam"
+    ],
+    [
+      "732",
+      "Exanimant socios; tum tristi caede peracta"
+    ],
+    [
+      "733",
+      "Praeda umeros onerant, multo candore nitentes"
+    ],
+    [
+      "734",
+      "Thracas equos rapiunt, quos nec praecederet Eurus"
+    ],
+    [
+      "735",
+      "Nec posset uolucri cursu superare sagitta."
+    ],
+    [
+      "736",
+      "Inde iterum Argolicas primae sub tempore lucis"
+    ],
+    [
+      "737",
+      "Ad classes redeunt, quos Nestoris excipit aetas"
+    ],
+    [
+      "738",
+      "Ac recipit portis. postquam sua castra tenebant,"
+    ],
+    [
+      "739",
+      "Facta duci referunt: laudat Pelopeius heros,"
+    ],
+    [
+      "740",
+      "Fessaque iocundae tradunt sua membra quieti."
+    ],
+    [
+      "741",
+      "Lux exorta uiros in pristina bella remisit,"
+    ],
+    [
+      "742",
+      "Instaurantque animos recreato milite pugnae"
+    ],
+    [
+      "743",
+      "Dardanidum Danaumque duces: uolat undique nubes"
+    ],
+    [
+      "744",
+      "Telorum et ferro ferrum sonat, undique flictu"
+    ],
+    [
+      "745",
+      "Inter se strident mucrones: instat utrimque"
+    ],
+    [
+      "746",
+      "Densa acies, mixtusque fluit cum sanguine sudor."
+    ],
+    [
+      "747",
+      "Tandem feruenti Danaum rex concitus ira"
+    ],
+    [
+      "748",
+      "Antiphon ingenti prostratum uulnere fudit"
+    ],
+    [
+      "749",
+      "Pisandrumque simul fratremque ad bella ruentem"
+    ],
+    [
+      "750",
+      "Hippolochum; post hos gladio petit Iphidamanta."
+    ],
+    [
+      "751",
+      "Hic regis dextram frater ferit; ille dolore"
+    ],
+    [
+      "752",
+      "Acrior accepto fugientem Antenore natum"
+    ],
+    [
+      "753",
+      "Persequitur traxitque ferox cum uulnere poenas."
+    ],
+    [
+      "754",
+      "Hector tum pugnae subit acri concitus ira"
+    ],
+    [
+      "755",
+      "Priamides et percussos agit undique Graios;"
+    ],
+    [
+      "756",
+      "Nec Paris hostiles cessat prosternere turmas"
+    ],
+    [
+      "757",
+      "Eurypylique femur contento uulnerat arcu."
+    ],
+    [
+      "758",
+      "Incumbunt Troes, fugiunt in castra Pelasgi"
+    ],
+    [
+      "759",
+      "Uiribus exhaustis et uastis undique firmant"
+    ],
+    [
+      "760",
+      "Obicibus muros, tum saxo Martius Hector"
+    ],
+    [
+      "761",
+      "Perfringit portas ferrataque robora laxat."
+    ],
+    [
+      "762",
+      "Inrumpunt aditus Phryges atque in limine primo"
+    ],
+    [
+      "763",
+      "Restantes sternunt Graios ualloque cateruas"
+    ],
+    [
+      "764",
+      "Deturbant, alii scalas in moenia poscunt"
+    ],
+    [
+      "765",
+      "Et iaciunt ignes: praebet uictoria uires."
+    ],
+    [
+      "766",
+      "De muris pugnant Danai turresque per altas"
+    ],
+    [
+      "767",
+      "Saxa uolant, subeunt acta testudine Troes"
+    ],
+    [
+      "768",
+      "Ascenduntque aditus et totis uiribus instant."
+    ],
+    [
+      "769",
+      "Turbati fugiunt omnes iam castra Pelasgi"
+    ],
+    [
+      "770",
+      "Et scandunt puppes; urguet Troiana iuuentus"
+    ],
+    [
+      "771",
+      "Telaque crebra iacit: resonat clamoribus aether."
+    ],
+    [
+      "772",
+      "Neptunus uires Danais animumque ministrat."
+    ],
+    [
+      "773",
+      "Pugna ingens oritur, furit istinc hostis et illinc,"
+    ],
+    [
+      "774",
+      "Dextraque Idomenei cadit Asius; Hector atrocem"
+    ],
+    [
+      "775",
+      "Amphimachum obtruncat, nec non occumbit in armis"
+    ],
+    [
+      "776",
+      "Anchisae gener Alcathous, quem fuderat ense"
+    ],
+    [
+      "777",
+      "Magnanimus ductor Rhythieus; tum feruidus hasta"
+    ],
+    [
+      "778",
+      "Deiphobus ferit Ascalaphum mergitque sub umbras."
+    ],
+    [
+      "779",
+      "Hector ubique ferox uiolento pectore saeuit,"
+    ],
+    [
+      "780",
+      "Quem saxo ingenti percussum maximus Aiax"
+    ],
+    [
+      "781",
+      "Reppulit et toto prostratum corpore fudit."
+    ],
+    [
+      "782",
+      "Concurrit Troiana manus iuuenemque uomentem"
+    ],
+    [
+      "783",
+      "Sanguineos fluctus Xanthi lauere fluento."
+    ],
+    [
+      "784",
+      "Inde iterum ad pugnam redeunt, fit maxima caedes"
+    ],
+    [
+      "785",
+      "Amborum, et manat tellus infecta cruore."
+    ],
+    [
+      "786",
+      "Polydamas ualido Prothoenora percutit ictu,"
+    ],
+    [
+      "787",
+      "Archilochumque Antenoriden Telamonius Aiax,"
+    ],
+    [
+      "788",
+      "Boeotumque Acamas Promachum, quem sternit atrocis"
+    ],
+    [
+      "789",
+      "Penelei dextra; inde cadit Priameia pubes."
+    ],
+    [
+      "790",
+      "Acrius adsurgunt Troes; at Achaica turba"
+    ],
+    [
+      "791",
+      "[Instaurantque manus, cedit Pelopea iuuentus]"
+    ],
+    [
+      "792",
+      "Pulsa metu uallumque et muros aggere saeptos"
+    ],
+    [
+      "793",
+      "Transiliunt, alii fossas uoluuntur in ipsas."
+    ],
+    [
+      "794",
+      "Aduolat interea Danaum metus impiger Hector."
+    ],
+    [
+      "795",
+      "Confugiunt iterum ad classes Agamemnonis alae"
+    ],
+    [
+      "796",
+      "Atque inde aduersis propellunt uiribus hostem."
+    ],
+    [
+      "797",
+      "Fit pugna ante rates; saeuit Mauortius Hector"
+    ],
+    [
+      "798",
+      "Et poscit flammas totamque incendere classem"
+    ],
+    [
+      "799",
+      "Apparat; huic ualidis obsistere uiribus Aiax,"
+    ],
+    [
+      "800",
+      "Stans prima in puppi, clipeoque incendia saeua"
+    ],
+    [
+      "801",
+      "Sustinet et solus defendit mille carinas."
+    ],
+    [
+      "802",
+      "Hinc iaciunt Danai robustae cuspidis hastas,"
+    ],
+    [
+      "803",
+      "Illinc ardentes taedas Phryges undique iactant:"
+    ],
+    [
+      "804",
+      "Per uastos sudor pugnantum defluit artus."
+    ],
+    [
+      "805",
+      "Non ualet ulterius cladem spectare suorum"
+    ],
+    [
+      "806",
+      "Patroclus subitoque armis munitus Achillis"
+    ],
+    [
+      "807",
+      "Prouolat et falsa conterret imagine Troas."
+    ],
+    [
+      "808",
+      "Qui modo turbabant Danaos animoque fremebant,"
+    ],
+    [
+      "809",
+      "Nunc trepidi fugiunt: fugientibus imminet ille"
+    ],
+    [
+      "810",
+      "Proturbatque ferox acies uastumque per agmen"
+    ],
+    [
+      "811",
+      "Saeuit et ingenti Sarpedona uulnere fundit"
+    ],
+    [
+      "812",
+      "Et nunc hos cursu nunc illos praeterit ardens"
+    ],
+    [
+      "813",
+      "Praeliaque horrendi sub imagine uersat Achillis."
+    ],
+    [
+      "814",
+      "Quem postquam socias miscentem caede cateruas"
+    ],
+    [
+      "815",
+      "Turbantemque acies respexit feruidus Hector,"
+    ],
+    [
+      "816",
+      "Tollit atrox animos uastisque inmanis in armis"
+    ],
+    [
+      "817",
+      "Occurrit contra magnoque haec increpat ore:"
+    ],
+    [
+      "818",
+      "'Huc age nunc conuerte gradum, fortissime Achilles:"
+    ],
+    [
+      "819",
+      "Iam nosces, ultrix quid Troica dextera possit"
+    ],
+    [
+      "820",
+      "Et quantum in bello ualeat fortissimus Hector."
+    ],
+    [
+      "821",
+      "Nam licet ipse suis Mauors te protegat armis,"
+    ],
+    [
+      "822",
+      "Inuito tamen haec perimet te dextera Marte'."
+    ],
+    [
+      "823",
+      "Ille silet spernitque minas animosaque dicta,"
+    ],
+    [
+      "824",
+      "Ut quem mentitur uerus credatur Achilles."
+    ],
+    [
+      "825",
+      "Tunc prior intorquet collectis uiribus hastam"
+    ],
+    [
+      "826",
+      "Dardanides, quam prolapsam celere excipit actu"
+    ],
+    [
+      "827",
+      "Patroclus redditque uices et mutua dona;"
+    ],
+    [
+      "827a",
+      "...",
+      {
+        "lacuna": true
+      }
+    ],
+    [
+      "828",
+      "Quod clipeo excussum uiridi tellure resedit."
+    ],
+    [
+      "829",
+      "Tunc rigidos stringunt enses et cominus arma"
+    ],
+    [
+      "830",
+      "Inter se miscent, donec Troianus Apollo"
+    ],
+    [
+      "831",
+      "Mentitos uultus simulati pandit Achillis"
+    ],
+    [
+      "832",
+      "Denudatque uirum; quem bello maximus Hector"
+    ],
+    [
+      "833",
+      "Pugnantem falsis postquam deprendit in armis,"
+    ],
+    [
+      "834",
+      "Irruit et iuuenem nudato pectore ferro"
+    ],
+    [
+      "835",
+      "Traicit et uicto Uulcania detrahit arma."
+    ],
+    [
+      "836",
+      "Uindicat extincti corpus Telamonius Aiax"
+    ],
+    [
+      "837",
+      "Oppositoque tegit clipeo. Priameia pubes"
+    ],
+    [
+      "838",
+      "Laetitia exultat, Danai sua funera maerent."
+    ],
+    [
+      "839",
+      "Interea iuuenis tristi cum pube suorum"
+    ],
+    [
+      "840",
+      "Nestorides in castra ferunt miserabile corpus."
+    ],
+    [
+      "841",
+      "Hic Pelidae aures ut dirus uerberat horror,"
+    ],
+    [
+      "842",
+      "Palluit infelix iuuenis; calor ossa reliquit,"
+    ],
+    [
+      "843",
+      "[Membra simul lacrimans materno nectit amictu"
+    ],
+    [
+      "844",
+      "Deflens Aeacides tristi de caede sodalis.]"
+    ],
+    [
+      "845",
+      "Unguibus ora secat, comptos dein puluere crines"
+    ],
+    [
+      "846",
+      "Deformat scinditque suas de pectore uestes"
+    ],
+    [
+      "847",
+      "Et super extincti prostratus membra sodalis"
+    ],
+    [
+      "848",
+      "Crudeles fundit questus atque oscula figit."
+    ],
+    [
+      "849",
+      "Mox ubi depositi gemitus lacrimaeque quierunt,"
+    ],
+    [
+      "850",
+      "'Non inpune mei laetabere caede sodalis,"
+    ],
+    [
+      "851",
+      "Hector' ait, 'magnoque meo, uiolente, dolori"
+    ],
+    [
+      "852",
+      "Persolues poenas atque istis uictor in armis,"
+    ],
+    [
+      "853",
+      "In quibus exultas, fuso moriere cruore.'"
+    ],
+    [
+      "854",
+      "Post haec accensus furiis decurrit ad aequor"
+    ],
+    [
+      "855",
+      "Fortiaque arma Thetin supplex rogat: illa relictis"
+    ],
+    [
+      "856",
+      "Fluctibus auxilium Uulcani protinus orat."
+    ],
+    [
+      "857",
+      "Excitat Aetnaeos calidis fornacibus ignes"
+    ],
+    [
+      "858",
+      "Mulciber et ualidis fuluum domat ictibus aurum."
+    ],
+    [
+      "859",
+      "Mox effecta refert diuinis artibus arma;"
+    ],
+    [
+      "860",
+      "Euolat inde Thetis. quae postquam magnus Achilles"
+    ],
+    [
+      "861",
+      "Induit, in clipeum uultus conuertit atroces."
+    ],
+    [
+      "862",
+      "Illic Ignipotens mundi caelauerat arcem"
+    ],
+    [
+      "863",
+      "Sideraque et liquido redimitum lumine Olympum,"
+    ],
+    [
+      "864",
+      "Omnes et terras et cinctum Nerea circum;"
+    ],
+    [
+      "865",
+      "Astrorumque uices dimensaque tempora noctis,"
+    ],
+    [
+      "866",
+      "Quattuor et mundi partes, quantum Arctus ab Austro"
+    ],
+    [
+      "867",
+      "Et quantum occasus roseo distaret ab ortu,"
+    ],
+    [
+      "868",
+      "Lucifer unde suis, unde Hesperus unus uterque"
+    ],
+    [
+      "869",
+      "Exoreretur equis, et quantus in orbe mearet"
+    ],
+    [
+      "869a",
+      "...",
+      {
+        "lacuna": true
+      }
+    ],
+    [
+      "870",
+      "Luna caua et nitida lustraret lampade caelum;"
+    ],
+    [
+      "871",
+      "Addideratque fretis sua numina, Nerea magnum"
+    ],
+    [
+      "872",
+      "Oceanumque senem nec eundem Protea semper,"
+    ],
+    [
+      "873",
+      "Fecerat et liquidas mira Nereidas arte"
+    ],
+    [
+      "874",
+      "Tritonesque feros et amantem Dorida fluctus;"
+    ],
+    [
+      "875",
+      "Terra gerit siluas horrendaque monstra ferarum"
+    ],
+    [
+      "876",
+      "Fluminaque et montes cumque altis oppida muris,"
+    ],
+    [
+      "877",
+      "In quibus exercent leges annosaque iura"
+    ],
+    [
+      "878",
+      "Certantes populi; sedet illic aequus utrisque"
+    ],
+    [
+      "879",
+      "Iudex et litem discernit fronte serena."
+    ],
+    [
+      "880",
+      "Parte alia resonant castae paeana puellae"
+    ],
+    [
+      "881",
+      "Dantque choros molles; haec dextra tympana pulsat,"
+    ],
+    [
+      "882",
+      "Illa lyrae graciles extenso pollice chordas"
+    ],
+    [
+      "883",
+      "Percurrit septemque modis modulatur amoenis"
+    ],
+    [
+      "884",
+      "Stamina compositum mundi resonantia motum."
+    ],
+    [
+      "885",
+      "Rura colunt alii, sulcant grauia arua iuuenci"
+    ],
+    [
+      "886",
+      "Maturasque metit robustus messor aristas"
+    ],
+    [
+      "887",
+      "Et gaudet pressis inmundus uinitor uuis;"
+    ],
+    [
+      "888",
+      "Tondent prata greges, pendent in rupe capellae."
+    ],
+    [
+      "889",
+      "Haec inter mediis stabat Mars aureus armis,"
+    ],
+    [
+      "890",
+      "Post quem diua potens belli; circaque sedebant"
+    ],
+    [
+      "891",
+      "Sanguineis maestae Clotho Lachesisque quasillis."
+    ],
+    [
+      "892",
+      "Talibus ornatus donis Thetideius heros"
+    ],
+    [
+      "893",
+      "In medias acies inmani turbine fertur,"
+    ],
+    [
+      "894",
+      "Cui uires praebet cum casta Pallade Iuno"
+    ],
+    [
+      "895",
+      "Dantque animos iuueni; contra Cythereius heros"
+    ],
+    [
+      "896",
+      "Occurrit feruens; sed enim non uiribus aequis,"
+    ],
+    [
+      "897",
+      "Aeacidae nec erat conpar; tamen ira coegit"
+    ],
+    [
+      "898",
+      "Conferre inuictis iuuenem cum uiribus arma."
+    ],
+    [
+      "899",
+      "Quem nisi seruasset magnarum rector aquarum,"
+    ],
+    [
+      "900",
+      "Ut profugus laetis Troiam repararet in aruis"
+    ],
+    [
+      "901",
+      "Augustumque genus claris submitteret astris,"
+    ],
+    [
+      "902",
+      "Non carae gentis nobis mansisset origo."
+    ],
+    [
+      "903",
+      "Inde agit Aeacides infesta cuspide Teucros"
+    ],
+    [
+      "904",
+      "Ingentemque modum prosternit caede uirorum,"
+    ],
+    [
+      "905",
+      "Sanguinis Hectorei sitiens; at Dardana pubes"
+    ],
+    [
+      "906",
+      "Confugit ad Xanthi rapidos perterrita fluctus"
+    ],
+    [
+      "907",
+      "Auxiliumque petit diuini fluminis; ille"
+    ],
+    [
+      "908",
+      "Instat et in mediis bellatur gurgitis undis."
+    ],
+    [
+      "909",
+      "Ira dabat uires; stringuntur sanguine ripae"
+    ],
+    [
+      "910",
+      "Sparsaque per totos uoluuntur corpora fluctus."
+    ],
+    [
+      "911",
+      "At Uenus et Phrygiae gentis tutator Apollo"
+    ],
+    [
+      "912",
+      "Cogunt in Danaos Xanthi consurgere fluctus,"
+    ],
+    [
+      "913",
+      "Ut fera terribili miscentem praelia dextra"
+    ],
+    [
+      "914",
+      "Obruat Aeaciden: qui protinus undique totis"
+    ],
+    [
+      "915",
+      "Expatiatur aquis et uasto gurgite praeceps"
+    ],
+    [
+      "916",
+      "Uoluitur atque uirum torrentibus inpedit undis"
+    ],
+    [
+      "917",
+      "Praetardatque gradus; ille omni corpore saeuas"
+    ],
+    [
+      "918",
+      "Contra pugnat aquas aduersaque flumina rumpit"
+    ],
+    [
+      "919",
+      "Et modo disiectos umeris modo pectore uasto"
+    ],
+    [
+      "920",
+      "Propellit fluctus. quem longe prouida Iuno"
+    ],
+    [
+      "921",
+      "Asseruit, rabidae qua cederet ictibus undae."
+    ],
+    [
+      "922",
+      "Sanctaque pugnarunt inter se numina diuum."
+    ],
+    [
+      "923",
+      "Rursus agit Phrygias ingenti caede cateruas"
+    ],
+    [
+      "924",
+      "Horridus Aeacides bellique ardore resumpto"
+    ],
+    [
+      "925",
+      "Funereas acies horrendaque praelia miscet."
+    ],
+    [
+      "926",
+      "Non illum uis ulla mouet; non saeua fatigat"
+    ],
+    [
+      "927",
+      "Pectora pugnando; uires successus adauget."
+    ],
+    [
+      "928",
+      "Percussi dubitant trepida formidine Troes"
+    ],
+    [
+      "929",
+      "Aut intra muros exhausta paene salute"
+    ],
+    [
+      "930",
+      "Defugiunt portasque obiecto robore firmant."
+    ],
+    [
+      "931",
+      "Unus tota salus in quo Troiana manebat"
+    ],
+    [
+      "932",
+      "Hector adest, quem non durae timor undique mortis"
+    ],
+    [
+      "933",
+      "Nec patriae tenuere preces, quin obuius iret"
+    ],
+    [
+      "934",
+      "Et contra magnum contendere uellet Achillem."
+    ],
+    [
+      "935",
+      "Quem procul ut uidit tectum caelestibus armis,"
+    ],
+    [
+      "936",
+      "[Ante oculos subito uisa est Tritonia Pallas]"
+    ],
+    [
+      "937",
+      "Praemetuit clausisque fugit sua moenia circum"
+    ],
+    [
+      "938",
+      "Infelix portis; sequitur Nereius heros."
+    ],
+    [
+      "939",
+      "In somnis ueluti, cum pectora terret imago,"
+    ],
+    [
+      "940",
+      "Hic cursu super insequitur, fugere ille uidetur,"
+    ],
+    [
+      "941",
+      "Festinantque ambo; gressum labor ipse moratur:"
+    ],
+    [
+      "942",
+      "Alternis poterant insistere coepta periclis,"
+    ],
+    [
+      "943",
+      "Nec requies aderat: timor hinc, hinc concitat ira."
+    ],
+    [
+      "944",
+      "Spectant de muris miseri sua fata parentes"
+    ],
+    [
+      "945",
+      "Pallentesque uident tum primum cedere natum,"
+    ],
+    [
+      "946",
+      "Quem iam summa dies suprema luce premebat."
+    ],
+    [
+      "947",
+      "Huic subito ante oculos similis Tritonia fratri"
+    ],
+    [
+      "948",
+      "Occurrens iuuenem simulato decipit ore."
+    ],
+    [
+      "949",
+      "Nam dum Deiphobi tutum se credidit armis,"
+    ],
+    [
+      "950",
+      "Transtulit ad Danaos iterum sua numina Pallas."
+    ],
+    [
+      "951",
+      "Concurrunt iactis inter se cominus hastis"
+    ],
+    [
+      "952",
+      "Inuicti iuuenes: hic uastis intonat armis,"
+    ],
+    [
+      "953",
+      "Ille hostem ualidum nequicquam umbone repellit;"
+    ],
+    [
+      "954",
+      "Alternisque feros uitant congressibus ictus."
+    ],
+    [
+      "955",
+      "Sudor agit riuos, ensem terit horridus ensis,"
+    ],
+    [
+      "956",
+      "Conlatusque haeret pede pes et dextera dextrae."
+    ],
+    [
+      "957",
+      "Hastam iam manibus saeuus librabat Achilles"
+    ],
+    [
+      "958",
+      "Inque uirum magnis emissam uiribus egit;"
+    ],
+    [
+      "959",
+      "Quam praeterlapsam uitauit callidus Hector."
+    ],
+    [
+      "960",
+      "Exclamant Danai. contra Priameius heros"
+    ],
+    [
+      "961",
+      "Libratum iaculum Uulcania torquet in arma."
+    ],
+    [
+      "962",
+      "Nec successus adest; nam duro inflectitur auro"
+    ],
+    [
+      "963",
+      "Desiliitque mucro; gemuerunt agmina Troum."
+    ],
+    [
+      "964",
+      "Concurrunt iterum collatis fortiter armis"
+    ],
+    [
+      "965",
+      "Inque uicem duros euitant cominus enses."
+    ],
+    [
+      "966",
+      "Nec suffere ualet ultra iam sorte suprema"
+    ],
+    [
+      "967",
+      "Instantem Aeacidem defectus uiribus Hector;"
+    ],
+    [
+      "968",
+      "Dumque retrocedit fraternaque rebus in artis"
+    ],
+    [
+      "969",
+      "Respicit auxilia et nullam uidet esse salutem,"
+    ],
+    [
+      "970",
+      "Sensit adesse dolos: quid agat? quae numina supplex"
+    ],
+    [
+      "971",
+      "Inuocet? et toto languescunt corpore uires"
+    ],
+    [
+      "972",
+      "Auxiliumque negant; retinet uix dextera ferrum,"
+    ],
+    [
+      "973",
+      "Nox oculos inimica tegit nec subuenit ullum"
+    ],
+    [
+      "974",
+      "Defesso auxilium; pugnat moriturus et altos"
+    ],
+    [
+      "975",
+      "Corde petit gemitus. instat Nereius heros"
+    ],
+    [
+      "976",
+      "Turbatumque premit procul undique, tum iacit hastam"
+    ],
+    [
+      "977",
+      "Et medias rigida transfixit cuspide fauces."
+    ],
+    [
+      "978",
+      "Exultant Danai, Troes sua funera maerent."
+    ],
+    [
+      "979",
+      "Tum sic amissis infelix uiribus Hector"
+    ],
+    [
+      "980",
+      "'En concede meos miseris genitoribus artus,"
+    ],
+    [
+      "981",
+      "Quos pater infelix multo mercabitur auro:"
+    ],
+    [
+      "982",
+      "Dona feres uictor. Priami nunc filius orat"
+    ],
+    [
+      "983",
+      "Te primus, dux ille ducum, quem Graecia solum"
+    ],
+    [
+      "984",
+      "Pertimuit: si nec precibus nec uulnere uicti"
+    ],
+    [
+      "985",
+      "Nec lacrimis miseri nec clara gente moueris,"
+    ],
+    [
+      "986",
+      "Afflicti miserere patris, moueat tua Peleus"
+    ],
+    [
+      "987",
+      "Pectora pro Priamo, pro nostro corpore Pyrrhus.'"
+    ],
+    [
+      "988",
+      "Talia Priamides; contra quem durus Achilles"
+    ],
+    [
+      "989",
+      "'Quid mea supplicibus temptas inflectere dictis"
+    ],
+    [
+      "990",
+      "Pectora, quem possem discerptum more ferarum,"
+    ],
+    [
+      "991",
+      "Si sineret natura, meis absumere malis?"
+    ],
+    [
+      "992",
+      "Te uero tristesque ferae cunctaeque uolucres"
+    ],
+    [
+      "993",
+      "Diripient, auidosque canes tua uiscera pascent."
+    ],
+    [
+      "994",
+      "Haec ex te capient Patrocli gaudia manes,"
+    ],
+    [
+      "995",
+      "Si capiunt umbrae.' dum talia magnus Achilles"
+    ],
+    [
+      "996",
+      "Ore truci iactat, uitam miserabilis Hector"
+    ],
+    [
+      "997",
+      "Reddidit. hunc animi nondum satiatus Achilles"
+    ],
+    [
+      "998",
+      "Deligat ad currum pedibusque exsanguia membra"
+    ],
+    [
+      "999",
+      "Ter circum muros uictor trahit: altior ipsos"
+    ],
+    [
+      "1000",
+      "Fert domini successus equos. tum maximus heros"
+    ],
+    [
+      "1001",
+      "Detulit ad Danaos foedatum puluere corpus."
+    ],
+    [
+      "1002",
+      "Laetantur Danai, plangunt sua uulnera Troes"
+    ],
+    [
+      "1003",
+      "Et pariter corpus deflent cum funere raptum."
+    ],
+    [
+      "1004",
+      "Interea uictor defleti corpus amici"
+    ],
+    [
+      "1005",
+      "Funerat Aeacides pompasque ac munera ducit."
+    ],
+    [
+      "1006",
+      "Ter circa tumulum miseros rapit Hectoris artus"
+    ],
+    [
+      "1007",
+      "Et uarios cineri ludorum indicit honores."
+    ],
+    [
+      "1008",
+      "Tydides cunctos curru pedibusque feroces"
+    ],
+    [
+      "1009",
+      "Aeolides superat; luctando uincitur Aiax,"
+    ],
+    [
+      "1010",
+      "Cuius decepit uires Laertius astu;"
+    ],
+    [
+      "1011",
+      "Caestibus aduersos cunctos superauit Epeos"
+    ],
+    [
+      "1012",
+      "Et disco fortis Polypoetes depulit omnes"
+    ],
+    [
+      "1013",
+      "Merionesque arcu; tandem certamine misso"
+    ],
+    [
+      "1014",
+      "In sua castra redit turbis comitatus Achilles."
+    ],
+    [
+      "1015",
+      "Flent miseri amissum Phryges Hectora, totaque maesto"
+    ],
+    [
+      "1016",
+      "Troia sonat planctu; fundit miseranda querellas"
+    ],
+    [
+      "1017",
+      "Infelix Hecube saeuisque arat unguibus ora;"
+    ],
+    [
+      "1018",
+      "Andromacheque suas scindit de pectore uestes,"
+    ],
+    [
+      "1019",
+      "Heu tanto spoliata uiro! ruit omnis in uno"
+    ],
+    [
+      "1020",
+      "Hectore causa Phrygum, ruit et defessa senectus"
+    ],
+    [
+      "1021",
+      "Afflicti miseranda patris, quem nec sua coniunx"
+    ],
+    [
+      "1022",
+      "Turbaque natorum nec magni gloria regni"
+    ],
+    [
+      "1023",
+      "Oblitum tenuit uitae, quin iret inermis"
+    ],
+    [
+      "1024",
+      "Et solum inuicti castris se redderet hostis."
+    ],
+    [
+      "1025",
+      "Mirantur Danaum proceres, miratur et ipse"
+    ],
+    [
+      "1026",
+      "Aeacides animum miseri senis; ille trementes"
+    ],
+    [
+      "1027",
+      "Affusus genibus tendens ad sidera palmas"
+    ],
+    [
+      "1028",
+      "Haec ait 'o Graiae gentis fortissime Achilles,"
+    ],
+    [
+      "1029",
+      "O regnis inimice meis, te Dardana solum"
+    ],
+    [
+      "1030",
+      "Uicta tremit pubes, te sensit nostra senectus"
+    ],
+    [
+      "1031",
+      "Crudelem nimium: nunc sis mitis semel, oro,"
+    ],
+    [
+      "1032",
+      "Et patris afflicti genibus miserere precantis"
+    ],
+    [
+      "1033",
+      "Donaque quae porto miseri pro corpore nati"
+    ],
+    [
+      "1034",
+      "Accipias; si nec precibus nec flecteris auro,"
+    ],
+    [
+      "1035",
+      "In senis extremis tua dextera saeuiat annis:"
+    ],
+    [
+      "1036",
+      "Saltim scaeua pater comitabor funera nati."
+    ],
+    [
+      "1037",
+      "Non uitam mihi nec magnos concede fauores,"
+    ],
+    [
+      "1038",
+      "Sed funus crudele mei: miserere parentis"
+    ],
+    [
+      "1039",
+      "Et pater esse meo mitis de uulnere disce."
+    ],
+    [
+      "1040",
+      "Hectoris interitu uicisti Dardana regna,"
+    ],
+    [
+      "1041",
+      "Uicisti Priamum: sortis reminiscere uictor"
+    ],
+    [
+      "1042",
+      "Humanae uariosque ducum tu respice casus'."
+    ],
+    [
+      "1043",
+      "His tandem precibus grandaeuum motus Achilles"
+    ],
+    [
+      "1044",
+      "Alleuat a terra corpusque exsangue parenti"
+    ],
+    [
+      "1045",
+      "Reddidit Hectoreum, post haec sua dona reportat."
+    ],
+    [
+      "1046",
+      "It patriam Priamus tristisque ex more suorum"
+    ],
+    [
+      "1047",
+      "Comparat exequias supremaque funera ducit."
+    ],
+    [
+      "1048",
+      "Tum pyra construitur, quo bis sex corpora Graium"
+    ],
+    [
+      "1049",
+      "Quadrupedesque adduntur equi currusque tubaeque"
+    ],
+    [
+      "1050",
+      "Et clipei galeaeque ocreaeque Argiuaque tela."
+    ],
+    [
+      "1051",
+      "Haec super ingenti gemitu componitur Hector:"
+    ],
+    [
+      "1052",
+      "Stant circum Iliades matres manibusque decoros"
+    ],
+    [
+      "1053",
+      "Corrumpunt crines laniataque pectora plangunt"
+    ],
+    [
+      "1054",
+      "(Illo namque rogo natorum funera cernunt),"
+    ],
+    [
+      "1055",
+      "Tollitur et iuuenum magno cum murmure clamor"
+    ],
+    [
+      "1056",
+      "Flebilis: ardebat flamma namque Ilion illa."
+    ],
+    [
+      "1057",
+      "Inter quos gemitus laniato corpore coniunx"
+    ],
+    [
+      "1058",
+      "Prouolat Andromache mediosque inmittere in ignes"
+    ],
+    [
+      "1059",
+      "Se cupit Astyanacta tenens, quam maesta suarum"
+    ],
+    [
+      "1060",
+      "Turba rapit comitum; contra tamen usque resistit,"
+    ],
+    [
+      "1061",
+      "Donec conlapsae ceciderunt robora flammae"
+    ],
+    [
+      "1062",
+      "Inque leues abiit tantus dux ille fauillas."
+    ],
+    [
+      "1063",
+      "Sed iam siste gradum finemque inpone labori,"
+    ],
+    [
+      "1064",
+      "Calliope, uatisque tui moderare carinam,"
+    ],
+    [
+      "1065",
+      "Remis quam cernis stringentem litora paucis."
+    ],
+    [
+      "1066",
+      "Iamque tenens portum metamque potentis Homeri,"
+    ],
+    [
+      "1067",
+      "Pieridem comitata cohors, summitte rudentes;"
+    ],
+    [
+      "1068",
+      "Sanctaque uirgineos lauro redimita capillos,"
+    ],
+    [
+      "1069",
+      "Ipsa, tuas depone lyras, ades, inclita Pallas,"
+    ],
+    [
+      "1070",
+      "Tuque faue cursu uatis iam, Phoebe, peracto."
+    ]
+  ]
+}
