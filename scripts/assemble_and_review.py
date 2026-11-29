@@ -649,7 +649,7 @@ def main() -> None:
         </div>
       </div>
       <div class="text-xs text-[var(--muted-foreground)] bg-[var(--card)] border border-[var(--border)] rounded-lg px-3 py-2 space-y-1">
-        <div><strong class="text-[var(--foreground)]">Adjudicator picks:</strong> Pass A={counts['picked_H']}, Pass B={counts['picked_O']}, Own={counts['adj_OWN']}, Unsure={counts['adj_UNSURE']}, Auto-S4={counts['s4_auto']}. Use filters below or keys <code>1</code> (Accept Adjudicated), <code>2</code> (Pick Pass A), <code>3</code> (Pick Pass B), <code>u</code> (Flag/Unsure), <code>j</code>/<code>k</code> (Next/Prev), then Export JSON.</div>
+        <div><strong class="text-[var(--foreground)]">Adjudicator picks:</strong> Pass A={counts['picked_H']}, Pass B={counts['picked_O']}, Own={counts['adj_OWN']}, Unsure={counts['adj_UNSURE']}, Auto-S4={counts['s4_auto']}. Use filters below or keys <code>1</code> (Accept Adjudicated), <code>2</code> (Pick Pass A), <code>3</code> (Pick Pass B), <code>u</code> (Flag/Unsure), <code>j</code>/<code>n</code>/<code>→</code> (Next), <code>k</code>/<code>p</code>/<code>←</code> (Prev), then Export JSON.</div>
         <div><strong class="text-[var(--foreground)]">Morceus OOV tokens ({oov_report.get('oov_count', '?')}, mostly proper names &amp; rare technical/archaic Latin):</strong> {oov_list_html}</div>
       </div>
     </header>
@@ -835,11 +835,11 @@ def main() -> None:
             <img src="${{c.crop_b64}}" class="w-full rounded border border-[var(--border)]" loading="lazy" />
             ${{c.zoom_b64 ? `<img src="${{c.zoom_b64}}" class="max-h-28 rounded border border-[var(--border)]" loading="lazy" />` : ""}}
           </div>
-          <div class="space-y-1.5 text-xs mono">
-            <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><span class="text-[var(--muted-foreground)] mr-2">Final:</span><span>${{escapeHtml(c.chosen)}}</span></div>
+          <div class="space-y-1.5">
+            <div class="p-3 rounded bg-[var(--background)] border border-[var(--border)] flex items-baseline gap-2.5"><span class="text-xs mono uppercase tracking-wide text-[var(--muted-foreground)] shrink-0">Final:</span><span class="font-sans text-lg leading-snug text-[var(--foreground)]">${{escapeHtml(c.chosen)}}</span></div>
             ${{c.kind === "dispute" ? `
-              <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><span class="text-[var(--muted-foreground)] mr-2">Pass A (H):</span><span>${{c.H_diff}}</span></div>
-              <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><span class="text-[var(--muted-foreground)] mr-2">Pass B (O):</span><span>${{c.O_diff}}</span></div>
+              <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)] flex items-baseline gap-2.5 text-sm font-sans"><span class="text-xs mono text-[var(--muted-foreground)] shrink-0">Pass A (H):</span><span>${{c.H_diff}}</span></div>
+              <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)] flex items-baseline gap-2.5 text-sm font-sans"><span class="text-xs mono text-[var(--muted-foreground)] shrink-0">Pass B (O):</span><span>${{c.O_diff}}</span></div>
             ` : ""}}
           </div>
           <div class="flex flex-wrap items-center gap-2 text-xs">
@@ -905,10 +905,10 @@ def main() -> None:
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const cards = document.querySelectorAll("#cards article.review-card");
       if (!cards.length) return;
-      if (e.key === "j") {{
+      if (e.key === "j" || e.key === "n" || e.key === "ArrowRight") {{
         e.preventDefault();
         setFocused(focusedIdx + 1, true);
-      }} else if (e.key === "k") {{
+      }} else if (e.key === "k" || e.key === "p" || e.key === "ArrowLeft") {{
         e.preventDefault();
         setFocused(focusedIdx - 1, true);
       }} else if (e.key === "1" || e.key === "2" || e.key === "3" || e.key === "u") {{
