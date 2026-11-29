@@ -1,0 +1,137 @@
+{
+  "work": "calpsic",
+  "works": [
+    "ocr-calpurnius-siculus-eclogae"
+  ],
+  "counts": {
+    "total_lines": 772,
+    "agreed": 766,
+    "s4_auto": 0,
+    "adj_A": 3,
+    "adj_B": 3,
+    "adj_OWN": 0,
+    "adj_UNSURE": 0,
+    "adj_MISSING": 0,
+    "picked_H": 2,
+    "picked_O": 4
+  },
+  "agree_pct": 99.22,
+  "planted_s1": {
+    "right": 6,
+    "total": 6,
+    "wrong": 0,
+    "unsure": 0,
+    "details": [
+      {
+        "id": "p073-03",
+        "page": "p073",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p074-01",
+        "page": "p074",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p085-01",
+        "page": "p085",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p092-01",
+        "page": "p092",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p096-01",
+        "page": "p096",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p097-01",
+        "page": "p097",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      }
+    ]
+  },
+  "morceus_oov": {
+    "total_unique": 2960,
+    "oov_count": 51,
+    "oov": [
+      "Adlusere",
+      "Alcippen",
+      "Alcon",
+      "Alcona",
+      "Alexin",
+      "Alphesiboeus",
+      "Amaryllidos",
+      "Brutia",
+      "Callirhoen",
+      "Daphni",
+      "Gnauaque",
+      "Hircorumque",
+      "Inmergentque",
+      "Mnasylle",
+      "Mnasyllo",
+      "Mnasyllus",
+      "Naides",
+      "Nais",
+      "Nyctilon",
+      "Nyctilus",
+      "Obfuerunt",
+      "Ornyte",
+      "Pan",
+      "Petalen",
+      "Petason",
+      "Phyllida",
+      "Phyllide",
+      "Pix",
+      "Stimicon",
+      "Tityron",
+      "Uincen",
+      "acescunt",
+      "audisse",
+      "chelyn",
+      "diuitior",
+      "echinni",
+      "gemibunda",
+      "gnauam",
+      "hircos",
+      "implicitos",
+      "inesset",
+      "inretita",
+      "obest",
+      "ordea",
+      "psallat",
+      "setis",
+      "spectula",
+      "subrepere",
+      "surdant",
+      "tophus",
+      "turgentia"
+    ],
+    "total_tokens": 5135
+  },
+  "dispute_cards": 6,
+  "agreed_qa_cards": 34,
+  "human_review": {
+    "reviewed_at": "2026-11-29",
+    "disputes_reviewed": 6,
+    "human_overrides": [],
+    "agreed_qa_reviewed": 34,
+    "agreed_qa_accepted": 34,
+    "pages_covered": "34/34"
+  }
+}

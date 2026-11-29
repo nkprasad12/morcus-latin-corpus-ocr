@@ -53,7 +53,11 @@
         "1",
         "1"
       ],
-      "Tim. Dum fiscella tibi fluuiali, Tityre, iunco"
+      "Dum fiscella tibi fluuiali, Tityre, iunco",
+      {
+        "speaker": "Timetas",
+        "speakerAbbr": "Tim."
+      }
     ],
     [
       [
@@ -109,7 +113,11 @@
         "1",
         "9"
       ],
-      "Tit. Hos annos canamque comam, uicine Timeta,"
+      "Hos annos canamque comam, uicine Timeta,",
+      {
+        "speaker": "Tityrus",
+        "speakerAbbr": "Tit."
+      }
     ],
     [
       [
@@ -207,7 +215,11 @@
         "1",
         "23"
       ],
-      "Tim. Et parere decet iussis et grata iubentur."
+      "Et parere decet iussis et grata iubentur.",
+      {
+        "speaker": "Timetas",
+        "speakerAbbr": "Tim."
+      }
     ],
     [
       [
@@ -256,7 +268,11 @@
         "1",
         "30"
       ],
-      "Tit. Dic age; sed nobis ne uento garrula pinus"
+      "Dic age; sed nobis ne uento garrula pinus",
+      {
+        "speaker": "Tityrus",
+        "speakerAbbr": "Tit."
+      }
     ],
     [
       [
@@ -270,7 +286,11 @@
         "1",
         "32"
       ],
-      "Tim. Hic cantare libet; uirides nam subicit herbas"
+      "Hic cantare libet; uirides nam subicit herbas",
+      {
+        "speaker": "Timetas",
+        "speakerAbbr": "Tim."
+      }
     ],
     [
       [
@@ -613,7 +633,11 @@
         "1",
         "81"
       ],
-      "Tit. Perge, puer, coeptumque tibi ne desere carmen."
+      "Perge, puer, coeptumque tibi ne desere carmen.",
+      {
+        "speaker": "Tityrus",
+        "speakerAbbr": "Tit."
+      }
     ],
     [
       [
@@ -795,7 +819,11 @@
         "2",
         "20"
       ],
-      "I. Quae colitis siluas, Dryades, quaeque antra, Napaeae,"
+      "Quae colitis siluas, Dryades, quaeque antra, Napaeae,",
+      {
+        "speaker": "Idas",
+        "speakerAbbr": "I."
+      }
     ],
     [
       [
@@ -1040,7 +1068,11 @@
         "2",
         "55"
       ],
-      "A. O montana Pales, o pastoralis Apollo,"
+      "O montana Pales, o pastoralis Apollo,",
+      {
+        "speaker": "Alcon",
+        "speakerAbbr": "A."
+      }
     ],
     [
       [
@@ -1866,7 +1898,11 @@
         "4",
         "14"
       ],
-      "M. Inmitis Meroe rapidisque fugacior Euris,"
+      "Inmitis Meroe rapidisque fugacior Euris,",
+      {
+        "speaker": "Mopsus",
+        "speakerAbbr": "M."
+      }
     ],
     [
       [
@@ -1908,7 +1944,11 @@
         "4",
         "20"
       ],
-      "L. Respice me tandem, puer o crudelis Iolla."
+      "Respice me tandem, puer o crudelis Iolla.",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
     ],
     [
       [
@@ -1950,7 +1990,11 @@
         "4",
         "26"
       ],
-      "M. Cerua marem sequitur, taurum formosa iuuenca,"
+      "Cerua marem sequitur, taurum formosa iuuenca,",
+      {
+        "speaker": "Mopsus",
+        "speakerAbbr": "M."
+      }
     ],
     [
       [
@@ -1992,7 +2036,11 @@
         "4",
         "32"
       ],
-      "L. Omnia tempus alit, tempus rapit: usus in arto est."
+      "Omnia tempus alit, tempus rapit: usus in arto est.",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
     ],
     [
       [
@@ -2034,7 +2082,11 @@
         "4",
         "38"
       ],
-      "M. Huc, Meroe formosa, ueni: uocat aestus in umbram."
+      "Huc, Meroe formosa, ueni: uocat aestus in umbram.",
+      {
+        "speaker": "Mopsus",
+        "speakerAbbr": "M."
+      }
     ],
     [
       [
@@ -2076,7 +2128,11 @@
         "4",
         "44"
       ],
-      "L. Tu quoque, saeue puer, niueum ne perde colorem"
+      "Tu quoque, saeue puer, niueum ne perde colorem",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
     ],
     [
       [
@@ -2118,7 +2174,11 @@
         "4",
         "50"
       ],
-      "M. Qui tulerit Meroes fastidia lenta superbae,"
+      "Qui tulerit Meroes fastidia lenta superbae,",
+      {
+        "speaker": "Mopsus",
+        "speakerAbbr": "M."
+      }
     ],
     [
       [
@@ -2160,7 +2220,11 @@
         "4",
         "56"
       ],
-      "L. Quisquis amat pueros, ferro praecordia duret,"
+      "Quisquis amat pueros, ferro praecordia duret,",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
     ],
     [
       [
@@ -2202,7 +2266,11 @@
         "4",
         "62"
       ],
-      "M. Quid prodest, quod me pagani mater Amyntae"
+      "Quid prodest, quod me pagani mater Amyntae",
+      {
+        "speaker": "Mopsus",
+        "speakerAbbr": "M."
+      }
     ],
     [
       [
@@ -2244,7 +2312,11 @@
         "4",
         "68"
       ],
-      "L. Haec eadem nobis quoque uersicoloria fila"
+      "Haec eadem nobis quoque uersicoloria fila",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
     ],
     [
       [

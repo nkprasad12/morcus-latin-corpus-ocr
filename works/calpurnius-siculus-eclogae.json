@@ -1,0 +1,5706 @@
+{
+  "workId": "ocr-calpurnius-siculus-eclogae",
+  "phiId": "LAT1224.001",
+  "author": "T. Calpurnius Siculus",
+  "title": "Eclogae",
+  "language": "la",
+  "edition": {
+    "editor": "Emil Baehrens",
+    "title": "Poetae Latini Minores, Vol. III",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1881,
+    "pages": "69-102",
+    "sourceUrl": "https://archive.org/details/poetaelatinimino34baeh",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-11-29",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.22,
+    "disputes": 6,
+    "humanOverrides": 0,
+    "agreedQaSampleSize": 34,
+    "pageCoverage": "34/34 (100%)"
+  },
+  "textParts": [
+    "eclogue",
+    "line"
+  ],
+  "rows": [
+    [
+      [
+        "1",
+        "1"
+      ],
+      "Nondum solis equos decliuis mitigat aestas,",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "1",
+        "2"
+      ],
+      "Quamuis et madidis incumbant praela racemis"
+    ],
+    [
+      [
+        "1",
+        "3"
+      ],
+      "Et spument rauco feruentia musta susurro."
+    ],
+    [
+      [
+        "1",
+        "4"
+      ],
+      "Cernis ut ecce pater quas tradidit, Ornyte, uaccae"
+    ],
+    [
+      [
+        "1",
+        "5"
+      ],
+      "Molle sub hirsuta latus explicuere genista?"
+    ],
+    [
+      [
+        "1",
+        "6"
+      ],
+      "Nos quoque uicinis cur non succedimus umbris?"
+    ],
+    [
+      [
+        "1",
+        "7"
+      ],
+      "Torrida cur solo defendimus ora galero?"
+    ],
+    [
+      [
+        "1",
+        "8"
+      ],
+      "Hoc potius, frater Corydon, nemus, antra petamus",
+      {
+        "speaker": "Ornytus",
+        "speakerAbbr": "O."
+      }
+    ],
+    [
+      [
+        "1",
+        "9"
+      ],
+      "Ista patris Fauni, graciles ubi pinea denset"
+    ],
+    [
+      [
+        "1",
+        "10"
+      ],
+      "Silua comas rabidoque caput leuat obuia soli,"
+    ],
+    [
+      [
+        "1",
+        "11"
+      ],
+      "Bullantes ubi fagus aquas radice sub ipsa"
+    ],
+    [
+      [
+        "1",
+        "12"
+      ],
+      "Protegit et ramis errantibus implicat umbras."
+    ],
+    [
+      [
+        "1",
+        "13"
+      ],
+      "Quo me cumque uocas, sequor, Ornyte; nam mea Leuce,",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "1",
+        "14"
+      ],
+      "Dum negat amplexus nocturnaque gaudia nobis,"
+    ],
+    [
+      [
+        "1",
+        "15"
+      ],
+      "Peruia cornigeri fecit sacraria Fauni."
+    ],
+    [
+      [
+        "1",
+        "16"
+      ],
+      "Prome igitur calamos et si qua recondita seruas."
+    ],
+    [
+      [
+        "1",
+        "17"
+      ],
+      "Nec tibi defuerit mea fistula, quam mihi nuper"
+    ],
+    [
+      [
+        "1",
+        "18"
+      ],
+      "Matura docilis compegit harundine Ladon."
+    ],
+    [
+      [
+        "1",
+        "19"
+      ],
+      "Et iam captatae pariter successimus umbrae.",
+      {
+        "speaker": "Ornytus",
+        "speakerAbbr": "O."
+      }
+    ],
+    [
+      [
+        "1",
+        "20"
+      ],
+      "Sed quaenam sacra descripta est pagina fago,"
+    ],
+    [
+      [
+        "1",
+        "21"
+      ],
+      "Quam modo nescio quis properanti falce notauit?"
+    ],
+    [
+      [
+        "1",
+        "22"
+      ],
+      "Aspicis ut uirides etiam nunc littera rimas"
+    ],
+    [
+      [
+        "1",
+        "23"
+      ],
+      "Seruet et arenti nondum se laxet hiatu?"
+    ],
+    [
+      [
+        "1",
+        "24"
+      ],
+      "Ornyte, fer proprius tua lumina: tu potes alto",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "1",
+        "25"
+      ],
+      "Cortice descriptos citius percurrere uersus;"
+    ],
+    [
+      [
+        "1",
+        "26"
+      ],
+      "Nam tibi longa satis pater internodia largus"
+    ],
+    [
+      [
+        "1",
+        "27"
+      ],
+      "Procerumque dedit mater non inuida corpus."
+    ],
+    [
+      [
+        "1",
+        "28"
+      ],
+      "Non pastor, non haec triuiali more uiator,",
+      {
+        "speaker": "Ornytus",
+        "speakerAbbr": "O."
+      }
+    ],
+    [
+      [
+        "1",
+        "29"
+      ],
+      "Sed deus ipse canit: nihil armentale resultat,"
+    ],
+    [
+      [
+        "1",
+        "30"
+      ],
+      "Nec montana sacros distinguunt iubila uersus."
+    ],
+    [
+      [
+        "1",
+        "31"
+      ],
+      "Mira refers; sed rumpe moras oculoque sequaci",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "1",
+        "32"
+      ],
+      "Quamprimum nobis diuinum perlege carmen."
+    ],
+    [
+      [
+        "1",
+        "33"
+      ],
+      "'Qui iuga, qui siluas tueor, satus aethere Faunus',",
+      {
+        "speaker": "Ornytus",
+        "speakerAbbr": "O."
+      }
+    ],
+    [
+      [
+        "1",
+        "34"
+      ],
+      "Haec populis uentura cano: iuuat arbore sacra"
+    ],
+    [
+      [
+        "1",
+        "35"
+      ],
+      "Laeta patefactis incidere carmina fatis."
+    ],
+    [
+      [
+        "1",
+        "36"
+      ],
+      "Uos o praecipue nemorum gaudete coloni,"
+    ],
+    [
+      [
+        "1",
+        "37"
+      ],
+      "Uos populi gaudete mei: licet omne uagetur"
+    ],
+    [
+      [
+        "1",
+        "38"
+      ],
+      "Securo custode pecus nocturnaque pastor"
+    ],
+    [
+      [
+        "1",
+        "39"
+      ],
+      "Claudere fraxinea nolit praesepia crate:"
+    ],
+    [
+      [
+        "1",
+        "40"
+      ],
+      "Non tamen insidias praedator ouilibus ullas"
+    ],
+    [
+      [
+        "1",
+        "41"
+      ],
+      "Afferet aut laxis abiget iumenta capistris."
+    ],
+    [
+      [
+        "1",
+        "42"
+      ],
+      "Aurea secura cum pace renascitur aetas"
+    ],
+    [
+      [
+        "1",
+        "43"
+      ],
+      "Et redit ad terras tandem squalore situque"
+    ],
+    [
+      [
+        "1",
+        "44"
+      ],
+      "Alma Themis posito iuuenemque beata sequuntur"
+    ],
+    [
+      [
+        "1",
+        "45"
+      ],
+      "Saecula, maternis causam qui uicit Iulis."
+    ],
+    [
+      [
+        "1",
+        "46"
+      ],
+      "Dum populos deus ipse reget, dabit impia uictas"
+    ],
+    [
+      [
+        "1",
+        "47"
+      ],
+      "Post tergum Bellona manus spoliataque telis"
+    ],
+    [
+      [
+        "1",
+        "48"
+      ],
+      "In sua uesanos torquebit uiscera morsus"
+    ],
+    [
+      [
+        "1",
+        "49"
+      ],
+      "Et, modo quae toto ciuilia distulit orbe,"
+    ],
+    [
+      [
+        "1",
+        "50"
+      ],
+      "Secum bella geret: nullos iam Roma Philippos"
+    ],
+    [
+      [
+        "1",
+        "51"
+      ],
+      "Deflebit, nullos ducet captiua triumphos;"
+    ],
+    [
+      [
+        "1",
+        "52"
+      ],
+      "Omnia Tartareo subigentur carcere bella"
+    ],
+    [
+      [
+        "1",
+        "53"
+      ],
+      "Inmergentque caput tenebris lucemque timebunt."
+    ],
+    [
+      [
+        "1",
+        "54"
+      ],
+      "Candida pax aderit; nec solum candida uultu,"
+    ],
+    [
+      [
+        "1",
+        "55"
+      ],
+      "Qualis saepe fuit ceu libera Marte professo,"
+    ],
+    [
+      [
+        "1",
+        "56"
+      ],
+      "Quae domito procul hoste tamen grassantibus armis"
+    ],
+    [
+      [
+        "1",
+        "57"
+      ],
+      "Iubila diffudit tacito discordia ferro:"
+    ],
+    [
+      [
+        "1",
+        "58"
+      ],
+      "Omne procul uitium simulatae cedere pacis"
+    ],
+    [
+      [
+        "1",
+        "59"
+      ],
+      "Iussit et insanos Clementia contudit enses."
+    ],
+    [
+      [
+        "1",
+        "60"
+      ],
+      "Nulla catenati feralis pompa senatus"
+    ],
+    [
+      [
+        "1",
+        "61"
+      ],
+      "Carnificum lassabit opus, nec carcere pleno"
+    ],
+    [
+      [
+        "1",
+        "62"
+      ],
+      "Infelix raros numerabit curia patres."
+    ],
+    [
+      [
+        "1",
+        "63"
+      ],
+      "Plena quies aderit, quae stricti nescia ferri"
+    ],
+    [
+      [
+        "1",
+        "64"
+      ],
+      "Altera Saturni referet Latialia regna,"
+    ],
+    [
+      [
+        "1",
+        "65"
+      ],
+      "Altera regna Numae, qui primus ouantia caede"
+    ],
+    [
+      [
+        "1",
+        "66"
+      ],
+      "Agmina, Romuleis et adhuc ardentia castris"
+    ],
+    [
+      [
+        "1",
+        "67"
+      ],
+      "Pacis opus docuit iussitque silentibus armis"
+    ],
+    [
+      [
+        "1",
+        "68"
+      ],
+      "Inter sacra tubas, non inter bella, sonare."
+    ],
+    [
+      [
+        "1",
+        "69"
+      ],
+      "Iam nec adumbrati faciem mercatus honoris"
+    ],
+    [
+      [
+        "1",
+        "70"
+      ],
+      "Nec uacuos tacitus fasces et inane tribunal"
+    ],
+    [
+      [
+        "1",
+        "71"
+      ],
+      "Accipiet consul; sed legibus omne reductis"
+    ],
+    [
+      [
+        "1",
+        "72"
+      ],
+      "Ius aderit moremque fori uultumque priorem"
+    ],
+    [
+      [
+        "1",
+        "73"
+      ],
+      "Reddet, et afflictum melior deus auferet aeuum."
+    ],
+    [
+      [
+        "1",
+        "74"
+      ],
+      "Exultet quaecumque notum gens ima iacentem"
+    ],
+    [
+      [
+        "1",
+        "75"
+      ],
+      "Erectumue colit boream, quaecumque uel ortu"
+    ],
+    [
+      [
+        "1",
+        "76"
+      ],
+      "Uel patet occasu medioue sub aethere feruit."
+    ],
+    [
+      [
+        "1",
+        "77"
+      ],
+      "Cernitis ut puro nox iam uicesima caelo"
+    ],
+    [
+      [
+        "1",
+        "78"
+      ],
+      "Fulgeat et placida radiantem luce cometem"
+    ],
+    [
+      [
+        "1",
+        "79"
+      ],
+      "Proferat? ut liquidum niteat sine uulnere plenus?"
+    ],
+    [
+      [
+        "1",
+        "80"
+      ],
+      "Numquid utrumque polum, sicut solet, igne cruento"
+    ],
+    [
+      [
+        "1",
+        "81"
+      ],
+      "Spargit et ardenti scintillat sanguine lampas?"
+    ],
+    [
+      [
+        "1",
+        "82"
+      ],
+      "At quondam non talis erat, cum Caesare rapto"
+    ],
+    [
+      [
+        "1",
+        "83"
+      ],
+      "Indixit miseris fatalia ciuibus arma."
+    ],
+    [
+      [
+        "1",
+        "84"
+      ],
+      "Scilicet ipse deus Romanae pondera molis"
+    ],
+    [
+      [
+        "1",
+        "85"
+      ],
+      "Fortibus excipiet sic inconcussa lacertis,"
+    ],
+    [
+      [
+        "1",
+        "86"
+      ],
+      "Ut neque translati sonitu fragor intonet orbis"
+    ],
+    [
+      [
+        "1",
+        "87"
+      ],
+      "Nec prius ex meritis defunctos Roma penates"
+    ],
+    [
+      [
+        "1",
+        "88"
+      ],
+      "Censeat, occasus nisi cum respexerit ortus.'"
+    ],
+    [
+      [
+        "1",
+        "89"
+      ],
+      "Ornyte, iam dudum uelut ipso numine plenum",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "1",
+        "90"
+      ],
+      "Me quatit et mixtus subit inter gaudia terror."
+    ],
+    [
+      [
+        "1",
+        "91"
+      ],
+      "Sed bona facundi ueneremur numina Fauni."
+    ],
+    [
+      [
+        "1",
+        "92"
+      ],
+      "Carmina, quae nobis deus obtulit ipse canenda,",
+      {
+        "speaker": "Ornytus",
+        "speakerAbbr": "O."
+      }
+    ],
+    [
+      [
+        "1",
+        "93"
+      ],
+      "Dicamus teretique sonum modulemur auena:"
+    ],
+    [
+      [
+        "1",
+        "94"
+      ],
+      "Forsitan augustas feret haec Meliboeus ad aures."
+    ],
+    [
+      [
+        "2",
+        "1"
+      ],
+      "Intactam Crocalen puer Astacus et puer Idas,"
+    ],
+    [
+      [
+        "2",
+        "2"
+      ],
+      "Idas lanigeri dominus gregis, Astacus horti,"
+    ],
+    [
+      [
+        "2",
+        "3"
+      ],
+      "Dilexere diu, formosus uterque nec impar"
+    ],
+    [
+      [
+        "2",
+        "4"
+      ],
+      "Voce sonans. hi cum terras grauis ureret aestas,"
+    ],
+    [
+      [
+        "2",
+        "5"
+      ],
+      "Ad gelidos fontes et easdem forte sub ulmos"
+    ],
+    [
+      [
+        "2",
+        "6"
+      ],
+      "Conueniunt dulcique simul contendere cantu"
+    ],
+    [
+      [
+        "2",
+        "7"
+      ],
+      "Pignoribusque parant: placet, hic ne uellera septem,"
+    ],
+    [
+      [
+        "2",
+        "8"
+      ],
+      "Ille sui uictus ne messem uindicet horti;"
+    ],
+    [
+      [
+        "2",
+        "9"
+      ],
+      "Et magnum certamen erat sub iudice Thyrsi."
+    ],
+    [
+      [
+        "2",
+        "10"
+      ],
+      "Affuit omne genus pecudum, genus omne ferarum"
+    ],
+    [
+      [
+        "2",
+        "11"
+      ],
+      "Et quaecumque uagis auium ferit aera pennis."
+    ],
+    [
+      [
+        "2",
+        "12"
+      ],
+      "Conuenit umbrosa quicumque sub ilice lentus"
+    ],
+    [
+      [
+        "2",
+        "13"
+      ],
+      "Pascit oues, Faunusque pater Satyrique bicornes;"
+    ],
+    [
+      [
+        "2",
+        "14"
+      ],
+      "Affuerunt sicco Dryades pede, Naides udo,"
+    ],
+    [
+      [
+        "2",
+        "15"
+      ],
+      "Et tenuere suos properantia flumina cursus;"
+    ],
+    [
+      [
+        "2",
+        "16"
+      ],
+      "Desistunt tremulis incurrere frondibus Euri"
+    ],
+    [
+      [
+        "2",
+        "17"
+      ],
+      "Altaque per totos fecere silentia montes:"
+    ],
+    [
+      [
+        "2",
+        "18"
+      ],
+      "Omnia cessabant, neglectaque pascua tauri"
+    ],
+    [
+      [
+        "2",
+        "19"
+      ],
+      "Calcabant, illis etiam certantibus ausa est"
+    ],
+    [
+      [
+        "2",
+        "20"
+      ],
+      "Daedala nectareos apis intermittere flores."
+    ],
+    [
+      [
+        "2",
+        "21"
+      ],
+      "Iamque sub annosa medius consederat umbra"
+    ],
+    [
+      [
+        "2",
+        "22"
+      ],
+      "Thyrsis et 'o pueri me iudice pignora' dixit"
+    ],
+    [
+      [
+        "2",
+        "23"
+      ],
+      "'Irrita sint moneo: satis hoc mercedis habete,"
+    ],
+    [
+      [
+        "2",
+        "24"
+      ],
+      "Si laudem uictor, si fert obprobria uictus."
+    ],
+    [
+      [
+        "2",
+        "25"
+      ],
+      "Et nunc alternos magis ut distinguere cantus"
+    ],
+    [
+      [
+        "2",
+        "26"
+      ],
+      "Possitis, ter quisque manus iactate micantes.'"
+    ],
+    [
+      [
+        "2",
+        "27"
+      ],
+      "Nec mora: decernunt digitis, prior incipit Idas."
+    ],
+    [
+      [
+        "2",
+        "28"
+      ],
+      "Me Siluanus amat, dociles mihi donat auenas",
+      {
+        "speaker": "Idas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "2",
+        "29"
+      ],
+      "Et mea frondenti circumdat tempora taeda."
+    ],
+    [
+      [
+        "2",
+        "30"
+      ],
+      "Ille etiam paruo dixit mihi non leue carmen:"
+    ],
+    [
+      [
+        "2",
+        "31"
+      ],
+      "'Iam leuis obliqua crescat tibi fistula canna.'"
+    ],
+    [
+      [
+        "2",
+        "32"
+      ],
+      "At mihi Flora comas pallenti gramine pingit",
+      {
+        "speaker": "Astacus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "2",
+        "33"
+      ],
+      "Et Matuta mihi noua poma sub arbore fundit."
+    ],
+    [
+      [
+        "2",
+        "34"
+      ],
+      "'Accipe' dixerunt Nymphae 'puer, accipe fontes:"
+    ],
+    [
+      [
+        "2",
+        "35"
+      ],
+      "Iam potes irriguos nutrire canalibus hortos.'"
+    ],
+    [
+      [
+        "2",
+        "36"
+      ],
+      "Me docet ipsa Pales cultum gregis, ut niger albae",
+      {
+        "speaker": "Idas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "2",
+        "37"
+      ],
+      "Terga maritus ouis nascenti mutet in agna,"
+    ],
+    [
+      [
+        "2",
+        "38"
+      ],
+      "Quae neque diuersi speciem seruare parentis"
+    ],
+    [
+      [
+        "2",
+        "39"
+      ],
+      "Possit et ambiguo testetur utrumque colore."
+    ],
+    [
+      [
+        "2",
+        "40"
+      ],
+      "Non minus arte mea mutabilis induit arbos",
+      {
+        "speaker": "Astacus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "2",
+        "41"
+      ],
+      "Ignotas frondes et non genitalia poma:"
+    ],
+    [
+      [
+        "2",
+        "42"
+      ],
+      "Ars mea nunc malo pira temperat et modo cogit"
+    ],
+    [
+      [
+        "2",
+        "43"
+      ],
+      "Insita praecoquibus subrepere persica prunis."
+    ],
+    [
+      [
+        "2",
+        "44"
+      ],
+      "Me teneras salices iuuat aut oleastra putare",
+      {
+        "speaker": "Idas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "2",
+        "45"
+      ],
+      "Et gregibus portare nouis, ut carpere frondes"
+    ],
+    [
+      [
+        "2",
+        "46"
+      ],
+      "Condiscant primoque recidere gramina morsu,"
+    ],
+    [
+      [
+        "2",
+        "47"
+      ],
+      "Ne depulsa uagas quaerat fetura parentes."
+    ],
+    [
+      [
+        "2",
+        "48"
+      ],
+      "At mihi cum uulsis radicibus arida tellus",
+      {
+        "speaker": "Astacus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "2",
+        "49"
+      ],
+      "Pangitur, irriguo perfunditur area fonte"
+    ],
+    [
+      [
+        "2",
+        "50"
+      ],
+      "Et satiatur aqua, sucos ne forte priores"
+    ],
+    [
+      [
+        "2",
+        "51"
+      ],
+      "Languida mutata quaerant plantaria terra."
+    ],
+    [
+      [
+        "2",
+        "52"
+      ],
+      "O si quis Crocalen deus afferat! hunc ego terris,",
+      {
+        "speaker": "Idas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "2",
+        "53"
+      ],
+      "Hunc ego sideribus solum regnare fatebor;"
+    ],
+    [
+      [
+        "2",
+        "54"
+      ],
+      "Secernamque nemus dicamque: 'sub arbore numen"
+    ],
+    [
+      [
+        "2",
+        "55"
+      ],
+      "Hac erit; ite procul — sacer est locus — ite profani.'"
+    ],
+    [
+      [
+        "2",
+        "56"
+      ],
+      "Urimur in Crocalen: si quis mea uota deorum",
+      {
+        "speaker": "Astacus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "2",
+        "57"
+      ],
+      "Audiat, huic soli, uirides qua gemmeus undas"
+    ],
+    [
+      [
+        "2",
+        "58"
+      ],
+      "Fons agit et tremulo percurrit lilia riuo,"
+    ],
+    [
+      [
+        "2",
+        "59"
+      ],
+      "Inter pampineas ponetur faginus ulmos."
+    ],
+    [
+      [
+        "2",
+        "60"
+      ],
+      "Ne contemne casas et pastoralia tecta:",
+      {
+        "speaker": "Idas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "2",
+        "61"
+      ],
+      "Rusticus est, fateor, sed non et barbarus Idas."
+    ],
+    [
+      [
+        "2",
+        "62"
+      ],
+      "Saepe uaporato mihi cespite palpitat agnus,"
+    ],
+    [
+      [
+        "2",
+        "63"
+      ],
+      "Saepe cadit festis deuota Parilibus agna."
+    ],
+    [
+      [
+        "2",
+        "64"
+      ],
+      "Nos quoque pomiferi laribus consueuimus horti",
+      {
+        "speaker": "Astacus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "2",
+        "65"
+      ],
+      "Mittere primitias et figere liba Priapo,"
+    ],
+    [
+      [
+        "2",
+        "66"
+      ],
+      "Rorantesque fauos damus et liquentia mella;"
+    ],
+    [
+      [
+        "2",
+        "67"
+      ],
+      "Nec sunt grata minus, quam si caper imbuat aras."
+    ],
+    [
+      [
+        "2",
+        "68"
+      ],
+      "Mille sub uberibus balantes pascimus agnas,",
+      {
+        "speaker": "Idas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "2",
+        "69"
+      ],
+      "Totque Tarentinae praestant mihi uellera matres;"
+    ],
+    [
+      [
+        "2",
+        "70"
+      ],
+      "Per totum niueus premitur mihi caseus annum:"
+    ],
+    [
+      [
+        "2",
+        "71"
+      ],
+      "Si uenias, Crocale, totus tibi seruiet annus."
+    ],
+    [
+      [
+        "2",
+        "72"
+      ],
+      "Qui numerare uelit, quam multa sub arbore nostra",
+      {
+        "speaker": "Astacus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "2",
+        "73"
+      ],
+      "Poma legam, tenues citius numerabit arenas."
+    ],
+    [
+      [
+        "2",
+        "74"
+      ],
+      "Semper olus metimus, nec bruma nec impedit aestas:"
+    ],
+    [
+      [
+        "2",
+        "75"
+      ],
+      "Si uenias, Crocale, totus tibi seruiet hortus."
+    ],
+    [
+      [
+        "2",
+        "76"
+      ],
+      "Quamuis siccus ager languentes excoquat herbas,",
+      {
+        "speaker": "Idas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "2",
+        "77"
+      ],
+      "Sume tamen calathos nutanti lacte coactos:"
+    ],
+    [
+      [
+        "2",
+        "78"
+      ],
+      "Vellera tunc dabimus, cum primum tempus apricum"
+    ],
+    [
+      [
+        "2",
+        "79"
+      ],
+      "Surget et a tepidis fiet tonsura Kalendis."
+    ],
+    [
+      [
+        "2",
+        "80"
+      ],
+      "At nos, quos etiam praetorrida munerat aestas,",
+      {
+        "speaker": "Astacus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "2",
+        "81"
+      ],
+      "Mille renidenti dabimus tibi cortice chias,"
+    ],
+    [
+      [
+        "2",
+        "82"
+      ],
+      "Castaneasque nuces totidem, cum sole Decembri"
+    ],
+    [
+      [
+        "2",
+        "83"
+      ],
+      "Maturis nucibus uirides rumpentur echinni."
+    ],
+    [
+      [
+        "2",
+        "84"
+      ],
+      "Num, precor, informis uideor tibi? num grauis annis?",
+      {
+        "speaker": "Idas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "2",
+        "85"
+      ],
+      "Decipiorque miser, quotiens mollissima tango"
+    ],
+    [
+      [
+        "2",
+        "86"
+      ],
+      "Ora manu primique sequor uestigia floris"
+    ],
+    [
+      [
+        "2",
+        "87"
+      ],
+      "Nescius et gracili digitos lanugine fallo?"
+    ],
+    [
+      [
+        "2",
+        "88"
+      ],
+      "Fontibus in liquidis quotiens me conspicor, ipse",
+      {
+        "speaker": "Astacus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "2",
+        "89"
+      ],
+      "Admiror totiens. etenim sic flore iuuentae"
+    ],
+    [
+      [
+        "2",
+        "90"
+      ],
+      "Induimur uultus, ut in arbore saepe notaui"
+    ],
+    [
+      [
+        "2",
+        "91"
+      ],
+      "Cerea sub tenui lucere Cydonia lana."
+    ],
+    [
+      [
+        "2",
+        "92"
+      ],
+      "Carmina poscit amor, et fistula cedit amori.",
+      {
+        "speaker": "Idas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "2",
+        "93"
+      ],
+      "Sed fugit ecce dies reuocatque crepuscula uesper."
+    ],
+    [
+      [
+        "2",
+        "94"
+      ],
+      "Hinc tu, Daphni, greges, illinc agat Alphesiboeus."
+    ],
+    [
+      [
+        "2",
+        "95"
+      ],
+      "Iam resonant frondes, iam cantibus obstrepit arbos:",
+      {
+        "speaker": "Astacus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "2",
+        "96"
+      ],
+      "I procul, o Doryla, riuumque reclude canali"
+    ],
+    [
+      [
+        "2",
+        "97"
+      ],
+      "Et sine iam dudum sitientes irriget hortos. —"
+    ],
+    [
+      [
+        "2",
+        "98"
+      ],
+      "Uix ea finierant, senior cum talia Thyrsis:"
+    ],
+    [
+      [
+        "2",
+        "99"
+      ],
+      "'Este pares et ob hoc concordes uiuite; nam uos"
+    ],
+    [
+      [
+        "2",
+        "100"
+      ],
+      "Et decor et cantus et amor sociauit et aetas.'"
+    ],
+    [
+      [
+        "3",
+        "1"
+      ],
+      "Numquid in hac, Lycida, uidisti forte iuuencam",
+      {
+        "speaker": "Iollas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "3",
+        "2"
+      ],
+      "Ualle meam? solet ista tuis occurrere tauris,"
+    ],
+    [
+      [
+        "3",
+        "3"
+      ],
+      "Et iam paene duas, dum quaeritur, eximit horas;"
+    ],
+    [
+      [
+        "3",
+        "4"
+      ],
+      "Nec tamen apparet. duris ego perdita ruscis"
+    ],
+    [
+      [
+        "3",
+        "5"
+      ],
+      "Iam dudum nullus dubitaui crura rubetis"
+    ],
+    [
+      [
+        "3",
+        "6"
+      ],
+      "Scindere, nec quidquam post tantum sanguinis egi."
+    ],
+    [
+      [
+        "3",
+        "7"
+      ],
+      "Non satis attendi: nec enim uacat. uror, Iolla,",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "3",
+        "8"
+      ],
+      "Uror, et inmodice: Lycidan ingrata reliquit"
+    ],
+    [
+      [
+        "3",
+        "9"
+      ],
+      "Phyllis amatque nouum post tot mea munera Mopsum."
+    ],
+    [
+      [
+        "3",
+        "10"
+      ],
+      "Mobilior uentis o femina! sic tua Phyllis:",
+      {
+        "speaker": "Iollas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "3",
+        "11"
+      ],
+      "Quae sibi, nam memini, si quando solus abesses,"
+    ],
+    [
+      [
+        "3",
+        "12"
+      ],
+      "Mella etiam sine te iurabat amara uideri."
+    ],
+    [
+      [
+        "3",
+        "13"
+      ],
+      "Altius ista querar, si forte uacabis, Iolla.",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "3",
+        "14"
+      ],
+      "Has pete nunc salices et laeuas flecte sub ulmos."
+    ],
+    [
+      [
+        "3",
+        "15"
+      ],
+      "Nam cum prata calent, illic requiescere noster"
+    ],
+    [
+      [
+        "3",
+        "16"
+      ],
+      "Taurus amat gelidaque iacet spatiosus in umbra"
+    ],
+    [
+      [
+        "3",
+        "17"
+      ],
+      "Et matutinas reuocat palearibus herbas."
+    ],
+    [
+      [
+        "3",
+        "18"
+      ],
+      "Non equidem, Lycida, quamuis contemptus, abibo.",
+      {
+        "speaker": "Iollas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "3",
+        "19"
+      ],
+      "Tityre, quas dixit, salices pete solus et illinc,"
+    ],
+    [
+      [
+        "3",
+        "20"
+      ],
+      "Si tamen inuenies, deprensam uerbere multo"
+    ],
+    [
+      [
+        "3",
+        "21"
+      ],
+      "Huc age; sed fractum referas hastile memento."
+    ],
+    [
+      [
+        "3",
+        "22"
+      ],
+      "Nunc age dic, Lycida: quae noxam magna tulere"
+    ],
+    [
+      [
+        "3",
+        "23"
+      ],
+      "Iurgia? quis uestro deus interuenit amori?"
+    ],
+    [
+      [
+        "3",
+        "24"
+      ],
+      "Phyllide contentus sola (tu testis, Iolla)",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "3",
+        "25"
+      ],
+      "Callirhoen spreui, quamuis cum dote rogaret:"
+    ],
+    [
+      [
+        "3",
+        "26"
+      ],
+      "En, sibi cum Mopso calamos intexere cera"
+    ],
+    [
+      [
+        "3",
+        "27"
+      ],
+      "Incipit et puero comitata sub ilice cantat."
+    ],
+    [
+      [
+        "3",
+        "28"
+      ],
+      "Haec ego cum uidi, fateor, sic intimus arsi,"
+    ],
+    [
+      [
+        "3",
+        "29"
+      ],
+      "Ut nihil ulterius tulerim. nam protinus ambas"
+    ],
+    [
+      [
+        "3",
+        "30"
+      ],
+      "Diduxi tunicas et pectora nuda cecidi."
+    ],
+    [
+      [
+        "3",
+        "31"
+      ],
+      "Alcippen irata petit dixitque: 'relicto"
+    ],
+    [
+      [
+        "3",
+        "32"
+      ],
+      "Improbe, te, Lycida, Mopsum tua Phyllis amabit.'"
+    ],
+    [
+      [
+        "3",
+        "33"
+      ],
+      "Nunc penes Alcippen manet; ac ne forte negetur,"
+    ],
+    [
+      [
+        "3",
+        "34"
+      ],
+      "A! uereor; nec tam nobis ego Phyllida reddi"
+    ],
+    [
+      [
+        "3",
+        "35"
+      ],
+      "Exopto quam cum Mopso iurgetur anhelo."
+    ],
+    [
+      [
+        "3",
+        "36"
+      ],
+      "A te coeperunt tua iurgia; tu prior illi",
+      {
+        "speaker": "Iollas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "3",
+        "37"
+      ],
+      "Uictas tende manus; decet indulgere puellae,"
+    ],
+    [
+      [
+        "3",
+        "38"
+      ],
+      "Uel cum prima nocet. si quid mandare iuuabit,"
+    ],
+    [
+      [
+        "3",
+        "39"
+      ],
+      "Sedulus iratae contingam nuntius aures."
+    ],
+    [
+      [
+        "3",
+        "40"
+      ],
+      "Iam dudum meditor, quo Phyllida carmine placem.",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "3",
+        "41"
+      ],
+      "Forsitan audito poterit mitescere cantu;"
+    ],
+    [
+      [
+        "3",
+        "42"
+      ],
+      "Et solet illa meas ad sidera ferre Camenas."
+    ],
+    [
+      [
+        "3",
+        "43"
+      ],
+      "Dic age; nam cerasi tua cortice uerba notabo",
+      {
+        "speaker": "Iollas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "3",
+        "44"
+      ],
+      "Et decisa feram rutilanti carmina libro."
+    ],
+    [
+      [
+        "3",
+        "45"
+      ],
+      "'Has tibi, Phylli, preces iam pallidus, hos tibi cantus",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "3",
+        "46"
+      ],
+      "Dat Lycidas, quos nocte miser modulatur acerba,"
+    ],
+    [
+      [
+        "3",
+        "47"
+      ],
+      "Dum flet et excusso disperdit lumina somno."
+    ],
+    [
+      [
+        "3",
+        "48"
+      ],
+      "Non sic destricta marcescit turdus oliua,"
+    ],
+    [
+      [
+        "3",
+        "49"
+      ],
+      "Non lepus, extremas legulus cum sustulit uuas,"
+    ],
+    [
+      [
+        "3",
+        "50"
+      ],
+      "Ut Lycidas domina sine Phyllide tabidus erro."
+    ],
+    [
+      [
+        "3",
+        "51"
+      ],
+      "Te sine, uae misero, mihi lilia nigra uidentur"
+    ],
+    [
+      [
+        "3",
+        "52"
+      ],
+      "Nec sapiunt fontes et acescunt uina bibenti."
+    ],
+    [
+      [
+        "3",
+        "53"
+      ],
+      "At si tu uenias, et candida lilia fient"
+    ],
+    [
+      [
+        "3",
+        "54"
+      ],
+      "Et sapient fontes et dulcia uina bibentur."
+    ],
+    [
+      [
+        "3",
+        "55"
+      ],
+      "Ille ego sum Lycidas, quo te cantante solebas"
+    ],
+    [
+      [
+        "3",
+        "56"
+      ],
+      "Dicere felicem, cui dulcia saepe dedisti"
+    ],
+    [
+      [
+        "3",
+        "57"
+      ],
+      "Oscula nec medios dubitasti rumpere cantus"
+    ],
+    [
+      [
+        "3",
+        "58"
+      ],
+      "Atque inter calamos errantia labra petisti."
+    ],
+    [
+      [
+        "3",
+        "59"
+      ],
+      "A dolor! et post haec placuit tibi torrida Mopsi"
+    ],
+    [
+      [
+        "3",
+        "60"
+      ],
+      "Uox et carmen iners et acerbae stridor auenae?"
+    ],
+    [
+      [
+        "3",
+        "61"
+      ],
+      "Quem sequeris? quem, Phylli, fugis? formosior illo"
+    ],
+    [
+      [
+        "3",
+        "62"
+      ],
+      "Dicor, et hoc ipsum mihi tu iurare solebas."
+    ],
+    [
+      [
+        "3",
+        "63"
+      ],
+      "Sum quoque diuitior: certauerit ille tot haedos"
+    ],
+    [
+      [
+        "3",
+        "64"
+      ],
+      "Pascere quot nostri numerantur uespere tauri."
+    ],
+    [
+      [
+        "3",
+        "65"
+      ],
+      "Quid tibi, quae nosti, referam? scis, optima Phylli,"
+    ],
+    [
+      [
+        "3",
+        "66"
+      ],
+      "Quam numerosa meis siccetur bucula mulctris"
+    ],
+    [
+      [
+        "3",
+        "67"
+      ],
+      "Et quam multa suos suspendat ad ubera natos."
+    ],
+    [
+      [
+        "3",
+        "68"
+      ],
+      "Sed mihi nec gracilis sine te fiscella salicto"
+    ],
+    [
+      [
+        "3",
+        "69"
+      ],
+      "Texitur et nullo tremuere coagula lacte."
+    ],
+    [
+      [
+        "3",
+        "70"
+      ],
+      "Quod si dura times etiam nunc uerbera, Phylli,"
+    ],
+    [
+      [
+        "3",
+        "71"
+      ],
+      "Tradimus ecce manus: licet illae uimine torto,"
+    ],
+    [
+      [
+        "3",
+        "72"
+      ],
+      "Si libet, et lenta post tergum uite domentur,"
+    ],
+    [
+      [
+        "3",
+        "73"
+      ],
+      "Ut mala nocturni religauit brachia Mopsi"
+    ],
+    [
+      [
+        "3",
+        "74"
+      ],
+      "Tityrus et furem medio suspendit ouili."
+    ],
+    [
+      [
+        "3",
+        "75"
+      ],
+      "Accipe, ne dubites, meruit manus utraque poenas."
+    ],
+    [
+      [
+        "3",
+        "76"
+      ],
+      "His tamen, his isdem manibus tibi saepe palumbes,"
+    ],
+    [
+      [
+        "3",
+        "77"
+      ],
+      "Saepe etiam leporem decepta matre pauentem"
+    ],
+    [
+      [
+        "3",
+        "78"
+      ],
+      "Misimus in gremium; per me tibi lilia prima"
+    ],
+    [
+      [
+        "3",
+        "79"
+      ],
+      "Contigerunt primaeque rosae: uixdum bene florem"
+    ],
+    [
+      [
+        "3",
+        "80"
+      ],
+      "Degustarat apis, tu cingebare coronis."
+    ],
+    [
+      [
+        "3",
+        "81"
+      ],
+      "Aurea sed forsan mendax tibi munera iactat,"
+    ],
+    [
+      [
+        "3",
+        "82"
+      ],
+      "Qui metere occidua ferales nocte lupinos"
+    ],
+    [
+      [
+        "3",
+        "83"
+      ],
+      "Dicitur et cocto pensare legumine panem:"
+    ],
+    [
+      [
+        "3",
+        "84"
+      ],
+      "Qui sibi tunc felix, tunc fortunatus habetur,"
+    ],
+    [
+      [
+        "3",
+        "85"
+      ],
+      "Uilia cum subigit manualibus ordea saxis."
+    ],
+    [
+      [
+        "3",
+        "86"
+      ],
+      "Quod si turpis amor precibus, quod abominor, istis"
+    ],
+    [
+      [
+        "3",
+        "87"
+      ],
+      "Obstiterit, laqueum miseri nectemus ab illa"
+    ],
+    [
+      [
+        "3",
+        "88"
+      ],
+      "Ilice, quae nostros primum uiolauit amores."
+    ],
+    [
+      [
+        "3",
+        "89"
+      ],
+      "Hi tamen ante mala figentur in arbore uersus:"
+    ],
+    [
+      [
+        "3",
+        "90"
+      ],
+      "'Credere, pastores, leuibus nolite puellis;"
+    ],
+    [
+      [
+        "3",
+        "91"
+      ],
+      "Phyllida Mopsus habet, Lycidan habet ultima rerum.\" —"
+    ],
+    [
+      [
+        "3",
+        "92"
+      ],
+      "Nunc age, si quidquam miseris succurris, Iolla,"
+    ],
+    [
+      [
+        "3",
+        "93"
+      ],
+      "Perfer et exora modulato Phyllida cantu."
+    ],
+    [
+      [
+        "3",
+        "94"
+      ],
+      "Ipse procul stabo uel acuta carice tectus"
+    ],
+    [
+      [
+        "3",
+        "95"
+      ],
+      "Uel propius latitans uicina saepe sub horti."
+    ],
+    [
+      [
+        "3",
+        "96"
+      ],
+      "Ibimus: et ueniet, nisi me praesagia fallunt.",
+      {
+        "speaker": "Iollas",
+        "speakerAbbr": "I."
+      }
+    ],
+    [
+      [
+        "3",
+        "97"
+      ],
+      "Nam bonus a! dextrum fecit mihi Tityrus omen,"
+    ],
+    [
+      [
+        "3",
+        "98"
+      ],
+      "Qui redit inuenta non irritus ecce iuuenca."
+    ],
+    [
+      [
+        "4",
+        "1"
+      ],
+      "Quid tacitus, Corydon, uultuque subinde minaci",
+      {
+        "speaker": "Meliboeus",
+        "speakerAbbr": "M."
+      }
+    ],
+    [
+      [
+        "4",
+        "2"
+      ],
+      "Quidue sub hac platano, quam garrulus astrepit umor,"
+    ],
+    [
+      [
+        "4",
+        "3"
+      ],
+      "Insueta statione sedes? iuuat algida forsan"
+    ],
+    [
+      [
+        "4",
+        "4"
+      ],
+      "Ripa leuatque diem uicini spiritus amnis?"
+    ],
+    [
+      [
+        "4",
+        "5"
+      ],
+      "Carmina iam dudum, non quae nemorale resultent,",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "4",
+        "6"
+      ],
+      "Uoluimus, o Meliboee; sed haec, quibus aurea possint"
+    ],
+    [
+      [
+        "4",
+        "7"
+      ],
+      "Saecula cantari, quibus et deus ipse canatur,"
+    ],
+    [
+      [
+        "4",
+        "8"
+      ],
+      "Qui populos urbesque regit pacemque togatam."
+    ],
+    [
+      [
+        "4",
+        "9"
+      ],
+      "Dulce quidem resonas, nec te diuersus Apollo",
+      {
+        "speaker": "Meliboeus",
+        "speakerAbbr": "M."
+      }
+    ],
+    [
+      [
+        "4",
+        "10"
+      ],
+      "Despicit, o iuuenis, sed magnae numina Romae"
+    ],
+    [
+      [
+        "4",
+        "11"
+      ],
+      "Non ita cantari debent, ut ouile Menalcae."
+    ],
+    [
+      [
+        "4",
+        "12"
+      ],
+      "Quidquid id est, siluestre licet uideatur acutis",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "4",
+        "13"
+      ],
+      "Auribus et nostro tantum memorabile pago;"
+    ],
+    [
+      [
+        "4",
+        "14"
+      ],
+      "Nam mea rusticitas, si non ualet arte polita"
+    ],
+    [
+      [
+        "4",
+        "15"
+      ],
+      "Carminis, at certe ualeat pietate probari."
+    ],
+    [
+      [
+        "4",
+        "16"
+      ],
+      "Rupe sub hac eadem, quam proxima pinus obumbrat,"
+    ],
+    [
+      [
+        "4",
+        "17"
+      ],
+      "Haec eadem nobis frater meditatur Amyntas,"
+    ],
+    [
+      [
+        "4",
+        "18"
+      ],
+      "Quem uicina meis natalibus admouet aetas."
+    ],
+    [
+      [
+        "4",
+        "19"
+      ],
+      "Iam puerum calamos et odorae uincula cerae",
+      {
+        "speaker": "Meliboeus",
+        "speakerAbbr": "M."
+      }
+    ],
+    [
+      [
+        "4",
+        "20"
+      ],
+      "Iungere non cohibes, leuibus quem saepe cicutis"
+    ],
+    [
+      [
+        "4",
+        "21"
+      ],
+      "Ludere conantem uetuisti fronte paterna?"
+    ],
+    [
+      [
+        "4",
+        "22"
+      ],
+      "Dicentem, Corydon, te non semel ista notaui:"
+    ],
+    [
+      [
+        "4",
+        "23"
+      ],
+      "'Frange, puer, calamos et inanes desere Musas;"
+    ],
+    [
+      [
+        "4",
+        "24"
+      ],
+      "I, potius glandes rubicundaque collige corna,"
+    ],
+    [
+      [
+        "4",
+        "25"
+      ],
+      "Duc ad mulctra greges et lac uenale per urbem"
+    ],
+    [
+      [
+        "4",
+        "26"
+      ],
+      "Non tacitus porta. quid enim tibi fistula reddet,"
+    ],
+    [
+      [
+        "4",
+        "27"
+      ],
+      "Quo tutere famem? certe mea carmina nemo"
+    ],
+    [
+      [
+        "4",
+        "28"
+      ],
+      "Praeter ab his scopulis uentosa remurmurat echo.'"
+    ],
+    [
+      [
+        "4",
+        "29"
+      ],
+      "Haec ego, confiteor, dixi, Meliboee, sed olim:",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "4",
+        "30"
+      ],
+      "Non eadem nobis sunt tempora, non deus idem."
+    ],
+    [
+      [
+        "4",
+        "31"
+      ],
+      "Spes magis arridet: certe ne fraga rubosque"
+    ],
+    [
+      [
+        "4",
+        "32"
+      ],
+      "Colligerem uiridique famem solarer hibisco,"
+    ],
+    [
+      [
+        "4",
+        "33"
+      ],
+      "Tu facis et tua nos alit indulgentia farre;"
+    ],
+    [
+      [
+        "4",
+        "34"
+      ],
+      "Tu nostras miseratus opes docilemque iuuentam"
+    ],
+    [
+      [
+        "4",
+        "35"
+      ],
+      "Hiberna prohibes ieiunia soluere fago."
+    ],
+    [
+      [
+        "4",
+        "36"
+      ],
+      "Ecce nihil querulum per te, Meliboee, sonamus;"
+    ],
+    [
+      [
+        "4",
+        "37"
+      ],
+      "Per te secura saturi recubamus in umbra"
+    ],
+    [
+      [
+        "4",
+        "38"
+      ],
+      "Et fruimur siluis Amaryllidos, ultima nuper,"
+    ],
+    [
+      [
+        "4",
+        "39"
+      ],
+      "Ultima terrarum, nisi tu, Meliboee, fuisses,"
+    ],
+    [
+      [
+        "4",
+        "40"
+      ],
+      "Litora uisuri trucibusque obnoxia Mauris"
+    ],
+    [
+      [
+        "4",
+        "41"
+      ],
+      "Pascua Geryonis, liquidis ubi cursibus ingens"
+    ],
+    [
+      [
+        "4",
+        "42"
+      ],
+      "Dicitur occiduas impellere Baetis arenas."
+    ],
+    [
+      [
+        "4",
+        "43"
+      ],
+      "Scilicet extremo nunc uilis in orbe iacerem,"
+    ],
+    [
+      [
+        "4",
+        "44"
+      ],
+      "A dolor! et pecudes inter conductus Iberas"
+    ],
+    [
+      [
+        "4",
+        "45"
+      ],
+      "Irrita septena modularer sibila canna;"
+    ],
+    [
+      [
+        "4",
+        "46"
+      ],
+      "Nec quisquam nostras inter dumeta Camenas"
+    ],
+    [
+      [
+        "4",
+        "47"
+      ],
+      "Respiceret; non ipse daret mihi forsitan aurem,"
+    ],
+    [
+      [
+        "4",
+        "48"
+      ],
+      "Ipse deus uacuam longeque sonantia uota"
+    ],
+    [
+      [
+        "4",
+        "49"
+      ],
+      "Scilicet extremo non exaudiret in orbe."
+    ],
+    [
+      [
+        "4",
+        "50"
+      ],
+      "Sed nisi forte tuas melior sonus aduocat aures"
+    ],
+    [
+      [
+        "4",
+        "51"
+      ],
+      "Et nostris aliena magis tibi carmina rident,"
+    ],
+    [
+      [
+        "4",
+        "52"
+      ],
+      "Uis, hodierna tua subigatur pagina lima?"
+    ],
+    [
+      [
+        "4",
+        "53"
+      ],
+      "Nam tibi non tantum uenturos dicere uentos"
+    ],
+    [
+      [
+        "4",
+        "54"
+      ],
+      "Agricolis qualemque ferat sol aureus ortum"
+    ],
+    [
+      [
+        "4",
+        "55"
+      ],
+      "Attribuere dei, sed dulcia carmina saepe"
+    ],
+    [
+      [
+        "4",
+        "56"
+      ],
+      "Concinis, et modo te Baccheis Musa corymbis"
+    ],
+    [
+      [
+        "4",
+        "57"
+      ],
+      "Munerat et lauro modo pulcher obumbrat Apollo."
+    ],
+    [
+      [
+        "4",
+        "58"
+      ],
+      "Quod si tu faueas trepido mihi, forsitan illos"
+    ],
+    [
+      [
+        "4",
+        "59"
+      ],
+      "Experiar calamos, here quos mihi doctus Iollas"
+    ],
+    [
+      [
+        "4",
+        "60"
+      ],
+      "Donauit dixitque: 'truces haec fistula tauros"
+    ],
+    [
+      [
+        "4",
+        "61"
+      ],
+      "Conciliat: nostroque sonat dulcissima Fauno."
+    ],
+    [
+      [
+        "4",
+        "62"
+      ],
+      "Tityrus hanc habuit, cecinit qui primus in istis"
+    ],
+    [
+      [
+        "4",
+        "63"
+      ],
+      "Montibus Hyblaea modulabile carmen auena.'"
+    ],
+    [
+      [
+        "4",
+        "64"
+      ],
+      "Magna petis, Corydon, si Tityrus esse laboras.",
+      {
+        "speaker": "Meliboeus",
+        "speakerAbbr": "M."
+      }
+    ],
+    [
+      [
+        "4",
+        "65"
+      ],
+      "Ille fuit uates sacer et qui posset auena"
+    ],
+    [
+      [
+        "4",
+        "66"
+      ],
+      "Praesonuisse chelyn, blandae cui saepe canenti"
+    ],
+    [
+      [
+        "4",
+        "67"
+      ],
+      "Adlusere ferae, cui substitit aduena quercus."
+    ],
+    [
+      [
+        "4",
+        "68"
+      ],
+      "Quem modo cantantem rutilo spargebat acantho"
+    ],
+    [
+      [
+        "4",
+        "69"
+      ],
+      "Nais et implicitos comebat pectine crines."
+    ],
+    [
+      [
+        "4",
+        "70"
+      ],
+      "Est — fateor, Meliboee, — deus: sed nec mihi Phoebus",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "4",
+        "71"
+      ],
+      "Forsitan abnuerit; tu tantum commodus audi:"
+    ],
+    [
+      [
+        "4",
+        "72"
+      ],
+      "Scimus enim, quam te non aspernetur Apollo."
+    ],
+    [
+      [
+        "4",
+        "73"
+      ],
+      "Incipe, nam faueo; sed prospice, ne tibi forte",
+      {
+        "speaker": "Meliboeus",
+        "speakerAbbr": "M."
+      }
+    ],
+    [
+      [
+        "4",
+        "74"
+      ],
+      "Tinnula tam fragili respiret fistula buxo,"
+    ],
+    [
+      [
+        "4",
+        "75"
+      ],
+      "Quam resonare solet, si quando laudat Alexin."
+    ],
+    [
+      [
+        "4",
+        "76"
+      ],
+      "Hos potius, magis hos calamo sectare canales"
+    ],
+    [
+      [
+        "4",
+        "77"
+      ],
+      "Et preme qui dignas cecinerunt consule siluas."
+    ],
+    [
+      [
+        "4",
+        "78"
+      ],
+      "Incipe, ne dubita. uenit en et frater Amyntas:"
+    ],
+    [
+      [
+        "4",
+        "79"
+      ],
+      "Cantibus iste tuis alterno succinet ore."
+    ],
+    [
+      [
+        "4",
+        "80"
+      ],
+      "Ducite, nec mora sit, uicibusque reducite carmen;"
+    ],
+    [
+      [
+        "4",
+        "81"
+      ],
+      "Tuque prior, Corydon, tu proximus ibis, Amynta."
+    ],
+    [
+      [
+        "4",
+        "82"
+      ],
+      "Ab Ioue principium, si quis canat aethera, sumat,",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "4",
+        "83"
+      ],
+      "Si quis Atlantiaci pondus molitur Olympi:"
+    ],
+    [
+      [
+        "4",
+        "84"
+      ],
+      "At mihi, qui nostras praesenti numine terras"
+    ],
+    [
+      [
+        "4",
+        "85"
+      ],
+      "Perpetuamque regit iuuenili robore pacem,"
+    ],
+    [
+      [
+        "4",
+        "86"
+      ],
+      "Laetus et augusto felix adrideat ore."
+    ],
+    [
+      [
+        "4",
+        "87"
+      ],
+      "Me quoque facundo comitatus Apolline Caesar",
+      {
+        "speaker": "Amyntas",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "4",
+        "88"
+      ],
+      "Respiciat, montes neu dedignetur adire,"
+    ],
+    [
+      [
+        "4",
+        "89"
+      ],
+      "Quos et Phoebus amat, quos Iupiter ipse tuetur:"
+    ],
+    [
+      [
+        "4",
+        "90"
+      ],
+      "In quibus Augustos uisuraque saepe triumphos"
+    ],
+    [
+      [
+        "4",
+        "91"
+      ],
+      "Laurus fructificat uicinaque nascitur arbos."
+    ],
+    [
+      [
+        "4",
+        "92"
+      ],
+      "Ipse polos etiam qui temperat igne geluque,",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "4",
+        "93"
+      ],
+      "Iupiter ipse parens, cui tu iam proximus esse,"
+    ],
+    [
+      [
+        "4",
+        "94"
+      ],
+      "Caesar, ouas, posito paulisper fulmine saepe"
+    ],
+    [
+      [
+        "4",
+        "95"
+      ],
+      "Cresia rura petit uiridique reclinis in antro"
+    ],
+    [
+      [
+        "4",
+        "96"
+      ],
+      "Carmina Dictaeis audit Curetica siluis."
+    ],
+    [
+      [
+        "4",
+        "97"
+      ],
+      "Aspicis, ut uirides audito Caesare siluae",
+      {
+        "speaker": "Amyntas",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "4",
+        "98"
+      ],
+      "Conticeant? memini, quamuis urgente procella"
+    ],
+    [
+      [
+        "4",
+        "99"
+      ],
+      "Sic nemus immotis subito requiescere ramis,"
+    ],
+    [
+      [
+        "4",
+        "100"
+      ],
+      "Et dixi: 'deus hinc, certe deus expulit euros.'"
+    ],
+    [
+      [
+        "4",
+        "101"
+      ],
+      "Nec mora; Parrhasiae sonuerunt sibila cannae."
+    ],
+    [
+      [
+        "4",
+        "102"
+      ],
+      "Aspicis, ut teneros subitus uigor excitet agnos?",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "4",
+        "103"
+      ],
+      "Utque superfuso magis ubera lacte grauentur"
+    ],
+    [
+      [
+        "4",
+        "104"
+      ],
+      "Et nuper tonsis exundent uellera fetis?"
+    ],
+    [
+      [
+        "4",
+        "105"
+      ],
+      "Hoc ego iam, memini, semel hac in ualle notaui"
+    ],
+    [
+      [
+        "4",
+        "106"
+      ],
+      "Et uenisse Palen pecoris dixisse magistros."
+    ],
+    [
+      [
+        "4",
+        "107"
+      ],
+      "Scilicet omnis eum tellus, gens omnis adorat,",
+      {
+        "speaker": "Amyntas",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "4",
+        "108"
+      ],
+      "Diligiturque deis, quem sic taciturna uerentur"
+    ],
+    [
+      [
+        "4",
+        "109"
+      ],
+      "Arbuta, cuius iners audito nomine tellus"
+    ],
+    [
+      [
+        "4",
+        "110"
+      ],
+      "Incaluit floremque dedit; cui silua uocato"
+    ],
+    [
+      [
+        "4",
+        "111"
+      ],
+      "Densat odore comas, stupefacta regerminat arbos."
+    ],
+    [
+      [
+        "4",
+        "112"
+      ],
+      "Illius ut primum senserunt numina terrae,",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "4",
+        "113"
+      ],
+      "Coepit et uberior sulcis fallentibus olim"
+    ],
+    [
+      [
+        "4",
+        "114"
+      ],
+      "Luxuriare seges tandemque legumina plenis"
+    ],
+    [
+      [
+        "4",
+        "115"
+      ],
+      "Uix resonant siliquis; nec praefocata malignum"
+    ],
+    [
+      [
+        "4",
+        "116"
+      ],
+      "Messis habet lolium nec inertibus albet auenis."
+    ],
+    [
+      [
+        "4",
+        "117"
+      ],
+      "Iam neque damnatos metuit iactare ligones",
+      {
+        "speaker": "Amyntas",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "4",
+        "118"
+      ],
+      "Fossor et inuento, si fors dedit, utitur auro;"
+    ],
+    [
+      [
+        "4",
+        "119"
+      ],
+      "Nec timet, ut nuper, dum iugera uersat arator,"
+    ],
+    [
+      [
+        "4",
+        "120"
+      ],
+      "Ne sonet offenso contraria uomere massa,"
+    ],
+    [
+      [
+        "4",
+        "121"
+      ],
+      "Iamque palam presso magis et magis instat aratro."
+    ],
+    [
+      [
+        "4",
+        "122"
+      ],
+      "Ille dat, ut primas Cereri dare cultor aristas",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "4",
+        "123"
+      ],
+      "Possit et intacto Bromium perfundere uino,"
+    ],
+    [
+      [
+        "4",
+        "124"
+      ],
+      "Ut nudus ruptas psallat calcator in uuas"
+    ],
+    [
+      [
+        "4",
+        "125"
+      ],
+      "Utque bono plaudat paganica turba magistro,"
+    ],
+    [
+      [
+        "4",
+        "126"
+      ],
+      "Qui facit egregios ad peruia compita ludos."
+    ],
+    [
+      [
+        "4",
+        "127"
+      ],
+      "Ille meis pacem dat montibus: ecce per illum,",
+      {
+        "speaker": "Amyntas",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "4",
+        "128"
+      ],
+      "Seu cantare iuuat seu ter pede laeta ferire"
+    ],
+    [
+      [
+        "4",
+        "129"
+      ],
+      "Gramina, nullus obest: licet et cantare choreis"
+    ],
+    [
+      [
+        "4",
+        "130"
+      ],
+      "Et cantus uiridante licet mihi condere libro,"
+    ],
+    [
+      [
+        "4",
+        "131"
+      ],
+      "Turbida nec calamos iam surdant classica nostros."
+    ],
+    [
+      [
+        "4",
+        "132"
+      ],
+      "Numine Caesareo securior ipse Lycaeus",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "4",
+        "133"
+      ],
+      "Pan recolit siluas et amoena Faunus in umbra"
+    ],
+    [
+      [
+        "4",
+        "134"
+      ],
+      "Securus recubat placidoque in fonte lauatur"
+    ],
+    [
+      [
+        "4",
+        "135"
+      ],
+      "Nais et humanum non calcatura cruorem"
+    ],
+    [
+      [
+        "4",
+        "136"
+      ],
+      "Per iuga siccato uelox pede currit Oreas."
+    ],
+    [
+      [
+        "4",
+        "137"
+      ],
+      "Di, precor, hunc iuuenem, quem uos (neque fallor) ab ipso",
+      {
+        "speaker": "Amyntas",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "4",
+        "138"
+      ],
+      "Aethere misistis, post longa reducite uitae"
+    ],
+    [
+      [
+        "4",
+        "139"
+      ],
+      "Tempora uel potius mortale resoluite pensum"
+    ],
+    [
+      [
+        "4",
+        "140"
+      ],
+      "Et date perpetuo caelestia fila metallo:"
+    ],
+    [
+      [
+        "4",
+        "141"
+      ],
+      "Sit deus et nolit pensare palatia caelo!"
+    ],
+    [
+      [
+        "4",
+        "142"
+      ],
+      "Tu modo mutata seu Iupiter ipse figura,",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "4",
+        "143"
+      ],
+      "Caesar, ades seu quis superum sub imagine falsa"
+    ],
+    [
+      [
+        "4",
+        "144"
+      ],
+      "Mortalique lates (es enim deus): hunc, precor, orbem,"
+    ],
+    [
+      [
+        "4",
+        "145"
+      ],
+      "Hos, precor, aeternus populos rege! sit tibi caeli"
+    ],
+    [
+      [
+        "4",
+        "146"
+      ],
+      "Uilis amor coeptamque, pater, ne desere pacem!"
+    ],
+    [
+      [
+        "4",
+        "147"
+      ],
+      "Rustica credebam nemorales carmina uobis",
+      {
+        "speaker": "Meliboeus",
+        "speakerAbbr": "M."
+      }
+    ],
+    [
+      [
+        "4",
+        "148"
+      ],
+      "Concessisse deos et obesis auribus apta;"
+    ],
+    [
+      [
+        "4",
+        "149"
+      ],
+      "Uerum, quae paribus modo concinuistis auenis,"
+    ],
+    [
+      [
+        "4",
+        "150"
+      ],
+      "Tam liquide, tam dulce cadunt, ut non ego malim,"
+    ],
+    [
+      [
+        "4",
+        "151"
+      ],
+      "Quod Peligna solent examina fingere, nectar."
+    ],
+    [
+      [
+        "4",
+        "152"
+      ],
+      "O mihi quae tereti decurrent carmina uersu",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "4",
+        "153"
+      ],
+      "Tunc, Meliboee, meum si quando montibus istis"
+    ],
+    [
+      [
+        "4",
+        "154"
+      ],
+      "Dicar habere Larem, si quando nostra uidere"
+    ],
+    [
+      [
+        "4",
+        "155"
+      ],
+      "Pascua contigerit! uellit nam saepius aurem"
+    ],
+    [
+      [
+        "4",
+        "156"
+      ],
+      "Inuida paupertas et dicit: 'ouilia cura!'"
+    ],
+    [
+      [
+        "4",
+        "157"
+      ],
+      "At tu, si qua tamen non aspernanda putabis,"
+    ],
+    [
+      [
+        "4",
+        "158"
+      ],
+      "Fer, Meliboee, deo mea carmina: nam tibi fas est"
+    ],
+    [
+      [
+        "4",
+        "159"
+      ],
+      "Sacra Palatini penetralia uisere Phoebi."
+    ],
+    [
+      [
+        "4",
+        "160"
+      ],
+      "Tum mihi talis eris, qualis qui dulce sonantem"
+    ],
+    [
+      [
+        "4",
+        "161"
+      ],
+      "Tityron e siluis dominam deduxit in urbem"
+    ],
+    [
+      [
+        "4",
+        "162"
+      ],
+      "Ostenditque deis et 'spreto' dixit 'ouili,"
+    ],
+    [
+      [
+        "4",
+        "163"
+      ],
+      "Tityre, rura prius, sed post cantabimus arma'."
+    ],
+    [
+      [
+        "4",
+        "164"
+      ],
+      "Respiciat nostros utinam fortuna labores",
+      {
+        "speaker": "Amyntas",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "4",
+        "165"
+      ],
+      "Pulcrior et meritae faueat deus ipse iuuentae!"
+    ],
+    [
+      [
+        "4",
+        "166"
+      ],
+      "Nos tamen interea tenerum mactabimus haedum"
+    ],
+    [
+      [
+        "4",
+        "167"
+      ],
+      "Et pariter subitae peragemus fercula cenae."
+    ],
+    [
+      [
+        "4",
+        "168"
+      ],
+      "Nunc ad flumen oues deducite: iam fremit aestas,",
+      {
+        "speaker": "Meliboeus",
+        "speakerAbbr": "M."
+      }
+    ],
+    [
+      [
+        "4",
+        "169"
+      ],
+      "Iam sol contractas pedibus magis admouet umbras."
+    ],
+    [
+      [
+        "5",
+        "1"
+      ],
+      "Forte Micon senior Canthusque, Miconis alumnus,"
+    ],
+    [
+      [
+        "5",
+        "2"
+      ],
+      "Torrentem patula uitabant ilice solem,"
+    ],
+    [
+      [
+        "5",
+        "3"
+      ],
+      "Cum iuueni senior praecepta daturus alumno"
+    ],
+    [
+      [
+        "5",
+        "4"
+      ],
+      "Talia uerba refert tremulis titubantia labris:"
+    ],
+    [
+      [
+        "5",
+        "5"
+      ],
+      "'Quas errare uides inter dumeta capellas"
+    ],
+    [
+      [
+        "5",
+        "6"
+      ],
+      "Canaque lasciuo concidere germina morsu,"
+    ],
+    [
+      [
+        "5",
+        "7"
+      ],
+      "Canthe puer, quos ecce greges a monte remotos"
+    ],
+    [
+      [
+        "5",
+        "8"
+      ],
+      "Cernis in aprico decerpere gramina campo,"
+    ],
+    [
+      [
+        "5",
+        "9"
+      ],
+      "Hos tibi do senior iuueni pater: ipse tuendos"
+    ],
+    [
+      [
+        "5",
+        "10"
+      ],
+      "Accipe. iam certe potes insudare labori,"
+    ],
+    [
+      [
+        "5",
+        "11"
+      ],
+      "Iam pro me gnauam potes exercere iuuentam."
+    ],
+    [
+      [
+        "5",
+        "12"
+      ],
+      "Aspicis ut nobis aetas iam mille querellas"
+    ],
+    [
+      [
+        "5",
+        "13"
+      ],
+      "Afferat et baculum premat inclinata senectus?"
+    ],
+    [
+      [
+        "5",
+        "14"
+      ],
+      "Sed qua lege regas et amantes lustra capellas"
+    ],
+    [
+      [
+        "5",
+        "15"
+      ],
+      "Et melius pratis errantes mollibus agnas,"
+    ],
+    [
+      [
+        "5",
+        "16"
+      ],
+      "Percipe. uere nouo, cum iam tinnire uolucres"
+    ],
+    [
+      [
+        "5",
+        "17"
+      ],
+      "Incipient nidosque reuersa lutabit hirundo,"
+    ],
+    [
+      [
+        "5",
+        "18"
+      ],
+      "Protinus hiberno pecus omne mouebis ouili."
+    ],
+    [
+      [
+        "5",
+        "19"
+      ],
+      "Tunc etenim melior uernanti germine silua"
+    ],
+    [
+      [
+        "5",
+        "20"
+      ],
+      "Pullat et aestiuas reparabilis incohat umbras,"
+    ],
+    [
+      [
+        "5",
+        "21"
+      ],
+      "Tunc florent saltus uiridisque renascitur annus,"
+    ],
+    [
+      [
+        "5",
+        "22"
+      ],
+      "Tunc Uenus et calidi scintillat feruor amoris"
+    ],
+    [
+      [
+        "5",
+        "23"
+      ],
+      "Lasciuumque pecus salientes accipit hircos."
+    ],
+    [
+      [
+        "5",
+        "24"
+      ],
+      "Sed non ante greges in pascua mitte reclusos,"
+    ],
+    [
+      [
+        "5",
+        "25"
+      ],
+      "Quam fuerit placata Pales. tum cespite uiuo"
+    ],
+    [
+      [
+        "5",
+        "26"
+      ],
+      "Pone focum geniumque loci Faunumque Laresque"
+    ],
+    [
+      [
+        "5",
+        "27"
+      ],
+      "Salso farre uoca; tepidos tunc hostia cultros"
+    ],
+    [
+      [
+        "5",
+        "28"
+      ],
+      "Imbuat: hac etiam, dum uiuit, ouilia lustra."
+    ],
+    [
+      [
+        "5",
+        "29"
+      ],
+      "Nec mora, tunc campos ouibus, dumeta capellis"
+    ],
+    [
+      [
+        "5",
+        "30"
+      ],
+      "Orto sole dabis, simul hunc transcendere montem"
+    ],
+    [
+      [
+        "5",
+        "31"
+      ],
+      "Coeperit ac primae spatium tepefecerit horae."
+    ],
+    [
+      [
+        "5",
+        "32"
+      ],
+      "At si forte uaces, dum matutina relaxat"
+    ],
+    [
+      [
+        "5",
+        "33"
+      ],
+      "Frigora sol, tumidis spument tibi mulctra papillis:"
+    ],
+    [
+      [
+        "5",
+        "34"
+      ],
+      "Implebis quod mane fluet; rursusque premetur"
+    ],
+    [
+      [
+        "5",
+        "35"
+      ],
+      "Mane quod occiduae mulsura redegerit horae."
+    ],
+    [
+      [
+        "5",
+        "36"
+      ],
+      "Parce tamen fetis: ne sint compendia tanti,"
+    ],
+    [
+      [
+        "5",
+        "37"
+      ],
+      "Destruat ut niueos uenalis caseus agnos;"
+    ],
+    [
+      [
+        "5",
+        "38"
+      ],
+      "Nam tibi praecipuo fetura colatur amore."
+    ],
+    [
+      [
+        "5",
+        "39"
+      ],
+      "Te quoque non pudeat, cum serus ouilia uises,"
+    ],
+    [
+      [
+        "5",
+        "40"
+      ],
+      "Si qua iacebit ouis partu resoluta recenti,"
+    ],
+    [
+      [
+        "5",
+        "41"
+      ],
+      "Hanc humeris portare tuis natosque patenti"
+    ],
+    [
+      [
+        "5",
+        "42"
+      ],
+      "Ferre sinu tremulos et nondum stare paratos."
+    ],
+    [
+      [
+        "5",
+        "43"
+      ],
+      "Nec tu longinquas procul a praesepibus herbas"
+    ],
+    [
+      [
+        "5",
+        "44"
+      ],
+      "Nec nimis amotae sectabere pabula siluae,"
+    ],
+    [
+      [
+        "5",
+        "45"
+      ],
+      "Dum peragit uernum Iouis inconstantia tempus."
+    ],
+    [
+      [
+        "5",
+        "46"
+      ],
+      "Ueris enim dubitanda fides: modo fronte serena"
+    ],
+    [
+      [
+        "5",
+        "47"
+      ],
+      "Blandius arrisit, modo cum caligine nimbos"
+    ],
+    [
+      [
+        "5",
+        "48"
+      ],
+      "Intulit et miseras torrentibus abstulit agnas."
+    ],
+    [
+      [
+        "5",
+        "49"
+      ],
+      "At cum longa dies sitientibus afferet aestus"
+    ],
+    [
+      [
+        "5",
+        "50"
+      ],
+      "Nec fuerit uariante deo mutabile caelum,"
+    ],
+    [
+      [
+        "5",
+        "51"
+      ],
+      "Iam siluis committe greges, iam longius herbas"
+    ],
+    [
+      [
+        "5",
+        "52"
+      ],
+      "Quaere; sed ante diem pecus exeat: humida dulces"
+    ],
+    [
+      [
+        "5",
+        "53"
+      ],
+      "Efficit aura cibos, quotiens fugientibus euris"
+    ],
+    [
+      [
+        "5",
+        "54"
+      ],
+      "Frigida nocturno tanguntur pascua rore"
+    ],
+    [
+      [
+        "5",
+        "55"
+      ],
+      "Et matutinae lucent in gramine guttae."
+    ],
+    [
+      [
+        "5",
+        "56"
+      ],
+      "At simul argutae nemus increpuere cicadae,"
+    ],
+    [
+      [
+        "5",
+        "57"
+      ],
+      "Ad fontem compelle greges; nec protinus herbas"
+    ],
+    [
+      [
+        "5",
+        "58"
+      ],
+      "Et campos permitte sequi, sed protegat illos"
+    ],
+    [
+      [
+        "5",
+        "59"
+      ],
+      "Interea ueteres quae porrigit aesculus umbras."
+    ],
+    [
+      [
+        "5",
+        "60"
+      ],
+      "Uerum ubi decliui iam sera tepescere sole"
+    ],
+    [
+      [
+        "5",
+        "61"
+      ],
+      "Incipit atque seri uidebitur hora premendi,"
+    ],
+    [
+      [
+        "5",
+        "62"
+      ],
+      "Rursus pasce greges et opacos desere lucos."
+    ],
+    [
+      [
+        "5",
+        "63"
+      ],
+      "Nec prius aestiuo pecus includatur ouili,"
+    ],
+    [
+      [
+        "5",
+        "64"
+      ],
+      "Quam leuibus nidis somnos captare uolucris"
+    ],
+    [
+      [
+        "5",
+        "65"
+      ],
+      "Cogitet et tremulo gemibunda fritinniat ore."
+    ],
+    [
+      [
+        "5",
+        "66"
+      ],
+      "Cum iam tempus erit maturas demere lanas,"
+    ],
+    [
+      [
+        "5",
+        "67"
+      ],
+      "Sucida iam tereti constringere uellera iunco,"
+    ],
+    [
+      [
+        "5",
+        "68"
+      ],
+      "Hircorumque iubas et olentes caedere barbas,"
+    ],
+    [
+      [
+        "5",
+        "69"
+      ],
+      "Ante tamen secerne pecus gregibusque notatis"
+    ],
+    [
+      [
+        "5",
+        "70"
+      ],
+      "Consimiles include comis, ne longa minutis,"
+    ],
+    [
+      [
+        "5",
+        "71"
+      ],
+      "Mollia ne duris coeant, ne candida fuscis."
+    ],
+    [
+      [
+        "5",
+        "72"
+      ],
+      "Sed tibi cum uacuas posito uelamine costas"
+    ],
+    [
+      [
+        "5",
+        "73"
+      ],
+      "Denudauit ouis, circumspice, ne sit acuta"
+    ],
+    [
+      [
+        "5",
+        "74"
+      ],
+      "Forpice laesa cutis, tacitum ne pustula uirus"
+    ],
+    [
+      [
+        "5",
+        "75"
+      ],
+      "Texerit occulto sub uulnere: quae nisi ferro"
+    ],
+    [
+      [
+        "5",
+        "76"
+      ],
+      "Rumpitur, a! miserum fragili rubigine corpus"
+    ],
+    [
+      [
+        "5",
+        "77"
+      ],
+      "Arrodet sanies et putria contrahet ossa."
+    ],
+    [
+      [
+        "5",
+        "78"
+      ],
+      "Prouidus (hoc moneo) uiuentia sulphura tecum"
+    ],
+    [
+      [
+        "5",
+        "79"
+      ],
+      "Et scillae caput et uirosa bitumina portes,"
+    ],
+    [
+      [
+        "5",
+        "80"
+      ],
+      "Uulneribus laturus opem; nec Brutia desit"
+    ],
+    [
+      [
+        "5",
+        "81"
+      ],
+      "Pix tibi: tu liquido picis unguine terga memento,"
+    ],
+    [
+      [
+        "5",
+        "82"
+      ],
+      "Si sint rasa, linas. durae quoque pondera massae"
+    ],
+    [
+      [
+        "5",
+        "83"
+      ],
+      "Chalcanthi coquito lentumque bitumen aheno,"
+    ],
+    [
+      [
+        "5",
+        "84"
+      ],
+      "Impressurus oui tua nomina; nam tibi lites"
+    ],
+    [
+      [
+        "5",
+        "85"
+      ],
+      "Auferet ingentes lectus possessor in armo."
+    ],
+    [
+      [
+        "5",
+        "86"
+      ],
+      "Nunc etiam, dum siccus ager, dum feruida tellus,"
+    ],
+    [
+      [
+        "5",
+        "87"
+      ],
+      "Dum rimosa palus et multo torrida limo"
+    ],
+    [
+      [
+        "5",
+        "88"
+      ],
+      "Aestuat et fragiles nimium sol puluerat herbas,"
+    ],
+    [
+      [
+        "5",
+        "89"
+      ],
+      "Lurida conueniet succendere galbana saeptis"
+    ],
+    [
+      [
+        "5",
+        "90"
+      ],
+      "Et tua ceruino lustrare mapalia fumo."
+    ],
+    [
+      [
+        "5",
+        "91"
+      ],
+      "Obficit ille malis odor anguibus: ipse uidebis"
+    ],
+    [
+      [
+        "5",
+        "92"
+      ],
+      "Serpentum cecidisse minas: non stringere dentes"
+    ],
+    [
+      [
+        "5",
+        "93"
+      ],
+      "Ulla potest uncos, sed inani debilis ore"
+    ],
+    [
+      [
+        "5",
+        "94"
+      ],
+      "Marcet et obtuso iacet exarmata ueneno."
+    ],
+    [
+      [
+        "5",
+        "95"
+      ],
+      "Nunc age uicinae circumspice tempora brumae"
+    ],
+    [
+      [
+        "5",
+        "96"
+      ],
+      "Qua ratione teras. aperit cum uinea saepes"
+    ],
+    [
+      [
+        "5",
+        "97"
+      ],
+      "Et portat lectas securus circitor uuas,"
+    ],
+    [
+      [
+        "5",
+        "98"
+      ],
+      "Incipe falce nemus uiuasque recidere frondes."
+    ],
+    [
+      [
+        "5",
+        "99"
+      ],
+      "Nunc opus est teneras summatim stringere uirgas,"
+    ],
+    [
+      [
+        "5",
+        "100"
+      ],
+      "Nunc hiemi seruare comas, dum permanet humor,"
+    ],
+    [
+      [
+        "5",
+        "101"
+      ],
+      "Dum uiret et tremulas non excutit Africus umbras."
+    ],
+    [
+      [
+        "5",
+        "102"
+      ],
+      "Has tibi conueniet tepidis fenilibus olim"
+    ],
+    [
+      [
+        "5",
+        "103"
+      ],
+      "Promere, cum pecudes extremus clauserit annus."
+    ],
+    [
+      [
+        "5",
+        "104"
+      ],
+      "Huc tibi nitendum est, labor huc in tempore noster"
+    ],
+    [
+      [
+        "5",
+        "105"
+      ],
+      "Gnauaque sedulitas redit et pastoria uirtus."
+    ],
+    [
+      [
+        "5",
+        "106"
+      ],
+      "Ne pigeat ramos siccis miscere recentes"
+    ],
+    [
+      [
+        "5",
+        "107"
+      ],
+      "Et sucos adhibere nouos; licet horrida nimbis"
+    ],
+    [
+      [
+        "5",
+        "108"
+      ],
+      "Instet hiems nimioque gelu niuibusque coactis"
+    ],
+    [
+      [
+        "5",
+        "109"
+      ],
+      "Incursare uetet nemus et constringere frondes,"
+    ],
+    [
+      [
+        "5",
+        "110"
+      ],
+      "Tu tamen aut laeues hederas aut molle salictum"
+    ],
+    [
+      [
+        "5",
+        "111"
+      ],
+      "Ualle premes media. sitis est pensanda tuorum,"
+    ],
+    [
+      [
+        "5",
+        "112"
+      ],
+      "Canthe, gregum uiridante cibo: nihil aridus illis,"
+    ],
+    [
+      [
+        "5",
+        "113"
+      ],
+      "Ingenti positus quamuis strue, prosit aceruus,"
+    ],
+    [
+      [
+        "5",
+        "114"
+      ],
+      "Uirgea si desint liquido turgentia suco"
+    ],
+    [
+      [
+        "5",
+        "115"
+      ],
+      "Et quibus est aliquid plenae uitale medullae."
+    ],
+    [
+      [
+        "5",
+        "116"
+      ],
+      "Praecipue gelidum stipula cum fronde caduca"
+    ],
+    [
+      [
+        "5",
+        "117"
+      ],
+      "Sterne solum, ne forte rigor penetrabile corpus"
+    ],
+    [
+      [
+        "5",
+        "118"
+      ],
+      "Urat et interno uastet pecuaria morbo."
+    ],
+    [
+      [
+        "5",
+        "119"
+      ],
+      "Plura quidem meminisse uelim, nam plura supersunt."
+    ],
+    [
+      [
+        "5",
+        "120"
+      ],
+      "Sed iam sera dies cadit et iam sole fugato"
+    ],
+    [
+      [
+        "5",
+        "121"
+      ],
+      "Frigidus aestiuas impellit Noctifer horas.'"
+    ],
+    [
+      [
+        "6",
+        "1"
+      ],
+      "Serus ades, Lycida: modo Nyctilus et puer Alcon",
+      {
+        "speaker": "Astylus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "6",
+        "2"
+      ],
+      "Certauere sub his alterno carmine ramis"
+    ],
+    [
+      [
+        "6",
+        "3"
+      ],
+      "Iudice me, sed non sine pignore. Nyctilus haedos"
+    ],
+    [
+      [
+        "6",
+        "4"
+      ],
+      "Iuncta matre dedit; catulum dedit ille leaenae"
+    ],
+    [
+      [
+        "6",
+        "5"
+      ],
+      "Iurauitque genus, sed sustulit omnia uictor."
+    ],
+    [
+      [
+        "6",
+        "6"
+      ],
+      "Nyctilon ut cantu rudis exuperauerit Alcon?",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "6",
+        "7"
+      ],
+      "Astyle, credibile est, si uincat acanthida cornix,"
+    ],
+    [
+      [
+        "6",
+        "8"
+      ],
+      "Uocalem superet si dirus aedona bubo."
+    ],
+    [
+      [
+        "6",
+        "9"
+      ],
+      "Non potiar Petale, qua nunc ego maceror una,",
+      {
+        "speaker": "Astylus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "6",
+        "10"
+      ],
+      "Si magis aut docili calamorum Nyctilus arte"
+    ],
+    [
+      [
+        "6",
+        "11"
+      ],
+      "Aut cantu magis est quam uultu proximus illi."
+    ],
+    [
+      [
+        "6",
+        "12"
+      ],
+      "Iam non decipior: te iudice pallidus alter",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "6",
+        "13"
+      ],
+      "Uenit et hirsuta spinosior hystrice barbam;"
+    ],
+    [
+      [
+        "6",
+        "14"
+      ],
+      "Candidus alter erat laeuique decentior ouo"
+    ],
+    [
+      [
+        "6",
+        "15"
+      ],
+      "Et ridens oculis crinemque simillimus auro,"
+    ],
+    [
+      [
+        "6",
+        "16"
+      ],
+      "Qui posset dici, si non cantaret, Apollo."
+    ],
+    [
+      [
+        "6",
+        "17"
+      ],
+      "O Lycida, si quis tibi carminis usus inesset,",
+      {
+        "speaker": "Astylus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "6",
+        "18"
+      ],
+      "Tu quoque laudatum nosses Alcona probare."
+    ],
+    [
+      [
+        "6",
+        "19"
+      ],
+      "Uis igitur, quoniam nec nobis, improbe, par es,",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "6",
+        "20"
+      ],
+      "Ipse tuos iudex calamos committere nostris?"
+    ],
+    [
+      [
+        "6",
+        "21"
+      ],
+      "Uis conferre manum? ueniat licet arbiter Alcon."
+    ],
+    [
+      [
+        "6",
+        "22"
+      ],
+      "Uincen tu quemquam? uel te certamine quisquam",
+      {
+        "speaker": "Astylus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "6",
+        "23"
+      ],
+      "Dignetur, qui uix stillantes, aride, uoces"
+    ],
+    [
+      [
+        "6",
+        "24"
+      ],
+      "Rumpis et expellis male singultantia uerba?"
+    ],
+    [
+      [
+        "6",
+        "25"
+      ],
+      "Fingas plura licet: nec enim potes, improbe, uera",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "6",
+        "26"
+      ],
+      "Exprobrare mihi, sicut tibi multa Lycotas."
+    ],
+    [
+      [
+        "6",
+        "27"
+      ],
+      "Sed quid opus uana consumere tempora lite?"
+    ],
+    [
+      [
+        "6",
+        "28"
+      ],
+      "Ecce uenit Mnasyllus: erit (nisi forte recusas)"
+    ],
+    [
+      [
+        "6",
+        "29"
+      ],
+      "Arbiter inflatis non credulus, improbe, uerbis."
+    ],
+    [
+      [
+        "6",
+        "30"
+      ],
+      "Malueram, fateor, uel praedamnatus abire",
+      {
+        "speaker": "Astylus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "6",
+        "31"
+      ],
+      "Quam tibi certanti partem committere uocis."
+    ],
+    [
+      [
+        "6",
+        "32"
+      ],
+      "Ne tamen hoc impune feras: en aspicis illum,"
+    ],
+    [
+      [
+        "6",
+        "33"
+      ],
+      "Candida qui medius cubat inter lilia, ceruum?"
+    ],
+    [
+      [
+        "6",
+        "34"
+      ],
+      "Quamuis hunc Petale mea diligat, accipe uictor."
+    ],
+    [
+      [
+        "6",
+        "35"
+      ],
+      "Scit frenos et ferre iugum sequiturque uocantem"
+    ],
+    [
+      [
+        "6",
+        "36"
+      ],
+      "Credulus et mensae non improba porrigit ora."
+    ],
+    [
+      [
+        "6",
+        "37"
+      ],
+      "Aspicis, ut fruticat late caput utque sub ipsis"
+    ],
+    [
+      [
+        "6",
+        "38"
+      ],
+      "Cornibus et tereti pendent redimicula collo?"
+    ],
+    [
+      [
+        "6",
+        "39"
+      ],
+      "Aspicis, ut niueo frons inretita capistro"
+    ],
+    [
+      [
+        "6",
+        "40"
+      ],
+      "Lucet et a dorso, quae totam circuit aluum,"
+    ],
+    [
+      [
+        "6",
+        "41"
+      ],
+      "Alternat uitreas lateralis cingula bullas?"
+    ],
+    [
+      [
+        "6",
+        "42"
+      ],
+      "Cornua subtiles ramosaque tempora molles"
+    ],
+    [
+      [
+        "6",
+        "43"
+      ],
+      "Implicuere rosae rutiloque monilia torque"
+    ],
+    [
+      [
+        "6",
+        "44"
+      ],
+      "Extrema ceruice natant, ubi pendulus apri"
+    ],
+    [
+      [
+        "6",
+        "45"
+      ],
+      "Dens sedet et niuea distinguit pectora luna."
+    ],
+    [
+      [
+        "6",
+        "46"
+      ],
+      "Hunc, sicutque uides, pignus, Mnasylle, paciscor"
+    ],
+    [
+      [
+        "6",
+        "47"
+      ],
+      "Perdere, dum sciat hic se non sine pignore uinci."
+    ],
+    [
+      [
+        "6",
+        "48"
+      ],
+      "Terreri, Mnasylle, suo me munere credit:",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "6",
+        "49"
+      ],
+      "Aspice, quam timeam! genus est, ut scitis, equarum"
+    ],
+    [
+      [
+        "6",
+        "50"
+      ],
+      "Non uulgare mihi; quarum de sanguine ponam"
+    ],
+    [
+      [
+        "6",
+        "51"
+      ],
+      "Uelocem Petason, qui gramina matre relicta"
+    ],
+    [
+      [
+        "6",
+        "52"
+      ],
+      "Nunc primum teneris libauit dentibus: illi"
+    ],
+    [
+      [
+        "6",
+        "53"
+      ],
+      "Terga sedent, micat acre caput, sine pondere ceruix,"
+    ],
+    [
+      [
+        "6",
+        "54"
+      ],
+      "Et tornata breui substringitur ungula cornu,"
+    ],
+    [
+      [
+        "6",
+        "55"
+      ],
+      "Ungula, qua uiridi sic exultauit in aruo,"
+    ],
+    [
+      [
+        "6",
+        "56"
+      ],
+      "Tangeret ut fragiles, sed non curuaret, aristas:"
+    ],
+    [
+      [
+        "6",
+        "57"
+      ],
+      "Hunc dare, si uincar, siluestria numina iuro."
+    ],
+    [
+      [
+        "6",
+        "58"
+      ],
+      "Et uacat et uestros cantus audire iuuabit.",
+      {
+        "speaker": "Mnasyllus",
+        "speakerAbbr": "M."
+      }
+    ],
+    [
+      [
+        "6",
+        "59"
+      ],
+      "Iudice Mnasyllo contendite, si libet: istic"
+    ],
+    [
+      [
+        "6",
+        "60"
+      ],
+      "Protinus ecce torum fecere sub ilice Musae."
+    ],
+    [
+      [
+        "6",
+        "61"
+      ],
+      "Sed, ne uicini nobis sonus obstrepat amnis,",
+      {
+        "speaker": "Astylus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "6",
+        "62"
+      ],
+      "Gramina linquamus ripamque uolubilis undae."
+    ],
+    [
+      [
+        "6",
+        "63"
+      ],
+      "Namque sub exeso raucum mihi pumice lymphae"
+    ],
+    [
+      [
+        "6",
+        "64"
+      ],
+      "Respondent et obest arguti glarea riui."
+    ],
+    [
+      [
+        "6",
+        "65"
+      ],
+      "Si placet, antra magis uicinaque saxa petamus,",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "6",
+        "66"
+      ],
+      "Saxa, quibus uiridis stillanti uellere muscus"
+    ],
+    [
+      [
+        "6",
+        "67"
+      ],
+      "Dependet scopulisque cauum sinuantibus arcum"
+    ],
+    [
+      [
+        "6",
+        "68"
+      ],
+      "Imminet exesa ueluti testudine concha."
+    ],
+    [
+      [
+        "6",
+        "69"
+      ],
+      "Uenimus et tacito sonitum mutauimus antro:",
+      {
+        "speaker": "Mnasyllus",
+        "speakerAbbr": "M."
+      }
+    ],
+    [
+      [
+        "6",
+        "70"
+      ],
+      "Seu residere libet, dabit ecce sedilia tophus,"
+    ],
+    [
+      [
+        "6",
+        "71"
+      ],
+      "Ponere seu cubitum, melior uiret herba tapetis."
+    ],
+    [
+      [
+        "6",
+        "72"
+      ],
+      "Nunc mihi seposita reddantur carmina lite;"
+    ],
+    [
+      [
+        "6",
+        "73"
+      ],
+      "Nam uicibus teneros malim cantetis amores:"
+    ],
+    [
+      [
+        "6",
+        "74"
+      ],
+      "Astyle, tu Petalen, Lycida, tu Phyllida lauda."
+    ],
+    [
+      [
+        "6",
+        "75"
+      ],
+      "Tu modo nos illis (iam nunc, Mnasylle precamur)",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "6",
+        "76"
+      ],
+      "Auribus accipias, quibus hunc et Acanthida nuper"
+    ],
+    [
+      [
+        "6",
+        "77"
+      ],
+      "Diceris in silua iudex audisse Thalea."
+    ],
+    [
+      [
+        "6",
+        "78"
+      ],
+      "Non equidem possum, cum prouocet iste, tacere.",
+      {
+        "speaker": "Astylus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "6",
+        "79"
+      ],
+      "Rumpor enim, Mnasylle: nihil nisi iurgia quaerit."
+    ],
+    [
+      [
+        "6",
+        "80"
+      ],
+      "Audiat aut dicat, quoniam cupit; hoc mihi certe"
+    ],
+    [
+      [
+        "6",
+        "81"
+      ],
+      "Dulce satis fuerit, Lycidam spectare trementem,"
+    ],
+    [
+      [
+        "6",
+        "82"
+      ],
+      "Dum te teste palam sua crimina pallidus audit."
+    ],
+    [
+      [
+        "6",
+        "83"
+      ],
+      "Me, puto, uicinus Stimicon, me proximus Aegon",
+      {
+        "speaker": "Lycidas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "6",
+        "84"
+      ],
+      "Hos inter frutices tacite risere uolentem"
+    ],
+    [
+      [
+        "6",
+        "85"
+      ],
+      "Oscula cum tenero miscere uirilia Mopso."
+    ],
+    [
+      [
+        "6",
+        "86"
+      ],
+      "Fortior o utinam non nunc Mnasyllus adesset!",
+      {
+        "speaker": "Astylus",
+        "speakerAbbr": "A."
+      }
+    ],
+    [
+      [
+        "6",
+        "87"
+      ],
+      "Efficerem, ne te quisquam tibi turpior esset."
+    ],
+    [
+      [
+        "6",
+        "88"
+      ],
+      "Quid furitis, quo uos insania tendere iussit?",
+      {
+        "speaker": "Mnasyllus",
+        "speakerAbbr": "M."
+      }
+    ],
+    [
+      [
+        "6",
+        "89"
+      ],
+      "Si uicibus certare placet, sum non ego uobis"
+    ],
+    [
+      [
+        "6",
+        "90"
+      ],
+      "Arbiter: hoc alius possit discernere iudex."
+    ],
+    [
+      [
+        "6",
+        "91"
+      ],
+      "Et uenit ecce Micon, uenit et uicinus Iollas:"
+    ],
+    [
+      [
+        "6",
+        "92"
+      ],
+      "Litibus hi uestris poterunt imponere finem."
+    ],
+    [
+      [
+        "7",
+        "1"
+      ],
+      "Lentus ab urbe uenis, Corydon; uicesima certe",
+      {
+        "speaker": "Lycotas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "7",
+        "2"
+      ],
+      "Nox subit, ut nostrae cupiunt te cernere siluae,"
+    ],
+    [
+      [
+        "7",
+        "3"
+      ],
+      "Ut tua maerentes expectant iubila tauri."
+    ],
+    [
+      [
+        "7",
+        "4"
+      ],
+      "O piger, o duro non mollior axe, Lycota,",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "7",
+        "5"
+      ],
+      "Qui ueteres fagos noua quam spectula mauis"
+    ],
+    [
+      [
+        "7",
+        "6"
+      ],
+      "Cernere, quae patula iuuenis deus edit arena."
+    ],
+    [
+      [
+        "7",
+        "7"
+      ],
+      "Mirabar, quae tanta foret tibi causa morandi,",
+      {
+        "speaker": "Lycotas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "7",
+        "8"
+      ],
+      "Cur tua cessaret taciturnis fistula siluis"
+    ],
+    [
+      [
+        "7",
+        "9"
+      ],
+      "Et solus Stimicon caneret pallente corymbo:"
+    ],
+    [
+      [
+        "7",
+        "10"
+      ],
+      "Quem sine te maesti tenero donauimus haedo."
+    ],
+    [
+      [
+        "7",
+        "11"
+      ],
+      "Nam, dum lentus abes, lustrauit ouilia Thyrsis,"
+    ],
+    [
+      [
+        "7",
+        "12"
+      ],
+      "Iussit et arguta iuuenes certare cicuta."
+    ],
+    [
+      [
+        "7",
+        "13"
+      ],
+      "Sit licet inuictus Stimicon et praemia diues",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "7",
+        "14"
+      ],
+      "Auferat, accepto nec solum gaudeat haedo,"
+    ],
+    [
+      [
+        "7",
+        "15"
+      ],
+      "Uerum tota ferat quae lustrat ouilia Thyrsis:"
+    ],
+    [
+      [
+        "7",
+        "16"
+      ],
+      "Non tamen aequabit mea gaudia; nec mihi, si quis"
+    ],
+    [
+      [
+        "7",
+        "17"
+      ],
+      "Omnia Lucanae donet pecuaria siluae,"
+    ],
+    [
+      [
+        "7",
+        "18"
+      ],
+      "Grata magis fuerint quam quae spectauimus urbe."
+    ],
+    [
+      [
+        "7",
+        "19"
+      ],
+      "Dic age dic, Corydon, nec nostras inuidus aures",
+      {
+        "speaker": "Lycotas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "7",
+        "20"
+      ],
+      "Decipe: non aliter certe mihi dulce loquere"
+    ],
+    [
+      [
+        "7",
+        "21"
+      ],
+      "Quam cantare soles, quotiens ad sacra uocatur"
+    ],
+    [
+      [
+        "7",
+        "22"
+      ],
+      "Aut fecunda Pales aut pastoralis Apollo."
+    ],
+    [
+      [
+        "7",
+        "23"
+      ],
+      "Uidimus in caelum trabibus spectacula textis",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "7",
+        "24"
+      ],
+      "Surgere, Tarpeium prope despectantia culmen;"
+    ],
+    [
+      [
+        "7",
+        "25"
+      ],
+      "Emensique gradus et cliuos lene iacentes"
+    ],
+    [
+      [
+        "7",
+        "26"
+      ],
+      "Uenimus ad sedes, ubi pulla sordida ueste"
+    ],
+    [
+      [
+        "7",
+        "27"
+      ],
+      "Inter femineas spectabat turba cathedras."
+    ],
+    [
+      [
+        "7",
+        "28"
+      ],
+      "Nam quaecumque patent sub aperto libera caelo,"
+    ],
+    [
+      [
+        "7",
+        "29"
+      ],
+      "Aut eques aut niuei loca densauere tribuni."
+    ],
+    [
+      [
+        "7",
+        "30"
+      ],
+      "Qualiter haec patulum concedit uallis in orbem"
+    ],
+    [
+      [
+        "7",
+        "31"
+      ],
+      "Et sinuata latus resupinis undique siluis"
+    ],
+    [
+      [
+        "7",
+        "32"
+      ],
+      "Inter continuos curuatur concaua montes:"
+    ],
+    [
+      [
+        "7",
+        "33"
+      ],
+      "Sic ibi planitiem curuae sinus ambit arenae"
+    ],
+    [
+      [
+        "7",
+        "34"
+      ],
+      "Et geminis medium se molibus alligat ouum."
+    ],
+    [
+      [
+        "7",
+        "35"
+      ],
+      "Quid tibi nunc referam, quae uix suffecimus ipsi"
+    ],
+    [
+      [
+        "7",
+        "36"
+      ],
+      "Per partes spectare suas? sic undique fulgor"
+    ],
+    [
+      [
+        "7",
+        "37"
+      ],
+      "Percussit. stabam defixus et ore patenti"
+    ],
+    [
+      [
+        "7",
+        "38"
+      ],
+      "Cunctaque mirabar necdum bona singula noram,"
+    ],
+    [
+      [
+        "7",
+        "39"
+      ],
+      "Cum mihi iam senior, lateri qui forte sinistro"
+    ],
+    [
+      [
+        "7",
+        "40"
+      ],
+      "Iunctus erat, 'quid te stupefactum, rustice', dixit"
+    ],
+    [
+      [
+        "7",
+        "41"
+      ],
+      "'Ad tantas miraris opes, qui nescius auri"
+    ],
+    [
+      [
+        "7",
+        "42"
+      ],
+      "Sordida tecta, casas, et sola mapalia nosti?"
+    ],
+    [
+      [
+        "7",
+        "43"
+      ],
+      "En ego iam tremulus et uertice canus et ista"
+    ],
+    [
+      [
+        "7",
+        "44"
+      ],
+      "Factus in urbe senex stupeo tamen omnia: certe"
+    ],
+    [
+      [
+        "7",
+        "45"
+      ],
+      "Uilia sunt nobis, quaecumque prioribus annis"
+    ],
+    [
+      [
+        "7",
+        "46"
+      ],
+      "Uidimus, et sordet quidquid spectauimus olim.'"
+    ],
+    [
+      [
+        "7",
+        "47"
+      ],
+      "Balteus en gemmis, en illita porticus auro"
+    ],
+    [
+      [
+        "7",
+        "48"
+      ],
+      "Certatim radiant; nec non, ubi finis arenae"
+    ],
+    [
+      [
+        "7",
+        "49"
+      ],
+      "Proxima marmoreo praebet spectacula muro,"
+    ],
+    [
+      [
+        "7",
+        "50"
+      ],
+      "Sternitur adiunctis ebur admirabile truncis"
+    ],
+    [
+      [
+        "7",
+        "51"
+      ],
+      "Et coit in rotulum, tereti qui lubricus axe"
+    ],
+    [
+      [
+        "7",
+        "52"
+      ],
+      "Impositos subita uertigine falleret ungues"
+    ],
+    [
+      [
+        "7",
+        "53"
+      ],
+      "Excuteretque feras. auro quoque torta refulgent"
+    ],
+    [
+      [
+        "7",
+        "54"
+      ],
+      "Retia, quae totis in arenam dentibus extant,"
+    ],
+    [
+      [
+        "7",
+        "55"
+      ],
+      "Dentibus aequatis; et erat (mihi crede, Lycota,"
+    ],
+    [
+      [
+        "7",
+        "56"
+      ],
+      "Si qua fides) nostro dens longior omnis aratro."
+    ],
+    [
+      [
+        "7",
+        "57"
+      ],
+      "Ordine quid referam? uidi genus omne ferarum,"
+    ],
+    [
+      [
+        "7",
+        "58"
+      ],
+      "Hic niueos lepores et non sine cornibus apros,"
+    ],
+    [
+      [
+        "7",
+        "59"
+      ],
+      "Hic raram siluis etiam, quibus editur, Alcen."
+    ],
+    [
+      [
+        "7",
+        "60"
+      ],
+      "Uidimus et tauros, quibus aut ceruice leuata"
+    ],
+    [
+      [
+        "7",
+        "61"
+      ],
+      "Deformis scapulis torus eminet aut quibus hirtae"
+    ],
+    [
+      [
+        "7",
+        "62"
+      ],
+      "Iactantur per colla iubae, quibus aspera mento"
+    ],
+    [
+      [
+        "7",
+        "63"
+      ],
+      "Barba iacet tremulisque rigent palearia setis."
+    ],
+    [
+      [
+        "7",
+        "64"
+      ],
+      "Nec solum nobis siluestria cernere monstra"
+    ],
+    [
+      [
+        "7",
+        "65"
+      ],
+      "Contigit: aequoreos ego cum certantibus ursis"
+    ],
+    [
+      [
+        "7",
+        "66"
+      ],
+      "Spectaui uitulos et equorum nomine dictum,"
+    ],
+    [
+      [
+        "7",
+        "67"
+      ],
+      "Sed deforme pecus, quod in illo nascitur amne,"
+    ],
+    [
+      [
+        "7",
+        "68"
+      ],
+      "Qui sata riparum uernantibus irrigat undis."
+    ],
+    [
+      [
+        "7",
+        "69"
+      ],
+      "A trepidi, quotiens se discindentis arenae"
+    ],
+    [
+      [
+        "7",
+        "70"
+      ],
+      "Uidimus in partes, ruptaque uoragine terrae"
+    ],
+    [
+      [
+        "7",
+        "71"
+      ],
+      "Emersisse feras; et in isdem saepe cauernis"
+    ],
+    [
+      [
+        "7",
+        "72"
+      ],
+      "Aurea cum fuluo creuerunt arbuta nimbo."
+    ],
+    [
+      [
+        "7",
+        "73"
+      ],
+      "O felix Corydon, quem non tremebunda senectus",
+      {
+        "speaker": "Lycotas",
+        "speakerAbbr": "L."
+      }
+    ],
+    [
+      [
+        "7",
+        "74"
+      ],
+      "Impedit! o felix, quod in haec tibi saecula primos"
+    ],
+    [
+      [
+        "7",
+        "75"
+      ],
+      "Indulgente deo demittere contigit annos!"
+    ],
+    [
+      [
+        "7",
+        "76"
+      ],
+      "Nunc, tibi si propius uenerandum cernere numen"
+    ],
+    [
+      [
+        "7",
+        "77"
+      ],
+      "Sors dedit et praesens uultumque habitumque notasti,"
+    ],
+    [
+      [
+        "7",
+        "78"
+      ],
+      "Dic age dic, Corydon, mihi, quae sit forma deorum."
+    ],
+    [
+      [
+        "7",
+        "79"
+      ],
+      "O utinam nobis non rustica uestis inesset:",
+      {
+        "speaker": "Corydon",
+        "speakerAbbr": "C."
+      }
+    ],
+    [
+      [
+        "7",
+        "80"
+      ],
+      "Uidissem propius mea numina! sed mihi sordes"
+    ],
+    [
+      [
+        "7",
+        "81"
+      ],
+      "Pullaque paupertas et adunco fibula morsu"
+    ],
+    [
+      [
+        "7",
+        "82"
+      ],
+      "Obfuerunt. utcumque tamen conspeximus ipsum"
+    ],
+    [
+      [
+        "7",
+        "83"
+      ],
+      "Longius; ac, nisi me uisus decepit, in uno"
+    ],
+    [
+      [
+        "7",
+        "84"
+      ],
+      "Et Martis uultus et Apollinis esse probatur."
+    ]
+  ]
+}

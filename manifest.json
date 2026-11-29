@@ -13,7 +13,7 @@
       "sourceUrl": "https://archive.org/details/poetaelatinimino34baeh",
       "pages": "176-190",
       "rowCount": 319,
-      "wordCount": 2137,
+      "wordCount": 2117,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-11-29"
     },
@@ -94,6 +94,22 @@
       "pages": "104-121",
       "rowCount": 474,
       "wordCount": 3011,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "workId": "ocr-calpurnius-siculus-eclogae",
+      "phiId": "LAT1224.001",
+      "author": "T. Calpurnius Siculus",
+      "title": "Eclogae",
+      "path": "works/calpurnius-siculus-eclogae.json",
+      "diplomaticDir": "diplomatic/calpsic",
+      "editionYear": 1881,
+      "editor": "Emil Baehrens",
+      "sourceUrl": "https://archive.org/details/poetaelatinimino34baeh",
+      "pages": "69-102",
+      "rowCount": 758,
+      "wordCount": 5043,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-11-29"
     }

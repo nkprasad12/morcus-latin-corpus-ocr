@@ -13,7 +13,7 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 ## Repository Layout
 
 - `manifest.json` — index of all reviewed works, edition metadata, row/word counts, and review status.
-- `works/*.json` — normalized Morcus-ready JSON files (`textParts` + `rows: [[ref, text], ...]`).
+- `works/*.json` — normalized Morcus-ready JSON files (`textParts` + `rows: [[ref, text], ...]` with optional 3rd metadata object e.g. `{"speaker": "Corydon", "speakerAbbr": "C."}` for dialogue works).
 - `diplomatic/<run>/` — page-faithful transcripts (`pages/p*.txt`), compact line-level audit log (`provenance.jsonl`, omitting redundant per-pass copies on `AGREE` lines), and QA summary (`report.json`).
 - `scripts/` — reusable alignment, cropping, adjudication assembly, and review HTML generation scripts.
 
@@ -21,9 +21,10 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 
 | Work | PHI ID | Edition | Verses / Rows | Words | Dual-Pass Agree | Status |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
-| Nemesianus, *Eclogae* I–IV | `LAT1337.001` | Baehrens 1881 (PLM III, pp. 176–190) | 319 | 2,135 | 100.0% | Human-reviewed (2026-11-29) |
+| Nemesianus, *Eclogae* I–IV | `LAT1337.001` | Baehrens 1881 (PLM III, pp. 176–190) | 319 | 2,117 | 100.0% | Human-reviewed (2026-11-29) |
 | Nemesianus, *Cynegetica* | `LAT1337.002` | Baehrens 1881 (PLM III, pp. 190–202) | 325 | 1,999 | 100.0% | Human-reviewed (2026-11-29) |
 | *Disticha Catonis* (+ Appendix, Monosticha, Ex Columbano) | `LAT1351.001` | Baehrens 1881 (PLM III, pp. 214–240) | 462 | 2,939 | 99.79% | Human-reviewed (2026-11-29) |
 | Incertus, *Laus Pisonis* | `LAT0911.001` | Baehrens 1879 (PLM I, pp. 225–236) | 261 | 1,685 | 100.0% | Human-reviewed (2026-11-29) |
 | Pseudo-Ovid, *Nux* | `LAT0959.013` | Baehrens 1879 (PLM I, pp. 90–96) | 182 | 1,182 | 99.45% | Human-reviewed (2026-11-29) |
 | Pseudo-Ovid, *Consolatio ad Liviam* | `LAT0959.015` | Baehrens 1879 (PLM I, pp. 104–121) | 474 | 3,011 | 99.37% | Human-reviewed (2026-11-29) |
+| T. Calpurnius Siculus, *Eclogae* I–VII | `LAT1224.001` | Baehrens 1881 (PLM III, pp. 69–102) | 758 | 5,043 | 99.22% | Human-reviewed (2026-11-29) |
