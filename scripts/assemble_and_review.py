@@ -310,7 +310,8 @@ def main() -> None:
     provenance_rows = []
     final_lines_by_page: Dict[str, List[str]] = {}
     review_cards = []
-    agreed_pool = []
+    agreed_by_page: Dict[str, List[Tuple[str, int, int, str, str]]] = {}
+    agreed_fallback_by_page: Dict[str, List[Tuple[str, int, int, str, str]]] = {}
 
     counts = {
         "total_lines": 0,
@@ -337,8 +338,12 @@ def main() -> None:
                 counts["agreed"] += 1
                 chosen = h_txt
                 src = "AGREE"
-                if len(strip_tags(chosen)) > 25 and "<head>" not in chosen:
-                    agreed_pool.append((pid, rec["line_idx"], len(recs), chosen, p["path"]))
+                if "<head>" not in chosen and strip_tags(chosen).strip():
+                    item = (pid, rec["line_idx"], len(recs), chosen, p["path"])
+                    if len(strip_tags(chosen)) > 25:
+                        agreed_by_page.setdefault(pid, []).append(item)
+                    else:
+                        agreed_fallback_by_page.setdefault(pid, []).append(item)
             elif tier == "S4_COSMETIC":
                 counts["s4_auto"] += 1
                 chosen = norm_cosmetic(o_txt)
@@ -408,14 +413,36 @@ def main() -> None:
         encoding="utf-8",
     )
 
-    # Random agreed-line sample (25 lines) with freshly generated 2.5x crops for shared-error QA
+    # Page-stratified agreed-line sample: max(25, 1 line per page) with 2.5x crops for shared-error QA
     from diff_and_prep_adj import load_tess_lines, locate_line_bbox, save_line_crop
     rng = random.Random(2026112901)
-    rng.shuffle(agreed_pool)
+    page_order = {p["id"]: i for i, p in enumerate(pages)}
+    selected_agreed: List[Tuple[str, int, int, str, str]] = []
+    selected_keys = set()
+    remaining_pool: List[Tuple[str, int, int, str, str]] = []
+    for p in pages:
+        pid = p["id"]
+        cands = list(agreed_by_page.get(pid, []))
+        if not cands:
+            cands = list(agreed_fallback_by_page.get(pid, []))
+        if cands:
+            pick = rng.choice(cands)
+            selected_agreed.append(pick)
+            selected_keys.add((pick[0], pick[1]))
+            for item in agreed_by_page.get(pid, []):
+                if (item[0], item[1]) not in selected_keys:
+                    remaining_pool.append(item)
+    target_qa = max(25, len(selected_agreed))
+    if len(selected_agreed) < target_qa and remaining_pool:
+        rng.shuffle(remaining_pool)
+        need = target_qa - len(selected_agreed)
+        selected_agreed.extend(remaining_pool[:need])
+    selected_agreed.sort(key=lambda x: (page_order.get(x[0], 999999), x[1]))
+
     agreed_sample_dir = ADJ_DIR / "agreed_crops"
     agreed_sample_dir.mkdir(parents=True, exist_ok=True)
     agreed_cards = []
-    for k, (pid, lidx, total_l, txt, img_path) in enumerate(agreed_pool[:25], 1):
+    for k, (pid, lidx, total_l, txt, img_path) in enumerate(selected_agreed, 1):
         img = Image.open(img_path)
         tess_lines = load_tess_lines(pid)
         l, t, r, b, _ = locate_line_bbox(lidx, total_l, txt, tess_lines, img.width, img.height)
@@ -482,6 +509,7 @@ def main() -> None:
     payload_json = json.dumps(all_cards_payload).replace("</", "<\\/")
     title_str = sys.argv[4] if len(sys.argv) > 4 else f"{WORK_TAG} — Human Review &amp; QA"
     source_label = sys.argv[5] if len(sys.argv) > 5 else "Blind Dual-Pass VLM OCR → Crop Adjudication"
+    export_slug = sys.argv[6] if len(sys.argv) > 6 else WORK_TAG
 
     html_doc = f"""<!DOCTYPE html>
 <html lang="en">
@@ -707,7 +735,7 @@ def main() -> None:
       window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", apply);
     }})();
 
-    const STORAGE_KEY = "morcus_ocr_{WORK_TAG}_review_v1";
+    const STORAGE_KEY = "morcus_ocr_{export_slug}_review_v2";
     let answers = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{{}}");
     const hasDisputes = CARDS.some(c => c.kind === "dispute");
     let currentFilter = hasDisputes ? "dispute" : "agreed_qa";
@@ -927,7 +955,7 @@ def main() -> None:
       const blob = new Blob([JSON.stringify({{ work: "{WORK_TAG}", answers }}, null, 2)], {{ type: "application/json" }});
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
-      a.download = "{WORK_TAG}_review_answers.json";
+      a.download = "{export_slug}_review_answers.json";
       a.click();
     }};
     render();
