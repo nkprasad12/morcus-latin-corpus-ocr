@@ -1,0 +1,89 @@
+{
+  "work": "nux",
+  "works": [
+    "ocr-ps-ovid-nux"
+  ],
+  "counts": {
+    "total_lines": 182,
+    "agreed": 181,
+    "s4_auto": 0,
+    "adj_A": 1,
+    "adj_B": 0,
+    "adj_OWN": 0,
+    "adj_UNSURE": 0,
+    "adj_MISSING": 0,
+    "picked_H": 1,
+    "picked_O": 0
+  },
+  "agree_pct": 99.45,
+  "planted_s1": {
+    "right": 6,
+    "total": 6,
+    "wrong": 0,
+    "unsure": 0,
+    "details": [
+      {
+        "id": "p090-01",
+        "page": "p090",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p091-01",
+        "page": "p091",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p093-01",
+        "page": "p093",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p094-01",
+        "page": "p094",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p095-01",
+        "page": "p095",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p096-02",
+        "page": "p096",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      }
+    ]
+  },
+  "morceus_oov": {
+    "total_unique": 842,
+    "oov_count": 4,
+    "oov": [
+      "Quilibet",
+      "obest",
+      "quaelibet",
+      "quilibet"
+    ],
+    "total_tokens": 1182
+  },
+  "dispute_cards": 1,
+  "agreed_qa_cards": 25,
+  "human_review": {
+    "reviewed_at": "2026-11-29",
+    "disputes_reviewed": 1,
+    "human_overrides": [],
+    "agreed_qa_reviewed": 25,
+    "agreed_qa_accepted": 25
+  }
+}

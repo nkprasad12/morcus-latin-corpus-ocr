@@ -1,0 +1,758 @@
+{
+  "workId": "ocr-ps-ovid-nux",
+  "phiId": "LAT0959.013",
+  "author": "Pseudo-Ovid",
+  "title": "Nux",
+  "language": "la",
+  "edition": {
+    "editor": "Emil Baehrens",
+    "title": "Poetae Latini Minores, Vol. I",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1879,
+    "pages": "90-96",
+    "sourceUrl": "https://archive.org/details/poetaelatinimino12baeh",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-11-29",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.45,
+    "disputes": 1,
+    "humanOverrides": 0,
+    "agreedQaSampleSize": 25
+  },
+  "textParts": [
+    "line"
+  ],
+  "rows": [
+    [
+      "1",
+      "Nux ego iuncta uiae, cum sim sine crimine uitae,"
+    ],
+    [
+      "2",
+      "A populo saxis praetereunte petor."
+    ],
+    [
+      "3",
+      "Obruere ista solet manifestos poena nocentes,"
+    ],
+    [
+      "4",
+      "Publica cum lentam non capit ira moram."
+    ],
+    [
+      "5",
+      "Nil ego peccaui; nisi si peccare uocetur,"
+    ],
+    [
+      "6",
+      "Annua cultori poma referre suo."
+    ],
+    [
+      "7",
+      "At prius arboribus, tunc cum meliora fuerunt"
+    ],
+    [
+      "8",
+      "Tempora, certamen fertilitatis erat."
+    ],
+    [
+      "9",
+      "Tum domini memores sertis ornare solebant"
+    ],
+    [
+      "10",
+      "Agricolas, fructu proueniente, deos."
+    ],
+    [
+      "11",
+      "Saepe tuas igitur, Liber, miratus es uuas;"
+    ],
+    [
+      "12",
+      "Mirata est oleas saepe Minerua suas."
+    ],
+    [
+      "13",
+      "Pomaque laesissent matrem, ni subdita ramo"
+    ],
+    [
+      "14",
+      "Longa laboranti furca tulisset opem."
+    ],
+    [
+      "15",
+      "Quin etiam exemplo pariebat femina nostro;"
+    ],
+    [
+      "16",
+      "Nullaque non illo tempore mater erat."
+    ],
+    [
+      "17",
+      "At postquam platanis sterilem praebentibus umbram"
+    ],
+    [
+      "18",
+      "Vberior quauis arbore uenit honos,"
+    ],
+    [
+      "19",
+      "Nos quoque frugiferae, si nux modo ponor in illis,"
+    ],
+    [
+      "20",
+      "Coepimus in patulas luxuriare comas."
+    ],
+    [
+      "21",
+      "Nunc neque continuos nascuntur poma per annos,"
+    ],
+    [
+      "22",
+      "Vuaque laesa domum laesaque baca uenit."
+    ],
+    [
+      "23",
+      "Nunc uterum uitiat, quae uult formosa uideri;"
+    ],
+    [
+      "24",
+      "Raraque in hoc aeuo est, quae uelit esse parens."
+    ],
+    [
+      "25",
+      "Certe ego, si numquam peperissem, tutior essem:"
+    ],
+    [
+      "26",
+      "Ista Clytaemnestra digna querella fuit."
+    ],
+    [
+      "27",
+      "Si sciat hoc uitis, nascentes supprimet uuas;"
+    ],
+    [
+      "28",
+      "Orbaque, si sciat hoc, Palladis arbor erit."
+    ],
+    [
+      "29",
+      "Hoc in notitiam ueniat maloque piroque:"
+    ],
+    [
+      "30",
+      "Destituent siluas utraque poma suas."
+    ],
+    [
+      "31",
+      "Audiat hoc cerasus: bacas exire uetabit;"
+    ],
+    [
+      "32",
+      "Audiat hoc ficus: stipes inanis erit."
+    ],
+    [
+      "33",
+      "Non equidem inuideo: numquid tamen ulla feritur,"
+    ],
+    [
+      "34",
+      "Quae sterilis sola conspicienda coma est?"
+    ],
+    [
+      "35",
+      "Cernite sinceros omnes ex ordine truncos,"
+    ],
+    [
+      "36",
+      "Qui modo nil, quare percutiantur, habent."
+    ],
+    [
+      "37",
+      "At mihi saeua nocent mutilatis uulnera ramis;"
+    ],
+    [
+      "38",
+      "Nudaque deiecto cortice ligna patent."
+    ],
+    [
+      "39",
+      "Non odium facit hoc, sed spes induta rapinae."
+    ],
+    [
+      "40",
+      "Sustineant aliae poma: querentur idem."
+    ],
+    [
+      "41",
+      "Sic reus ille fere est, de quo uictoria lucro"
+    ],
+    [
+      "42",
+      "Esse potest: inopis uindice facta carent."
+    ],
+    [
+      "43",
+      "Sic timet insidias, qui se scit ferre uiator,"
+    ],
+    [
+      "44",
+      "Cur timeat: tutum carpit inanis iter."
+    ],
+    [
+      "45",
+      "Sic ego sola petor, soli quia causa petendi est:"
+    ],
+    [
+      "46",
+      "Frondibus intactis cetera turba uiret."
+    ],
+    [
+      "47",
+      "Nam quod habent fruticeta aliquando proxima nostri"
+    ],
+    [
+      "48",
+      "Fragmina, quod laeso uimine multa iacent:"
+    ],
+    [
+      "49",
+      "Non istis sua facta nocent: uicinia damno est,"
+    ],
+    [
+      "50",
+      "Excipiunt ictu saxa repulsa meo;"
+    ],
+    [
+      "51",
+      "Idque fide careat, si non, quae longius absunt,"
+    ],
+    [
+      "52",
+      "Natiuum retinent inuiolata decus."
+    ],
+    [
+      "53",
+      "Ergo, si sapiant et mentem uerba sequantur,"
+    ],
+    [
+      "54",
+      "Deuoueant umbras proxima quaeque meas."
+    ],
+    [
+      "55",
+      "Quam miserum est, odium damnis accedere nostris"
+    ],
+    [
+      "56",
+      "Meque ream nimiae proximitatis agi!"
+    ],
+    [
+      "57",
+      "Sed, puto, magna mei est operoso cura colono."
+    ],
+    [
+      "58",
+      "Inueniat, dederit quid mihi praeter humum."
+    ],
+    [
+      "59",
+      "Sponte mea facilis contempto nascor in agro;"
+    ],
+    [
+      "60",
+      "Parsque loci, qua sto, publica paene uia est."
+    ],
+    [
+      "61",
+      "Me, sata ne laedam, quoniam sata laedere dicor,"
+    ],
+    [
+      "62",
+      "Imus in extremo margine fundus habet."
+    ],
+    [
+      "63",
+      "Non mihi falx nimias Saturnia deputat umbras,"
+    ],
+    [
+      "64",
+      "Duratam renouat non mihi fossor humum."
+    ],
+    [
+      "65",
+      "Sole licet siccaque siti peritura laborem,"
+    ],
+    [
+      "66",
+      "Irriguae dabitur non mihi sulcus aquae."
+    ],
+    [
+      "67",
+      "At cum maturas fisso noua cortice rimas"
+    ],
+    [
+      "68",
+      "Nux agit, ad partes pertica saeua uenit."
+    ],
+    [
+      "69",
+      "Pertica dat plenis inmitia uulnera ramis,"
+    ],
+    [
+      "70",
+      "Ne possim lapidum uerbera sola queri."
+    ],
+    [
+      "71",
+      "Poma cadunt mensis non interdicta secundis,"
+    ],
+    [
+      "72",
+      "Et condit lectas parca colona nuces."
+    ],
+    [
+      "73",
+      "Has puer aut certo rectas dilaminat ictu"
+    ],
+    [
+      "74",
+      "Aut pronas digito bisue semelue ferit."
+    ],
+    [
+      "75",
+      "Quattuor in nucibus, non amplius, alea tota est,"
+    ],
+    [
+      "76",
+      "Cum sibi suppositis additur una tribus."
+    ],
+    [
+      "77",
+      "Per tabulae cliuum labi iubet alter et optat,"
+    ],
+    [
+      "78",
+      "Tangat ut e multis quaelibet una suam."
+    ],
+    [
+      "79",
+      "Est etiam, par sit numerus qui dicat an impar,"
+    ],
+    [
+      "80",
+      "Vt diuinatas auferat augur opes."
+    ],
+    [
+      "81",
+      "Fit quoque de creta, qualem caeleste, figura,"
+    ],
+    [
+      "82",
+      "Sidus et in Graecis littera quarta gerit."
+    ],
+    [
+      "83",
+      "Haec ubi distincta est gradibus, quae constitit intus,"
+    ],
+    [
+      "84",
+      "Quot tetigit uirgas, tot capit ipsa nuces."
+    ],
+    [
+      "85",
+      "Vas quoque saepe cauum spatio distante locatur,"
+    ],
+    [
+      "86",
+      "In quod missa leui nux cadat una manu."
+    ],
+    [
+      "87",
+      "Felix, secreto quae nata est arbor in agro"
+    ],
+    [
+      "88",
+      "Et soli domino ferre tributa potest!"
+    ],
+    [
+      "89",
+      "Non hominum strepitus audit, non illa rotarum;"
+    ],
+    [
+      "90",
+      "Non a uicina puluerulenta uia est."
+    ],
+    [
+      "91",
+      "Illa suo, quaecumque tulit, dare dona colono"
+    ],
+    [
+      "92",
+      "Et plenos fructus annumerare potest."
+    ],
+    [
+      "93",
+      "At mihi maturos numquam licet edere fetus,"
+    ],
+    [
+      "94",
+      "Ante diemque meae decutiuntur opes;"
+    ],
+    [
+      "95",
+      "Lamina mollis adhuc tenero est in lacte, quod intra est,"
+    ],
+    [
+      "96",
+      "Nec mala sunt ulli nostra futura bono:"
+    ],
+    [
+      "97",
+      "Iam tamen inuenio, qui me iaculentur et ictu"
+    ],
+    [
+      "98",
+      "Praefestinato munus inane petant."
+    ],
+    [
+      "99",
+      "Si fiat rapti, fiat mensura relicti:"
+    ],
+    [
+      "100",
+      "Maiorem domini parte, uiator, habes."
+    ],
+    [
+      "101",
+      "Saepe aliquis, foliis ubi nuda cacumina uidit,"
+    ],
+    [
+      "102",
+      "Esse putat Boreae triste furentis opus."
+    ],
+    [
+      "103",
+      "Aestibus hic, hic me spoliatam frigore credit;"
+    ],
+    [
+      "104",
+      "Est quoque, qui crimen grandinis esse putet."
+    ],
+    [
+      "105",
+      "At mihi nec grando, duris inuisa colonis,"
+    ],
+    [
+      "106",
+      "Nec uentus fraudi solue geluue fuit:"
+    ],
+    [
+      "107",
+      "Fructus obest, peperisse nocet, nocet esse feracem;"
+    ],
+    [
+      "108",
+      "Quaeque fuit multis, et mihi praeda malo est."
+    ],
+    [
+      "109",
+      "Praeda malo, Polydore, fuit tibi: praeda nefandae"
+    ],
+    [
+      "110",
+      "Coniugis Aonium misit in arma uirum."
+    ],
+    [
+      "111",
+      "Hesperii regis pomaria tuta fuissent:"
+    ],
+    [
+      "112",
+      "Vna sed inmensas arbor habebat opes."
+    ],
+    [
+      "113",
+      "At rubus et sentes tantummodo laedere natae"
+    ],
+    [
+      "114",
+      "Spinaque uindicta cetera tuta sua est."
+    ],
+    [
+      "115",
+      "Me, quia nec noceo nec obuncis uindicor hamis,"
+    ],
+    [
+      "116",
+      "Missa petunt auida saxa proterua manu."
+    ],
+    [
+      "117",
+      "Quid, si non aptas solem tutantibus umbras,"
+    ],
+    [
+      "118",
+      "Finditur Icario cum cane terra, darem?"
+    ],
+    [
+      "119",
+      "Quid, nisi suffugium nimbos uitantibus essem,"
+    ],
+    [
+      "120",
+      "Non expectata cum uenit imber aqua?"
+    ],
+    [
+      "121",
+      "Omnia cum faciam, cum praestem sedula cunctis"
+    ],
+    [
+      "122",
+      "Officium, saxis officiosa petor."
+    ],
+    [
+      "123",
+      "Haec mihi perpessae domini patienda querella est:"
+    ],
+    [
+      "124",
+      "Causa uocor, quare sit lapidosus ager."
+    ],
+    [
+      "125",
+      "Dumque repurgat humum collectaque saxa remittit,"
+    ],
+    [
+      "126",
+      "Semper habent in me tela parata uiae."
+    ],
+    [
+      "127",
+      "Ergo inuisa aliis uni mihi frigora prosunt:"
+    ],
+    [
+      "128",
+      "Illo me tutam tempore praestat hiems."
+    ],
+    [
+      "129",
+      "Nuda quidem tunc sum, nudam tamen expedit esse:"
+    ],
+    [
+      "130",
+      "Non spolium de me, quod petat, hostis habet."
+    ],
+    [
+      "131",
+      "At simul induimus nostris sua munera ramis,"
+    ],
+    [
+      "132",
+      "Saxa nouos fructus grandine plura petunt."
+    ],
+    [
+      "133",
+      "Forsitan hic aliquis dicat 'quae publica tangunt,"
+    ],
+    [
+      "134",
+      "Carpere concessum est: hoc uia iuris habet.'"
+    ],
+    [
+      "135",
+      "Si licet hoc, oleas distringite, caedite messes;"
+    ],
+    [
+      "136",
+      "Improbe, uicinum carpe, uiator, olus."
+    ],
+    [
+      "137",
+      "Intret et urbanas eadem petulantia portas;"
+    ],
+    [
+      "138",
+      "Sitque tuis muris, Romule, iuris idem."
+    ],
+    [
+      "139",
+      "Quilibet argentum prima de fronte tabernae"
+    ],
+    [
+      "140",
+      "Tollat et ad gemmas quilibet alter eat."
+    ],
+    [
+      "141",
+      "Auferat hic aurum, peregrinos ille lapillos"
+    ],
+    [
+      "142",
+      "Et quascumque potest tangere, tollat opes."
+    ],
+    [
+      "143",
+      "Sed neque tolluntur nec, dum regit omnia Caesar,"
+    ],
+    [
+      "144",
+      "Incolumis tanto praeside raptor erit."
+    ],
+    [
+      "145",
+      "At non ille Deus pacem intra moenia finit:"
+    ],
+    [
+      "146",
+      "Auxilium toto spargit in orbe suum."
+    ],
+    [
+      "147",
+      "Quid tamen hoc prodest, media si luce palamque"
+    ],
+    [
+      "148",
+      "Verberor et tutae non licet esse nuci?"
+    ],
+    [
+      "149",
+      "Ergo nec nidos foliis haerere nec ullam"
+    ],
+    [
+      "150",
+      "Sedibus in nostris stare uidetis auem."
+    ],
+    [
+      "151",
+      "At lapis in ramo sedit quicumque bifurco,"
+    ],
+    [
+      "152",
+      "Haeret et ut capta uictor in arce manet."
+    ],
+    [
+      "153",
+      "Cetera saepe tamen potuere admissa negari,"
+    ],
+    [
+      "154",
+      "Et crimen noxa est infitiata suum:"
+    ],
+    [
+      "155",
+      "Nostra notat fusco digitos iniuria suco,"
+    ],
+    [
+      "156",
+      "Cortice contactas inficiente manus."
+    ],
+    [
+      "157",
+      "Ille cruor meus est, illo maculata cruore"
+    ],
+    [
+      "158",
+      "Non profectura dextra lauatur aqua."
+    ],
+    [
+      "159",
+      "O! ego, cum longae uenerunt taedia uitae,"
+    ],
+    [
+      "160",
+      "Optaui quotiens arida facta mori!"
+    ],
+    [
+      "161",
+      "Optaui quotiens, aut caeco turbine uerti"
+    ],
+    [
+      "162",
+      "Aut ualido missi fulminis igne peti!"
+    ],
+    [
+      "163",
+      "Atque utinam subitae raperent mea poma procellae,"
+    ],
+    [
+      "164",
+      "Vel possem fructus excutere ipsa meos."
+    ],
+    [
+      "165",
+      "Sic, ubi detracta est a te tibi causa pericli,"
+    ],
+    [
+      "166",
+      "Quod superest, tutum, Pontice castor, habes."
+    ],
+    [
+      "167",
+      "Quid mihi tunc animi est, ubi sumit tela uiator,"
+    ],
+    [
+      "168",
+      "Atque oculis plagae destinat ante locum?"
+    ],
+    [
+      "169",
+      "Nec uitare licet moto fera uulnera trunco,"
+    ],
+    [
+      "170",
+      "Quem sub humo radix curuaque uincla tenent."
+    ],
+    [
+      "171",
+      "Corpora praebemus plagis, ut saepe lanistis,"
+    ],
+    [
+      "172",
+      "Quom populus manicas deposuisse uetat,"
+    ],
+    [
+      "173",
+      "Vtue grauem candens ubi tolli uacca securem"
+    ],
+    [
+      "174",
+      "Aut stringi cultros in sua colla uidet."
+    ],
+    [
+      "175",
+      "Saepe meas uento frondes tremuisse putastis:"
+    ],
+    [
+      "176",
+      "Sed metus in nobis causa tremoris erat."
+    ],
+    [
+      "177",
+      "Si merui uideorque nocens: imponite flammae,"
+    ],
+    [
+      "178",
+      "Nostraque fumosis urite membra focis."
+    ],
+    [
+      "179",
+      "Si merui uideorque nocens: excidite ferro,"
+    ],
+    [
+      "180",
+      "Et liceat miserae dedoluisse semel."
+    ],
+    [
+      "181",
+      "Si nec cur urar, nec cur excidar, habetis:"
+    ],
+    [
+      "182",
+      "Parcite. sic coeptum perficiatis iter."
+    ]
+  ]
+}
