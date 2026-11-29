@@ -1,0 +1,1979 @@
+{
+  "workId": "ocr-nemesianus-cynegetica",
+  "phiId": "LAT1337.002",
+  "author": "M. Aurelius Olympius Nemesianus",
+  "title": "Cynegetica",
+  "language": "la",
+  "edition": {
+    "editor": "Emil Baehrens",
+    "title": "Poetae Latini Minores, Vol. III",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1881,
+    "pages": "190-202",
+    "sourceUrl": "https://archive.org/details/poetaelatinimino34baeh",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-11-29",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 100.0,
+    "disputes": 0,
+    "agreedQaSampleSize": 25
+  },
+  "textParts": [
+    "line"
+  ],
+  "rows": [
+    [
+      [
+        "1"
+      ],
+      "Venandi cano mille uias hilaresque labores"
+    ],
+    [
+      [
+        "2"
+      ],
+      "Discursusque citos, securi praelia ruris,"
+    ],
+    [
+      [
+        "3"
+      ],
+      "Pandimus. Aonio iam nunc mihi pectus ab oestro"
+    ],
+    [
+      [
+        "4"
+      ],
+      "Aestuat: ingentes Helicon iubet ire per agros,"
+    ],
+    [
+      [
+        "5"
+      ],
+      "Castaliusque mihi noua pocula fontis alumnus"
+    ],
+    [
+      [
+        "6"
+      ],
+      "Ingerit et late campos metatus apertos"
+    ],
+    [
+      [
+        "7"
+      ],
+      "Imponitque iugum uati retinetque corymbis"
+    ],
+    [
+      [
+        "8"
+      ],
+      "Implicitum ducitque per auia, qua sola numquam"
+    ],
+    [
+      [
+        "9"
+      ],
+      "Trita rotis. iuuat aurato procedere curru"
+    ],
+    [
+      [
+        "10"
+      ],
+      "Et parere deo: uirides en ire per herbas"
+    ],
+    [
+      [
+        "11"
+      ],
+      "Imperat: intacto premimus uestigia musco;"
+    ],
+    [
+      [
+        "12"
+      ],
+      "Et, quamuis cursus ostendat tramite noto"
+    ],
+    [
+      [
+        "13"
+      ],
+      "Obuia Calliope, facilest insistere prato"
+    ],
+    [
+      [
+        "14"
+      ],
+      "Non placito, rudibus qua luceat orbita sulcis."
+    ],
+    [
+      [
+        "15"
+      ],
+      "Nam quis non Nioben numeroso funere maestam"
+    ],
+    [
+      [
+        "16"
+      ],
+      "Iam cecinit? quis non Semelen ignemque iugalem"
+    ],
+    [
+      [
+        "17"
+      ],
+      "Letalemque simul nouit de paelicis astu?"
+    ],
+    [
+      [
+        "18"
+      ],
+      "Quis magno recreata tacet cunabula Baccho,"
+    ],
+    [
+      [
+        "19"
+      ],
+      "Ut pater omnipotens maternos reddere menses"
+    ],
+    [
+      [
+        "20"
+      ],
+      "Dignatus iusti complerit tempora partus?"
+    ],
+    [
+      [
+        "21"
+      ],
+      "Sunt qui sacrilego rorantes sanguine thyrsos"
+    ],
+    [
+      [
+        "22"
+      ],
+      "(Nota nimis) dixisse uelint, qui uincula Dirces"
+    ],
+    [
+      [
+        "23"
+      ],
+      "Pisaeique tori legem Danaique cruentum"
+    ],
+    [
+      [
+        "24"
+      ],
+      "Imperium sponsasque truces sub foedere primo"
+    ],
+    [
+      [
+        "25"
+      ],
+      "Dulcia funereis mutantes gaudia taedis."
+    ],
+    [
+      [
+        "26"
+      ],
+      "Biblidos indictum nulli scelus; impia Myrrhae"
+    ],
+    [
+      [
+        "27"
+      ],
+      "Conubia et saeuo uiolatum crimine patrem"
+    ],
+    [
+      [
+        "28"
+      ],
+      "Nouimus, utque Arabum fugiens cum carperet arua"
+    ],
+    [
+      [
+        "29"
+      ],
+      "Iuit in arboreas frondes animamque uirentem."
+    ],
+    [
+      [
+        "30"
+      ],
+      "Sunt qui squamosi referant fera sibila Cadmi"
+    ],
+    [
+      [
+        "31"
+      ],
+      "Stellatumque oculis custodem uirginis Ius"
+    ],
+    [
+      [
+        "32"
+      ],
+      "Herculeosque uelint semper numerare labores"
+    ],
+    [
+      [
+        "33"
+      ],
+      "Miratumque rudes se tollere ad aera pinnas"
+    ],
+    [
+      [
+        "34"
+      ],
+      "Post epulas, Philomela, tuas; sunt ardua mundi"
+    ],
+    [
+      [
+        "35"
+      ],
+      "Qui male temptantem curru Phaethonta loquantur"
+    ],
+    [
+      [
+        "36"
+      ],
+      "Extinctasque canant emisso fulmine flammas"
+    ],
+    [
+      [
+        "37"
+      ],
+      "Fumantemque Padum, Cycnum plumamque senilem"
+    ],
+    [
+      [
+        "38"
+      ],
+      "Et flentes semper germani funere siluas."
+    ],
+    [
+      [
+        "39"
+      ],
+      "Tantalidum casus et sparsas sanguine mensas"
+    ],
+    [
+      [
+        "40"
+      ],
+      "Condentemque caput uisis Titana Mycenis"
+    ],
+    [
+      [
+        "41"
+      ],
+      "Horrendasque uices generis dixere priores."
+    ],
+    [
+      [
+        "42"
+      ],
+      "Colchidos iratae sacris imbuta uenenis"
+    ],
+    [
+      [
+        "43"
+      ],
+      "Munera non canimus pulchraeque incendia Glauces,"
+    ],
+    [
+      [
+        "44"
+      ],
+      "Non crinem Nisi, non saeuae pocula Circes,"
+    ],
+    [
+      [
+        "45"
+      ],
+      "Nec nocturna pie curantem busta sororem:"
+    ],
+    [
+      [
+        "46"
+      ],
+      "Haec iam magnorum praecepit copia uatum,"
+    ],
+    [
+      [
+        "47"
+      ],
+      "Omnis et antiqui uulgata est fabula saecli."
+    ],
+    [
+      [
+        "48"
+      ],
+      "Nos saltus uiridesque plagas camposque patentes"
+    ],
+    [
+      [
+        "49"
+      ],
+      "Scrutamur totisque citi discurrimus aruis"
+    ],
+    [
+      [
+        "50"
+      ],
+      "Et uarias cupimus facili cane sumere praedas;"
+    ],
+    [
+      [
+        "51"
+      ],
+      "Nos timidos lepores, inbelles figere dammas"
+    ],
+    [
+      [
+        "52"
+      ],
+      "Audacesque lupos, uulpem captare dolosam"
+    ],
+    [
+      [
+        "53"
+      ],
+      "Gaudemus; nos flumineas errare per umbras"
+    ],
+    [
+      [
+        "54"
+      ],
+      "Malumus et placidis ichneumona quaerere ripis"
+    ],
+    [
+      [
+        "55"
+      ],
+      "Inter harundineas segetes faelemque minacem"
+    ],
+    [
+      [
+        "56"
+      ],
+      "Arboris in trunco longis praefigere telis"
+    ],
+    [
+      [
+        "57"
+      ],
+      "Implicitumque sinu spinosi corporis erem"
+    ],
+    [
+      [
+        "58"
+      ],
+      "Ferre domum; talique placet dare lintea cursu,"
+    ],
+    [
+      [
+        "59"
+      ],
+      "Dum non magna ratis, uicinis sueta moueri"
+    ],
+    [
+      [
+        "60"
+      ],
+      "Litoribus tutosque sinus percurrere remis,"
+    ],
+    [
+      [
+        "61"
+      ],
+      "Nunc primum dat uela notis portusque fideles"
+    ],
+    [
+      [
+        "62"
+      ],
+      "Linquit et Adriacas audet temptare procellas."
+    ],
+    [
+      [
+        "63"
+      ],
+      "Mox uestros meliore lyra memorare triumphos"
+    ],
+    [
+      [
+        "64"
+      ],
+      "Accingar, diui fortissima pignora Cari,"
+    ],
+    [
+      [
+        "65"
+      ],
+      "Atque canam nostrum geminis sub finibus orbis"
+    ],
+    [
+      [
+        "66"
+      ],
+      "Litus et edomitas fraterno numine gentes,"
+    ],
+    [
+      [
+        "67"
+      ],
+      "Quae Rhenum Tigrimque bibunt Ararisque remotum"
+    ],
+    [
+      [
+        "68"
+      ],
+      "Principium Nilique uident in origine fontem;"
+    ],
+    [
+      [
+        "69"
+      ],
+      "Nec taceam, prima quae nuper bella sub Arcto"
+    ],
+    [
+      [
+        "70"
+      ],
+      "Felici, Carine, manu confeceris, ipso"
+    ],
+    [
+      [
+        "71"
+      ],
+      "Paene prior genitore deo, utque intima frater"
+    ],
+    [
+      [
+        "72"
+      ],
+      "Persidos et ueteres Babylonos ceperit arces,"
+    ],
+    [
+      [
+        "73"
+      ],
+      "Ultus Romulei uiolata cacumina regni;"
+    ],
+    [
+      [
+        "74"
+      ],
+      "Inbellemque fugam referam clausasque pharetras"
+    ],
+    [
+      [
+        "75"
+      ],
+      "Parthorum laxosque arcus et spicula nulla."
+    ],
+    [
+      [
+        "76"
+      ],
+      "Haec uobis nostrae libabunt carmina Musae,"
+    ],
+    [
+      [
+        "77"
+      ],
+      "Cum primum uultus sacros, bona numina terrae,"
+    ],
+    [
+      [
+        "78"
+      ],
+      "Contigerit uidisse mihi: iam gaudia uota"
+    ],
+    [
+      [
+        "79"
+      ],
+      "Temporis inpatiens sensus spretorque morarum"
+    ],
+    [
+      [
+        "80"
+      ],
+      "Praesumit uideorque mihi iam cernere fratrum"
+    ],
+    [
+      [
+        "81"
+      ],
+      "Augustos habitus, Romam clarumque senatum"
+    ],
+    [
+      [
+        "82"
+      ],
+      "Et fidos ad bella duces et milite multo"
+    ],
+    [
+      [
+        "83"
+      ],
+      "Agmina, quis fortes animat deuotio mentes:"
+    ],
+    [
+      [
+        "84"
+      ],
+      "Aurea purpureo longe radiantia uelo"
+    ],
+    [
+      [
+        "85"
+      ],
+      "Signa micant sinuatque truces leuis aura dracones."
+    ],
+    [
+      [
+        "86"
+      ],
+      "Tu modo, quae saltus placidos siluasque pererras,"
+    ],
+    [
+      [
+        "87"
+      ],
+      "Latonae, Phoebe, magnum decus, heia age suetos"
+    ],
+    [
+      [
+        "88"
+      ],
+      "Sume habitus arcumque manu pictamque pharetram"
+    ],
+    [
+      [
+        "89"
+      ],
+      "Suspende ex humeris, sint aurea tela, sagittae,"
+    ],
+    [
+      [
+        "90"
+      ],
+      "Candida puniceis aptentur crura cothurnis,"
+    ],
+    [
+      [
+        "91"
+      ],
+      "Sit chlamys aurato multum subtegmine lusa"
+    ],
+    [
+      [
+        "92"
+      ],
+      "Conrugesque sinus gemmatis balteus artet"
+    ],
+    [
+      [
+        "93"
+      ],
+      "Nexibus, implicitos cohibe diademate crines."
+    ],
+    [
+      [
+        "94"
+      ],
+      "Tecum Naiades faciles uiridique iuuenta"
+    ],
+    [
+      [
+        "95"
+      ],
+      "Pubentes Dryades Nymphaeque, unde amnibus umor,"
+    ],
+    [
+      [
+        "96"
+      ],
+      "Adsint et docilis decantet Oreadas Echo."
+    ],
+    [
+      [
+        "97"
+      ],
+      "Duc age, diua, tuum frondosa per auia uatem:"
+    ],
+    [
+      [
+        "98"
+      ],
+      "Te sequimur, tu pande domos et lustra ferarum."
+    ],
+    [
+      [
+        "99"
+      ],
+      "Huc igitur mecum, quisquis percussus amore"
+    ],
+    [
+      [
+        "100"
+      ],
+      "Venandi damnas lites rabidosque tumultus"
+    ],
+    [
+      [
+        "101"
+      ],
+      "Ciuilesque fugis strepitus bellique fragores"
+    ],
+    [
+      [
+        "102"
+      ],
+      "Nec praedas auido sectaris gurgite ponti."
+    ],
+    [
+      [
+        "103"
+      ],
+      "Principio tibi cura canum non segnis ab anno"
+    ],
+    [
+      [
+        "104"
+      ],
+      "Incipiat primo, cum Ianus, temporis auctor,"
+    ],
+    [
+      [
+        "105"
+      ],
+      "Pandit inocciduum bissenis mensibus aeuum."
+    ],
+    [
+      [
+        "106"
+      ],
+      "Elige tunc cursu facilem facilemque recursu,"
+    ],
+    [
+      [
+        "107"
+      ],
+      "Seu Lacedaemonio natam seu rure Molosso,"
+    ],
+    [
+      [
+        "108"
+      ],
+      "Non humili de gente canem. sit cruribus altis,"
+    ],
+    [
+      [
+        "109"
+      ],
+      "Sit rigidis, multamque trahat sub pectore lato"
+    ],
+    [
+      [
+        "110"
+      ],
+      "Costarum sub fine decenter prona carinam,"
+    ],
+    [
+      [
+        "111"
+      ],
+      "Quae sensim rursus sicca se colligat aluo,"
+    ],
+    [
+      [
+        "112"
+      ],
+      "Renibus ampla satis ualidis diductaque coxas,"
+    ],
+    [
+      [
+        "113"
+      ],
+      "Cuique nimis molles fluitent in cursibus aures."
+    ],
+    [
+      [
+        "114"
+      ],
+      "Huic parilem summitte marem, sic omnia magnum,"
+    ],
+    [
+      [
+        "115"
+      ],
+      "Dum superant uires, dum laeto flore iuuentas"
+    ],
+    [
+      [
+        "116"
+      ],
+      "Corporis et uenis primaeuis sanguis abundat."
+    ],
+    [
+      [
+        "117"
+      ],
+      "Namque graues morbi subeunt segnisque senectus"
+    ],
+    [
+      [
+        "118"
+      ],
+      "Inualidamque dabunt non firmo robore prolem."
+    ],
+    [
+      [
+        "119"
+      ],
+      "Sed diuersa magis feturae conuenit aetas:"
+    ],
+    [
+      [
+        "120"
+      ],
+      "Tu bis uicenis plenum iam mensibus acrem"
+    ],
+    [
+      [
+        "121"
+      ],
+      "In Uenerem permitte marem; sit femina, binos"
+    ],
+    [
+      [
+        "122"
+      ],
+      "Quae tulerit soles. haec optima cura iugandis."
+    ],
+    [
+      [
+        "123"
+      ],
+      "Mox cum se bina formarit lampade Phoebe"
+    ],
+    [
+      [
+        "124"
+      ],
+      "Ex quo passa marem genitalia uiscera turgent,"
+    ],
+    [
+      [
+        "125"
+      ],
+      "Fecundos aperit partus matura grauedo,"
+    ],
+    [
+      [
+        "126"
+      ],
+      "Continuo largaque uides strepere omnia prole."
+    ],
+    [
+      [
+        "127"
+      ],
+      "Sed, quamuis auidus, primos contemnere partus"
+    ],
+    [
+      [
+        "128"
+      ],
+      "Malueris; mox non omnes nutrire minores."
+    ],
+    [
+      [
+        "129"
+      ],
+      "Nam tibi si placitum populosos pascere fetus,"
+    ],
+    [
+      [
+        "130"
+      ],
+      "Iam macie tenues sucique uidebis inanes"
+    ],
+    [
+      [
+        "131"
+      ],
+      "Pugnantesque diu, quisnam prior ubera lambat,"
+    ],
+    [
+      [
+        "132"
+      ],
+      "Distrahere inualidam lassato uiscere matrem."
+    ],
+    [
+      [
+        "133"
+      ],
+      "Sin uero haec cura est, melior ne forte necetur"
+    ],
+    [
+      [
+        "134"
+      ],
+      "Abdaturue domo, catulosque probare uoluntas,"
+    ],
+    [
+      [
+        "135"
+      ],
+      "Quis nondum gressus stabiles neque lumina passa"
+    ],
+    [
+      [
+        "136"
+      ],
+      "Luciferum uidere iubar, quae prodidit usus"
+    ],
+    [
+      [
+        "137"
+      ],
+      "Percipe et intrepidus spectatis annue dictis."
+    ],
+    [
+      [
+        "138"
+      ],
+      "Pondere nam catuli poteris perpendere uires"
+    ],
+    [
+      [
+        "139"
+      ],
+      "Corporibusque leues grauibus praenoscere cursu."
+    ],
+    [
+      [
+        "140"
+      ],
+      "Quin et flammato ducatur linea longe"
+    ],
+    [
+      [
+        "141"
+      ],
+      "Circuitu signetque habilem uapor igneus orbem,"
+    ],
+    [
+      [
+        "142"
+      ],
+      "Inpune ut medio possis consistere circo:"
+    ],
+    [
+      [
+        "143"
+      ],
+      "Huc omnes catuli, huc indiscreta feratur"
+    ],
+    [
+      [
+        "144"
+      ],
+      "Turba: dabit mater partus examen, honestos"
+    ],
+    [
+      [
+        "145"
+      ],
+      "Iudicio natos seruans trepidosque periclo."
+    ],
+    [
+      [
+        "146"
+      ],
+      "Nam postquam conclusa uidet sua germina flammis,"
+    ],
+    [
+      [
+        "147"
+      ],
+      "Continuo saltu transcendens feruida zonae"
+    ],
+    [
+      [
+        "148"
+      ],
+      "Uincla, rapit rictu primum portatque cubili,"
+    ],
+    [
+      [
+        "149"
+      ],
+      "Mox alium, mox deinde alium. sic conscia mater"
+    ],
+    [
+      [
+        "150"
+      ],
+      "Segregat egregiam subolem uirtutis amore."
+    ],
+    [
+      [
+        "151"
+      ],
+      "Hos igitur genetrice simul iam uere sereno"
+    ],
+    [
+      [
+        "152"
+      ],
+      "Molli pasce sero (passim nam lactis abundans"
+    ],
+    [
+      [
+        "153"
+      ],
+      "Tempus adest, albent plenis et ouilia mulctris),"
+    ],
+    [
+      [
+        "154"
+      ],
+      "Interdumque cibo Cererem cum lacte ministra,"
+    ],
+    [
+      [
+        "155"
+      ],
+      "Fortibus ut sucis teneras complere medullas"
+    ],
+    [
+      [
+        "156"
+      ],
+      "Possint et ualidas iam tunc promittere uires."
+    ],
+    [
+      [
+        "157"
+      ],
+      "Sed postquam Phoebus candentem feruidus axem"
+    ],
+    [
+      [
+        "158"
+      ],
+      "Contigerit tardasque uias cancrique morantis"
+    ],
+    [
+      [
+        "159"
+      ],
+      "Sidus init, tunc consuetam minuisse saginam"
+    ],
+    [
+      [
+        "160"
+      ],
+      "Profuerit tenuesque magis retinere cibatus,"
+    ],
+    [
+      [
+        "161"
+      ],
+      "Ne grauis articulos deprauet pondere moles."
+    ],
+    [
+      [
+        "162"
+      ],
+      "Nam tum membrorum nexus nodosque relaxant"
+    ],
+    [
+      [
+        "163"
+      ],
+      "Infirmosque pedes et crura natantia ponunt,"
+    ],
+    [
+      [
+        "164"
+      ],
+      "Tunc etiam niueis armantur dentibus ora."
+    ],
+    [
+      [
+        "165"
+      ],
+      "Sed neque conclusos teneas neque uincula collo"
+    ],
+    [
+      [
+        "166"
+      ],
+      "Inpatiens circumdederis noceasque futuris"
+    ],
+    [
+      [
+        "167"
+      ],
+      "Cursibus inprudens. catulis nam saepe remotis"
+    ],
+    [
+      [
+        "168"
+      ],
+      "Aut uexare trabes, laceras aut mandere ualuas"
+    ],
+    [
+      [
+        "169"
+      ],
+      "Mens erit, et teneros torquent conatibus artus"
+    ],
+    [
+      [
+        "170"
+      ],
+      "Obtunduntue nouos adroso robore dentes"
+    ],
+    [
+      [
+        "171"
+      ],
+      "Aut teneros duris inpingunt postibus ungues;"
+    ],
+    [
+      [
+        "172"
+      ],
+      "Mox cum iam ualidis insistere cruribus aetas"
+    ],
+    [
+      [
+        "173"
+      ],
+      "Passa, quater binos uoluens ab origine menses,"
+    ],
+    [
+      [
+        "174"
+      ],
+      "Inlaesis catulos spectauerit undique membris,"
+    ],
+    [
+      [
+        "175"
+      ],
+      "Tunc rursus miscere sero Cerealia dona"
+    ],
+    [
+      [
+        "176"
+      ],
+      "Conueniet fortemque dari de frugibus escam,"
+    ],
+    [
+      [
+        "177"
+      ],
+      "Libera tunc primum consuescant colla ligari"
+    ],
+    [
+      [
+        "178"
+      ],
+      "Concordes et ferre gradus clausique teneri."
+    ],
+    [
+      [
+        "179"
+      ],
+      "Iam cum bis denos Phoebe reparauerit ortus,"
+    ],
+    [
+      [
+        "180"
+      ],
+      "Incipe non longo catulos producere cursu,"
+    ],
+    [
+      [
+        "181"
+      ],
+      "Sed paruae uallis spatio saeptoue nouali."
+    ],
+    [
+      [
+        "182"
+      ],
+      "His leporem praemitte manu, non uiribus aequis"
+    ],
+    [
+      [
+        "183"
+      ],
+      "Nec cursus uirtute parem, sed tarda trahentem"
+    ],
+    [
+      [
+        "184"
+      ],
+      "Membra, queant iam nunc faciles ut sumere praedas."
+    ],
+    [
+      [
+        "185"
+      ],
+      "Nec semel indulge catulis moderamina cursus,"
+    ],
+    [
+      [
+        "186"
+      ],
+      "Sed donec ualidos etiam praeuertere suescant"
+    ],
+    [
+      [
+        "187"
+      ],
+      "Exerceto diu, uenandi munera cogens"
+    ],
+    [
+      [
+        "188"
+      ],
+      "Discere et emeritae laudem uirtutis amare."
+    ],
+    [
+      [
+        "189"
+      ],
+      "Nec non consuetae norint hortamina uocis,"
+    ],
+    [
+      [
+        "190"
+      ],
+      "Seu cursus reuocent, iubeant seu tendere cursus."
+    ],
+    [
+      [
+        "191"
+      ],
+      "Quin etiam docti uictam contingere praedam"
+    ],
+    [
+      [
+        "192"
+      ],
+      "Exanimare uelint tantum, non carpere sumptam."
+    ],
+    [
+      [
+        "193"
+      ],
+      "Sic tibi ueloces catulos reparare memento"
+    ],
+    [
+      [
+        "194"
+      ],
+      "Semper et in paruos iterum protendere curas."
+    ],
+    [
+      [
+        "195"
+      ],
+      "Nam tristis morbi, scabies et sordida uenis"
+    ],
+    [
+      [
+        "196"
+      ],
+      "Saepe uenit multamque canes discrimine nullo"
+    ],
+    [
+      [
+        "197"
+      ],
+      "Dant stragem: tu sollicitos inpende labores"
+    ],
+    [
+      [
+        "198"
+      ],
+      "Et sortire gregem suffecta prole quotannis."
+    ],
+    [
+      [
+        "199"
+      ],
+      "Quin acidos Bacchi latices Tritonide oliuo"
+    ],
+    [
+      [
+        "200"
+      ],
+      "Admiscere decet catulosque canesque maritas"
+    ],
+    [
+      [
+        "201"
+      ],
+      "Unguere profuerit tepidoque ostendere soli,"
+    ],
+    [
+      [
+        "202"
+      ],
+      "Auribus et tineas candenti pellere cultro."
+    ],
+    [
+      [
+        "203"
+      ],
+      "Est etiam canibus rabies, letale periclum."
+    ],
+    [
+      [
+        "204"
+      ],
+      "Quod seu caelesti corrupto sidere manat,"
+    ],
+    [
+      [
+        "205"
+      ],
+      "Cum segnes radios tristi iaculatur ab aethra"
+    ],
+    [
+      [
+        "206"
+      ],
+      "Phoebus et attonito pallens caput exserit orbe"
+    ],
+    [
+      [
+        "207"
+      ],
+      "(Sed magis, ignicomi candentia terga leonis"
+    ],
+    [
+      [
+        "208"
+      ],
+      "Cum quatit, hoc canibus blandis inuiscerat aestus),"
+    ],
+    [
+      [
+        "209"
+      ],
+      "Exhalat seu terra sinu, seu noxius aer"
+    ],
+    [
+      [
+        "210"
+      ],
+      "Causa mali, seu cum gelidus non sufficit umor"
+    ],
+    [
+      [
+        "211"
+      ],
+      "Torrida per uenas concrescunt semina flammae:"
+    ],
+    [
+      [
+        "212"
+      ],
+      "Quicquid id est, imas agitat sub corde medullas"
+    ],
+    [
+      [
+        "213"
+      ],
+      "Inque feros rictus nigro spumante ueneno"
+    ],
+    [
+      [
+        "214"
+      ],
+      "Prosilit, insanos cogens infigere morsus."
+    ],
+    [
+      [
+        "215"
+      ],
+      "Disce igitur potus medicos curamque salubrem."
+    ],
+    [
+      [
+        "216"
+      ],
+      "Tunc uirosa tibi sumes multumque domabis"
+    ],
+    [
+      [
+        "217"
+      ],
+      "Castorea, attritu silicis lentescere cogens;"
+    ],
+    [
+      [
+        "218"
+      ],
+      "Ex ebore huc trito puluis sectoue feratur,"
+    ],
+    [
+      [
+        "219"
+      ],
+      "Admiscensque diu facies concrescere utrumque:"
+    ],
+    [
+      [
+        "220"
+      ],
+      "Mox lactis liquidos sensim superadde fluores,"
+    ],
+    [
+      [
+        "221"
+      ],
+      "Ut non cunctantes haustus infundere cornu"
+    ],
+    [
+      [
+        "222"
+      ],
+      "Inserto possis Furiasque repellere tristes"
+    ],
+    [
+      [
+        "223"
+      ],
+      "Atque iterum blandas canibus componere mentes."
+    ],
+    [
+      [
+        "224"
+      ],
+      "Sed non Spartanos tantum tantumue Molossos"
+    ],
+    [
+      [
+        "225"
+      ],
+      "Pascendum catulos: diuisa Britannia mittit"
+    ],
+    [
+      [
+        "226"
+      ],
+      "Ueloces nostrique orbis uenatibus aptos."
+    ],
+    [
+      [
+        "227"
+      ],
+      "Nec tibi Pannonicae stirpis temnatur origo,"
+    ],
+    [
+      [
+        "228"
+      ],
+      "Nec quorum proles de sanguine manat Hibero."
+    ],
+    [
+      [
+        "229"
+      ],
+      "Quin etiam siccae Libyes in finibus acres"
+    ],
+    [
+      [
+        "230"
+      ],
+      "Gignuntur catuli, quorum non spreueris usum."
+    ],
+    [
+      [
+        "231"
+      ],
+      "Quin et Tuscorum non est extrema uoluptas"
+    ],
+    [
+      [
+        "232"
+      ],
+      "Saepe canum. sit forma illis licet obsita uillo"
+    ],
+    [
+      [
+        "233"
+      ],
+      "Dissimilesque habeant catulis uelocibus artus,"
+    ],
+    [
+      [
+        "234"
+      ],
+      "Haud tamen iniocunda dabunt tibi munera praedae,"
+    ],
+    [
+      [
+        "235"
+      ],
+      "Namque et odorato noscunt uestigia prato"
+    ],
+    [
+      [
+        "236"
+      ],
+      "Atque etiam leporum secreta cubilia monstrant."
+    ],
+    [
+      [
+        "237"
+      ],
+      "Horum animos moresque simul naresque sagaces"
+    ],
+    [
+      [
+        "238"
+      ],
+      "Mox referam; nunc omnis adhuc narranda supellex"
+    ],
+    [
+      [
+        "239"
+      ],
+      "Uenandi cultusque mihi dicendus equorum."
+    ],
+    [
+      [
+        "240"
+      ],
+      "Cornipedes igitur lectos det Graecia nobis"
+    ],
+    [
+      [
+        "241"
+      ],
+      "Cappadocumque notas referat generosa propago"
+    ],
+    [
+      [
+        "242"
+      ],
+      "Armata et palmas nuper grex omnis auorum."
+    ],
+    [
+      [
+        "243"
+      ],
+      "Illis ampla satis leui sunt aequora dorso"
+    ],
+    [
+      [
+        "244"
+      ],
+      "Inmodicumque latus paruaeque ingentibus alui,"
+    ],
+    [
+      [
+        "245"
+      ],
+      "Ardua frons auresque agiles capitisque decori"
+    ],
+    [
+      [
+        "246"
+      ],
+      "Altus honos oculique uago splendore micantes,"
+    ],
+    [
+      [
+        "247"
+      ],
+      "Plurima se ualidos ceruix resupinat in armos,"
+    ],
+    [
+      [
+        "248"
+      ],
+      "Fumant umentes calida de nare uapores,"
+    ],
+    [
+      [
+        "249"
+      ],
+      "Nec pes officium standi tenet, ungula terram"
+    ],
+    [
+      [
+        "250"
+      ],
+      "Crebra ferit uirtusque artus animosa fatigat."
+    ],
+    [
+      [
+        "251"
+      ],
+      "Quin etiam gens ampla iacet trans ardua Calpes"
+    ],
+    [
+      [
+        "252"
+      ],
+      "Culmina, cornipedum late fecunda proborum."
+    ],
+    [
+      [
+        "253"
+      ],
+      "Namque ualent longos pratis intendere cursus,"
+    ],
+    [
+      [
+        "254"
+      ],
+      "Nec minor est illis Graio quam in corpore forma,"
+    ],
+    [
+      [
+        "255"
+      ],
+      "Nec non terribiles spirabile flumen anheli"
+    ],
+    [
+      [
+        "256"
+      ],
+      "Prouoluunt flatus et lumina uiuida torquent"
+    ],
+    [
+      [
+        "257"
+      ],
+      "Hinnitusque cient tremuli frenisque repugnant,"
+    ],
+    [
+      [
+        "258"
+      ],
+      "Nec segnes mulcent aures, nec crure quiescunt."
+    ],
+    [
+      [
+        "259"
+      ],
+      "Sit tibi praeterea sonipes, Maurusia tellus"
+    ],
+    [
+      [
+        "260"
+      ],
+      "Quem mittit (modo sit gentili sanguine firmus)"
+    ],
+    [
+      [
+        "261"
+      ],
+      "Quemque coloratus Mazax deserta per arua"
+    ],
+    [
+      [
+        "262"
+      ],
+      "Pauit et assiduos docuit tolerare labores."
+    ],
+    [
+      [
+        "263"
+      ],
+      "Nec pigeat, quod turpe caput, deformis et aluus"
+    ],
+    [
+      [
+        "264"
+      ],
+      "Est ollis quodque infrenes, quod liber uterque,"
+    ],
+    [
+      [
+        "265"
+      ],
+      "Quodque iubis pronos ceruix deuerberet armos."
+    ],
+    [
+      [
+        "266"
+      ],
+      "Nam flecti facilis lasciuaque colla secutus"
+    ],
+    [
+      [
+        "267"
+      ],
+      "Paret in obsequium lentae moderamine uirgae:"
+    ],
+    [
+      [
+        "268"
+      ],
+      "Verbera sunt praecepta fugae, sunt uerbera freni."
+    ],
+    [
+      [
+        "269"
+      ],
+      "Quin et promissi spatiosa per aequora campi"
+    ],
+    [
+      [
+        "270"
+      ],
+      "Cursibus adquirunt commoto sanguine uires"
+    ],
+    [
+      [
+        "271"
+      ],
+      "Paulatimque auidos comites post terga relinquunt."
+    ],
+    [
+      [
+        "272"
+      ],
+      "Haud secus effusis Neri per caerula uentis,"
+    ],
+    [
+      [
+        "273"
+      ],
+      "Cum se Threicius Boreas superextulit antro"
+    ],
+    [
+      [
+        "274"
+      ],
+      "Stridentique sono uastas exterruit undas,"
+    ],
+    [
+      [
+        "275"
+      ],
+      "Omnia turbato cesserunt flamina ponto:"
+    ],
+    [
+      [
+        "276"
+      ],
+      "Ipse pater fluctus spumanti murmure feruens"
+    ],
+    [
+      [
+        "277"
+      ],
+      "Conspicuum pelago caput eminet, omnis euntem"
+    ],
+    [
+      [
+        "278"
+      ],
+      "Nereidum mirata suo stupet aequore turba."
+    ],
+    [
+      [
+        "279"
+      ],
+      "Horum tarda uenit longi fiducia cursus,"
+    ],
+    [
+      [
+        "280"
+      ],
+      "His etiam emerito uigor est iuuenalis in aeuo."
+    ],
+    [
+      [
+        "281"
+      ],
+      "Nam quaecumque suis uirtus bene floruit annis,"
+    ],
+    [
+      [
+        "282"
+      ],
+      "Non prius est animo quam corpore passa ruinam."
+    ],
+    [
+      [
+        "283"
+      ],
+      "Pasce igitur sub uere nouo farragine molli"
+    ],
+    [
+      [
+        "284"
+      ],
+      "Cornipedes uenamque feri ueteresque labores"
+    ],
+    [
+      [
+        "285"
+      ],
+      "Effluere aspecta nigri cum labe cruoris."
+    ],
+    [
+      [
+        "286"
+      ],
+      "Mox laetae redeunt in pectora fortia uires"
+    ],
+    [
+      [
+        "287"
+      ],
+      "Et nitidos artus distento robore formant;"
+    ],
+    [
+      [
+        "288"
+      ],
+      "Mox sanguis uenis melior calet, ire uiarum"
+    ],
+    [
+      [
+        "289"
+      ],
+      "Longa uolunt latumque fuga consumere campum."
+    ],
+    [
+      [
+        "290"
+      ],
+      "Inde ubi pubentes calamos durauerit aestas"
+    ],
+    [
+      [
+        "291"
+      ],
+      "Lactentesque urens herbas siccauerit omnem"
+    ],
+    [
+      [
+        "292"
+      ],
+      "Messibus umorem culmusque armarit aristas,"
+    ],
+    [
+      [
+        "293"
+      ],
+      "Hordea tum paleasque leues praebere memento:"
+    ],
+    [
+      [
+        "294"
+      ],
+      "Puluere quin etiam puras secernere fruges"
+    ],
+    [
+      [
+        "295"
+      ],
+      "Cura sit atque toros manibus percurrere equorum,"
+    ],
+    [
+      [
+        "296"
+      ],
+      "Gaudeat ut plausu sonipes laetumque relaxet"
+    ],
+    [
+      [
+        "297"
+      ],
+      "Corpus et altores rapiat per uiscera sucos."
+    ],
+    [
+      [
+        "298"
+      ],
+      "Id curent famuli comitumque animosa iuuentus."
+    ],
+    [
+      [
+        "299"
+      ],
+      "Nec non et casses idem uenatibus aptos"
+    ],
+    [
+      [
+        "300"
+      ],
+      "Atque plagas longoque meantia retia tractu"
+    ],
+    [
+      [
+        "301"
+      ],
+      "Addiscant raris semper contexere nodis"
+    ],
+    [
+      [
+        "302"
+      ],
+      "Et seruare modum maculis linoque tenaci."
+    ],
+    [
+      [
+        "303"
+      ],
+      "Linea quin etiam, magnos circumdare saltus"
+    ],
+    [
+      [
+        "304"
+      ],
+      "Quae possit uolucresque metu concludere praedas,"
+    ],
+    [
+      [
+        "305"
+      ],
+      "Digerat innexas non una ex alite pinnas."
+    ],
+    [
+      [
+        "306"
+      ],
+      "Namque ursos magnosque sues ceruosque fugaces"
+    ],
+    [
+      [
+        "307"
+      ],
+      "Et uulpes acresque lupos ceu fulgura caeli"
+    ],
+    [
+      [
+        "308"
+      ],
+      "Terrificant linique uetant transcendere saeptum."
+    ],
+    [
+      [
+        "309"
+      ],
+      "Has igitur uario semper fucare ueneno"
+    ],
+    [
+      [
+        "310"
+      ],
+      "Curabis niueisque alios miscere colores"
+    ],
+    [
+      [
+        "311"
+      ],
+      "Alternosque metus subtegmine tendere longo."
+    ],
+    [
+      [
+        "312"
+      ],
+      "Dat tibi pinnarum terrentia milia uultur,"
+    ],
+    [
+      [
+        "313"
+      ],
+      "Dat Libye, magnarum auium fecunda creatrix,"
+    ],
+    [
+      [
+        "314"
+      ],
+      "Dantque grues cycnique senes et candidus anser,"
+    ],
+    [
+      [
+        "315"
+      ],
+      "Dant quae fluminibus crassisque paludibus errant"
+    ],
+    [
+      [
+        "316"
+      ],
+      "Pellitosque pedes stagnanti gurgite tingunt."
+    ],
+    [
+      [
+        "317"
+      ],
+      "Hinc mage puniceas natiuo munere sumes:"
+    ],
+    [
+      [
+        "318"
+      ],
+      "Namque illic sine fine greges florentibus alis"
+    ],
+    [
+      [
+        "319"
+      ],
+      "Inuenies auium suauique rubescere luto"
+    ],
+    [
+      [
+        "320"
+      ],
+      "Et sparsos passim tergo uernare colores."
+    ],
+    [
+      [
+        "321"
+      ],
+      "His ita dispositis hiemis sub tempus aquosae"
+    ],
+    [
+      [
+        "322"
+      ],
+      "Incipe ueloces catulos inmittere pratis,"
+    ],
+    [
+      [
+        "323"
+      ],
+      "Incipe cornipedes latos agitare per agros."
+    ],
+    [
+      [
+        "324"
+      ],
+      "Venemur dum mane nouum, dum mollia prata"
+    ],
+    [
+      [
+        "325"
+      ],
+      "Nocturnis calcata feris uestigia seruant."
+    ]
+  ]
+}

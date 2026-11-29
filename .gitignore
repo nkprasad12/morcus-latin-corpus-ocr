@@ -1,0 +1,14 @@
+# Raw scans, OCR intermediates, and standalone base64 review HTMLs
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.pdf
+*.tsv
+*_review.html
+data/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

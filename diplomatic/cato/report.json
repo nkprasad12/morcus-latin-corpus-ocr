@@ -1,0 +1,117 @@
+{
+  "work": "cato",
+  "works": [
+    "ocr-disticha-catonis"
+  ],
+  "counts": {
+    "total_lines": 478,
+    "agreed": 477,
+    "s4_auto": 0,
+    "adj_A": 1,
+    "adj_B": 0,
+    "adj_OWN": 0,
+    "adj_UNSURE": 0,
+    "adj_MISSING": 0,
+    "picked_H": 1,
+    "picked_O": 0
+  },
+  "agree_pct": 99.79,
+  "planted_s1": {
+    "right": 6,
+    "total": 6,
+    "wrong": 0,
+    "unsure": 0,
+    "details": [
+      {
+        "id": "p218-01",
+        "page": "p218",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p220-01",
+        "page": "p220",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p222-01",
+        "page": "p222",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p226-01",
+        "page": "p226",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p233-01",
+        "page": "p233",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p236-01",
+        "page": "p236",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      }
+    ]
+  },
+  "morceus_oov": {
+    "total_unique": 1625,
+    "oov_count": 23,
+    "oov": [
+      "Absentum",
+      "Nolito",
+      "Quantumcumque",
+      "Quemlibet",
+      "Subcumbat",
+      "adcommodet",
+      "bruta",
+      "conlaudes",
+      "conmittere",
+      "conpescere",
+      "contempnere",
+      "derunt",
+      "desse",
+      "dest",
+      "enimst",
+      "fercla",
+      "inest",
+      "nolito",
+      "obsunt",
+      "quaesisti",
+      "temet",
+      "tempseris",
+      "tibist"
+    ],
+    "total_tokens": 2939
+  },
+  "dispute_cards": 1,
+  "agreed_qa_cards": 25,
+  "human_review": {
+    "reviewed_at": "2026-11-29",
+    "disputes_reviewed": 1,
+    "human_overrides": [
+      {
+        "id": "p232-01",
+        "page": "p232",
+        "line_idx": 1,
+        "action": "O",
+        "from": "ADJ_H",
+        "to": "HUMAN_O"
+      }
+    ],
+    "agreed_qa_reviewed": 25,
+    "agreed_qa_accepted": 25
+  }
+}

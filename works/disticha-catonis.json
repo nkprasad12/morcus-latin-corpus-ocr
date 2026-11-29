@@ -1,0 +1,1919 @@
+{
+  "workId": "ocr-disticha-catonis",
+  "phiId": "LAT1351.001",
+  "author": "Cato (Disticha Catonis)",
+  "title": "Disticha Catonis",
+  "subtitle": "Collectio Vulgaris, Appendix Turicensis et Veronensis, Collectio Monostichorum, Ex Columbano",
+  "language": "la",
+  "edition": {
+    "editor": "Emil Baehrens",
+    "title": "Poetae Latini Minores, Vol. III",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1881,
+    "pages": "214-240",
+    "sourceUrl": "https://archive.org/details/poetaelatinimino34baeh",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-11-29",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.79,
+    "disputes": 1,
+    "humanOverrides": 1,
+    "agreedQaSampleSize": 25
+  },
+  "textParts": [
+    "section",
+    "item",
+    "line"
+  ],
+  "sectionHeadings": {
+    "praef": {
+      "title": "I. Collectio Distichorum Uulgaris — Epistula",
+      "startPage": "p214"
+    },
+    "sent": {
+      "title": "Breves Sententiae",
+      "startPage": "p215"
+    },
+    "1": {
+      "title": "Liber I",
+      "startPage": "p216"
+    },
+    "2": {
+      "title": "Liber II",
+      "startPage": "p222"
+    },
+    "3": {
+      "title": "Liber III",
+      "startPage": "p226"
+    },
+    "4": {
+      "title": "Liber IV",
+      "startPage": "p229"
+    },
+    "app": {
+      "title": "II. Codicum Turicensis et Veronensis Appendix",
+      "startPage": "p235"
+    },
+    "mon": {
+      "title": "III. Collectio Monostichorum",
+      "startPage": "p236"
+    },
+    "columb": {
+      "title": "IV. Ex Columbano quae uidentur Catonis esse",
+      "startPage": "p240"
+    }
+  },
+  "rows": [
+    [
+      "praef.1",
+      "[Cum animaduerterem, quam plurimos grauiter in uia morum errare, succurrendum opinioni eorum et consulendum famae existimaui, maxime ut gloriose uiuerent et honorem contingerent. nunc te, fili karissime, docebo, quo pacto morem animi tui conponas. igitur praecepta mea ita legito, ut intellegas. legere enim et non intellegere neclegere est."
+    ],
+    [
+      "sent.1",
+      "Deo supplica."
+    ],
+    [
+      "sent.2",
+      "Parentes ama."
+    ],
+    [
+      "sent.3",
+      "Cognatos cole."
+    ],
+    [
+      "sent.4",
+      "Datum serua."
+    ],
+    [
+      "sent.5",
+      "Foro parce."
+    ],
+    [
+      "sent.6",
+      "Cum bonis ambula."
+    ],
+    [
+      "sent.7",
+      "Antequam uoceris, ne accesseris."
+    ],
+    [
+      "sent.8",
+      "Mundus esto."
+    ],
+    [
+      "sent.9",
+      "Saluta libenter."
+    ],
+    [
+      "sent.10",
+      "Maiori concede."
+    ],
+    [
+      "sent.11",
+      "Magistratum metue."
+    ],
+    [
+      "sent.12",
+      "Verecundiam serua."
+    ],
+    [
+      "sent.13",
+      "Rem tuam custodi."
+    ],
+    [
+      "sent.14",
+      "Diligentiam adhibe."
+    ],
+    [
+      "sent.15",
+      "Familiam cura."
+    ],
+    [
+      "sent.16",
+      "Mutuum da."
+    ],
+    [
+      "sent.17",
+      "Cui des, uideto."
+    ],
+    [
+      "sent.18",
+      "Conuiuare raro."
+    ],
+    [
+      "sent.19",
+      "Quod satis est, dormi."
+    ],
+    [
+      "sent.20",
+      "Coniugem ama."
+    ],
+    [
+      "sent.21",
+      "Iusiurandum serua."
+    ],
+    [
+      "sent.22",
+      "Uino tempera."
+    ],
+    [
+      "sent.23",
+      "Pugna pro patria."
+    ],
+    [
+      "sent.24",
+      "Nihil temere credideris."
+    ],
+    [
+      "sent.25",
+      "Meretricem fuge."
+    ],
+    [
+      "sent.26",
+      "Libros lege."
+    ],
+    [
+      "sent.27",
+      "Quae legeris, memento."
+    ],
+    [
+      "sent.28",
+      "Liberos erudi."
+    ],
+    [
+      "sent.29",
+      "Blandus esto."
+    ],
+    [
+      "sent.30",
+      "Irascere ob rem grauem."
+    ],
+    [
+      "sent.31",
+      "Neminem riseris."
+    ],
+    [
+      "sent.32",
+      "In iudicio adesto."
+    ],
+    [
+      "sent.33",
+      "Ad praetorium stato."
+    ],
+    [
+      "sent.34",
+      "Consultus esto."
+    ],
+    [
+      "sent.35",
+      "Virtute utere."
+    ],
+    [
+      "sent.36",
+      "Trocho lude."
+    ],
+    [
+      "sent.37",
+      "Aleam fuge."
+    ],
+    [
+      "sent.38",
+      "Litteras disce."
+    ],
+    [
+      "sent.39",
+      "Bono benefacito."
+    ],
+    [
+      "sent.40",
+      "Tute consule."
+    ],
+    [
+      "sent.41",
+      "Maledicus ne esto."
+    ],
+    [
+      "sent.42",
+      "Existimationem retine."
+    ],
+    [
+      "sent.43",
+      "Aequum iudica."
+    ],
+    [
+      "sent.44",
+      "Nihil mentire."
+    ],
+    [
+      "sent.45",
+      "Iracundiam rege."
+    ],
+    [
+      "sent.46",
+      "Parentem patientia uince."
+    ],
+    [
+      "sent.47",
+      "Minorem ne contempseris."
+    ],
+    [
+      "sent.48",
+      "Nihil arbitrio uirium feceris."
+    ],
+    [
+      "sent.49",
+      "Patere legem, quam ipse tuleris."
+    ],
+    [
+      "sent.50",
+      "Benefici accepti esto memor."
+    ],
+    [
+      "sent.51",
+      "Pauca in conuiuio loquere."
+    ],
+    [
+      "sent.52",
+      "Miserum noli inridere."
+    ],
+    [
+      "sent.53",
+      "Minime iudica."
+    ],
+    [
+      "sent.54",
+      "Alienum noli concupiscere."
+    ],
+    [
+      "sent.55",
+      "Illud adgredere, quod iustum est."
+    ],
+    [
+      "sent.56",
+      "Libenter amorem ferto."
+    ],
+    [
+      "sent.57",
+      "Liberalibus stude.]"
+    ],
+    [
+      "1.1.1",
+      "Si deus est animus, nobis ut carmina dicunt,"
+    ],
+    [
+      "1.1.2",
+      "Hic tibi praecipue sit pura mente colendus."
+    ],
+    [
+      "1.2.1",
+      "Plus uigila semper neu somno deditus esto;"
+    ],
+    [
+      "1.2.2",
+      "Nam diuturna quies uitiis alimenta ministrat."
+    ],
+    [
+      "1.3.1",
+      "Uirtutem primam esse puto, conpescere linguam:"
+    ],
+    [
+      "1.3.2",
+      "Proximus ille deo est, qui scit ratione tacere."
+    ],
+    [
+      "1.4.1",
+      "Sperne repugnando tibi tu contrarius esse:"
+    ],
+    [
+      "1.4.2",
+      "Conueniet nulli, qui secum dissidet ipse."
+    ],
+    [
+      "1.5.1",
+      "Si uitam inspicias hominum, si denique mores,"
+    ],
+    [
+      "1.5.2",
+      "Cum culpant alios: nemo sine crimine uiuit."
+    ],
+    [
+      "1.6.1",
+      "Quae nocitura tenes, quamuis sint cara, relinque:"
+    ],
+    [
+      "1.6.2",
+      "Utilitas opibus praeponi tempore debet."
+    ],
+    [
+      "1.7.1",
+      "Clemens et constans, ut res expostulat, esto:"
+    ],
+    [
+      "1.7.2",
+      "Temporibus mores sapiens sine crimine mutat."
+    ],
+    [
+      "1.8.1",
+      "Nil temere uxori de seruis crede querenti:"
+    ],
+    [
+      "1.8.2",
+      "Semper enim mulier quem coniux diligit odit."
+    ],
+    [
+      "1.9.1",
+      "Cum moneas aliquem nec se uelit ille moneri,"
+    ],
+    [
+      "1.9.2",
+      "Si tibi sit carus, noli desistere coeptis."
+    ],
+    [
+      "1.10.1",
+      "Contra uerbosos noli contendere uerbis:"
+    ],
+    [
+      "1.10.2",
+      "Sermo datur cunctis, animi sapientia paucis."
+    ],
+    [
+      "1.11.1",
+      "Dilige sic alios, ut sis tibi carus amicus;"
+    ],
+    [
+      "1.11.2",
+      "Sic bonus esto bonis, ne te mala damna sequantur."
+    ],
+    [
+      "1.12.1",
+      "Rumores fuge neu studeas nouus auctor haberi;"
+    ],
+    [
+      "1.12.2",
+      "Nam nulli tacuisse nocet, nocet esse locutum."
+    ],
+    [
+      "1.13.1",
+      "Spem tibi polliciti certam promittere noli:"
+    ],
+    [
+      "1.13.2",
+      "Rara fides ideo est, quia multi multa locuntur."
+    ],
+    [
+      "1.14.1",
+      "Cum te aliquis laudat, iudex tuus esse memento;"
+    ],
+    [
+      "1.14.2",
+      "Plus aliis de te quam tu tibi credere noli."
+    ],
+    [
+      "1.15.1",
+      "Officium alterius multis narrare memento;"
+    ],
+    [
+      "1.15.2",
+      "At quaecumque aliis benefeceris ipse, sileto."
+    ],
+    [
+      "1.16.1",
+      "Multorum cum facta senex et dicta reprendis,"
+    ],
+    [
+      "1.16.2",
+      "Fac tibi succurrant, iuuenis quae feceris ipse."
+    ],
+    [
+      "1.17.1",
+      "Ne cures, si quis tacito sermone loquatur:"
+    ],
+    [
+      "1.17.2",
+      "Conscius ipse sibi de se putat omnia dici."
+    ],
+    [
+      "1.18.1",
+      "Cum fueris felix, quae sunt aduersa caueto:"
+    ],
+    [
+      "1.18.2",
+      "Non eodem cursu respondent ultima primis."
+    ],
+    [
+      "1.19.1",
+      "Cum dubia et fragilis nobis sit uita tributa,"
+    ],
+    [
+      "1.19.2",
+      "In morte alterius spem tu tibi ponere noli."
+    ],
+    [
+      "1.20.1",
+      "Exiguum munus cum dat tibi pauper amicus,"
+    ],
+    [
+      "1.20.2",
+      "Accipito laetus, plene et laudare memento."
+    ],
+    [
+      "1.21.1",
+      "Infantem nudum cum te natura crearit,"
+    ],
+    [
+      "1.21.2",
+      "Paupertatis onus patienter ferre memento."
+    ],
+    [
+      "1.22.1",
+      "Ne timeas illam, quae uitae est ultima finis:"
+    ],
+    [
+      "1.22.2",
+      "Qui mortem metuit, quod uiuit, perdit id ipsum."
+    ],
+    [
+      "1.23.1",
+      "Si tibi pro meritis nemo succurrit amicus,"
+    ],
+    [
+      "1.23.2",
+      "Incusare deos noli, sed te ipse coerce."
+    ],
+    [
+      "1.24.1",
+      "Ne tibi quid desit, quod quaesisti, utere parce;"
+    ],
+    [
+      "1.24.2",
+      "Utque, quod est, serues, semper tibi desse putato."
+    ],
+    [
+      "1.25.1",
+      "Quod dare non possis, uerbis promittere noli,"
+    ],
+    [
+      "1.25.2",
+      "Ne sis uentosus, dum uir bonus esse uideris."
+    ],
+    [
+      "1.26.1",
+      "Qui simulat uerbis nec corde est fidus amicus,"
+    ],
+    [
+      "1.26.2",
+      "Tu quoque fac simules: sic ars deluditur arte."
+    ],
+    [
+      "1.27.1",
+      "Noli homines blando nimium sermone probare:"
+    ],
+    [
+      "1.27.2",
+      "Fistula dulce canit, uolucrem dum decipit auceps."
+    ],
+    [
+      "1.28.1",
+      "Cum tibi sint nati nec opes, tunc artibus illos"
+    ],
+    [
+      "1.28.2",
+      "Instrue, quo possint inopem defendere uitam."
+    ],
+    [
+      "1.29.1",
+      "Quod uile est, carum, quod carum, uile putato:"
+    ],
+    [
+      "1.29.2",
+      "Sic tu nec cupidus nec auarus nosceris ulli."
+    ],
+    [
+      "1.30.1",
+      "Quae culpare soles, ea tu ne feceris ipse:"
+    ],
+    [
+      "1.30.2",
+      "Turpe est doctori, cum culpa redarguat ipsum."
+    ],
+    [
+      "1.31.1",
+      "Quod iustum est petito uel quod uideatur honestum;"
+    ],
+    [
+      "1.31.2",
+      "Nam stultum petere est quod possit iure negari."
+    ],
+    [
+      "1.32.1",
+      "Ignotum notis noli praeponere amicis:"
+    ],
+    [
+      "1.32.2",
+      "Cognita iudicio constant, incognita casu."
+    ],
+    [
+      "1.33.1",
+      "Cum dubia in certis uersetur uita periclis,"
+    ],
+    [
+      "1.33.2",
+      "Pro lucro tibi pone diem, quicumque sequetur."
+    ],
+    [
+      "1.34.1",
+      "Uincere cum possis, interdum cede sodali,"
+    ],
+    [
+      "1.34.2",
+      "Obsequio quoniam dulces retinentur amici."
+    ],
+    [
+      "1.35.1",
+      "Ne dubita, cum magna petes, inpendere parua:"
+    ],
+    [
+      "1.35.2",
+      "His etenim pressos contingit gloria raro."
+    ],
+    [
+      "1.36.1",
+      "Litem inferre caue, cum quo tibi gratia iuncta est:"
+    ],
+    [
+      "1.36.2",
+      "Ira odium generat, concordia nutrit amorem."
+    ],
+    [
+      "1.37.1",
+      "Seruorum culpa cum te dolor urguet in iram,"
+    ],
+    [
+      "1.37.2",
+      "Ipse tibi moderare, tuis ut parcere possis."
+    ],
+    [
+      "1.38.1",
+      "Quem superare potes, interdum uince ferendo;"
+    ],
+    [
+      "1.38.2",
+      "Maxima enimst hominum semper patientia uirtus."
+    ],
+    [
+      "1.39.1",
+      "Conserua potius, quae sunt iam parta, labore:"
+    ],
+    [
+      "1.39.2",
+      "Cum labor in damno est, crescit mortalis egestas."
+    ],
+    [
+      "1.40.1",
+      "Dapsilis interdum notis et largus amicis"
+    ],
+    [
+      "1.40.2",
+      "Cum fueris, dando semper tibi proximus esto."
+    ],
+    [
+      "2.praef.1",
+      "[Telluris si forte uelis cognoscere cultus,"
+    ],
+    [
+      "2.praef.2",
+      "Uergilium legito; quodsi mage nosse laboras"
+    ],
+    [
+      "2.praef.3",
+      "Herbarum uires, Macer haec tibi carmina dicit;"
+    ],
+    [
+      "2.praef.4",
+      "Si Romana cupis et Punica noscere bella,"
+    ],
+    [
+      "2.praef.5",
+      "Lucanum quaeres, qui Martis praelia dixit;"
+    ],
+    [
+      "2.praef.6",
+      "Si quid amare libet uel discere amare legendo,"
+    ],
+    [
+      "2.praef.7",
+      "Nasonem petito; sin autem cura tibi haec est,"
+    ],
+    [
+      "2.praef.8",
+      "Ut sapiens uiuas, audi quae discere possis,"
+    ],
+    [
+      "2.praef.9",
+      "Per quae semotum uitiis deducitur aeuum:"
+    ],
+    [
+      "2.praef.10",
+      "Ergo ades et quae sit sapientia disce legendo.]"
+    ],
+    [
+      "2.1.1",
+      "Si potes, ignotis etiam prodesse memento:"
+    ],
+    [
+      "2.1.2",
+      "Utilius regno est, meritis adquirere amicos."
+    ],
+    [
+      "2.2.1",
+      "An di sint caelumque regant, ne quaere doceri:"
+    ],
+    [
+      "2.2.2",
+      "Cum sis mortalis, quae sunt mortalia, cura."
+    ],
+    [
+      "2.3.1",
+      "Linque metum leti; nam stultum est tempore in omni,"
+    ],
+    [
+      "2.3.2",
+      "Dum mortem metuas, amittere gaudia uitae."
+    ],
+    [
+      "2.4.1",
+      "Iratus de re incerta contendere noli:"
+    ],
+    [
+      "2.4.2",
+      "Inpedit ira animum, ne possis cernere uerum."
+    ],
+    [
+      "2.5.1",
+      "Fac sumptum propere, cum res desiderat ipsa;"
+    ],
+    [
+      "2.5.2",
+      "Dandum etenim est aliquid, dum tempus postulat aut res."
+    ],
+    [
+      "2.6.1",
+      "Quod nimium est fugito, paruo gaudere memento:"
+    ],
+    [
+      "2.6.2",
+      "Tuta mage est puppis, modico quae flumine fertur."
+    ],
+    [
+      "2.7.1",
+      "Quod pudeat, socios prudens celare memento,"
+    ],
+    [
+      "2.7.2",
+      "Ne plures culpent id quod tibi displicet uni."
+    ],
+    [
+      "2.8.1",
+      "Nolo putes prauos homines peccata lucrari:"
+    ],
+    [
+      "2.8.2",
+      "Tempore si peccata latent, et tempore parent."
+    ],
+    [
+      "2.9.1",
+      "Corporis exigui uires contemnere noli:"
+    ],
+    [
+      "2.9.2",
+      "Consilio pollet, cui uim natura negauit."
+    ],
+    [
+      "2.10.1",
+      "Cui scieris non esse parem, pro tempore cede:"
+    ],
+    [
+      "2.10.2",
+      "Uictorem a uicto superari saepe uidemus."
+    ],
+    [
+      "2.11.1",
+      "Aduersum notum noli contendere uerbis:"
+    ],
+    [
+      "2.11.2",
+      "Lis uerbis minimis interdum maxima crescit."
+    ],
+    [
+      "2.12.1",
+      "Quid deus intendat, noli perquirere sorte:"
+    ],
+    [
+      "2.12.2",
+      "Quid statuat de te, sine te deliberat ille."
+    ],
+    [
+      "2.13.1",
+      "Inuidiam nimio cultu uitare memento:"
+    ],
+    [
+      "2.13.2",
+      "Quae si non laedit, tamen hanc sufferre molestum est."
+    ],
+    [
+      "2.14.1",
+      "Forti animo ferto, cum sis damnatus inique:"
+    ],
+    [
+      "2.14.2",
+      "Nemo diu gaudet, qui iudice uincit iniquo."
+    ],
+    [
+      "2.15.1",
+      "Litis praeteritae noli maledicta referre:"
+    ],
+    [
+      "2.15.2",
+      "Post inimicitias iram meminisse malorum est."
+    ],
+    [
+      "2.16.1",
+      "Nec te conlaudes nec te culpaueris ipse;"
+    ],
+    [
+      "2.16.2",
+      "Hoc faciunt stulti, quos gloria uexat inanis."
+    ],
+    [
+      "2.17.1",
+      "Utere quaesitis modice: cum sumptus abundat,"
+    ],
+    [
+      "2.17.2",
+      "Labitur exiguo, quod partum est tempore longo."
+    ],
+    [
+      "2.18.1",
+      "Insipiens esto, cum tempus postulat ipsum:"
+    ],
+    [
+      "2.18.2",
+      "Stultitiam simulare ioco, cum tempore laus est."
+    ],
+    [
+      "2.19.1",
+      "Luxuriam fugito, simul et uitare memento"
+    ],
+    [
+      "2.19.2",
+      "Crimen auaritiae; nam sunt contraria famae."
+    ],
+    [
+      "2.20.1",
+      "Nolito quaedam referenti credere saepe:"
+    ],
+    [
+      "2.20.2",
+      "Exigua est tribuenda fides, qui multa locuntur."
+    ],
+    [
+      "2.21.1",
+      "Quae potus peccas, ignoscere tu tibi noli;"
+    ],
+    [
+      "2.21.2",
+      "Nam crimen uini nullum est, sed culpa bibentis."
+    ],
+    [
+      "2.22.1",
+      "Consilium arcanum tacito committe sodali,"
+    ],
+    [
+      "2.22.2",
+      "Corporis auxilium medico committe fideli."
+    ],
+    [
+      "2.23.1",
+      "Successus nolito indigni ferre moleste:"
+    ],
+    [
+      "2.23.2",
+      "Indulget Fortuna malis, ut uincere possit."
+    ],
+    [
+      "2.24.1",
+      "Prospice, qui ueniant casus, hos esse ferendos:"
+    ],
+    [
+      "2.24.2",
+      "Nam leuius laedit, quidquid praeuidimus ante."
+    ],
+    [
+      "2.25.1",
+      "Rebus in aduersis animum submittere noli:"
+    ],
+    [
+      "2.25.2",
+      "Spem retine; spes una hominem nec morte relinquit."
+    ],
+    [
+      "2.26.1",
+      "Rem, tibi quam noris aptam, dimittere noli:"
+    ],
+    [
+      "2.26.2",
+      "Fronte capillata, post est Occasio calua."
+    ],
+    [
+      "2.27.1",
+      "Quod sequitur specta quodque imminet ante uideto:"
+    ],
+    [
+      "2.27.2",
+      "Illum imitare deum, partem qui spectat utramque."
+    ],
+    [
+      "2.28.1",
+      "Fortius ut ualeas, interdum parcior esto:"
+    ],
+    [
+      "2.28.2",
+      "Pauca uoluptati debentur, plura saluti."
+    ],
+    [
+      "2.29.1",
+      "Iudicium populi numquam contempseris unus:"
+    ],
+    [
+      "2.29.2",
+      "Ne nulli placeas, dum uis contempnere multos."
+    ],
+    [
+      "2.30.1",
+      "Sit tibi praecipue, quod primum est, cura salutis;"
+    ],
+    [
+      "2.30.2",
+      "Tempora nec culpes, cum sit tibi causa doloris."
+    ],
+    [
+      "2.31.1",
+      "Somnia ne cures; nam mens humana quod optat,"
+    ],
+    [
+      "2.31.2",
+      "Dum uigilat, uerum per somnum cernit id ipsum."
+    ],
+    [
+      "3.praef.1",
+      "[Hoc quicumque uolet carmen cognoscere lector,"
+    ],
+    [
+      "3.praef.2",
+      "Cum praecepta ferat quae sunt gratissima uitae,"
+    ],
+    [
+      "3.praef.3",
+      "Commoda multa feret; sin autem spreuerit illud,"
+    ],
+    [
+      "3.praef.4",
+      "Non me scriptorem, sed se fastidiet ipse.]"
+    ],
+    [
+      "3.1.1",
+      "Instrue praeceptis animum, ne discere cessa;"
+    ],
+    [
+      "3.1.2",
+      "Nam sine doctrina uita est quasi mortis imago."
+    ],
+    [
+      "3.2.1",
+      "Cum recte uiuas, ne cures uerba malorum:"
+    ],
+    [
+      "3.2.2",
+      "Arbitrii non est nostri, quid quisque loquatur."
+    ],
+    [
+      "3.3.1",
+      "Productus testis, saluo tamen ante pudore,"
+    ],
+    [
+      "3.3.2",
+      "Quantumcumque potes, celato crimen amici."
+    ],
+    [
+      "3.4.1",
+      "Sermones blandos blaesosque cauere memento:"
+    ],
+    [
+      "3.4.2",
+      "Simplicitas ueri forma est, laus ficta loquentis."
+    ],
+    [
+      "3.5.1",
+      "Segnitiem fugito, quae uitae ignauia fertur;"
+    ],
+    [
+      "3.5.2",
+      "Nam cum animus languet, consumit inertia corpus."
+    ],
+    [
+      "3.6.1",
+      "Interpone tuis interdum gaudia curis,"
+    ],
+    [
+      "3.6.2",
+      "Ut possis animo quemuis sufferre laborem."
+    ],
+    [
+      "3.7.1",
+      "Alterius dictum aut factum ne carpseris umquam,"
+    ],
+    [
+      "3.7.2",
+      "Exemplo simili ne te derideat alter."
+    ],
+    [
+      "3.8.1",
+      "Quod tibi sors dederit tabulis suprema notato,"
+    ],
+    [
+      "3.8.2",
+      "Augendo serua, ne sis quem fama loquatur."
+    ],
+    [
+      "3.9.1",
+      "Cum tibi diuitiae superant in fine senectae,"
+    ],
+    [
+      "3.9.2",
+      "Munificus facito uiuas, non parcus, amicis."
+    ],
+    [
+      "3.10.1",
+      "Utile consilium dominus ne despice serui:"
+    ],
+    [
+      "3.10.2",
+      "Si prodest, sensum nullius tempseris umquam."
+    ],
+    [
+      "3.11.1",
+      "Rebus et in censu si non est quod fuit ante,"
+    ],
+    [
+      "3.11.2",
+      "Fac uiuas contentus eo quod tempora praebent."
+    ],
+    [
+      "3.12.1",
+      "Uxorem fuge ne ducas sub nomine dotis,"
+    ],
+    [
+      "3.12.2",
+      "Nec retinere uelis, si coeperit esse molesta."
+    ],
+    [
+      "3.13.1",
+      "Multorum disce exemplo, quae facta sequaris,"
+    ],
+    [
+      "3.13.2",
+      "Quae fugias: uita est nobis aliena magistra."
+    ],
+    [
+      "3.14.1",
+      "Quod potes, id temptato, operis ne pondere pressus"
+    ],
+    [
+      "3.14.2",
+      "Subcumbat labor et frustra inceptata relinquas."
+    ],
+    [
+      "3.15.1",
+      "Quod factum scis non recte, nolito silere,"
+    ],
+    [
+      "3.15.2",
+      "Ne uideare malos uelle inritare tacendo."
+    ],
+    [
+      "3.16.1",
+      "Iudicis auxilium sub iniqua lite rogato:"
+    ],
+    [
+      "3.16.2",
+      "Ipsae etiam leges cupiunt ut iure rogentur."
+    ],
+    [
+      "3.17.1",
+      "Quod merito pateris, patienter ferre memento,"
+    ],
+    [
+      "3.17.2",
+      "Cumque reus tibi sis, ipsum te iudice damna."
+    ],
+    [
+      "3.18.1",
+      "Multa legas facito, tum lectis neglege multa;"
+    ],
+    [
+      "3.18.2",
+      "Nam miranda canunt, sed non credenda poetae."
+    ],
+    [
+      "3.19.1",
+      "Inter conuiuas fac sis sermone modestus,"
+    ],
+    [
+      "3.19.2",
+      "Ne dicare loquax, cum uis urbanus haberi."
+    ],
+    [
+      "3.20.1",
+      "Coniugis iratae noli tu uerba timere;"
+    ],
+    [
+      "3.20.2",
+      "Nam lacrimis struit insidias, cum femina plorat."
+    ],
+    [
+      "3.21.1",
+      "Utere quaesitis, sed ne uidearis abuti:"
+    ],
+    [
+      "3.21.2",
+      "Qui sua consumunt, cum dest, aliena secuntur."
+    ],
+    [
+      "3.22.1",
+      "Fac tibi proponas, mortem non esse timendam:"
+    ],
+    [
+      "3.22.2",
+      "Quae bona si non est, finis tamen illa malorum est."
+    ],
+    [
+      "3.23.1",
+      "Uxoris linguam, si frugi est, ferre memento;"
+    ],
+    [
+      "3.23.2",
+      "Namque malum est, non uelle pati nec posse tacere."
+    ],
+    [
+      "3.24.1",
+      "Aequa diligito caros pietate parentes,"
+    ],
+    [
+      "3.24.2",
+      "Nec matrem offendas, dum uis bonus esse parenti."
+    ],
+    [
+      "4.praef.1",
+      "[Semotam a curis si uis producere uitam"
+    ],
+    [
+      "4.praef.2",
+      "Nec uitiis haerere animi, quae moribus obsunt,"
+    ],
+    [
+      "4.praef.3",
+      "Haec praecepta tibi saepe esse legenda memento:"
+    ],
+    [
+      "4.praef.4",
+      "Inuenies, quo te possis mutare, magistrum.]"
+    ],
+    [
+      "4.1.1",
+      "Despice diuitias, si uis animo esse beatus;"
+    ],
+    [
+      "4.1.2",
+      "Quas qui suspiciunt, mendicant semper auari."
+    ],
+    [
+      "4.2.1",
+      "Commoda naturae nullo tibi tempore derunt,"
+    ],
+    [
+      "4.2.2",
+      "Si contentus eo fueris quod postulat usus."
+    ],
+    [
+      "4.3.1",
+      "Cum sis incautus nec rem ratione gubernes,"
+    ],
+    [
+      "4.3.2",
+      "Noli Fortunam, quae non est, dicere caecam."
+    ],
+    [
+      "4.4.1",
+      "Dilige olens nardum, sed parce; defuge odorem,"
+    ],
+    [
+      "4.4.2",
+      "Quem nemo sanctus nec honestus captat habere."
+    ],
+    [
+      "4.5.1",
+      "Cum fueris locuples, corpus curare memento:"
+    ],
+    [
+      "4.5.2",
+      "Aeger diues habet nummos, se non habet ipsum."
+    ],
+    [
+      "4.6.1",
+      "Uerbera cum tuleris discens aliquando magistri,"
+    ],
+    [
+      "4.6.2",
+      "Fer patris imperium, cum uerbis exit in iram."
+    ],
+    [
+      "4.7.1",
+      "Res age quae prosunt; rursus uitare memento,"
+    ],
+    [
+      "4.7.2",
+      "In quis error inest nec spes est certa laboris."
+    ],
+    [
+      "4.8.1",
+      "Quod donare potes, gratis concede roganti;"
+    ],
+    [
+      "4.8.2",
+      "Nam recte fecisse bonis, in parte lucrorum est."
+    ],
+    [
+      "4.9.1",
+      "Quod tibi suspectum est, confestim discute quid sit;"
+    ],
+    [
+      "4.9.2",
+      "Namque solent, primo quae sunt neclecta, nocere."
+    ],
+    [
+      "4.10.1",
+      "Cum te detineat Ueneris damnosa libido,"
+    ],
+    [
+      "4.10.2",
+      "Indulgere gulae noli, quae uentris amica est."
+    ],
+    [
+      "4.11.1",
+      "Cum tibi praeponas animalia bruta timore,"
+    ],
+    [
+      "4.11.2",
+      "Unum hominem scito tibi praecipue esse timendum."
+    ],
+    [
+      "4.12.1",
+      "Cum tibi praeualidae fuerint in corpore uires,"
+    ],
+    [
+      "4.12.2",
+      "Fac sapias: sic tu poteris uir fortis haberi."
+    ],
+    [
+      "4.13.1",
+      "Auxilium a notis petito, si forte labores;"
+    ],
+    [
+      "4.13.2",
+      "Nec quisquam melior medicus quam fidus amicus."
+    ],
+    [
+      "4.14.1",
+      "Cum sis ipse nocens, moritur cur uictima pro te?"
+    ],
+    [
+      "4.14.2",
+      "Stultitia est morte alterius sperare salutem."
+    ],
+    [
+      "4.15.1",
+      "Cum tibi uel socium uel fidum quaeris amicum,"
+    ],
+    [
+      "4.15.2",
+      "Non tibi fortuna est hominis sed uita petenda."
+    ],
+    [
+      "4.16.1",
+      "Utere quaesitis opibus, fuge nomen auari:"
+    ],
+    [
+      "4.16.2",
+      "Quid tibi diuitias, si semper pauper abundes?"
+    ],
+    [
+      "4.17.1",
+      "Si famam seruare cupis, dum uiuis, honestam,"
+    ],
+    [
+      "4.17.2",
+      "Fac fugias animo, quae sunt mala gaudia uitae."
+    ],
+    [
+      "4.18.1",
+      "Cum sapias animo, noli ridere senectam;"
+    ],
+    [
+      "4.18.2",
+      "Nam quoicumque seni puerilis sensus inhaeret."
+    ],
+    [
+      "4.19.1",
+      "Disce aliquid; nam cum subito Fortuna recessit,"
+    ],
+    [
+      "4.19.2",
+      "Ars remanet uitamque hominis non deserit umquam."
+    ],
+    [
+      "4.20.1",
+      "Prospicito tecum tacitus quid quisque loquatur:"
+    ],
+    [
+      "4.20.2",
+      "Sermo hominum mores et celat et indicat idem."
+    ],
+    [
+      "4.21.1",
+      "Exerce studio quamuis perceperis artem:"
+    ],
+    [
+      "4.21.2",
+      "Ut cura ingenium, sic et manus adiuuat usum."
+    ],
+    [
+      "4.22.1",
+      "Multum uenturi ne cures tempora fati:"
+    ],
+    [
+      "4.22.2",
+      "Non metuit mortem qui scit contempnere uitam."
+    ],
+    [
+      "4.23.1",
+      "Disce sed a doctis, indoctos ipse doceto:"
+    ],
+    [
+      "4.23.2",
+      "Propaganda etenim est rerum doctrina bonarum."
+    ],
+    [
+      "4.24.1",
+      "Hoc adhibe uitae quo possis uiuere sanus:"
+    ],
+    [
+      "4.24.2",
+      "Morbi causa mali est, nimia est quaecumque uoluptas."
+    ],
+    [
+      "4.25.1",
+      "Laudaris quodcumque palam, quodcumque probaris,"
+    ],
+    [
+      "4.25.2",
+      "Hoc uide ne rursus leuitatis crimine damnes."
+    ],
+    [
+      "4.26.1",
+      "Tranquillis rebus semper diuersa timeto,"
+    ],
+    [
+      "4.26.2",
+      "Rursus in aduersis melius sperare memento."
+    ],
+    [
+      "4.27.1",
+      "Discere ne cessa: cura sapientia crescit,"
+    ],
+    [
+      "4.27.2",
+      "Rara datur longo prudentia temporis usu."
+    ],
+    [
+      "4.28.1",
+      "Parce laudato; nam quem tu saepe probaris,"
+    ],
+    [
+      "4.28.2",
+      "Una dies, qualis fuerit, ostendit, amicus."
+    ],
+    [
+      "4.29.1",
+      "Non pudeat, quae nescieris, te uelle doceri:"
+    ],
+    [
+      "4.29.2",
+      "Scire aliquid laus est, culpa est nil discere uelle."
+    ],
+    [
+      "4.30.1",
+      "Cum Uenere et Baccho lis est et iuncta uoluptas:"
+    ],
+    [
+      "4.30.2",
+      "Quod lautum est, animo conplectere, sed fuge lites."
+    ],
+    [
+      "4.31.1",
+      "Demissos animo et tacitos uitare memento:"
+    ],
+    [
+      "4.31.2",
+      "Quod flumen placidum est, forsan latet altius unda."
+    ],
+    [
+      "4.32.1",
+      "Dum fortuna tibist rerum discrimine praua,"
+    ],
+    [
+      "4.32.2",
+      "Alterius specta cui sit discrimine peior."
+    ],
+    [
+      "4.33.1",
+      "Quod potes, id tempta; nam litus carpere remis"
+    ],
+    [
+      "4.33.2",
+      "Utilius multo est quam uelum tendere in altum."
+    ],
+    [
+      "4.34.1",
+      "Contra hominem iustum praue contendere noli;"
+    ],
+    [
+      "4.34.2",
+      "Semper enim deus iniustas ulciscitur iras."
+    ],
+    [
+      "4.35.1",
+      "Ereptis opibus noli maerere dolendo,"
+    ],
+    [
+      "4.35.2",
+      "Sed gaude potius, tibi si contingat habere."
+    ],
+    [
+      "4.36.1",
+      "Est iactura grauis quaesitum amittere damno;"
+    ],
+    [
+      "4.36.2",
+      "Sed tibi cum ualeat corpus, superesse putato."
+    ],
+    [
+      "4.37.1",
+      "Tempora longa tibi noli promittere uitae:"
+    ],
+    [
+      "4.37.2",
+      "Quocumque incedis, sequitur mors corporis umbra."
+    ],
+    [
+      "4.38.1",
+      "Ture deum placa, uitulum sine crescat aratro:"
+    ],
+    [
+      "4.38.2",
+      "Ne credas gaudere deum, cum caede litatur."
+    ],
+    [
+      "4.39.1",
+      "Cede locum laesus Fortunae, cede potenti:"
+    ],
+    [
+      "4.39.2",
+      "Laedere qui potuit, poterit prodesse aliquando."
+    ],
+    [
+      "4.40.1",
+      "Cum quid peccaris, castiga te ipse subinde:"
+    ],
+    [
+      "4.40.2",
+      "Uulnera dum sanas, dolor est medicina doloris."
+    ],
+    [
+      "4.41.1",
+      "Damnaris numquam post longum tempus amicum:"
+    ],
+    [
+      "4.41.2",
+      "Mutauit mores, sed pignora prima memento."
+    ],
+    [
+      "4.42.1",
+      "Gratior officiis, quo sis mage carior, esto,"
+    ],
+    [
+      "4.42.2",
+      "Ne nomen subeas quod dicunt officiperdi."
+    ],
+    [
+      "4.43.1",
+      "Suspectus caue sis, ne sis miser omnibus horis;"
+    ],
+    [
+      "4.43.2",
+      "Nam timidis et suspectis aptissima mors est."
+    ],
+    [
+      "4.44.1",
+      "Cum seruos fueris proprios mercatus in usus"
+    ],
+    [
+      "4.44.2",
+      "Et famulos dicas, homines tamen esse memento."
+    ],
+    [
+      "4.45.1",
+      "Quam primum rapienda tibi est occasio prona,"
+    ],
+    [
+      "4.45.2",
+      "Ne rursus quaeras iam, quae neglexeris ante."
+    ],
+    [
+      "4.46.1",
+      "Morte repentina noli gaudere malorum:"
+    ],
+    [
+      "4.46.2",
+      "Felices obeunt, quorum sine crimine uita est."
+    ],
+    [
+      "4.47.1",
+      "Cum coniux tibi sit, ne res et fama laboret,"
+    ],
+    [
+      "4.47.2",
+      "Uitandum ducas inimicum nomen amici."
+    ],
+    [
+      "4.48.1",
+      "Cum tibi contigerit studio cognoscere multa,"
+    ],
+    [
+      "4.48.2",
+      "Fac discas, multa a uita te scire doceri."
+    ],
+    [
+      "4.49.1",
+      "Miraris uersus nudis me scribere uerbis?"
+    ],
+    [
+      "4.49.2",
+      "Hoc breuitas fecit, sensu uno iungere binos."
+    ],
+    [
+      "app.1.1",
+      "Laetandum est uita, nullius morte dolendum;"
+    ],
+    [
+      "app.1.2",
+      "Cur etenim doleas, a quo dolor ipse recessit."
+    ],
+    [
+      "app.2.1",
+      "Quod scieris opus esse tibi, dimittere noli;"
+    ],
+    [
+      "app.2.2",
+      "Oblatum auxilium stultum est dimittere cuiquam."
+    ],
+    [
+      "app.3.1",
+      "Perde semel, socium ingratum quom noueris esse;"
+    ],
+    [
+      "app.3.2",
+      "Saepe dato, quom te scieris bene ponere dona."
+    ],
+    [
+      "app.4.1",
+      "Dissimula laesus, si non datur ultio praesens:"
+    ],
+    [
+      "app.4.2",
+      "Qui celare potest odium, pote laedere quem uult."
+    ],
+    [
+      "app.5.1",
+      "Qui prodesse potest, non est fugiendus amicus,"
+    ],
+    [
+      "app.5.2",
+      "Si laesit uerbo: bonitas sine crimine nil est."
+    ],
+    [
+      "app.6.1",
+      "Contra hominem astutum noli uersutus haberi:"
+    ],
+    [
+      "app.6.2",
+      "Non captare malos stultum est, sed uelle cluere."
+    ],
+    [
+      "app.7.1",
+      "Dat legem natura tibi, non accipit ipsa."
+    ],
+    [
+      "app.8.1",
+      "Quod tacitum esse uelis, uerbosis dicere noli."
+    ],
+    [
+      "app.9.1",
+      "Fortunae donis paruum tribuisse memento:"
+    ],
+    [
+      "app.9.2",
+      "Non opibus bona fama datur, sed moribus ipsis."
+    ],
+    [
+      "mon.1",
+      "Utilibus monitis prudens adcommodet aurem."
+    ],
+    [
+      "mon.2",
+      "Non laeta extollant animum, non tristia frangant."
+    ],
+    [
+      "mon.3",
+      "Dispar uiuendi ratio est, mors omnibus una."
+    ],
+    [
+      "mon.4",
+      "Grande aliquid caueas timido conmittere cordi."
+    ],
+    [
+      "mon.5",
+      "Numquam sanantur deformis uulnera famae."
+    ],
+    [
+      "mon.6",
+      "Naufragium rerum est mulier male fida marito."
+    ],
+    [
+      "mon.7",
+      "Tu si animo regeris, rex es; si corpore, seruus."
+    ],
+    [
+      "mon.8",
+      "Proximus esto bonis, si non potes optimus esse."
+    ],
+    [
+      "mon.9",
+      "Nullus tam parcus, quin prodigus ex alieno."
+    ],
+    [
+      "mon.10",
+      "Audit quod non uult, qui pergit dicere quod uult."
+    ],
+    [
+      "mon.11",
+      "Non placet ille mihi, quisquis placuit sibi multum."
+    ],
+    [
+      "mon.12",
+      "Nulli seruitium si defers, liber haberis."
+    ],
+    [
+      "mon.13",
+      "Uel bona contemni docet usus uel mala ferri."
+    ],
+    [
+      "mon.14",
+      "Ex igne ut fumus, sic fama ex crimine surgit."
+    ],
+    [
+      "mon.15",
+      "Paulisper laxatus amor decedere coepit."
+    ],
+    [
+      "mon.16",
+      "Splendor opum sordes uitae non abluit umquam."
+    ],
+    [
+      "mon.17",
+      "Improbus officium scit poscere, reddere nescit."
+    ],
+    [
+      "mon.18",
+      "Inridens miserum dubium sciat omne futurum."
+    ],
+    [
+      "mon.19",
+      "Mortis imago iuuat somnus, mors ipsa timetur."
+    ],
+    [
+      "mon.20",
+      "Quanto maior eris, tanto moderatior esto:"
+    ],
+    [
+      "mon.21",
+      "Alta cadunt odiis, parua extolluntur amore."
+    ],
+    [
+      "mon.22",
+      "Criminis indultu secura audacia crescit."
+    ],
+    [
+      "mon.23",
+      "Quemlibet ignauum facit indignatio fortem."
+    ],
+    [
+      "mon.24",
+      "Diuitiae trepidant, paupertas libera res est."
+    ],
+    [
+      "mon.25",
+      "Haut homo culpandus, quando est in crimine casus."
+    ],
+    [
+      "mon.26",
+      "Fac quod te par sit, non alter quod mereatur."
+    ],
+    [
+      "mon.27",
+      "Dissimilis cunctis uox uultus uita uoluntas."
+    ],
+    [
+      "mon.28",
+      "Ipsum se cruciat, te uindicat inuidus in se."
+    ],
+    [
+      "mon.29",
+      "Semper pauperies quaestum praediuitis auget."
+    ],
+    [
+      "mon.30",
+      "Magno perficitur discrimine res memoranda."
+    ],
+    [
+      "mon.31",
+      "Terra omnis patria est, qua nascimur et tumulamur."
+    ],
+    [
+      "mon.32",
+      "Aspera perpessu fiunt iocunda relatu."
+    ],
+    [
+      "mon.33",
+      "Acrius appetimus noua quam iam parta tenemus."
+    ],
+    [
+      "mon.34",
+      "Labitur ex animo benefactum, iniuria durat."
+    ],
+    [
+      "mon.35",
+      "Tolle mali testes: leuius mala nostra feremus."
+    ],
+    [
+      "mon.36",
+      "Saepe labor siccat lacrimas et gaudia fundit."
+    ],
+    [
+      "mon.37",
+      "Tristibus adficiar grauius, si laeta recorder."
+    ],
+    [
+      "mon.38",
+      "Quid cautus caueas, aliena exempla docebunt."
+    ],
+    [
+      "mon.39",
+      "Condit fercla fames, plenis insuauia cuncta."
+    ],
+    [
+      "mon.40",
+      "Doctrina est fructus dulcis radicis amarae."
+    ],
+    [
+      "mon.41",
+      "Cum accusas alium, propriam prius inspice uitam."
+    ],
+    [
+      "mon.42",
+      "Qui uinci sese patitur pro tempore, uincit."
+    ],
+    [
+      "mon.43",
+      "Dum speras, seruis, cum sint data praemia sensis."
+    ],
+    [
+      "mon.44",
+      "Nemo ita despectus, quin possit laedere laesus."
+    ],
+    [
+      "mon.45",
+      "Ille nocet grauius, quem non contemnere possis."
+    ],
+    [
+      "mon.46",
+      "Quod metuis cumulas, si uelas crimine crimen."
+    ],
+    [
+      "mon.47",
+      "Consilii regimen uirtuti corporis adde."
+    ],
+    [
+      "mon.48",
+      "Cum uitia alterius satis acri lumine cernas"
+    ],
+    [
+      "mon.49",
+      "Nec tua prospicias, fis uerso crimine caecus."
+    ],
+    [
+      "mon.50",
+      "Suffragium laudis quod fert malus, hoc bonus odit."
+    ],
+    [
+      "mon.51",
+      "Si piget admissi, committere parce pigenda."
+    ],
+    [
+      "mon.52",
+      "Quod nocet interdum, si prodest, ferre memento:"
+    ],
+    [
+      "mon.53",
+      "Dulcis enim labor est, cum fructu ferre laborem."
+    ],
+    [
+      "mon.54",
+      "[Laetandum est uita, nullius morte dolendum:"
+    ],
+    [
+      "mon.55",
+      "Cur etenim doleas, a quo dolor ipse recessit?]"
+    ],
+    [
+      "mon.56",
+      "Spes facit illecebras uisuque libido mouetur."
+    ],
+    [
+      "mon.57",
+      "Non facit ipse aeger, quod sanus suaserit aegro."
+    ],
+    [
+      "mon.58",
+      "Ipsos absentes inimicos laedere noli."
+    ],
+    [
+      "mon.59",
+      "Ulcus proserpit, quod stulta silentia celant."
+    ],
+    [
+      "mon.60",
+      "Nemo reum faciet, qui uult dici sibi uerum."
+    ],
+    [
+      "mon.61",
+      "Uincere uelle tuos satis est uictoria turpis."
+    ],
+    [
+      "mon.62",
+      "Nonnumquam uultu tegitur mens tetra sereno."
+    ],
+    [
+      "mon.63",
+      "Quisque miser casu alterius solatia sumit."
+    ],
+    [
+      "mon.64",
+      "Uera libens dicas, quamquam sint aspera dictu."
+    ],
+    [
+      "mon.65",
+      "Uir constans quicquid coepit complere laborat."
+    ],
+    [
+      "mon.66",
+      "Iniustus, qui sola putat proba quae facit ipse."
+    ],
+    [
+      "mon.67",
+      "Omne manu factum consumit longa uetustas."
+    ],
+    [
+      "mon.68",
+      "Haut multum tempus mentis simulata manebunt."
+    ],
+    [
+      "mon.69",
+      "Quidquid inoptatum cadit, hoc homo corrigat arte."
+    ],
+    [
+      "mon.70",
+      "Durum etiam facilem facit assuetudo laborem."
+    ],
+    [
+      "mon.71",
+      "Robur confirmat labor, at longa otia soluunt:"
+    ],
+    [
+      "mon.72",
+      "Ut niteat uirtus, absit rubigo quietis."
+    ],
+    [
+      "mon.73",
+      "Sat dulcis labor est, cum fructu ferre laborem."
+    ],
+    [
+      "mon.74",
+      "Magni magna parant, modici breuiora laborant."
+    ],
+    [
+      "mon.75",
+      "Ne crede amissum, quicquid reparare licebit."
+    ],
+    [
+      "mon.76",
+      "Non pecces tunc, cum peccare inpune licebit."
+    ],
+    [
+      "mon.77",
+      "Tristis adest messis, si cessat laeta uoluptas."
+    ],
+    [
+      "mon.78",
+      "Absentum causas contra maledicta tuere."
+    ],
+    [
+      "columb.1",
+      "Corporis exsuperat uires prudentia mentis."
+    ],
+    [
+      "columb.2",
+      "Ne tua paeniteat caueas uictoria temet."
+    ],
+    [
+      "columb.3",
+      "Uir bonus esse nequit nisi qui siet omnibus aequus."
+    ],
+    [
+      "columb.4",
+      "Non tu quaeso iocis laedas nec carmine quemquam."
+    ]
+  ]
+}

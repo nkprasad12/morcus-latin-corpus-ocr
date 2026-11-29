@@ -1,0 +1,26 @@
+# morcus-latin-corpus-ocr
+
+Public-domain classical Latin texts freshly digitized from pre-1931 scholarly scans for [Morcus Net](https://morcus.net).
+
+## Digitization & QA Methodology
+
+Each work is digitized from verified public-domain editions (e.g., 19th-century Teubner and Weidmann scans on Internet Archive / MDZ) using a multi-stage verification pipeline:
+
+1. **Blind dual-pass VLM transcription:** Two independent vision-language models (Pass A and Pass B) transcribe every page diplomatically without seeing each other's output.
+2. **Automated alignment & blind crop adjudication:** Pages are aligned line-by-line (`scripts/diff_and_prep_adj.py`), differences are classified (`S0–S4`), and every non-cosmetic dispute is cropped at 2.5× with margin markers and adjudicated blind (`A`/`B` order randomized) alongside 6 planted synthetic `S1` QA items.
+3. **Morphological OOV sweep & human review:** Assembled text is swept against Morcus's native Rust Morceus analyzer (`scripts/assemble_and_review.py`), and every dispute plus a 25-line random agreed-line sample is reviewed by a human against page crops before committing here.
+
+## Repository Layout
+
+- `manifest.json` — index of all reviewed works, edition metadata, row/word counts, and review status.
+- `works/*.json` — normalized Morcus-ready JSON files (`textParts` + `rows: [[ref, text], ...]`).
+- `diplomatic/<run>/` — page-faithful transcripts (`pages/p*.txt`), compact line-level audit log (`provenance.jsonl`, omitting redundant per-pass copies on `AGREE` lines), and QA summary (`report.json`).
+- `scripts/` — reusable alignment, cropping, adjudication assembly, and review HTML generation scripts.
+
+## Works Included
+
+| Work | PHI ID | Edition | Verses / Rows | Words | Dual-Pass Agree | Status |
+| :--- | :--- | :--- | ---: | ---: | ---: | :--- |
+| Nemesianus, *Eclogae* I–IV | `LAT1337.001` | Baehrens 1881 (PLM III, pp. 176–190) | 319 | 2,135 | 100.0% | Human-reviewed (2026-11-29) |
+| Nemesianus, *Cynegetica* | `LAT1337.002` | Baehrens 1881 (PLM III, pp. 190–202) | 325 | 1,999 | 100.0% | Human-reviewed (2026-11-29) |
+| *Disticha Catonis* (+ Appendix, Monosticha, Ex Columbano) | `LAT1351.001` | Baehrens 1881 (PLM III, pp. 214–240) | 462 | 2,939 | 99.79% | Human-reviewed (2026-11-29) |
