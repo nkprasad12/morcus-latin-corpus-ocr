@@ -66,5 +66,10 @@
     "total_tokens": 4134
   },
   "dispute_cards": 0,
-  "agreed_qa_cards": 25
+  "agreed_qa_cards": 25,
+  "human_review": {
+    "agreed_qa_reviewed": 35,
+    "agreed_qa_accepted": 35,
+    "pages_covered": "27/27"
+  }
 }

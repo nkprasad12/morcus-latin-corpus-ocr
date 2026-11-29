@@ -21,7 +21,8 @@
     "blindPassAgreementPct": 99.79,
     "disputes": 1,
     "humanOverrides": 1,
-    "agreedQaSampleSize": 25
+    "agreedQaSampleSize": 33,
+    "pageCoverage": "27/27 (100%)"
   },
   "textParts": [
     "section",

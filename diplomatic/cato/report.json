@@ -111,7 +111,8 @@
         "to": "HUMAN_O"
       }
     ],
-    "agreed_qa_reviewed": 25,
-    "agreed_qa_accepted": 25
+    "agreed_qa_reviewed": 33,
+    "agreed_qa_accepted": 33,
+    "pages_covered": "27/27"
   }
 }

@@ -97,7 +97,8 @@
     "reviewed_at": "2026-11-29",
     "disputes_reviewed": 3,
     "human_overrides": [],
-    "agreed_qa_reviewed": 25,
-    "agreed_qa_accepted": 25
+    "agreed_qa_reviewed": 28,
+    "agreed_qa_accepted": 28,
+    "pages_covered": "18/18"
   }
 }

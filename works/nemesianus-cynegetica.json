@@ -19,7 +19,8 @@
     "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
     "blindPassAgreementPct": 100.0,
     "disputes": 0,
-    "agreedQaSampleSize": 25
+    "agreedQaSampleSize": 35,
+    "pageCoverage": "27/27 (100%)"
   },
   "textParts": [
     "line"

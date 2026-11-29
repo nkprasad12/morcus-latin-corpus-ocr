@@ -48,7 +48,8 @@
     "reviewed_at": "2026-11-29",
     "disputes_reviewed": 0,
     "human_overrides": [],
-    "agreed_qa_reviewed": 25,
-    "agreed_qa_accepted": 25
+    "agreed_qa_reviewed": 27,
+    "agreed_qa_accepted": 27,
+    "pages_covered": "12/12"
   }
 }
