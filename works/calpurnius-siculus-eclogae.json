@@ -4,6 +4,7 @@
   "author": "T. Calpurnius Siculus",
   "title": "Eclogae",
   "language": "la",
+  "meter": "dactylic_hexameter",
   "edition": {
     "editor": "Emil Baehrens",
     "title": "Poetae Latini Minores, Vol. III",

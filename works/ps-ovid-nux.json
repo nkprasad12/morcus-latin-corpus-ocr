@@ -4,6 +4,7 @@
   "author": "Pseudo-Ovid",
   "title": "Nux",
   "language": "la",
+  "meter": "elegiac_couplets",
   "edition": {
     "editor": "Emil Baehrens",
     "title": "Poetae Latini Minores, Vol. I",
@@ -33,7 +34,10 @@
     ],
     [
       "2",
-      "A populo saxis praetereunte petor."
+      "A populo saxis praetereunte petor.",
+      {
+        "indent": true
+      }
     ],
     [
       "3",
@@ -41,7 +45,10 @@
     ],
     [
       "4",
-      "Publica cum lentam non capit ira moram."
+      "Publica cum lentam non capit ira moram.",
+      {
+        "indent": true
+      }
     ],
     [
       "5",
@@ -49,7 +56,10 @@
     ],
     [
       "6",
-      "Annua cultori poma referre suo."
+      "Annua cultori poma referre suo.",
+      {
+        "indent": true
+      }
     ],
     [
       "7",
@@ -57,7 +67,10 @@
     ],
     [
       "8",
-      "Tempora, certamen fertilitatis erat."
+      "Tempora, certamen fertilitatis erat.",
+      {
+        "indent": true
+      }
     ],
     [
       "9",
@@ -65,7 +78,10 @@
     ],
     [
       "10",
-      "Agricolas, fructu proueniente, deos."
+      "Agricolas, fructu proueniente, deos.",
+      {
+        "indent": true
+      }
     ],
     [
       "11",
@@ -73,7 +89,10 @@
     ],
     [
       "12",
-      "Mirata est oleas saepe Minerua suas."
+      "Mirata est oleas saepe Minerua suas.",
+      {
+        "indent": true
+      }
     ],
     [
       "13",
@@ -81,7 +100,10 @@
     ],
     [
       "14",
-      "Longa laboranti furca tulisset opem."
+      "Longa laboranti furca tulisset opem.",
+      {
+        "indent": true
+      }
     ],
     [
       "15",
@@ -89,7 +111,10 @@
     ],
     [
       "16",
-      "Nullaque non illo tempore mater erat."
+      "Nullaque non illo tempore mater erat.",
+      {
+        "indent": true
+      }
     ],
     [
       "17",
@@ -97,7 +122,10 @@
     ],
     [
       "18",
-      "Vberior quauis arbore uenit honos,"
+      "Vberior quauis arbore uenit honos,",
+      {
+        "indent": true
+      }
     ],
     [
       "19",
@@ -105,7 +133,10 @@
     ],
     [
       "20",
-      "Coepimus in patulas luxuriare comas."
+      "Coepimus in patulas luxuriare comas.",
+      {
+        "indent": true
+      }
     ],
     [
       "21",
@@ -113,7 +144,10 @@
     ],
     [
       "22",
-      "Vuaque laesa domum laesaque baca uenit."
+      "Vuaque laesa domum laesaque baca uenit.",
+      {
+        "indent": true
+      }
     ],
     [
       "23",
@@ -121,7 +155,10 @@
     ],
     [
       "24",
-      "Raraque in hoc aeuo est, quae uelit esse parens."
+      "Raraque in hoc aeuo est, quae uelit esse parens.",
+      {
+        "indent": true
+      }
     ],
     [
       "25",
@@ -129,7 +166,10 @@
     ],
     [
       "26",
-      "Ista Clytaemnestra digna querella fuit."
+      "Ista Clytaemnestra digna querella fuit.",
+      {
+        "indent": true
+      }
     ],
     [
       "27",
@@ -137,7 +177,10 @@
     ],
     [
       "28",
-      "Orbaque, si sciat hoc, Palladis arbor erit."
+      "Orbaque, si sciat hoc, Palladis arbor erit.",
+      {
+        "indent": true
+      }
     ],
     [
       "29",
@@ -145,7 +188,10 @@
     ],
     [
       "30",
-      "Destituent siluas utraque poma suas."
+      "Destituent siluas utraque poma suas.",
+      {
+        "indent": true
+      }
     ],
     [
       "31",
@@ -153,7 +199,10 @@
     ],
     [
       "32",
-      "Audiat hoc ficus: stipes inanis erit."
+      "Audiat hoc ficus: stipes inanis erit.",
+      {
+        "indent": true
+      }
     ],
     [
       "33",
@@ -161,7 +210,10 @@
     ],
     [
       "34",
-      "Quae sterilis sola conspicienda coma est?"
+      "Quae sterilis sola conspicienda coma est?",
+      {
+        "indent": true
+      }
     ],
     [
       "35",
@@ -169,7 +221,10 @@
     ],
     [
       "36",
-      "Qui modo nil, quare percutiantur, habent."
+      "Qui modo nil, quare percutiantur, habent.",
+      {
+        "indent": true
+      }
     ],
     [
       "37",
@@ -177,7 +232,10 @@
     ],
     [
       "38",
-      "Nudaque deiecto cortice ligna patent."
+      "Nudaque deiecto cortice ligna patent.",
+      {
+        "indent": true
+      }
     ],
     [
       "39",
@@ -185,7 +243,10 @@
     ],
     [
       "40",
-      "Sustineant aliae poma: querentur idem."
+      "Sustineant aliae poma: querentur idem.",
+      {
+        "indent": true
+      }
     ],
     [
       "41",
@@ -193,7 +254,10 @@
     ],
     [
       "42",
-      "Esse potest: inopis uindice facta carent."
+      "Esse potest: inopis uindice facta carent.",
+      {
+        "indent": true
+      }
     ],
     [
       "43",
@@ -201,7 +265,10 @@
     ],
     [
       "44",
-      "Cur timeat: tutum carpit inanis iter."
+      "Cur timeat: tutum carpit inanis iter.",
+      {
+        "indent": true
+      }
     ],
     [
       "45",
@@ -209,7 +276,10 @@
     ],
     [
       "46",
-      "Frondibus intactis cetera turba uiret."
+      "Frondibus intactis cetera turba uiret.",
+      {
+        "indent": true
+      }
     ],
     [
       "47",
@@ -217,7 +287,10 @@
     ],
     [
       "48",
-      "Fragmina, quod laeso uimine multa iacent:"
+      "Fragmina, quod laeso uimine multa iacent:",
+      {
+        "indent": true
+      }
     ],
     [
       "49",
@@ -225,7 +298,10 @@
     ],
     [
       "50",
-      "Excipiunt ictu saxa repulsa meo;"
+      "Excipiunt ictu saxa repulsa meo;",
+      {
+        "indent": true
+      }
     ],
     [
       "51",
@@ -233,7 +309,10 @@
     ],
     [
       "52",
-      "Natiuum retinent inuiolata decus."
+      "Natiuum retinent inuiolata decus.",
+      {
+        "indent": true
+      }
     ],
     [
       "53",
@@ -241,7 +320,10 @@
     ],
     [
       "54",
-      "Deuoueant umbras proxima quaeque meas."
+      "Deuoueant umbras proxima quaeque meas.",
+      {
+        "indent": true
+      }
     ],
     [
       "55",
@@ -249,7 +331,10 @@
     ],
     [
       "56",
-      "Meque ream nimiae proximitatis agi!"
+      "Meque ream nimiae proximitatis agi!",
+      {
+        "indent": true
+      }
     ],
     [
       "57",
@@ -257,7 +342,10 @@
     ],
     [
       "58",
-      "Inueniat, dederit quid mihi praeter humum."
+      "Inueniat, dederit quid mihi praeter humum.",
+      {
+        "indent": true
+      }
     ],
     [
       "59",
@@ -265,7 +353,10 @@
     ],
     [
       "60",
-      "Parsque loci, qua sto, publica paene uia est."
+      "Parsque loci, qua sto, publica paene uia est.",
+      {
+        "indent": true
+      }
     ],
     [
       "61",
@@ -273,7 +364,10 @@
     ],
     [
       "62",
-      "Imus in extremo margine fundus habet."
+      "Imus in extremo margine fundus habet.",
+      {
+        "indent": true
+      }
     ],
     [
       "63",
@@ -281,7 +375,10 @@
     ],
     [
       "64",
-      "Duratam renouat non mihi fossor humum."
+      "Duratam renouat non mihi fossor humum.",
+      {
+        "indent": true
+      }
     ],
     [
       "65",
@@ -289,7 +386,10 @@
     ],
     [
       "66",
-      "Irriguae dabitur non mihi sulcus aquae."
+      "Irriguae dabitur non mihi sulcus aquae.",
+      {
+        "indent": true
+      }
     ],
     [
       "67",
@@ -297,7 +397,10 @@
     ],
     [
       "68",
-      "Nux agit, ad partes pertica saeua uenit."
+      "Nux agit, ad partes pertica saeua uenit.",
+      {
+        "indent": true
+      }
     ],
     [
       "69",
@@ -305,7 +408,10 @@
     ],
     [
       "70",
-      "Ne possim lapidum uerbera sola queri."
+      "Ne possim lapidum uerbera sola queri.",
+      {
+        "indent": true
+      }
     ],
     [
       "71",
@@ -313,7 +419,10 @@
     ],
     [
       "72",
-      "Et condit lectas parca colona nuces."
+      "Et condit lectas parca colona nuces.",
+      {
+        "indent": true
+      }
     ],
     [
       "73",
@@ -321,7 +430,10 @@
     ],
     [
       "74",
-      "Aut pronas digito bisue semelue ferit."
+      "Aut pronas digito bisue semelue ferit.",
+      {
+        "indent": true
+      }
     ],
     [
       "75",
@@ -329,7 +441,10 @@
     ],
     [
       "76",
-      "Cum sibi suppositis additur una tribus."
+      "Cum sibi suppositis additur una tribus.",
+      {
+        "indent": true
+      }
     ],
     [
       "77",
@@ -337,7 +452,10 @@
     ],
     [
       "78",
-      "Tangat ut e multis quaelibet una suam."
+      "Tangat ut e multis quaelibet una suam.",
+      {
+        "indent": true
+      }
     ],
     [
       "79",
@@ -345,7 +463,10 @@
     ],
     [
       "80",
-      "Vt diuinatas auferat augur opes."
+      "Vt diuinatas auferat augur opes.",
+      {
+        "indent": true
+      }
     ],
     [
       "81",
@@ -353,7 +474,10 @@
     ],
     [
       "82",
-      "Sidus et in Graecis littera quarta gerit."
+      "Sidus et in Graecis littera quarta gerit.",
+      {
+        "indent": true
+      }
     ],
     [
       "83",
@@ -361,7 +485,10 @@
     ],
     [
       "84",
-      "Quot tetigit uirgas, tot capit ipsa nuces."
+      "Quot tetigit uirgas, tot capit ipsa nuces.",
+      {
+        "indent": true
+      }
     ],
     [
       "85",
@@ -369,7 +496,10 @@
     ],
     [
       "86",
-      "In quod missa leui nux cadat una manu."
+      "In quod missa leui nux cadat una manu.",
+      {
+        "indent": true
+      }
     ],
     [
       "87",
@@ -377,7 +507,10 @@
     ],
     [
       "88",
-      "Et soli domino ferre tributa potest!"
+      "Et soli domino ferre tributa potest!",
+      {
+        "indent": true
+      }
     ],
     [
       "89",
@@ -385,7 +518,10 @@
     ],
     [
       "90",
-      "Non a uicina puluerulenta uia est."
+      "Non a uicina puluerulenta uia est.",
+      {
+        "indent": true
+      }
     ],
     [
       "91",
@@ -393,7 +529,10 @@
     ],
     [
       "92",
-      "Et plenos fructus annumerare potest."
+      "Et plenos fructus annumerare potest.",
+      {
+        "indent": true
+      }
     ],
     [
       "93",
@@ -401,7 +540,10 @@
     ],
     [
       "94",
-      "Ante diemque meae decutiuntur opes;"
+      "Ante diemque meae decutiuntur opes;",
+      {
+        "indent": true
+      }
     ],
     [
       "95",
@@ -409,7 +551,10 @@
     ],
     [
       "96",
-      "Nec mala sunt ulli nostra futura bono:"
+      "Nec mala sunt ulli nostra futura bono:",
+      {
+        "indent": true
+      }
     ],
     [
       "97",
@@ -417,7 +562,10 @@
     ],
     [
       "98",
-      "Praefestinato munus inane petant."
+      "Praefestinato munus inane petant.",
+      {
+        "indent": true
+      }
     ],
     [
       "99",
@@ -425,7 +573,10 @@
     ],
     [
       "100",
-      "Maiorem domini parte, uiator, habes."
+      "Maiorem domini parte, uiator, habes.",
+      {
+        "indent": true
+      }
     ],
     [
       "101",
@@ -433,7 +584,10 @@
     ],
     [
       "102",
-      "Esse putat Boreae triste furentis opus."
+      "Esse putat Boreae triste furentis opus.",
+      {
+        "indent": true
+      }
     ],
     [
       "103",
@@ -441,7 +595,10 @@
     ],
     [
       "104",
-      "Est quoque, qui crimen grandinis esse putet."
+      "Est quoque, qui crimen grandinis esse putet.",
+      {
+        "indent": true
+      }
     ],
     [
       "105",
@@ -449,7 +606,10 @@
     ],
     [
       "106",
-      "Nec uentus fraudi solue geluue fuit:"
+      "Nec uentus fraudi solue geluue fuit:",
+      {
+        "indent": true
+      }
     ],
     [
       "107",
@@ -457,7 +617,10 @@
     ],
     [
       "108",
-      "Quaeque fuit multis, et mihi praeda malo est."
+      "Quaeque fuit multis, et mihi praeda malo est.",
+      {
+        "indent": true
+      }
     ],
     [
       "109",
@@ -465,7 +628,10 @@
     ],
     [
       "110",
-      "Coniugis Aonium misit in arma uirum."
+      "Coniugis Aonium misit in arma uirum.",
+      {
+        "indent": true
+      }
     ],
     [
       "111",
@@ -473,7 +639,10 @@
     ],
     [
       "112",
-      "Vna sed inmensas arbor habebat opes."
+      "Vna sed inmensas arbor habebat opes.",
+      {
+        "indent": true
+      }
     ],
     [
       "113",
@@ -481,7 +650,10 @@
     ],
     [
       "114",
-      "Spinaque uindicta cetera tuta sua est."
+      "Spinaque uindicta cetera tuta sua est.",
+      {
+        "indent": true
+      }
     ],
     [
       "115",
@@ -489,7 +661,10 @@
     ],
     [
       "116",
-      "Missa petunt auida saxa proterua manu."
+      "Missa petunt auida saxa proterua manu.",
+      {
+        "indent": true
+      }
     ],
     [
       "117",
@@ -497,7 +672,10 @@
     ],
     [
       "118",
-      "Finditur Icario cum cane terra, darem?"
+      "Finditur Icario cum cane terra, darem?",
+      {
+        "indent": true
+      }
     ],
     [
       "119",
@@ -505,7 +683,10 @@
     ],
     [
       "120",
-      "Non expectata cum uenit imber aqua?"
+      "Non expectata cum uenit imber aqua?",
+      {
+        "indent": true
+      }
     ],
     [
       "121",
@@ -513,7 +694,10 @@
     ],
     [
       "122",
-      "Officium, saxis officiosa petor."
+      "Officium, saxis officiosa petor.",
+      {
+        "indent": true
+      }
     ],
     [
       "123",
@@ -521,7 +705,10 @@
     ],
     [
       "124",
-      "Causa uocor, quare sit lapidosus ager."
+      "Causa uocor, quare sit lapidosus ager.",
+      {
+        "indent": true
+      }
     ],
     [
       "125",
@@ -529,7 +716,10 @@
     ],
     [
       "126",
-      "Semper habent in me tela parata uiae."
+      "Semper habent in me tela parata uiae.",
+      {
+        "indent": true
+      }
     ],
     [
       "127",
@@ -537,7 +727,10 @@
     ],
     [
       "128",
-      "Illo me tutam tempore praestat hiems."
+      "Illo me tutam tempore praestat hiems.",
+      {
+        "indent": true
+      }
     ],
     [
       "129",
@@ -545,7 +738,10 @@
     ],
     [
       "130",
-      "Non spolium de me, quod petat, hostis habet."
+      "Non spolium de me, quod petat, hostis habet.",
+      {
+        "indent": true
+      }
     ],
     [
       "131",
@@ -553,7 +749,10 @@
     ],
     [
       "132",
-      "Saxa nouos fructus grandine plura petunt."
+      "Saxa nouos fructus grandine plura petunt.",
+      {
+        "indent": true
+      }
     ],
     [
       "133",
@@ -561,7 +760,10 @@
     ],
     [
       "134",
-      "Carpere concessum est: hoc uia iuris habet.'"
+      "Carpere concessum est: hoc uia iuris habet.'",
+      {
+        "indent": true
+      }
     ],
     [
       "135",
@@ -569,7 +771,10 @@
     ],
     [
       "136",
-      "Improbe, uicinum carpe, uiator, olus."
+      "Improbe, uicinum carpe, uiator, olus.",
+      {
+        "indent": true
+      }
     ],
     [
       "137",
@@ -577,7 +782,10 @@
     ],
     [
       "138",
-      "Sitque tuis muris, Romule, iuris idem."
+      "Sitque tuis muris, Romule, iuris idem.",
+      {
+        "indent": true
+      }
     ],
     [
       "139",
@@ -585,7 +793,10 @@
     ],
     [
       "140",
-      "Tollat et ad gemmas quilibet alter eat."
+      "Tollat et ad gemmas quilibet alter eat.",
+      {
+        "indent": true
+      }
     ],
     [
       "141",
@@ -593,7 +804,10 @@
     ],
     [
       "142",
-      "Et quascumque potest tangere, tollat opes."
+      "Et quascumque potest tangere, tollat opes.",
+      {
+        "indent": true
+      }
     ],
     [
       "143",
@@ -601,7 +815,10 @@
     ],
     [
       "144",
-      "Incolumis tanto praeside raptor erit."
+      "Incolumis tanto praeside raptor erit.",
+      {
+        "indent": true
+      }
     ],
     [
       "145",
@@ -609,7 +826,10 @@
     ],
     [
       "146",
-      "Auxilium toto spargit in orbe suum."
+      "Auxilium toto spargit in orbe suum.",
+      {
+        "indent": true
+      }
     ],
     [
       "147",
@@ -617,7 +837,10 @@
     ],
     [
       "148",
-      "Verberor et tutae non licet esse nuci?"
+      "Verberor et tutae non licet esse nuci?",
+      {
+        "indent": true
+      }
     ],
     [
       "149",
@@ -625,7 +848,10 @@
     ],
     [
       "150",
-      "Sedibus in nostris stare uidetis auem."
+      "Sedibus in nostris stare uidetis auem.",
+      {
+        "indent": true
+      }
     ],
     [
       "151",
@@ -633,7 +859,10 @@
     ],
     [
       "152",
-      "Haeret et ut capta uictor in arce manet."
+      "Haeret et ut capta uictor in arce manet.",
+      {
+        "indent": true
+      }
     ],
     [
       "153",
@@ -641,7 +870,10 @@
     ],
     [
       "154",
-      "Et crimen noxa est infitiata suum:"
+      "Et crimen noxa est infitiata suum:",
+      {
+        "indent": true
+      }
     ],
     [
       "155",
@@ -649,7 +881,10 @@
     ],
     [
       "156",
-      "Cortice contactas inficiente manus."
+      "Cortice contactas inficiente manus.",
+      {
+        "indent": true
+      }
     ],
     [
       "157",
@@ -657,7 +892,10 @@
     ],
     [
       "158",
-      "Non profectura dextra lauatur aqua."
+      "Non profectura dextra lauatur aqua.",
+      {
+        "indent": true
+      }
     ],
     [
       "159",
@@ -665,7 +903,10 @@
     ],
     [
       "160",
-      "Optaui quotiens arida facta mori!"
+      "Optaui quotiens arida facta mori!",
+      {
+        "indent": true
+      }
     ],
     [
       "161",
@@ -673,7 +914,10 @@
     ],
     [
       "162",
-      "Aut ualido missi fulminis igne peti!"
+      "Aut ualido missi fulminis igne peti!",
+      {
+        "indent": true
+      }
     ],
     [
       "163",
@@ -681,7 +925,10 @@
     ],
     [
       "164",
-      "Vel possem fructus excutere ipsa meos."
+      "Vel possem fructus excutere ipsa meos.",
+      {
+        "indent": true
+      }
     ],
     [
       "165",
@@ -689,7 +936,10 @@
     ],
     [
       "166",
-      "Quod superest, tutum, Pontice castor, habes."
+      "Quod superest, tutum, Pontice castor, habes.",
+      {
+        "indent": true
+      }
     ],
     [
       "167",
@@ -697,7 +947,10 @@
     ],
     [
       "168",
-      "Atque oculis plagae destinat ante locum?"
+      "Atque oculis plagae destinat ante locum?",
+      {
+        "indent": true
+      }
     ],
     [
       "169",
@@ -705,7 +958,10 @@
     ],
     [
       "170",
-      "Quem sub humo radix curuaque uincla tenent."
+      "Quem sub humo radix curuaque uincla tenent.",
+      {
+        "indent": true
+      }
     ],
     [
       "171",
@@ -713,7 +969,10 @@
     ],
     [
       "172",
-      "Quom populus manicas deposuisse uetat,"
+      "Quom populus manicas deposuisse uetat,",
+      {
+        "indent": true
+      }
     ],
     [
       "173",
@@ -721,7 +980,10 @@
     ],
     [
       "174",
-      "Aut stringi cultros in sua colla uidet."
+      "Aut stringi cultros in sua colla uidet.",
+      {
+        "indent": true
+      }
     ],
     [
       "175",
@@ -729,7 +991,10 @@
     ],
     [
       "176",
-      "Sed metus in nobis causa tremoris erat."
+      "Sed metus in nobis causa tremoris erat.",
+      {
+        "indent": true
+      }
     ],
     [
       "177",
@@ -737,7 +1002,10 @@
     ],
     [
       "178",
-      "Nostraque fumosis urite membra focis."
+      "Nostraque fumosis urite membra focis.",
+      {
+        "indent": true
+      }
     ],
     [
       "179",
@@ -745,7 +1013,10 @@
     ],
     [
       "180",
-      "Et liceat miserae dedoluisse semel."
+      "Et liceat miserae dedoluisse semel.",
+      {
+        "indent": true
+      }
     ],
     [
       "181",
@@ -753,7 +1024,10 @@
     ],
     [
       "182",
-      "Parcite. sic coeptum perficiatis iter."
+      "Parcite. sic coeptum perficiatis iter.",
+      {
+        "indent": true
+      }
     ]
   ]
 }

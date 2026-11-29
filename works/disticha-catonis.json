@@ -5,6 +5,7 @@
   "title": "Disticha Catonis",
   "subtitle": "Collectio Vulgaris, Appendix Turicensis et Veronensis, Collectio Monostichorum, Ex Columbano",
   "language": "la",
+  "meter": "dactylic_hexameter",
   "edition": {
     "editor": "Emil Baehrens",
     "title": "Poetae Latini Minores, Vol. III",

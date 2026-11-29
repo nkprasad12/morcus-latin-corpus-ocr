@@ -4,6 +4,7 @@
   "author": "M. Aurelius Olympius Nemesianus",
   "title": "Eclogae",
   "language": "la",
+  "meter": "dactylic_hexameter",
   "edition": {
     "editor": "Emil Baehrens",
     "title": "Poetae Latini Minores, Vol. III",

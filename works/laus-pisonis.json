@@ -4,6 +4,7 @@
   "author": "Incertus (Laus Pisonis)",
   "title": "Laus Pisonis",
   "language": "la",
+  "meter": "dactylic_hexameter",
   "edition": {
     "editor": "Emil Baehrens",
     "title": "Poetae Latini Minores, Vol. I",

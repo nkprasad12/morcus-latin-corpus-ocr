@@ -13,7 +13,7 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 ## Repository Layout
 
 - `manifest.json` — index of all reviewed works, edition metadata, row/word counts, and review status.
-- `works/*.json` — normalized Morcus-ready JSON files (`textParts` + `rows: [[ref, text], ...]` with optional 3rd metadata object e.g. `{"speaker": "Corydon", "speakerAbbr": "C."}` for dialogue works).
+- `works/*.json` — normalized Morcus-ready JSON files (`meter`, `textParts`, and `rows: [[ref, text], ...]` with optional 3rd metadata object e.g. `{"speaker": "Corydon", "speakerAbbr": "C."}` for dialogue turns, `{"lacuna": true}` for editorial lacuna lines, and `{"indent": true}` for indented pentameters in elegiac couplets).
 - `diplomatic/<run>/` — page-faithful transcripts (`pages/p*.txt`), compact line-level audit log (`provenance.jsonl`, omitting redundant per-pass copies on `AGREE` lines), and QA summary (`report.json`).
 - `scripts/` — reusable alignment, cropping, adjudication assembly, and review HTML generation scripts.
 

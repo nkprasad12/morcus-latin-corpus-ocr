@@ -4,6 +4,7 @@
   "author": "Baebius Italicus",
   "title": "Ilias Latina",
   "language": "la",
+  "meter": "dactylic_hexameter",
   "edition": {
     "editor": "Emil Baehrens",
     "title": "Poetae Latini Minores, Vol. III",
