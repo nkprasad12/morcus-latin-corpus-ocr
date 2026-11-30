@@ -144,6 +144,22 @@
       "wordCount": 3116,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-11-30"
+    },
+    {
+      "workId": "ocr-sulpicia-de-statu-rei-publicae",
+      "phiId": "LAT1023.002",
+      "author": "Sulpicia",
+      "title": "De Statu Rei Publicae",
+      "path": "works/sulpicia-de-statu-rei-publicae.json",
+      "diplomaticDir": "diplomatic/sulpicia",
+      "editionYear": 1883,
+      "editor": "Emil Baehrens",
+      "sourceUrl": "https://archive.org/details/poetaelatinimin05baeh",
+      "pages": "93-97",
+      "rowCount": 71,
+      "wordCount": 466,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-11-30"
     }
   ]
 }

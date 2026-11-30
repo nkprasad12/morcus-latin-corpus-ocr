@@ -30,3 +30,4 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 | T. Calpurnius Siculus, *Eclogae* I–VII | `LAT1224.001` | Baehrens 1881 (PLM III, pp. 69–102) | 758 | 5,043 | 99.22% | Human-reviewed (2026-11-29) |
 | Baebius Italicus, *Ilias Latina* | `LAT0890.001` | Baehrens 1881 (PLM III, pp. 7–59) | 1,072 | 6,614 | 99.35% | Human-reviewed (2026-11-29) |
 | Incertus, *Carmina Priapea* (80 poems) | `LAT1103.001` | Baehrens 1879 (PLM I, pp. 58–87) | 570 | 3,116 | 98.92% | Human-reviewed (2026-11-30) |
+| Sulpicia, *De Statu Rei Publicae* | `LAT1023.002` | Baehrens 1883 (PLM V, pp. 93–97) | 71 | 466 | 100.0% | Human-reviewed (2026-11-30) |

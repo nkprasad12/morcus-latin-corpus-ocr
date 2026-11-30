@@ -1,0 +1,315 @@
+{
+  "workId": "ocr-sulpicia-de-statu-rei-publicae",
+  "phiId": "LAT1023.002",
+  "author": "Sulpicia",
+  "title": "De Statu Rei Publicae",
+  "language": "la",
+  "meter": "dactylic_hexameter",
+  "edition": {
+    "editor": "Emil Baehrens",
+    "title": "Poetae Latini Minores, Vol. V",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1883,
+    "pages": "93-97",
+    "sourceUrl": "https://archive.org/details/poetaelatinimin05baeh",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-11-30",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 100.0,
+    "disputes": 0,
+    "agreedQaSampleSize": 25,
+    "pageCoverage": "5/5 (100%)"
+  },
+  "textParts": [
+    "line"
+  ],
+  "rows": [
+    [
+      "1",
+      "Musa, quibus numeris heroas et arma frequentas,"
+    ],
+    [
+      "2",
+      "Fabellam permitte mihi detexere paucis."
+    ],
+    [
+      "3",
+      "Nam tibi secessi, tecum penetrale retractans"
+    ],
+    [
+      "4",
+      "Consilium; quare nec carmine curro Phalaeci"
+    ],
+    [
+      "5",
+      "Nec trimetro iambo nec, qui pede fractus, eodem,"
+    ],
+    [
+      "6",
+      "Fortiter irasci didicit duce Clazomenio;"
+    ],
+    [
+      "7",
+      "Caetera quin etiam quotquot metra mollia lusi"
+    ],
+    [
+      "8",
+      "Primaque Romanas docui contendere Grais"
+    ],
+    [
+      "9",
+      "Et salibus uariare nouis, constanter omitto"
+    ],
+    [
+      "10",
+      "Teque, quibus princeps o facundissima calles,"
+    ],
+    [
+      "11",
+      "Aggredior: precibus descende clientis et audi."
+    ],
+    [
+      "12",
+      "Dic mihi, Calliope: quidnam pater ille deorum"
+    ],
+    [
+      "13",
+      "Cogitat? an terras ad patria saecula mutat"
+    ],
+    [
+      "14",
+      "Quasque dedit quondam, morientibus eripit artes?"
+    ],
+    [
+      "15",
+      "Nosque iubet tacitos et iam rationis egentes,"
+    ],
+    [
+      "16",
+      "Non aliter primo quam cum surreximus aruo,"
+    ],
+    [
+      "17",
+      "Glandibus et purae rursus procumbere lymphae?"
+    ],
+    [
+      "18",
+      "An reliquas terras conseruat amicus et urbes,"
+    ],
+    [
+      "19",
+      "Sed genus Ausonium Romlique extirpat alumnos?"
+    ],
+    [
+      "20",
+      "Quid? reputemus enim: duo sunt, quibus extulit ingens"
+    ],
+    [
+      "21",
+      "Roma caput: uirtus belli et sapientia pacis."
+    ],
+    [
+      "22",
+      "Sed uirtus, agitata domi, socialibus armis"
+    ],
+    [
+      "23",
+      "In freta Sicaniae et Carthaginis exilit arces"
+    ],
+    [
+      "24",
+      "Caeteraque imperia et totum simul abstulit orbem;"
+    ],
+    [
+      "25",
+      "Deinde uelut stadio uicit qui solus Achaeo"
+    ],
+    [
+      "26",
+      "Languet et immota sensim uirtute fatiscit,"
+    ],
+    [
+      "27",
+      "Sic itidem Romana manus: contendere postquam"
+    ],
+    [
+      "28",
+      "Destitit et pacem longis frenauit habenis,"
+    ],
+    [
+      "29",
+      "Ipsa domi leges et Graia inuenta retractans"
+    ],
+    [
+      "30",
+      "Omnia bellorum terra quaesita marique"
+    ],
+    [
+      "31",
+      "Praemia consilio et molli ratione regebat."
+    ],
+    [
+      "32",
+      "Stabat in his (neque enim his poterat constare sine ipsis):"
+    ],
+    [
+      "33",
+      "Haut frustra Veneri mendaxque Diespiter olim"
+    ],
+    [
+      "34",
+      "‘Imperium sine fine dedi’ dixisse probatur."
+    ],
+    [
+      "35",
+      "Nunc igitur, qui rex Romanos inperat inter,"
+    ],
+    [
+      "36",
+      "Non trabe sed tergo prolapsus et ingluuie albus,"
+    ],
+    [
+      "37",
+      "Et studia et sapiens hominum nomenque genusque"
+    ],
+    [
+      "38",
+      "Omnia abire foras atque urbe excedere iussit?"
+    ],
+    [
+      "39",
+      "Quod facinus! Graios Ionumque petiuimus urbes,"
+    ],
+    [
+      "40",
+      "Vt Romana foret magis his instructa magistris:"
+    ],
+    [
+      "41",
+      "Nunc, Capitolino ueluti turbante Camillo"
+    ],
+    [
+      "42",
+      "Censibus et trutina Galli fugere relicta,"
+    ],
+    [
+      "43",
+      "Sic nostri palare senes adiguntur et ipsi"
+    ],
+    [
+      "44",
+      "Vt ferale suos onus exportare libellos."
+    ],
+    [
+      "45",
+      "Ergo Numantinus Libycusque errauit in isto"
+    ],
+    [
+      "46",
+      "Scipio quod Rhodio creuit formante magistro?"
+    ],
+    [
+      "47",
+      "Caeteraque illa manus bello facunda secundo?"
+    ],
+    [
+      "48",
+      "Quos inter prisci sententia dia Catonis"
+    ],
+    [
+      "49",
+      "Scire adeo magni fecisset, utrumne secundis"
+    ],
+    [
+      "50",
+      "An magis aduersis staret Romana propago."
+    ],
+    [
+      "51",
+      "Scilicet aduersis! nam, cum defendier armis"
+    ],
+    [
+      "52",
+      "Suadet amor patriae et paritura penatibus uxor,"
+    ],
+    [
+      "53",
+      "Conuenit (ut, uespis cum apium domus arce Matini"
+    ],
+    [
+      "53b",
+      "Turbatur, concurrit atrox glomerataque regem"
+    ],
+    [
+      "54",
+      "Turba tegens strictis per lutea corpora telis);"
+    ],
+    [
+      "55",
+      "Ast ubi res secura redit, oblita laborum"
+    ],
+    [
+      "56",
+      "Plebs patresque una somno moriuntur obeso:"
+    ],
+    [
+      "57",
+      "Romulidarum igitur longa et grauis exitium pax."
+    ],
+    [
+      "58",
+      "Hoc fabella modo pausam facit. optima, posthac,"
+    ],
+    [
+      "59",
+      "Musa, uelim moneas, sine qua mihi nulla uoluptas"
+    ],
+    [
+      "60",
+      "Viuere: uti quondam dum Lydis Smyrna peribat,"
+    ],
+    [
+      "61",
+      "Nunc itidem migrare libet? uel denique quiduis"
+    ],
+    [
+      "62",
+      "Tu dea quaere aliud: tantum Romana Caleno"
+    ],
+    [
+      "63",
+      "Moenia iucundos pariterque auerte Sabinos."
+    ],
+    [
+      "64",
+      "Haec ego, tum paucis dea me dignatur et infit:"
+    ],
+    [
+      "65",
+      "‘Pone metus saeuos, cultrix mea: summa tyranno"
+    ],
+    [
+      "66",
+      "Ecce instant odia et nostro periturus honore est."
+    ],
+    [
+      "67",
+      "Nam laureta Numae fontisque habitamus eosdem"
+    ],
+    [
+      "68",
+      "Et comite Egeria ridemus inania coepta."
+    ],
+    [
+      "69",
+      "Viue, uale! manet hunc pulchrum sua fama dolorem:"
+    ],
+    [
+      "70",
+      "Musarum spondet chorus et Romanus Apollo.’"
+    ]
+  ]
+}

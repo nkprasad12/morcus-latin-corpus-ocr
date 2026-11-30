@@ -1,0 +1,83 @@
+{
+  "work": "sulpicia",
+  "works": [
+    "ocr-sulpicia-de-statu-rei-publicae"
+  ],
+  "counts": {
+    "total_lines": 73,
+    "agreed": 73,
+    "s4_auto": 0,
+    "adj_A": 0,
+    "adj_B": 0,
+    "adj_OWN": 0,
+    "adj_UNSURE": 0,
+    "adj_MISSING": 0,
+    "picked_H": 0,
+    "picked_O": 0
+  },
+  "agree_pct": 100.0,
+  "planted_s1": {
+    "right": 5,
+    "total": 5,
+    "wrong": 0,
+    "unsure": 0,
+    "details": [
+      {
+        "id": "p093-01",
+        "page": "p093",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p094-01",
+        "page": "p094",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p095-01",
+        "page": "p095",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p096-01",
+        "page": "p096",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p097-01",
+        "page": "p097",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      }
+    ]
+  },
+  "morceus_oov": {
+    "total_unique": 399,
+    "oov_count": 4,
+    "oov": [
+      "Romlique",
+      "extirpat",
+      "infit",
+      "quotquot"
+    ],
+    "total_tokens": 466
+  },
+  "dispute_cards": 0,
+  "agreed_qa_cards": 25,
+  "human_review": {
+    "reviewed_at": "2026-11-30",
+    "disputes_reviewed": 0,
+    "human_overrides": [],
+    "agreed_qa_reviewed": 25,
+    "agreed_qa_accepted": 25,
+    "pages_covered": "5/5"
+  }
+}
