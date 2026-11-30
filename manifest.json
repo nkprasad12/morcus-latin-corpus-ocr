@@ -128,6 +128,22 @@
       "wordCount": 6614,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-11-29"
+    },
+    {
+      "workId": "ocr-carmina-priapea",
+      "phiId": "LAT1103.001",
+      "author": "Incertus (Priapea)",
+      "title": "Carmina Priapea",
+      "path": "works/carmina-priapea.json",
+      "diplomaticDir": "diplomatic/priapea",
+      "editionYear": 1879,
+      "editor": "Emil Baehrens",
+      "sourceUrl": "https://archive.org/details/poetaelatinimino12baeh",
+      "pages": "58-87",
+      "rowCount": 570,
+      "wordCount": 3116,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-11-30"
     }
   ]
 }

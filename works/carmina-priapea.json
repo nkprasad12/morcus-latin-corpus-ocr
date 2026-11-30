@@ -1,0 +1,4317 @@
+{
+  "workId": "ocr-carmina-priapea",
+  "phiId": "LAT1103.001",
+  "author": "Incertus (Priapea)",
+  "title": "Carmina Priapea",
+  "language": "la",
+  "meter": "polymetric",
+  "edition": {
+    "editor": "Emil Baehrens",
+    "title": "Poetae Latini Minores, Vol. I",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1879,
+    "pages": "58-87",
+    "sourceUrl": "https://archive.org/details/poetaelatinimino12baeh",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-11-30",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 98.92,
+    "disputes": 7,
+    "humanOverrides": 4,
+    "agreedQaSampleSize": 30,
+    "pageCoverage": "30/30 (100%)"
+  },
+  "textParts": [
+    "poem",
+    "line"
+  ],
+  "rows": [
+    [
+      [
+        "1",
+        "1"
+      ],
+      "Carminis incompti lusus lecture procaces,"
+    ],
+    [
+      [
+        "1",
+        "2"
+      ],
+      "Conueniens Latio pone supercilium.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "1",
+        "3"
+      ],
+      "Non soror hoc habitat Phoebi, non Vesta sacello,"
+    ],
+    [
+      [
+        "1",
+        "4"
+      ],
+      "Nec quae de patrio uertice nata dea est,",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "1",
+        "5"
+      ],
+      "Sed ruber hortorum custos, membrosior aequo,"
+    ],
+    [
+      [
+        "1",
+        "6"
+      ],
+      "Qui tectum nullis uestibus inguen habet.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "1",
+        "7"
+      ],
+      "Aut igitur tunicam parti praetende tegendae,"
+    ],
+    [
+      [
+        "1",
+        "8"
+      ],
+      "Aut quibus hanc oculis aspicis, ista lege.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "2",
+        "1"
+      ],
+      "Ludens haec ego teste te, Priape,"
+    ],
+    [
+      [
+        "2",
+        "2"
+      ],
+      "Horto carmina digna, non libello,"
+    ],
+    [
+      [
+        "2",
+        "3"
+      ],
+      "Scripsi non nimium laboriose."
+    ],
+    [
+      [
+        "2",
+        "4"
+      ],
+      "Nec Musas tamen, ut solent poetae,"
+    ],
+    [
+      [
+        "2",
+        "5"
+      ],
+      "Ad non uirgineum locum uocaui."
+    ],
+    [
+      [
+        "2",
+        "6"
+      ],
+      "Nam sensus mihi corque defuisset,"
+    ],
+    [
+      [
+        "2",
+        "7"
+      ],
+      "Castas, Pierium chorum, sorores"
+    ],
+    [
+      [
+        "2",
+        "8"
+      ],
+      "Auso ducere mentulam ad Priapi."
+    ],
+    [
+      [
+        "2",
+        "9"
+      ],
+      "Ergo quidquid id est, quod otiosus"
+    ],
+    [
+      [
+        "2",
+        "10"
+      ],
+      "Templi parietibus tui notaui,"
+    ],
+    [
+      [
+        "2",
+        "11"
+      ],
+      "In partem accipias bonam, rogamus."
+    ],
+    [
+      [
+        "3",
+        "1"
+      ],
+      "Obscure poteram tibi dicere: 'da mihi, quod tu"
+    ],
+    [
+      [
+        "3",
+        "2"
+      ],
+      "Des licet assidue, nil tamen inde perit.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "3",
+        "3"
+      ],
+      "Da mihi, quod cupies frustra dare forsitan olim,"
+    ],
+    [
+      [
+        "3",
+        "4"
+      ],
+      "Cum tenet obsessas inuida barba genas,",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "3",
+        "5"
+      ],
+      "Quodque Ioui dederat, qui raptus ab alite sacra"
+    ],
+    [
+      [
+        "3",
+        "6"
+      ],
+      "Miscet amatori pocula grata suo,",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "3",
+        "7"
+      ],
+      "Quod uirgo prima cupido dat nocte marito,"
+    ],
+    [
+      [
+        "3",
+        "8"
+      ],
+      "Dum timet alterius uulnus inepta loci.'",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "3",
+        "9"
+      ],
+      "Simplicius multo est 'da pedicare' Latine"
+    ],
+    [
+      [
+        "3",
+        "10"
+      ],
+      "Dicere: quid faciam? crassa Minerua mea est.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "4",
+        "1"
+      ],
+      "Obscenas rigido deo tabellas,"
+    ],
+    [
+      [
+        "4",
+        "2"
+      ],
+      "Ducens ex Elephantidos libellis,"
+    ],
+    [
+      [
+        "4",
+        "3"
+      ],
+      "Dat donum Lalage rogatque, temptes,"
+    ],
+    [
+      [
+        "4",
+        "4"
+      ],
+      "Si pictas opus edat ad figuras."
+    ],
+    [
+      [
+        "5",
+        "1"
+      ],
+      "Quam puero legem fertur dixisse Priapus,"
+    ],
+    [
+      [
+        "5",
+        "2"
+      ],
+      "Versibus haec infra scripta duobus erit:",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "5",
+        "3"
+      ],
+      "'Quod meus hortus habet, sumas inpune licebit,"
+    ],
+    [
+      [
+        "5",
+        "4"
+      ],
+      "Si dederis nobis, quod tuus hortus habet.'",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "6",
+        "1"
+      ],
+      "Qui sum ligneus, ut uides, Priapus"
+    ],
+    [
+      [
+        "6",
+        "2"
+      ],
+      "Et falx lignea ligneusque penis,"
+    ],
+    [
+      [
+        "6",
+        "3"
+      ],
+      "Prendam te tamen et tenebo prensum"
+    ],
+    [
+      [
+        "6",
+        "4"
+      ],
+      "Totamque hanc sine fraude, quantacumque est,"
+    ],
+    [
+      [
+        "6",
+        "5"
+      ],
+      "Tormento citharaque tensiorem"
+    ],
+    [
+      [
+        "6",
+        "6"
+      ],
+      "Ad costam tibi septimam recondam."
+    ],
+    [
+      [
+        "7",
+        "1"
+      ],
+      "Cum loquor, una mihi peccatur littera; nam te"
+    ],
+    [
+      [
+        "7",
+        "2"
+      ],
+      "Pe-dico semper blaesaque lingua mihi est.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "8",
+        "1"
+      ],
+      "Matronae procul hinc abite castae:"
+    ],
+    [
+      [
+        "8",
+        "2"
+      ],
+      "Turpe est uos legere inpudica uerba. —"
+    ],
+    [
+      [
+        "8",
+        "3"
+      ],
+      "Non assis faciunt euntque recta:"
+    ],
+    [
+      [
+        "8",
+        "4"
+      ],
+      "Nimirum sapiunt uidentque magnam"
+    ],
+    [
+      [
+        "8",
+        "5"
+      ],
+      "Matronae quoque mentulam libenter."
+    ],
+    [
+      [
+        "9",
+        "1"
+      ],
+      "Cur obscena mihi pars sit sine ueste, requiris:"
+    ],
+    [
+      [
+        "9",
+        "2"
+      ],
+      "Quaere, tegat nullus cur sua tela deus.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "9",
+        "3"
+      ],
+      "Fulmen habet mundi dominus, tenet illud aperte;"
+    ],
+    [
+      [
+        "9",
+        "4"
+      ],
+      "Nec datur aequoreo fuscina tecta deo.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "9",
+        "5"
+      ],
+      "Nec Mauors illum, per quem ualet, occulit ensem;"
+    ],
+    [
+      [
+        "9",
+        "6"
+      ],
+      "Nec latet in tepido Palladis hasta sinu.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "9",
+        "7"
+      ],
+      "Num pudet auratas Phoebum portare sagittas?"
+    ],
+    [
+      [
+        "9",
+        "8"
+      ],
+      "Clamne solet pharetram ferre Diana suam?",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "9",
+        "9"
+      ],
+      "Num tegit Alcides nodosae robora clauae?"
+    ],
+    [
+      [
+        "9",
+        "10"
+      ],
+      "Sub tunica uirgam num deus ales habet?",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "9",
+        "11"
+      ],
+      "Quis Bacchum gracili uestem praetendere thyrso,"
+    ],
+    [
+      [
+        "9",
+        "12"
+      ],
+      "Quis te celata cum face uidit, Amor?",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "9",
+        "13"
+      ],
+      "Nec mihi sit crimen, quod mentula semper aperta est:"
+    ],
+    [
+      [
+        "9",
+        "14"
+      ],
+      "Hoc mihi si telum desit, inermis ero.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "10",
+        "1"
+      ],
+      "Insulsissima quid puella rides?"
+    ],
+    [
+      [
+        "10",
+        "2"
+      ],
+      "Non me Praxiteles Scopasue fecit,"
+    ],
+    [
+      [
+        "10",
+        "3"
+      ],
+      "Non sum Phidiaca manu politus;"
+    ],
+    [
+      [
+        "10",
+        "4"
+      ],
+      "Sed lignum rude uillicus dolauit,"
+    ],
+    [
+      [
+        "10",
+        "5"
+      ],
+      "Et dixit mihi: 'tu Priapus esto'."
+    ],
+    [
+      [
+        "10",
+        "6"
+      ],
+      "Spectas me tamen et subinde rides:"
+    ],
+    [
+      [
+        "10",
+        "7"
+      ],
+      "Nimirum tibi salsa res uidetur"
+    ],
+    [
+      [
+        "10",
+        "8"
+      ],
+      "Adstans inguinibus columna nostris."
+    ],
+    [
+      [
+        "11",
+        "1"
+      ],
+      "Ne prendare, caue. prenso nec fuste nocebo,"
+    ],
+    [
+      [
+        "11",
+        "2"
+      ],
+      "Saeua nec incurua uulnera falce dabo:",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "11",
+        "3"
+      ],
+      "Traiectus conto sic extendere pedali,"
+    ],
+    [
+      [
+        "11",
+        "4"
+      ],
+      "Vt culum pugam non habuisse putes.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "12",
+        "1"
+      ],
+      "Quaedam annosior Hectoris parente,"
+    ],
+    [
+      [
+        "12",
+        "2"
+      ],
+      "Cumaeae soror, ut puto, Sibyllae,"
+    ],
+    [
+      [
+        "12",
+        "3"
+      ],
+      "Aequalis tibi, quam domum reuertens"
+    ],
+    [
+      [
+        "12",
+        "4"
+      ],
+      "Theseus repperit in rogo iacentem,"
+    ],
+    [
+      [
+        "12",
+        "5"
+      ],
+      "Infirmo solet huc gradu uenire"
+    ],
+    [
+      [
+        "12",
+        "6"
+      ],
+      "Rugosasque manus ad astra tollens,"
+    ],
+    [
+      [
+        "12",
+        "7"
+      ],
+      "Ne desit sibi, mentulam rogare."
+    ],
+    [
+      [
+        "12",
+        "8"
+      ],
+      "Hesterna quoque nocte dum precatur,"
+    ],
+    [
+      [
+        "12",
+        "9"
+      ],
+      "Dentem de tribus excreauit unum."
+    ],
+    [
+      [
+        "12",
+        "10"
+      ],
+      "'Tolle' inquam 'procul ac iube latere"
+    ],
+    [
+      [
+        "12",
+        "11"
+      ],
+      "Scissa sub tunica stolaque russa,"
+    ],
+    [
+      [
+        "12",
+        "12"
+      ],
+      "Vt semper solet, et timere lucem,"
+    ],
+    [
+      [
+        "12",
+        "13"
+      ],
+      "Qui tanto patet indecens hiatu,"
+    ],
+    [
+      [
+        "12",
+        "14"
+      ],
+      "Barbato macer eminente naso,"
+    ],
+    [
+      [
+        "12",
+        "15"
+      ],
+      "Vt credas Epicuron oscitari.'"
+    ],
+    [
+      [
+        "13",
+        "1"
+      ],
+      "Percidere puer, moneo: futuere puella:"
+    ],
+    [
+      [
+        "13",
+        "2"
+      ],
+      "Barbatum furem tertia poena manet.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "14",
+        "1"
+      ],
+      "Huc huc, quisquis es, in dei salacis"
+    ],
+    [
+      [
+        "14",
+        "2"
+      ],
+      "Deuerti graue ne puta sacellum."
+    ],
+    [
+      [
+        "14",
+        "3"
+      ],
+      "Et si nocte fuit puella tecum,"
+    ],
+    [
+      [
+        "14",
+        "4"
+      ],
+      "Hac re quod metuas adire, non est."
+    ],
+    [
+      [
+        "14",
+        "5"
+      ],
+      "Istud caelitibus datur seueris:"
+    ],
+    [
+      [
+        "14",
+        "6"
+      ],
+      "Nos uappae sumus et pusilla culti"
+    ],
+    [
+      [
+        "14",
+        "7"
+      ],
+      "Ruris numina, nos pudore pulso"
+    ],
+    [
+      [
+        "14",
+        "8"
+      ],
+      "Stamus sub Ioue coleis apertis."
+    ],
+    [
+      [
+        "14",
+        "9"
+      ],
+      "Ergo, quoi libet, huc licebit intret"
+    ],
+    [
+      [
+        "14",
+        "10"
+      ],
+      "Nigra fornicis oblitus fauilla."
+    ],
+    [
+      [
+        "15",
+        "1"
+      ],
+      "Commisso mihi non satis modestas"
+    ],
+    [
+      [
+        "15",
+        "2"
+      ],
+      "Quicumque attulerit manus agello,"
+    ],
+    [
+      [
+        "15",
+        "3"
+      ],
+      "Is me sentiet esse non spadonem."
+    ],
+    [
+      [
+        "15",
+        "4"
+      ],
+      "Dicat forsitan haec sibi ipse: 'nemo"
+    ],
+    [
+      [
+        "15",
+        "5"
+      ],
+      "Hic inter frutices loco remoto"
+    ],
+    [
+      [
+        "15",
+        "6"
+      ],
+      "Percisum sciet esse me'; sed errat:"
+    ],
+    [
+      [
+        "15",
+        "7"
+      ],
+      "Magnis testibus ista res agetur."
+    ],
+    [
+      [
+        "16",
+        "1"
+      ],
+      "Qualibus Hippomenes rapuit Schoeneida pomis,"
+    ],
+    [
+      [
+        "16",
+        "2"
+      ],
+      "Qualibus Hesperidum nobilis hortus erat,",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "16",
+        "3"
+      ],
+      "Qualia credibile est spatiantem rure paterno"
+    ],
+    [
+      [
+        "16",
+        "4"
+      ],
+      "Nausicaen pleno saepe tulisse sinu,",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "16",
+        "5"
+      ],
+      "Quale fuit malum quod littera pinxit Aconti,"
+    ],
+    [
+      [
+        "16",
+        "6"
+      ],
+      "Qua cupido lecta pacta puella uiro est:",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "16",
+        "7"
+      ],
+      "Talia cuncta pius dominus florentis agelli"
+    ],
+    [
+      [
+        "16",
+        "8"
+      ],
+      "Inposuit mensae, nude Priape, tuae.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "17",
+        "1"
+      ],
+      "Quid mecum tibi, circitor moleste?"
+    ],
+    [
+      [
+        "17",
+        "2"
+      ],
+      "Ad me quid prohibes uenire furem?"
+    ],
+    [
+      [
+        "17",
+        "3"
+      ],
+      "Accedat, sine: laxior redibit."
+    ],
+    [
+      [
+        "18",
+        "1"
+      ],
+      "Commoditas haec est in nostro maxima pene,"
+    ],
+    [
+      [
+        "18",
+        "2"
+      ],
+      "Laxa quod esse mihi femina nulla potest.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "19",
+        "1"
+      ],
+      "Si quando Telethusa circulatrix,"
+    ],
+    [
+      [
+        "19",
+        "2"
+      ],
+      "Quae clunem tunica tegente nulla"
+    ],
+    [
+      [
+        "19",
+        "3"
+      ],
+      "Aestu latius altiusque motat,"
+    ],
+    [
+      [
+        "19",
+        "4"
+      ],
+      "Crisabit tibi fluctuante lumbo:"
+    ],
+    [
+      [
+        "19",
+        "5"
+      ],
+      "Haec sic non modo te, Priape, possit,"
+    ],
+    [
+      [
+        "19",
+        "6"
+      ],
+      "Priuignum quoque sed mouere Phaedrae."
+    ],
+    [
+      [
+        "20",
+        "1"
+      ],
+      "Fulmina sub Ioue sunt; Neptuni fuscina telum;"
+    ],
+    [
+      [
+        "20",
+        "2"
+      ],
+      "Ense potens Mars est; hasta, Minerua, tua est;",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "20",
+        "3"
+      ],
+      "Suttilibus Liber committit praelia thyrsis;"
+    ],
+    [
+      [
+        "20",
+        "4"
+      ],
+      "Fertur Apollinea missa sagitta manu;",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "20",
+        "5"
+      ],
+      "Herculis armata est inuicta dextera claua:"
+    ],
+    [
+      [
+        "20",
+        "6"
+      ],
+      "At me terribilem mentula tenta facit.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "21",
+        "1"
+      ],
+      "Copia me seruet: tu suffragare rogatus,"
+    ],
+    [
+      [
+        "21",
+        "2"
+      ],
+      "Indicio nec me prode, Priape, tuo,",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "21",
+        "3"
+      ],
+      "Quaeque tibi posui tamquam uernacula poma,"
+    ],
+    [
+      [
+        "21",
+        "4"
+      ],
+      "De sacra nulli dixeris esse uia.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "22",
+        "1"
+      ],
+      "Femina si furtum faciet mihi uirue puerue,"
+    ],
+    [
+      [
+        "22",
+        "2"
+      ],
+      "Haec cunnum, caput hic praebeat, ille nates.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "23",
+        "1"
+      ],
+      "Quicumque hic uiolam rosamue carpet"
+    ],
+    [
+      [
+        "23",
+        "2"
+      ],
+      "Furtiuumue olus aut inempta poma,"
+    ],
+    [
+      [
+        "23",
+        "3"
+      ],
+      "Defectus pueroque feminaque"
+    ],
+    [
+      [
+        "23",
+        "4"
+      ],
+      "Hac tentigine, quam uidetis in me,"
+    ],
+    [
+      [
+        "23",
+        "5"
+      ],
+      "Rumpatur, precor, usque mentulaque"
+    ],
+    [
+      [
+        "23",
+        "6"
+      ],
+      "Nequicquam sibi pulset umbilicum."
+    ],
+    [
+      [
+        "24",
+        "1"
+      ],
+      "Hic me custodem fecundi uillicus horti"
+    ],
+    [
+      [
+        "24",
+        "2"
+      ],
+      "Mandati curam iussit habere loci.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "24",
+        "3"
+      ],
+      "Fur habeas poenam, licet indignere 'feram'que"
+    ],
+    [
+      [
+        "24",
+        "4"
+      ],
+      "'Propter olus' dicas 'hoc ego?' 'propter olus'.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "25",
+        "1"
+      ],
+      "Hoc sceptrum, quod, ubi arbore est recisum,"
+    ],
+    [
+      [
+        "25",
+        "2"
+      ],
+      "Nulla iam poterit uirere fronde;"
+    ],
+    [
+      [
+        "25",
+        "3"
+      ],
+      "Sceptrum, quod pathicae petunt puellae,"
+    ],
+    [
+      [
+        "25",
+        "4"
+      ],
+      "Quod quidam cupiunt tenere reges,"
+    ],
+    [
+      [
+        "25",
+        "5"
+      ],
+      "Cui dant oscula nobiles cinaedi,"
+    ],
+    [
+      [
+        "25",
+        "6"
+      ],
+      "Intra uiscera furis ibit usque"
+    ],
+    [
+      [
+        "25",
+        "7"
+      ],
+      "Ad pubem capulumque coleorum."
+    ],
+    [
+      [
+        "26",
+        "1"
+      ],
+      "Porro — nam quis erit modus? — Quirites,"
+    ],
+    [
+      [
+        "26",
+        "2"
+      ],
+      "Aut praecidite seminale membrum,"
+    ],
+    [
+      [
+        "26",
+        "3"
+      ],
+      "Quod totis mihi noctibus fatigant"
+    ],
+    [
+      [
+        "26",
+        "4"
+      ],
+      "Vicinae sine fine prurientes"
+    ],
+    [
+      [
+        "26",
+        "5"
+      ],
+      "Vernis passeribus salaciores,"
+    ],
+    [
+      [
+        "26",
+        "6"
+      ],
+      "Aut rumpar nec habebitis Priapum."
+    ],
+    [
+      [
+        "26",
+        "7"
+      ],
+      "Ipsi cernitis, ecfututus ut sim"
+    ],
+    [
+      [
+        "26",
+        "8"
+      ],
+      "Confectusque macerque pallidusque,"
+    ],
+    [
+      [
+        "26",
+        "9"
+      ],
+      "Qui quondam ruber et calens solebam"
+    ],
+    [
+      [
+        "26",
+        "10"
+      ],
+      "Fures caedere quamlibet ualentes."
+    ],
+    [
+      [
+        "26",
+        "11"
+      ],
+      "Defecit latus et periculosam"
+    ],
+    [
+      [
+        "26",
+        "12"
+      ],
+      "Cum tussi miser expuo saliuam."
+    ],
+    [
+      [
+        "27",
+        "1"
+      ],
+      "Deliciae populi, magno notissima circo,"
+    ],
+    [
+      [
+        "27",
+        "2"
+      ],
+      "Quintia, uibratas docta mouere nates,",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "27",
+        "3"
+      ],
+      "Cymbala cum crotalis, pruriginis arma, Priapo"
+    ],
+    [
+      [
+        "27",
+        "4"
+      ],
+      "Ponit et adducta tympana pulsa manu:",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "27",
+        "5"
+      ],
+      "Pro quibus, ut semper placeat spectantibus, orat,"
+    ],
+    [
+      [
+        "27",
+        "6"
+      ],
+      "Tentaque ad exemplum sit sua turba dei.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "28",
+        "1"
+      ],
+      "Tu, qui non bene cogitas et aegre"
+    ],
+    [
+      [
+        "28",
+        "2"
+      ],
+      "Carpendo tibi temperas ab horto,"
+    ],
+    [
+      [
+        "28",
+        "3"
+      ],
+      "Pedicabere fascino pedali."
+    ],
+    [
+      [
+        "28",
+        "4"
+      ],
+      "Quod si tam grauis et molesta poena"
+    ],
+    [
+      [
+        "28",
+        "5"
+      ],
+      "Non profecerit, altiora tangam."
+    ],
+    [
+      [
+        "29",
+        "1"
+      ],
+      "Obscenis, peream, Priape, si non"
+    ],
+    [
+      [
+        "29",
+        "2"
+      ],
+      "Vti me pudet inprobisque probris."
+    ],
+    [
+      [
+        "29",
+        "3"
+      ],
+      "Sed cum tu posito deus pudore"
+    ],
+    [
+      [
+        "29",
+        "4"
+      ],
+      "Ostendas mihi coleos patentes,"
+    ],
+    [
+      [
+        "29",
+        "5"
+      ],
+      "Cum cunno mihi mentula est uocanda."
+    ],
+    [
+      [
+        "30",
+        "1"
+      ],
+      "'Falce minax et parte tui maiore, Priape,"
+    ],
+    [
+      [
+        "30",
+        "2"
+      ],
+      "Ad fontem, quaeso, dic mihi qua sit iter.'",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "30",
+        "3"
+      ],
+      "Vade per has uites, quarum si carpseris uuam,"
+    ],
+    [
+      [
+        "30",
+        "4"
+      ],
+      "Cur aliter sumas, hospes, habebis aquam.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "31",
+        "1"
+      ],
+      "Donec proterua nil mei manu carpes,"
+    ],
+    [
+      [
+        "31",
+        "2"
+      ],
+      "Licebit ipsa sis pudicior Vesta."
+    ],
+    [
+      [
+        "31",
+        "3"
+      ],
+      "Sin, haec mei te uentris arma laxabunt,"
+    ],
+    [
+      [
+        "31",
+        "4"
+      ],
+      "Exire ut ipse de tuo queas culo."
+    ],
+    [
+      [
+        "32",
+        "1"
+      ],
+      "Vuis aridior puella passis,"
+    ],
+    [
+      [
+        "32",
+        "2"
+      ],
+      "Buxo pallidior nouaque cera,"
+    ],
+    [
+      [
+        "32",
+        "3"
+      ],
+      "Collatas sibi quae suisque membris"
+    ],
+    [
+      [
+        "32",
+        "4"
+      ],
+      "Formicas facit altiles uideri,"
+    ],
+    [
+      [
+        "32",
+        "5"
+      ],
+      "Cuius uiscera non aperta Tuscus"
+    ],
+    [
+      [
+        "32",
+        "6"
+      ],
+      "Per pellem poterit uidere aruspex,"
+    ],
+    [
+      [
+        "32",
+        "7"
+      ],
+      "Quae suco caret estque pura pumex"
+    ],
+    [
+      [
+        "32",
+        "8"
+      ],
+      "(Nemo uiderit hanc ut expuentem,"
+    ],
+    [
+      [
+        "32",
+        "9"
+      ],
+      "Quam pro sanguine puluerem scobemque"
+    ],
+    [
+      [
+        "32",
+        "10"
+      ],
+      "In uenis medici putant habere),"
+    ],
+    [
+      [
+        "32",
+        "11"
+      ],
+      "Ad me nocte solet uenire et affert"
+    ],
+    [
+      [
+        "32",
+        "12"
+      ],
+      "Pallorem maciemque larualem."
+    ],
+    [
+      [
+        "32",
+        "13"
+      ],
+      "Ductor ferreus insulariusque"
+    ],
+    [
+      [
+        "32",
+        "14"
+      ],
+      "Lanternae uideor fricare cornu."
+    ],
+    [
+      [
+        "33",
+        "1"
+      ],
+      "Naidas antiqui Dryadasque habuere Priapi,"
+    ],
+    [
+      [
+        "33",
+        "2"
+      ],
+      "Et quo tenta dei uena subiret, erat.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "33",
+        "3"
+      ],
+      "Nunc adeo nihil est, adeo mea plena libido est,"
+    ],
+    [
+      [
+        "33",
+        "4"
+      ],
+      "Vt Nymphas omnis interiisse putem.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "33",
+        "5"
+      ],
+      "Turpe quidem factu, sed ne tentigine rumpar,"
+    ],
+    [
+      [
+        "33",
+        "6"
+      ],
+      "Falce mihi posita fiet amica manus.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "34",
+        "1"
+      ],
+      "Cum sacrum fieret deo salaci,"
+    ],
+    [
+      [
+        "34",
+        "2"
+      ],
+      "Conducta est pretio puella paruo"
+    ],
+    [
+      [
+        "34",
+        "3"
+      ],
+      "Communis satis omnibus futura:"
+    ],
+    [
+      [
+        "34",
+        "4"
+      ],
+      "Quae quot nocte uiros peregit una,"
+    ],
+    [
+      [
+        "34",
+        "5"
+      ],
+      "Tot uerpas tibi dedicat salignas."
+    ],
+    [
+      [
+        "35",
+        "1"
+      ],
+      "Pedicabere, fur, semel; sed idem"
+    ],
+    [
+      [
+        "35",
+        "2"
+      ],
+      "Si praedatus eris bis, irrumabo;"
+    ],
+    [
+      [
+        "35",
+        "3"
+      ],
+      "Et si tertia furta molieris,"
+    ],
+    [
+      [
+        "35",
+        "4"
+      ],
+      "Vt poenam patiare et hanc et illam,"
+    ],
+    [
+      [
+        "35",
+        "5"
+      ],
+      "Pedicaberis irrumaberisque."
+    ],
+    [
+      [
+        "36",
+        "1"
+      ],
+      "Notas habemus quisque corporis formas:"
+    ],
+    [
+      [
+        "36",
+        "2"
+      ],
+      "Phoebus comosus, Hercules lacertosus;"
+    ],
+    [
+      [
+        "36",
+        "3"
+      ],
+      "Trahit figuram uirginis tener Bacchus;"
+    ],
+    [
+      [
+        "36",
+        "4"
+      ],
+      "Minerua rauo lumine est, Venus paeto;"
+    ],
+    [
+      [
+        "36",
+        "5"
+      ],
+      "Frontem caprinos Arcadas uides Faunos;"
+    ],
+    [
+      [
+        "36",
+        "6"
+      ],
+      "Habet decentes nuntius deum plantas;"
+    ],
+    [
+      [
+        "36",
+        "7"
+      ],
+      "Tutela Lemni dispares mouet gressus;"
+    ],
+    [
+      [
+        "36",
+        "8"
+      ],
+      "Intonsa semper Aesculapio barba est;"
+    ],
+    [
+      [
+        "36",
+        "9"
+      ],
+      "Nemo est feroci pectorosior Marte:"
+    ],
+    [
+      [
+        "36",
+        "10"
+      ],
+      "Quod si quis inter hos locus mihi restat,"
+    ],
+    [
+      [
+        "36",
+        "11"
+      ],
+      "Deus Priapo mentulatior non est."
+    ],
+    [
+      [
+        "37",
+        "1"
+      ],
+      "Cur pictum memori sit in tabella"
+    ],
+    [
+      [
+        "37",
+        "2"
+      ],
+      "Membrum, quaeritis, unde procreamur?"
+    ],
+    [
+      [
+        "37",
+        "3"
+      ],
+      "Cum penis mihi forte laesus esset"
+    ],
+    [
+      [
+        "37",
+        "4"
+      ],
+      "Chirurgique manum miser timerem,"
+    ],
+    [
+      [
+        "37",
+        "5"
+      ],
+      "Dis me legitimis nimisque magnis,"
+    ],
+    [
+      [
+        "37",
+        "6"
+      ],
+      "Vt Phoebo puta filioque Phoebi,"
+    ],
+    [
+      [
+        "37",
+        "7"
+      ],
+      "Curandam dare mentulam uerebar,"
+    ],
+    [
+      [
+        "37",
+        "8"
+      ],
+      "Huic dixi: 'fer opem, Priape, parti,"
+    ],
+    [
+      [
+        "37",
+        "9"
+      ],
+      "Cuius tu, pater, ipse pars uideris:"
+    ],
+    [
+      [
+        "37",
+        "10"
+      ],
+      "Qua salua sine sectione facta"
+    ],
+    [
+      [
+        "37",
+        "11"
+      ],
+      "Ponetur tibi picta, quam leuaris,"
+    ],
+    [
+      [
+        "37",
+        "12"
+      ],
+      "Par uel consimilisque concolorque.'"
+    ],
+    [
+      [
+        "37",
+        "13"
+      ],
+      "Promisit fore mentulamque mouit"
+    ],
+    [
+      [
+        "37",
+        "14"
+      ],
+      "Pro nutu deus et rogata fecit."
+    ],
+    [
+      [
+        "38",
+        "1"
+      ],
+      "Simpliciter tibi me, quodcumque est, dicere oportet,"
+    ],
+    [
+      [
+        "38",
+        "2"
+      ],
+      "Natura est quoniam semper aperta mihi:",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "38",
+        "3"
+      ],
+      "Pedicare uolo, tu uis decerpere poma;"
+    ],
+    [
+      [
+        "38",
+        "4"
+      ],
+      "Quod peto, si dederis, quod petis, accipies.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "39",
+        "1"
+      ],
+      "Forma Mercurius potest placere,"
+    ],
+    [
+      [
+        "39",
+        "2"
+      ],
+      "Forma conspiciendus est Apollo,"
+    ],
+    [
+      [
+        "39",
+        "3"
+      ],
+      "Formosus quoque pingitur Lyaeus,"
+    ],
+    [
+      [
+        "39",
+        "4"
+      ],
+      "Formosissimus omnium est Cupido."
+    ],
+    [
+      [
+        "39",
+        "5"
+      ],
+      "Me pulcra fateor carere forma,"
+    ],
+    [
+      [
+        "39",
+        "6"
+      ],
+      "Verum mentula luculenta nostra est:"
+    ],
+    [
+      [
+        "39",
+        "7"
+      ],
+      "Hanc mauult sibi quam deos priores,"
+    ],
+    [
+      [
+        "39",
+        "8"
+      ],
+      "Si qua est non fatui puella cunni."
+    ],
+    [
+      [
+        "40",
+        "1"
+      ],
+      "Nota Suburanas inter Telethusa puellas,"
+    ],
+    [
+      [
+        "40",
+        "2"
+      ],
+      "Quae, puta, de quaestu libera facta suo est,",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "40",
+        "3"
+      ],
+      "Cingit inaurata penem tibi, sancte, corona:"
+    ],
+    [
+      [
+        "40",
+        "4"
+      ],
+      "Hunc pathicae summi numinis instar habent.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "41",
+        "1"
+      ],
+      "Quisquis uenerit huc, poeta fiat"
+    ],
+    [
+      [
+        "41",
+        "2"
+      ],
+      "Et uersus mihi dedicet iocosos."
+    ],
+    [
+      [
+        "41",
+        "3"
+      ],
+      "Qui non fecerit, inter eruditos"
+    ],
+    [
+      [
+        "41",
+        "4"
+      ],
+      "Ficosissimus ambulet poetas."
+    ],
+    [
+      [
+        "42",
+        "1"
+      ],
+      "Laetus Aristagoras natis bene uilicus uuis"
+    ],
+    [
+      [
+        "42",
+        "2"
+      ],
+      "De cera parili dat tibi poma, deus.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "42",
+        "3"
+      ],
+      "At tu sacrati contentus imagine pomi"
+    ],
+    [
+      [
+        "42",
+        "4"
+      ],
+      "Fac ueros fructus ille, Priape, ferat.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "43",
+        "1"
+      ],
+      "Velle quid hanc dicas, quamuis sim ligneus, adstans"
+    ],
+    [
+      [
+        "43",
+        "2"
+      ],
+      "Oscula dat medio si qua puella mihi?",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "43",
+        "3"
+      ],
+      "Augure non opus est: 'in me' (mihi credite) dicit"
+    ],
+    [
+      [
+        "43",
+        "4"
+      ],
+      "'Vtatur ueris uiribus hasta rudis.'",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "44",
+        "1"
+      ],
+      "Nolite omnia, quae loquor, putare"
+    ],
+    [
+      [
+        "44",
+        "2"
+      ],
+      "Per lusum mihi per iocumque dici."
+    ],
+    [
+      [
+        "44",
+        "3"
+      ],
+      "Deprensos ego ter quaterque fures"
+    ],
+    [
+      [
+        "44",
+        "4"
+      ],
+      "Omnes, non dubitetis, irrumabo."
+    ],
+    [
+      [
+        "45",
+        "1"
+      ],
+      "Cum quendam rigidus deus uideret"
+    ],
+    [
+      [
+        "45",
+        "2"
+      ],
+      "Feruenti caput ustulare ferro,"
+    ],
+    [
+      [
+        "45",
+        "3"
+      ],
+      "Ut Maurae similis foret puellae,"
+    ],
+    [
+      [
+        "45",
+        "4"
+      ],
+      "'Heus' inquit 'tibi dicimus, cinaede,"
+    ],
+    [
+      [
+        "45",
+        "5"
+      ],
+      "Vras te licet usque torqueasque,"
+    ],
+    [
+      [
+        "45",
+        "6"
+      ],
+      "Num tandem prior es puella, quaeso,"
+    ],
+    [
+      [
+        "45",
+        "7"
+      ],
+      "Quoi sint, mentula quos habet, capilli?'"
+    ],
+    [
+      [
+        "46",
+        "1"
+      ],
+      "O non candidior puella Mauro,"
+    ],
+    [
+      [
+        "46",
+        "2"
+      ],
+      "Sed morbosior omnibus cinaedis,"
+    ],
+    [
+      [
+        "46",
+        "3"
+      ],
+      "Pygmaeo breuior gruem timenti,"
+    ],
+    [
+      [
+        "46",
+        "4"
+      ],
+      "Vrsis asperior pilosiorque,"
+    ],
+    [
+      [
+        "46",
+        "5"
+      ],
+      "Medis laxior Indicisue bracis:"
+    ],
+    [
+      [
+        "46",
+        "6"
+      ],
+      "Mandes huic licet, ut libet, te inire;"
+    ],
+    [
+      [
+        "46",
+        "7"
+      ],
+      "Nam quamuis uidear satis paratus,"
+    ],
+    [
+      [
+        "46",
+        "8"
+      ],
+      "Erucarum opus est decem maniplis,"
+    ],
+    [
+      [
+        "46",
+        "9"
+      ],
+      "Fossas inguinis ut teram dolemque"
+    ],
+    [
+      [
+        "46",
+        "10"
+      ],
+      "Cunni uermiculos scaturrientis."
+    ],
+    [
+      [
+        "47",
+        "1"
+      ],
+      "Quicumque uestrum, qui uenitis ad cenam,"
+    ],
+    [
+      [
+        "47",
+        "2"
+      ],
+      "Libare nullos sustinet mihi uersus,"
+    ],
+    [
+      [
+        "47",
+        "3"
+      ],
+      "Illius uxor aut amica riualem"
+    ],
+    [
+      [
+        "47",
+        "4"
+      ],
+      "Lasciuiendo languidum, precor, reddat,"
+    ],
+    [
+      [
+        "47",
+        "5"
+      ],
+      "Et ipse longa nocte dormiat solus"
+    ],
+    [
+      [
+        "47",
+        "6"
+      ],
+      "Libidinosis incitatus erucis."
+    ],
+    [
+      [
+        "48",
+        "1"
+      ],
+      "Quod partem madidam mei uidetis,"
+    ],
+    [
+      [
+        "48",
+        "2"
+      ],
+      "Per quam significor Priapus esse:"
+    ],
+    [
+      [
+        "48",
+        "3"
+      ],
+      "Non ros est, mihi crede, nec pruina,"
+    ],
+    [
+      [
+        "48",
+        "4"
+      ],
+      "Sed quod sponte sua solet remitti,"
+    ],
+    [
+      [
+        "48",
+        "5"
+      ],
+      "Cum mens est pathicae memor puellae."
+    ],
+    [
+      [
+        "49",
+        "1"
+      ],
+      "Tu, quicumque uides circa tectoria nostra"
+    ],
+    [
+      [
+        "49",
+        "2"
+      ],
+      "Non nimium casti carmina plena ioci,",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "49",
+        "3"
+      ],
+      "Versibus obscenis offendi desine: non est"
+    ],
+    [
+      [
+        "49",
+        "4"
+      ],
+      "Mentula subducti nostra supercilii.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "50",
+        "1"
+      ],
+      "Quaedam, si placet hoc tibi, Priape,"
+    ],
+    [
+      [
+        "50",
+        "2"
+      ],
+      "Fucosissima me puella ludit"
+    ],
+    [
+      [
+        "50",
+        "3"
+      ],
+      "Et nec dat mihi nec negat daturam:"
+    ],
+    [
+      [
+        "50",
+        "4"
+      ],
+      "Causas inuenit usque differendi."
+    ],
+    [
+      [
+        "50",
+        "5"
+      ],
+      "Quae si contigerit fruenda nobis,"
+    ],
+    [
+      [
+        "50",
+        "6"
+      ],
+      "Totam cum paribus, Priape, nodis"
+    ],
+    [
+      [
+        "50",
+        "7"
+      ],
+      "Cingemus tibi mentulam coronis."
+    ],
+    [
+      [
+        "51",
+        "1"
+      ],
+      "Quid hoc negoti est quaue suspicer causa"
+    ],
+    [
+      [
+        "51",
+        "2"
+      ],
+      "Venire in hortum plurimos meum fures,"
+    ],
+    [
+      [
+        "51",
+        "3"
+      ],
+      "Cum, quisquis in nos incidit, luat poenas"
+    ],
+    [
+      [
+        "51",
+        "4"
+      ],
+      "Et usque curuos excauetur ad lumbos?"
+    ],
+    [
+      [
+        "51",
+        "5"
+      ],
+      "Non ficus hic est praeferenda uicinae"
+    ],
+    [
+      [
+        "51",
+        "6"
+      ],
+      "Vuaeque, quales flaua legit Arete,"
+    ],
+    [
+      [
+        "51",
+        "7"
+      ],
+      "Non mala truncis adserenda Picenis"
+    ],
+    [
+      [
+        "51",
+        "8"
+      ],
+      "Pirumue, tanto quod periculo captes,"
+    ],
+    [
+      [
+        "51",
+        "9"
+      ],
+      "Magisque cera luteum noua prunum"
+    ],
+    [
+      [
+        "51",
+        "10"
+      ],
+      "Sorbumue uentres lubricos moraturum."
+    ],
+    [
+      [
+        "51",
+        "11"
+      ],
+      "Praesigne rami nec mei ferunt morum"
+    ],
+    [
+      [
+        "51",
+        "12"
+      ],
+      "Nucemue longam, quae uocatur Albana,"
+    ],
+    [
+      [
+        "51",
+        "13"
+      ],
+      "Amygdalumue flore purpurae fulgens."
+    ],
+    [
+      [
+        "51",
+        "14"
+      ],
+      "Non brassicarum ferre glorior caules"
+    ],
+    [
+      [
+        "51",
+        "15"
+      ],
+      "Betasue, quantas hortus educat nullus,"
+    ],
+    [
+      [
+        "51",
+        "16"
+      ],
+      "Crescensue semper in suum caput porrum."
+    ],
+    [
+      [
+        "51",
+        "17"
+      ],
+      "Nec seminosas ad cucurbitas quemquam"
+    ],
+    [
+      [
+        "51",
+        "18"
+      ],
+      "Ad ocimumue cucumeresque humi fusos"
+    ],
+    [
+      [
+        "51",
+        "19"
+      ],
+      "Venire credo, sessilesue lactucas"
+    ],
+    [
+      [
+        "51",
+        "20"
+      ],
+      "Acresque caepas aliumque furatum,"
+    ],
+    [
+      [
+        "51",
+        "21"
+      ],
+      "Nec ut salaces nocte tollat erucas"
+    ],
+    [
+      [
+        "51",
+        "22"
+      ],
+      "Mentamque olentem cum salubribus rutis."
+    ],
+    [
+      [
+        "51",
+        "23"
+      ],
+      "Quae cuncta quamuis nostro habemus in saepto,"
+    ],
+    [
+      [
+        "51",
+        "24"
+      ],
+      "Non pauciora proximi ferunt horti."
+    ],
+    [
+      [
+        "51",
+        "25"
+      ],
+      "Quibus relictis in mihi laboratum"
+    ],
+    [
+      [
+        "51",
+        "26"
+      ],
+      "Locum uenitis, inprobissimi fures:"
+    ],
+    [
+      [
+        "51",
+        "27"
+      ],
+      "Nimirum apertam conuolatis ad poenam,"
+    ],
+    [
+      [
+        "51",
+        "28"
+      ],
+      "Et uos id ipsum, quod minamur, inuitat,"
+    ],
+    [
+      [
+        "52",
+        "1"
+      ],
+      "Heus tu, non bene qui manum rapacem"
+    ],
+    [
+      [
+        "52",
+        "2"
+      ],
+      "Mandato mihi contines ab horto,"
+    ],
+    [
+      [
+        "52",
+        "3"
+      ],
+      "Iam primum stator hic libidinosus"
+    ],
+    [
+      [
+        "52",
+        "4"
+      ],
+      "Alternis et eundo et exeundo"
+    ],
+    [
+      [
+        "52",
+        "5"
+      ],
+      "Porta te faciet patentiorem."
+    ],
+    [
+      [
+        "52",
+        "6"
+      ],
+      "Accedent duo, qui latus tuentur,"
+    ],
+    [
+      [
+        "52",
+        "7"
+      ],
+      "Pulcre pensilibus peculiati;"
+    ],
+    [
+      [
+        "52",
+        "8"
+      ],
+      "Qui cum te male foderint iacentem,"
+    ],
+    [
+      [
+        "52",
+        "9"
+      ],
+      "Ad pastum ueniet salax asellus"
+    ],
+    [
+      [
+        "52",
+        "10"
+      ],
+      "Et nil deterius mutuniatus."
+    ],
+    [
+      [
+        "52",
+        "11"
+      ],
+      "Quare, si sapiet, malus cauebit,"
+    ],
+    [
+      [
+        "52",
+        "12"
+      ],
+      "Cum tantum sciat esse mentularum."
+    ],
+    [
+      [
+        "53",
+        "1"
+      ],
+      "Contentus modico Bacchus solet esse racemo,"
+    ],
+    [
+      [
+        "53",
+        "2"
+      ],
+      "Cum capiant alti uix cita musta lacus,",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "53",
+        "3"
+      ],
+      "Magnaque fecundis cum messibus area desit,"
+    ],
+    [
+      [
+        "53",
+        "4"
+      ],
+      "In Cereris crines una corona datur.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "53",
+        "5"
+      ],
+      "Tu quoque, diue minor, maiorum exempla secutus,"
+    ],
+    [
+      [
+        "53",
+        "6"
+      ],
+      "Quamuis pauca damus, consule poma boni.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "54",
+        "1"
+      ],
+      "CD si scribas temonemque insuper addas,"
+    ],
+    [
+      [
+        "54",
+        "2"
+      ],
+      "Qui medium uult te scindere, pictus erit.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "55",
+        "1"
+      ],
+      "Credere quis possit? falcem quoque — turpe fateri —"
+    ],
+    [
+      [
+        "55",
+        "2"
+      ],
+      "De digitis fures subripuere meis.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "55",
+        "3"
+      ],
+      "Nec mouet amissi tam me iactura pudorque,"
+    ],
+    [
+      [
+        "55",
+        "4"
+      ],
+      "Quam praebent iustos altera tela metus:",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "55",
+        "5"
+      ],
+      "Quae si perdidero, patria mutabor, et olim"
+    ],
+    [
+      [
+        "55",
+        "6"
+      ],
+      "Ille tuus ciuis, Lampsace, Gallus ero.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "56",
+        "1"
+      ],
+      "Derides quoque, fur, et inpudicum"
+    ],
+    [
+      [
+        "56",
+        "2"
+      ],
+      "Ostendis digitum mihi minanti?"
+    ],
+    [
+      [
+        "56",
+        "3"
+      ],
+      "Eheu me miserum, quod ista lignum est,"
+    ],
+    [
+      [
+        "56",
+        "4"
+      ],
+      "Quae me terribilem facit uideri."
+    ],
+    [
+      [
+        "56",
+        "5"
+      ],
+      "Mandabo domino tamen salaci,"
+    ],
+    [
+      [
+        "56",
+        "6"
+      ],
+      "Vt pro me uelit irrumare fures."
+    ],
+    [
+      [
+        "57",
+        "1"
+      ],
+      "Cornix et caries uetusque bustum,"
+    ],
+    [
+      [
+        "57",
+        "2"
+      ],
+      "Turba putida facta saeculorum,"
+    ],
+    [
+      [
+        "57",
+        "3"
+      ],
+      "Quae forsan potuisset esse nutrix"
+    ],
+    [
+      [
+        "57",
+        "4"
+      ],
+      "Tithoni Priamique Nestorisque,"
+    ],
+    [
+      [
+        "57",
+        "5"
+      ],
+      "Illis ni pueris anus fuisset,"
+    ],
+    [
+      [
+        "57",
+        "6"
+      ],
+      "Ne desim sibi, me rogat, fututor."
+    ],
+    [
+      [
+        "57",
+        "7"
+      ],
+      "Quid si nunc roget, ut puella fiat?"
+    ],
+    [
+      [
+        "57",
+        "8"
+      ],
+      "[Si nummos tamen haec habet, puella est.]"
+    ],
+    [
+      [
+        "58",
+        "1"
+      ],
+      "Quicumque nostram fur fefellerit curam,"
+    ],
+    [
+      [
+        "58",
+        "2"
+      ],
+      "Effeminato inane pruriat lumbo;"
+    ],
+    [
+      [
+        "58",
+        "3"
+      ],
+      "Quaeque hic proterua carpserit manu poma"
+    ],
+    [
+      [
+        "58",
+        "4"
+      ],
+      "Puella, nullum reperiat fututorem."
+    ],
+    [
+      [
+        "59",
+        "1"
+      ],
+      "Praedictum tibi ne negare possis:"
+    ],
+    [
+      [
+        "59",
+        "2"
+      ],
+      "Si fur ueneris, inpudicus exis."
+    ],
+    [
+      [
+        "60",
+        "1"
+      ],
+      "Si quot habes uersus, tot haberes poma, Priape,"
+    ],
+    [
+      [
+        "60",
+        "2"
+      ],
+      "Esses antiquo ditior Alcinoo.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "61",
+        "1"
+      ],
+      "Quid frustra quereris, colone, mecum,"
+    ],
+    [
+      [
+        "61",
+        "2"
+      ],
+      "Quod quondam bene fructuosa malus"
+    ],
+    [
+      [
+        "61",
+        "3"
+      ],
+      "Autumnis sterilis duobus adstem?"
+    ],
+    [
+      [
+        "61",
+        "4"
+      ],
+      "Non me praegrauat, ut putas, senectus,"
+    ],
+    [
+      [
+        "61",
+        "5"
+      ],
+      "Nec sum grandine uerberata dura,"
+    ],
+    [
+      [
+        "61",
+        "6"
+      ],
+      "Nec gemmas modo germine exeuntes"
+    ],
+    [
+      [
+        "61",
+        "7"
+      ],
+      "Seri frigoris ustulauit aura,"
+    ],
+    [
+      [
+        "61",
+        "8"
+      ],
+      "Nec uenti pluuiaeue siccitasue,"
+    ],
+    [
+      [
+        "61",
+        "9"
+      ],
+      "Quod de se quererer, malum dederunt;"
+    ],
+    [
+      [
+        "61",
+        "10"
+      ],
+      "Non sturnus mihi gracculusue raptor"
+    ],
+    [
+      [
+        "61",
+        "11"
+      ],
+      "Aut cornix anus aut aquosus anser"
+    ],
+    [
+      [
+        "61",
+        "12"
+      ],
+      "Aut coruus nocuit siticulosus:"
+    ],
+    [
+      [
+        "61",
+        "13"
+      ],
+      "Sed quod carmina pessimi poetae"
+    ],
+    [
+      [
+        "61",
+        "14"
+      ],
+      "Ramis sustineo laboriosis."
+    ],
+    [
+      [
+        "62",
+        "1"
+      ],
+      "Securi dormite, canes: custodiet hortum"
+    ],
+    [
+      [
+        "62",
+        "2"
+      ],
+      "Cum sibi dilecta Sirius Erigone.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "63",
+        "1"
+      ],
+      "Parum est quod, hic ut fiximus semel sedem,"
+    ],
+    [
+      [
+        "63",
+        "2"
+      ],
+      "Agente terra per caniculam rimas"
+    ],
+    [
+      [
+        "63",
+        "3"
+      ],
+      "Siticulosam sustinemus aestatem;"
+    ],
+    [
+      [
+        "63",
+        "4"
+      ],
+      "Parum, quod imos perfluunt sinus imbres"
+    ],
+    [
+      [
+        "63",
+        "5"
+      ],
+      "Et in capillos grandines cadunt nostros"
+    ],
+    [
+      [
+        "63",
+        "6"
+      ],
+      "Rigetque dura barba uincta crystallo;"
+    ],
+    [
+      [
+        "63",
+        "7"
+      ],
+      "Parum, quod acta sub laboribus luce"
+    ],
+    [
+      [
+        "63",
+        "8"
+      ],
+      "Parem diebus peruigil traho noctem."
+    ],
+    [
+      [
+        "63",
+        "9"
+      ],
+      "Huc adde, quod me fuste de rudi uilem"
+    ],
+    [
+      [
+        "63",
+        "10"
+      ],
+      "Manus sine arte rusticae dolauerunt,"
+    ],
+    [
+      [
+        "63",
+        "11"
+      ],
+      "Interque cunctos ultimum deos numen"
+    ],
+    [
+      [
+        "63",
+        "12"
+      ],
+      "Cucurbitarum ligneus uocor custos."
+    ],
+    [
+      [
+        "63",
+        "13"
+      ],
+      "Accedit istis inpudentiae signum,"
+    ],
+    [
+      [
+        "63",
+        "14"
+      ],
+      "Libidinoso tenta pyramis neruo."
+    ],
+    [
+      [
+        "63",
+        "15"
+      ],
+      "Ad hoc puella — paene nomen adieci —"
+    ],
+    [
+      [
+        "63",
+        "16"
+      ],
+      "Solet uenire cum suo fututore,"
+    ],
+    [
+      [
+        "63",
+        "17"
+      ],
+      "Quae tot figuras, quot Philaenis enarrat,"
+    ],
+    [
+      [
+        "63",
+        "18"
+      ],
+      "Commenta bis pruriginosa discedit."
+    ],
+    [
+      [
+        "64",
+        "1"
+      ],
+      "Quidam mollior anseris medulla"
+    ],
+    [
+      [
+        "64",
+        "2"
+      ],
+      "Furatum uenit huc amore poenae:"
+    ],
+    [
+      [
+        "64",
+        "3"
+      ],
+      "Furetur licet usque, non uidebo."
+    ],
+    [
+      [
+        "65",
+        "1"
+      ],
+      "Hic tibi qui rostro crescentia lilia morsit,"
+    ],
+    [
+      [
+        "65",
+        "2"
+      ],
+      "Caeditur e tepida uictima porcus hara.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "65",
+        "3"
+      ],
+      "Ne tamen exanimum facias pecus omne, Priape,"
+    ],
+    [
+      [
+        "65",
+        "4"
+      ],
+      "Horti sit facias ianua clausa tui.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "66",
+        "1"
+      ],
+      "Tu quae, ne uideas notam uirilem,"
+    ],
+    [
+      [
+        "66",
+        "2"
+      ],
+      "Hinc auerteris, ut decet pudicam:"
+    ],
+    [
+      [
+        "66",
+        "3"
+      ],
+      "Nimirum, nisi quod times uideri,"
+    ],
+    [
+      [
+        "66",
+        "4"
+      ],
+      "Intra uiscera habere concupiscis."
+    ],
+    [
+      [
+        "67",
+        "1"
+      ],
+      "Penelopes primam Didonis prima sequatur"
+    ],
+    [
+      [
+        "67",
+        "2"
+      ],
+      "Et primam Cadmi syllaba prima Remi,",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "67",
+        "3"
+      ],
+      "Quodque fit ex illis, tu mi deprensus in horto,"
+    ],
+    [
+      [
+        "67",
+        "4"
+      ],
+      "Fur, dabis: hac poena culpa luenda tua est.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "1"
+      ],
+      "Rusticus indocte si quid dixisse uidebor,"
+    ],
+    [
+      [
+        "68",
+        "2"
+      ],
+      "Da ueniam: libros non lego, poma lego.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "3"
+      ],
+      "Sed rudis hic dominum totiens audire legentem"
+    ],
+    [
+      [
+        "68",
+        "4"
+      ],
+      "Cogor Homeriacas edidicique notas.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "5"
+      ],
+      "Ille uocat, quod nos psolen, ψολόεντα κεραυνόν;"
+    ],
+    [
+      [
+        "68",
+        "6"
+      ],
+      "Et quod nos culum, κουλεόν ille uocat.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "7"
+      ],
+      "Μερδαλέον certe si res non munda uocatur,"
+    ],
+    [
+      [
+        "68",
+        "8"
+      ],
+      "Et pediconum mentula merdalea est.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "9"
+      ],
+      "Qui, nisi Taenario placuisset Troica cunno"
+    ],
+    [
+      [
+        "68",
+        "10"
+      ],
+      "Mentula, quod caneret, non habuisset opus.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "11"
+      ],
+      "Mentula Tantalidae bene si non mota fuisset,"
+    ],
+    [
+      [
+        "68",
+        "12"
+      ],
+      "Nil, senior Chryses quod quereretur, erat.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "13"
+      ],
+      "Haec eadem socium tenera spoliauit amica,"
+    ],
+    [
+      [
+        "68",
+        "14"
+      ],
+      "Quaeque erat Aeacidae, maluit esse suam.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "15"
+      ],
+      "Ille Pelethroniam cecinit miserabile carmen"
+    ],
+    [
+      [
+        "68",
+        "16"
+      ],
+      "Ad citharam, cithara tensior ipse sua.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "17"
+      ],
+      "Nobilis hinc nata nempe incipit Ilias ira:"
+    ],
+    [
+      [
+        "68",
+        "18"
+      ],
+      "Principium sacri carminis ile fuit.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "19"
+      ],
+      "Altera materia est error fallentis Vlixei;"
+    ],
+    [
+      [
+        "68",
+        "20"
+      ],
+      "Si uerum quaeras, hunc quoque mouit amor.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "21"
+      ],
+      "Hic legitur radix, de qua flos aureus exit,"
+    ],
+    [
+      [
+        "68",
+        "22"
+      ],
+      "Quam cum μῶλυ uocat, mentula μῶλυ fuit.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "23"
+      ],
+      "Hic legimus Circen Atlantiademque Calypson"
+    ],
+    [
+      [
+        "68",
+        "24"
+      ],
+      "Grandia Dulichii uasa petisse uiri.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "25"
+      ],
+      "Huius et Alcinoi mirata est filia membrum"
+    ],
+    [
+      [
+        "68",
+        "26"
+      ],
+      "Frondenti ramo uix potuisse tegi.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "27"
+      ],
+      "Ad uetulam tamen ille suam properabat, et omnis"
+    ],
+    [
+      [
+        "68",
+        "28"
+      ],
+      "Mens erat in cunno, Penelopea, tuo:",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "29"
+      ],
+      "Quae sic casta manes, ut iam conuiuia uisas"
+    ],
+    [
+      [
+        "68",
+        "30"
+      ],
+      "Vtque fututorum sit tua plena domus.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "31"
+      ],
+      "E quibus ut scires quicumque ualentior esset,"
+    ],
+    [
+      [
+        "68",
+        "32"
+      ],
+      "Haec es ad arrectos uerba locuta procos:",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "33"
+      ],
+      "'Nemo meo melius neruum tendebat Vlixe,"
+    ],
+    [
+      [
+        "68",
+        "34"
+      ],
+      "Siue illi laterum siue erat artis opus.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "35"
+      ],
+      "Qui quoniam periit, uos nunc intendite, quemquem"
+    ],
+    [
+      [
+        "68",
+        "36"
+      ],
+      "Esse uirum sciero, uir sit ut ille meus.'",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "68",
+        "37"
+      ],
+      "Hac ego, Penelope, potui tibi lege placere,"
+    ],
+    [
+      [
+        "68",
+        "38"
+      ],
+      "Illo sed nondum tempore natus eram.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "69",
+        "1"
+      ],
+      "Cum fici tibi suauitas subibit"
+    ],
+    [
+      [
+        "69",
+        "2"
+      ],
+      "Et iam porrigere huc manum libebit,"
+    ],
+    [
+      [
+        "69",
+        "3"
+      ],
+      "Ad me respice, fur, et aestimato,"
+    ],
+    [
+      [
+        "69",
+        "4"
+      ],
+      "Quot pondo est tibi mentulam cacandum."
+    ],
+    [
+      [
+        "70",
+        "1"
+      ],
+      "Illusit mihi pauper inquilinus,"
+    ],
+    [
+      [
+        "70",
+        "2"
+      ],
+      "Cum ferctum dederat molamque tusam;"
+    ],
+    [
+      [
+        "70",
+        "3"
+      ],
+      "Quorum partibus additis in ignem"
+    ],
+    [
+      [
+        "70",
+        "4"
+      ],
+      "Sacro protinus hinc abit peracto."
+    ],
+    [
+      [
+        "70",
+        "5"
+      ],
+      "Vicini canis huc subinde uenit"
+    ],
+    [
+      [
+        "70",
+        "6"
+      ],
+      "Nidorem, puto, persecuta fumi,"
+    ],
+    [
+      [
+        "70",
+        "7"
+      ],
+      "Quae libamine mentulae comeso"
+    ],
+    [
+      [
+        "70",
+        "8"
+      ],
+      "Tota nocte mihi litat rigendo."
+    ],
+    [
+      [
+        "70",
+        "9"
+      ],
+      "At uos amplius hoc loco cauete"
+    ],
+    [
+      [
+        "70",
+        "10"
+      ],
+      "Quicquam ponere, ne famelicarum"
+    ],
+    [
+      [
+        "70",
+        "11"
+      ],
+      "Ad me turba uelit canum uenire,"
+    ],
+    [
+      [
+        "70",
+        "12"
+      ],
+      "Ne dum me colitis meumque numen,"
+    ],
+    [
+      [
+        "70",
+        "13"
+      ],
+      "Custodes habeatis irrumatos."
+    ],
+    [
+      [
+        "71",
+        "1"
+      ],
+      "Si commissa meae carpes pomaria curae,"
+    ],
+    [
+      [
+        "71",
+        "2"
+      ],
+      "Dulcia qui doleam perdere, doctus eris.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "72",
+        "1"
+      ],
+      "[Tutelam pomarii, diligens Priape, facito:"
+    ],
+    [
+      [
+        "72",
+        "2"
+      ],
+      "Rubricato furibus minare mutino.]"
+    ],
+    [
+      [
+        "72",
+        "3"
+      ],
+      "Quod mouear, non est, quia, si furaberis ipse"
+    ],
+    [
+      [
+        "72",
+        "4"
+      ],
+      "Grandia mala, tibi brachia macra dabo.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "73",
+        "1"
+      ],
+      "Obliquis quid me, pathicae, spectatis ocellis?"
+    ],
+    [
+      [
+        "73",
+        "2"
+      ],
+      "Non stat in inguinibus mentula tenta meis.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "73",
+        "3"
+      ],
+      "Quae tamen exanimis nunc est et inutile lignum,"
+    ],
+    [
+      [
+        "73",
+        "4"
+      ],
+      "Vtilis haec, aram si dederitis, erit.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "74",
+        "1"
+      ],
+      "Per medios ibit pueros mediasque puellas"
+    ],
+    [
+      [
+        "74",
+        "2"
+      ],
+      "Mentula, barbatis non nisi summa petet.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "75",
+        "1"
+      ],
+      "Dodone tibi, Iuppiter, sacrata est,"
+    ],
+    [
+      [
+        "75",
+        "2"
+      ],
+      "Iunoni Samos et Mycena ditis,"
+    ],
+    [
+      [
+        "75",
+        "3"
+      ],
+      "Vndae Taenaros aequorumque regi;"
+    ],
+    [
+      [
+        "75",
+        "4"
+      ],
+      "Pallas Cecropias tuetur arces,"
+    ],
+    [
+      [
+        "75",
+        "5"
+      ],
+      "Delphos Pythius, orbis umbilicum,"
+    ],
+    [
+      [
+        "75",
+        "6"
+      ],
+      "Creten Delia Cynthiosque colles,"
+    ],
+    [
+      [
+        "75",
+        "7"
+      ],
+      "Faunus Maenalon Arcadumque siluas;"
+    ],
+    [
+      [
+        "75",
+        "8"
+      ],
+      "Tutela Rhodos est beata Solis,"
+    ],
+    [
+      [
+        "75",
+        "9"
+      ],
+      "Gades Herculis umidumque Tibur;"
+    ],
+    [
+      [
+        "75",
+        "10"
+      ],
+      "Cyllene celeri deo niuosa,"
+    ],
+    [
+      [
+        "75",
+        "11"
+      ],
+      "Tardo gratior aestuosa Lemnos;"
+    ],
+    [
+      [
+        "75",
+        "12"
+      ],
+      "Hennaeae Cererem nurus frequentant,"
+    ],
+    [
+      [
+        "75",
+        "13"
+      ],
+      "Raptam Cyzicos ostreosa diuam,"
+    ],
+    [
+      [
+        "75",
+        "14"
+      ],
+      "Formosam Venerem Gnidos Paphosque"
+    ],
+    [
+      [
+        "75",
+        "14a"
+      ],
+      "...",
+      {
+        "lacuna": true
+      }
+    ],
+    [
+      [
+        "76",
+        "0a"
+      ],
+      "...",
+      {
+        "lacuna": true
+      }
+    ],
+    [
+      [
+        "76",
+        "1"
+      ],
+      "Quod sim iam senior meumque canis"
+    ],
+    [
+      [
+        "76",
+        "2"
+      ],
+      "Cum barba caput albicet capillis:"
+    ],
+    [
+      [
+        "76",
+        "3"
+      ],
+      "Deprensos ego perforare possum"
+    ],
+    [
+      [
+        "76",
+        "4"
+      ],
+      "Tithonum Priamumque Nestoremque."
+    ],
+    [
+      [
+        "77",
+        "1"
+      ],
+      "Inmanem stomachum mihi cietis,"
+    ],
+    [
+      [
+        "77",
+        "2"
+      ],
+      "Qui densam facitis subinde saepem"
+    ],
+    [
+      [
+        "77",
+        "3"
+      ],
+      "Et fures prohibetis huc adire."
+    ],
+    [
+      [
+        "77",
+        "4"
+      ],
+      "Hoc est laedere, dum iuuatis; hoc est"
+    ],
+    [
+      [
+        "77",
+        "5"
+      ],
+      "Non admittere ad aucupem uolucres."
+    ],
+    [
+      [
+        "77",
+        "6"
+      ],
+      "Obstructa est uia, nec licet iacenti"
+    ],
+    [
+      [
+        "77",
+        "7"
+      ],
+      "Iactura natis expiare culpam."
+    ],
+    [
+      [
+        "77",
+        "8"
+      ],
+      "Ergo qui prius usque et usque et usque"
+    ],
+    [
+      [
+        "77",
+        "9"
+      ],
+      "Furum scindere podices solebam,"
+    ],
+    [
+      [
+        "77",
+        "10"
+      ],
+      "Per noctes aliquot diesque cesso."
+    ],
+    [
+      [
+        "77",
+        "11"
+      ],
+      "Poenas do quoque, quot satis superque est,"
+    ],
+    [
+      [
+        "77",
+        "12"
+      ],
+      "In semenque abeo salaxque quondam"
+    ],
+    [
+      [
+        "77",
+        "13"
+      ],
+      "Nunc uitam perago — quis hoc putaret? —"
+    ],
+    [
+      [
+        "77",
+        "14"
+      ],
+      "Vt clusus citharoedus abstinacem."
+    ],
+    [
+      [
+        "77",
+        "15"
+      ],
+      "At uos, ne peream situ senili,"
+    ],
+    [
+      [
+        "77",
+        "16"
+      ],
+      "Quaeso, desinite esse diligentes"
+    ],
+    [
+      [
+        "77",
+        "17"
+      ],
+      "Neue inponite fibulam Priapo."
+    ],
+    [
+      [
+        "78",
+        "1"
+      ],
+      "At di deaeque dentibus tuis escam"
+    ],
+    [
+      [
+        "78",
+        "2"
+      ],
+      "Negent, amicae cunnilinge uicinae,"
+    ],
+    [
+      [
+        "78",
+        "3"
+      ],
+      "Per quem puella fortis ante nec mendax"
+    ],
+    [
+      [
+        "78",
+        "4"
+      ],
+      "Et quae solebat inpigro celer passu"
+    ],
+    [
+      [
+        "78",
+        "5"
+      ],
+      "Ad nos uenire, nunc misella landicae"
+    ],
+    [
+      [
+        "78",
+        "6"
+      ],
+      "Vix posse iurat ambulare prae fossis."
+    ],
+    [
+      [
+        "79",
+        "1"
+      ],
+      "Priape, quod sis fascino grauis tento,"
+    ],
+    [
+      [
+        "79",
+        "2"
+      ],
+      "Quod exprobrauit hoc tibi suo uersu"
+    ],
+    [
+      [
+        "79",
+        "3"
+      ],
+      "Poeta noster, erubescere hoc noli:"
+    ],
+    [
+      [
+        "79",
+        "4"
+      ],
+      "Non es poeta fascinosior nostro."
+    ],
+    [
+      [
+        "80",
+        "1"
+      ],
+      "At non longa benest, at non bene mentula crassa"
+    ],
+    [
+      [
+        "80",
+        "2"
+      ],
+      "Et quam si tractes, crescere posse putes?",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "80",
+        "3"
+      ],
+      "Me miserum, cupidas fallit mensura puellas:"
+    ],
+    [
+      [
+        "80",
+        "4"
+      ],
+      "Non habet haec aliquid mentula maius ero.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "80",
+        "5"
+      ],
+      "Vtilior Tydeus qui, si quid credis Homero,"
+    ],
+    [
+      [
+        "80",
+        "6"
+      ],
+      "Ingenio pugnax, corpore paruus erat.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "80",
+        "6a"
+      ],
+      "...",
+      {
+        "lacuna": true
+      }
+    ],
+    [
+      [
+        "80",
+        "7"
+      ],
+      "Sed potuit damno nobis nouitasque pudorque"
+    ],
+    [
+      [
+        "80",
+        "8"
+      ],
+      "Esse, repellendus saepius iste mihi.",
+      {
+        "indent": true
+      }
+    ],
+    [
+      [
+        "80",
+        "9"
+      ],
+      "Dum uiuis, sperare decet: tu, rustice custos,"
+    ],
+    [
+      [
+        "80",
+        "10"
+      ],
+      "Huc ades et neruis, tente Priape, faue.",
+      {
+        "indent": true
+      }
+    ]
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "work": "carmina-priapea",
+  "pages": 30,
+  "total_lines": 650,
+  "agree": 643,
+  "disputes": 7,
+  "human_overrides": 4,
+  "agree_pct": 98.92,
+  "agreed_qa_sample_size": 30,
+  "page_coverage": "30/30 (100%)",
+  "status": "human-reviewed",
+  "reviewed_at": "2026-11-30"
+}

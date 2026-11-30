@@ -29,3 +29,4 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 | Pseudo-Ovid, *Consolatio ad Liviam* | `LAT0959.015` | Baehrens 1879 (PLM I, pp. 104–121) | 474 | 3,011 | 99.37% | Human-reviewed (2026-11-29) |
 | T. Calpurnius Siculus, *Eclogae* I–VII | `LAT1224.001` | Baehrens 1881 (PLM III, pp. 69–102) | 758 | 5,043 | 99.22% | Human-reviewed (2026-11-29) |
 | Baebius Italicus, *Ilias Latina* | `LAT0890.001` | Baehrens 1881 (PLM III, pp. 7–59) | 1,072 | 6,614 | 99.35% | Human-reviewed (2026-11-29) |
+| Incertus, *Carmina Priapea* (80 poems) | `LAT1103.001` | Baehrens 1879 (PLM I, pp. 58–87) | 570 | 3,116 | 98.92% | Human-reviewed (2026-11-30) |
