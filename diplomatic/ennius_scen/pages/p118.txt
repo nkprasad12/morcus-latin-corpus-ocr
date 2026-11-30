@@ -1,0 +1,12 @@
+<head>SCENICA</head>
+<head>ACHILLES</head>
+<head>ACHILLES ARISTARCHI</head>
+<head>I</head>
+Exsurge, praeco, fac populo audientiam.
+<head>PRAECO</head>
+Sileteque et tacete atque animum advertite:
+Audire iubet vos imperator
+<head>II</head>
+Nam consiliis obvarant quibus tam concedit hic ordo
+<head>III</head>
+Interea mortales inter sese pugnant proeliant

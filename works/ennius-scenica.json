@@ -1,0 +1,3952 @@
+{
+  "workId": "ocr-ennius-scenica",
+  "phiId": "LAT0043.005",
+  "author": "Quintus Ennius",
+  "title": "Scenica",
+  "subtitle": "Tragoediae, Praetextae, Comoediae, Fabulae Incertae",
+  "language": "la",
+  "meter": "polymetric",
+  "edition": {
+    "editor": "Johannes Vahlen",
+    "title": "Ennianae Poesis Reliquiae (2nd ed.)",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1903,
+    "pages": "118-203",
+    "sourceUrl": "https://archive.org/details/ennianaepoesisre00enniuoft",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-11-30",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.75,
+    "disputes": 2,
+    "agreedQaSampleSize": 86,
+    "humanNotesResolved": 4,
+    "pageCoverage": "86/86 (100%)"
+  },
+  "textParts": [
+    "play",
+    "fragment",
+    "line"
+  ],
+  "sectionHeadings": {
+    "achilles": {
+      "title": "Achilles",
+      "category": "Tragoediae",
+      "startPage": "p118",
+      "subtitle": "Achilles Aristarchi"
+    },
+    "aiax": {
+      "title": "Aiax",
+      "category": "Tragoediae",
+      "startPage": "p121"
+    },
+    "alcmeo": {
+      "title": "Alcmeo",
+      "category": "Tragoediae",
+      "startPage": "p122"
+    },
+    "alexander": {
+      "title": "Alexander",
+      "category": "Tragoediae",
+      "startPage": "p124"
+    },
+    "andromacha": {
+      "title": "Andromacha",
+      "category": "Tragoediae",
+      "startPage": "p130",
+      "subtitle": "Ἀνδρομάχη Αἰχμάλωτος"
+    },
+    "andromeda": {
+      "title": "Andromeda",
+      "category": "Tragoediae",
+      "startPage": "p135"
+    },
+    "athamas": {
+      "title": "Athamas",
+      "category": "Tragoediae",
+      "startPage": "p138"
+    },
+    "cresphontes": {
+      "title": "Cresphontes",
+      "category": "Tragoediae",
+      "startPage": "p139"
+    },
+    "erechtheus": {
+      "title": "Erechtheus",
+      "category": "Tragoediae",
+      "startPage": "p140"
+    },
+    "eumenides": {
+      "title": "Eumenides",
+      "category": "Tragoediae",
+      "startPage": "p141"
+    },
+    "hectoris-lytra": {
+      "title": "Hectoris Lytra",
+      "category": "Tragoediae",
+      "startPage": "p144"
+    },
+    "hecuba": {
+      "title": "Hecuba",
+      "category": "Tragoediae",
+      "startPage": "p151"
+    },
+    "iphigenia": {
+      "title": "Iphigenia",
+      "category": "Tragoediae",
+      "startPage": "p155"
+    },
+    "medea-exul": {
+      "title": "Medea Exul",
+      "category": "Tragoediae",
+      "startPage": "p162"
+    },
+    "melanippa": {
+      "title": "Melanippa",
+      "category": "Tragoediae",
+      "startPage": "p172"
+    },
+    "nemea": {
+      "title": "Nemea",
+      "category": "Tragoediae",
+      "startPage": "p174"
+    },
+    "phoenix": {
+      "title": "Phoenix",
+      "category": "Tragoediae",
+      "startPage": "p174"
+    },
+    "telamo": {
+      "title": "Telamo",
+      "category": "Tragoediae",
+      "startPage": "p177"
+    },
+    "telephus": {
+      "title": "Telephus",
+      "category": "Tragoediae",
+      "startPage": "p181"
+    },
+    "thyestes": {
+      "title": "Thyestes",
+      "category": "Tragoediae",
+      "startPage": "p183"
+    },
+    "ambracia": {
+      "title": "Ambracia",
+      "category": "Praetextae",
+      "startPage": "p188"
+    },
+    "sabinae": {
+      "title": "Sabinae",
+      "category": "Praetextae",
+      "startPage": "p189"
+    },
+    "cupuncula": {
+      "title": "Cupuncula",
+      "category": "Comoediae",
+      "startPage": "p190"
+    },
+    "pancratiastes": {
+      "title": "Pancratiastes",
+      "category": "Comoediae",
+      "startPage": "p190"
+    },
+    "fabulae-incertae": {
+      "title": "Scenica Fabulae Incertae",
+      "category": "Fabulae Incertae",
+      "startPage": "p191"
+    }
+  },
+  "rows": [
+    [
+      [
+        "achilles",
+        "1",
+        "1"
+      ],
+      "Exsurge, praeco, fac populo audientiam."
+    ],
+    [
+      [
+        "achilles",
+        "1",
+        "2"
+      ],
+      "Sileteque et tacete atque animum advertite:",
+      {
+        "speaker": "Praeco"
+      }
+    ],
+    [
+      [
+        "achilles",
+        "1",
+        "3"
+      ],
+      "Audire iubet vos imperator"
+    ],
+    [
+      [
+        "achilles",
+        "2",
+        "4"
+      ],
+      "Nam consiliis obvarant quibus tam concedit hic ordo"
+    ],
+    [
+      [
+        "achilles",
+        "3",
+        "5"
+      ],
+      "Interea mortales inter sese pugnant proeliant"
+    ],
+    [
+      [
+        "achilles",
+        "4",
+        "6"
+      ],
+      "Serva cives, defende hostes, cum potes defendere."
+    ],
+    [
+      [
+        "achilles",
+        "5",
+        "7"
+      ],
+      "summam tu tibi pro mala"
+    ],
+    [
+      [
+        "achilles",
+        "5",
+        "8"
+      ],
+      "Vita famam extolles et pro bona paratam gloriam."
+    ],
+    [
+      [
+        "achilles",
+        "5",
+        "9"
+      ],
+      "Male volentes famam tollunt, bene volentes gloriam."
+    ],
+    [
+      [
+        "achilles",
+        "6",
+        "10"
+      ],
+      "per ego deum sublimas subiices"
+    ],
+    [
+      [
+        "achilles",
+        "6",
+        "11"
+      ],
+      "Umidas, unde oritur imber sonitu saevo et spiritu"
+    ],
+    [
+      [
+        "achilles",
+        "7",
+        "12"
+      ],
+      "Éo ego ingenio natus sum: amicitiam atque inimicitiam in frontem promptam gero"
+    ],
+    [
+      [
+        "achilles",
+        "8",
+        "13"
+      ],
+      "Quo nunc incerta re atque inorata gradum"
+    ],
+    [
+      [
+        "achilles",
+        "8",
+        "14"
+      ],
+      "Regredere conare?"
+    ],
+    [
+      [
+        "achilles",
+        "9",
+        "15"
+      ],
+      "Ita magni fluctus eiciebantur"
+    ],
+    [
+      [
+        "achilles",
+        "10",
+        "16"
+      ],
+      "prolato aere astitit"
+    ],
+    [
+      [
+        "aiax",
+        "1",
+        "17"
+      ],
+      "Qui rem cum Achivis gesserunt statim"
+    ],
+    [
+      [
+        "aiax",
+        "2",
+        "18"
+      ],
+      "Salmacida spolia sine sudore et sanguine"
+    ],
+    [
+      [
+        "aiax",
+        "3",
+        "19"
+      ],
+      "Aliquod lumen, iubarne? in caelo cerno"
+    ],
+    [
+      [
+        "aiax",
+        "4",
+        "20"
+      ],
+      "Aiax misso sanguine tepido tullii efflantes volant"
+    ],
+    [
+      [
+        "alcmeo",
+        "1",
+        "21"
+      ],
+      "factum est iam diu"
+    ],
+    [
+      [
+        "alcmeo",
+        "2",
+        "22"
+      ],
+      "Multis sum modis circumventus, morbo exilio atque inopia;",
+      {
+        "speaker": "Alcmeo"
+      }
+    ],
+    [
+      [
+        "alcmeo",
+        "2",
+        "23"
+      ],
+      "Tum pavor sapientiam omnem mi examinato expectorat:"
+    ],
+    [
+      [
+        "alcmeo",
+        "2",
+        "24"
+      ],
+      "Alter terribilem minatur vitae cruciatum et necem;"
+    ],
+    [
+      [
+        "alcmeo",
+        "2",
+        "25"
+      ],
+      "Quae nemo est tam firmo ingenio et tanta confidentia"
+    ],
+    [
+      [
+        "alcmeo",
+        "2",
+        "26"
+      ],
+      "Quin refugiat timido sanguen atque exalbescat metu"
+    ],
+    [
+      [
+        "alcmeo",
+        "2",
+        "26a"
+      ],
+      "...",
+      {
+        "lacuna": true
+      }
+    ],
+    [
+      [
+        "alcmeo",
+        "3",
+        "27"
+      ],
+      "unde haec flamma oritur?",
+      {
+        "speaker": "Alcmeo"
+      }
+    ],
+    [
+      [
+        "alcmeo",
+        "3",
+        "28"
+      ],
+      "incede, incede, adsunt, me expetunt."
+    ],
+    [
+      [
+        "alcmeo",
+        "3",
+        "29"
+      ],
+      "Fer mi auxilium, pestem abige a me, flammiferam hanc vim quae me excruciat."
+    ],
+    [
+      [
+        "alcmeo",
+        "3",
+        "30"
+      ],
+      "Caerulea incinctae angui incedunt, circumstant cum ardentibus taedis."
+    ],
+    [
+      [
+        "alcmeo",
+        "3",
+        "31"
+      ],
+      "intendit crinitus Apollo"
+    ],
+    [
+      [
+        "alcmeo",
+        "3",
+        "32"
+      ],
+      "Arcum auratum luna innixus:"
+    ],
+    [
+      [
+        "alcmeo",
+        "3",
+        "33"
+      ],
+      "Diana facem iacit a laeva."
+    ],
+    [
+      [
+        "alcmeo",
+        "3",
+        "34"
+      ],
+      "Sed mihi ne utiquam cor consentit cum oculorum aspectu"
+    ],
+    [
+      [
+        "alexander",
+        "1",
+        "35"
+      ],
+      "mater gravida parere se ardentem facem",
+      {
+        "speaker": "Cassandra"
+      }
+    ],
+    [
+      [
+        "alexander",
+        "1",
+        "36"
+      ],
+      "Visa est in somnis Hecuba; quo facto pater"
+    ],
+    [
+      [
+        "alexander",
+        "1",
+        "37"
+      ],
+      "Rex ipse Priamus somnio mentis metu"
+    ],
+    [
+      [
+        "alexander",
+        "1",
+        "38"
+      ],
+      "Perculsus curis sumptus suspirantibus"
+    ],
+    [
+      [
+        "alexander",
+        "1",
+        "39"
+      ],
+      "Exsacrificabat hostiis balantibus."
+    ],
+    [
+      [
+        "alexander",
+        "1",
+        "40"
+      ],
+      "Tum coniecturam postulat pacem petens"
+    ],
+    [
+      [
+        "alexander",
+        "1",
+        "41"
+      ],
+      "Ut se edoceret obsecrans Apollinem"
+    ],
+    [
+      [
+        "alexander",
+        "1",
+        "42"
+      ],
+      "Quo sese vertant tantae sortes somnium."
+    ],
+    [
+      [
+        "alexander",
+        "1",
+        "43"
+      ],
+      "Ibi ex oraclo voce divina edidit"
+    ],
+    [
+      [
+        "alexander",
+        "1",
+        "44"
+      ],
+      "Apollo puerum primus Priamo qui foret"
+    ],
+    [
+      [
+        "alexander",
+        "1",
+        "45"
+      ],
+      "Postilla natus temperaret tollere:"
+    ],
+    [
+      [
+        "alexander",
+        "1",
+        "46"
+      ],
+      "Eum esse exitium Troiae, pestem Pergamo."
+    ],
+    [
+      [
+        "alexander",
+        "2",
+        "47"
+      ],
+      "Iam dudum ab ludis animus atque aures avent"
+    ],
+    [
+      [
+        "alexander",
+        "2",
+        "48"
+      ],
+      "Avide exspectantes nuntium"
+    ],
+    [
+      [
+        "alexander",
+        "3",
+        "49"
+      ],
+      "Multi alii adventant, paupertas quorum obscurat nomina"
+    ],
+    [
+      [
+        "alexander",
+        "4",
+        "50"
+      ],
+      "Hominem appellat «quid lascivis, stolide? non intellegis"
+    ],
+    [
+      [
+        "alexander",
+        "5",
+        "51"
+      ],
+      "Volans de caelo cum corona et taeniis"
+    ],
+    [
+      [
+        "alexander",
+        "6",
+        "52"
+      ],
+      "Is habet coronam vitulans victoria"
+    ],
+    [
+      [
+        "alexander",
+        "7",
+        "53"
+      ],
+      "Quapropter Parim pastores nunc Alexandrum vocant."
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "54"
+      ],
+      "Sed quid oculis rapere visa est derepente ardentibus,",
+      {
+        "speaker": "Hecuba"
+      }
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "55"
+      ],
+      "Aut ubi illa paulo ante sapiens virginali modestia?"
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "56"
+      ],
+      "Mater optuma, tu multo mulier melior mulierum,",
+      {
+        "speaker": "Cassandra"
+      }
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "57"
+      ],
+      "Missa sum superstitiosis hariolationibus,"
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "58"
+      ],
+      "Neque me Apollo fatis fandis dementem invitam ciet."
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "59"
+      ],
+      "Virgines vereor aequalis, patris mei meum factum pudet,"
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "60"
+      ],
+      "Optumi viri. mea mater, tui me miseret, mei piget:"
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "61"
+      ],
+      "Optumam progeniem Priamo peperisti extra me; hoc dolet;"
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "62"
+      ],
+      "Men obesse, illos prodesse, me obstare, illos obsequi."
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "63"
+      ],
+      "Adest, adest fax obvoluta sanguine atque incendio,"
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "64"
+      ],
+      "Multos annos latuit, cives, ferte opem et restinguite."
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "65"
+      ],
+      "Iamque mari magno classis cita"
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "66"
+      ],
+      "Texitur, exitium examen rapit:"
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "67"
+      ],
+      "Adveniet, fera velivolantibus"
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "68"
+      ],
+      "Navibus complebit manus litora."
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "69"
+      ],
+      "Eheu videte:"
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "70"
+      ],
+      "Iudicavit inclitum iudicium inter deas tris aliquis:"
+    ],
+    [
+      [
+        "alexander",
+        "8",
+        "71"
+      ],
+      "Quo iudicio Lacedaemonia mulier, furiarum una adveniet."
+    ],
+    [
+      [
+        "alexander",
+        "9",
+        "72"
+      ],
+      "O lux Troiae, germane Hector."
+    ],
+    [
+      [
+        "alexander",
+        "9",
+        "73"
+      ],
+      "Quid ita cum tuo lacerato corpore"
+    ],
+    [
+      [
+        "alexander",
+        "9",
+        "74"
+      ],
+      "Miser es, aut qui te sic respectantibus"
+    ],
+    [
+      [
+        "alexander",
+        "9",
+        "75"
+      ],
+      "Tractavere nobis?"
+    ],
+    [
+      [
+        "alexander",
+        "10",
+        "76"
+      ],
+      "Nam maximo saltu superabit gravidus armatis equus,"
+    ],
+    [
+      [
+        "alexander",
+        "10",
+        "77"
+      ],
+      "Qui suo partu ardua perdat Pergama"
+    ],
+    [
+      [
+        "alexander",
+        "11",
+        "78"
+      ],
+      "amidio purus putus"
+    ],
+    [
+      [
+        "andromacha",
+        "1",
+        "79"
+      ],
+      "Rapit éx alto naves velivolas"
+    ],
+    [
+      [
+        "andromacha",
+        "2",
+        "80"
+      ],
+      "annos multos longinque ab domo"
+    ],
+    [
+      [
+        "andromacha",
+        "2",
+        "81"
+      ],
+      "Bellum gerentes summum summa industria"
+    ],
+    [
+      [
+        "andromacha",
+        "3",
+        "82"
+      ],
+      "Hectóris natum de Troiano muro iactari"
+    ],
+    [
+      [
+        "andromacha",
+        "4",
+        "83"
+      ],
+      "Nam ubi introducta est puerumque ut laverent locant"
+    ],
+    [
+      [
+        "andromacha",
+        "4",
+        "84"
+      ],
+      "In clypeo"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "85"
+      ],
+      "Ex opibus summis opis egens Hector tuae",
+      {
+        "speaker": "Andromacha"
+      }
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "86"
+      ],
+      "Quid petam praesidi aut exequar, quove nunc"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "87"
+      ],
+      "Auxilio exili aut fuga freta sim?"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "88"
+      ],
+      "Arce et urbe orba sum: quo accidam, quo applicem,"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "89"
+      ],
+      "Cui nec arae patriae domi stant, fractae et disiectae iacent,"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "90"
+      ],
+      "Fana flamma deflagrata, tosti alti stant parietes"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "91"
+      ],
+      "Deformati atque abiete crispa"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "92"
+      ],
+      "O pater, o patria: o Priami domus,"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "93"
+      ],
+      "Saeptum altisono cardine templum,"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "94"
+      ],
+      "Vidi ego te adstantem ope barbarica"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "95"
+      ],
+      "Tectis caelatis laqueatis"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "96"
+      ],
+      "Auro ebore instructam regifice."
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "97"
+      ],
+      "Haec omnia vidi inflammari,"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "98"
+      ],
+      "Priamo vi vitam evitari,"
+    ],
+    [
+      [
+        "andromacha",
+        "5",
+        "99"
+      ],
+      "Iovis aram sanguine turpari."
+    ],
+    [
+      [
+        "andromacha",
+        "6",
+        "100"
+      ],
+      "Vidi, videre quod me passa aegerrume,",
+      {
+        "speaker": "Andromacha"
+      }
+    ],
+    [
+      [
+        "andromacha",
+        "6",
+        "101"
+      ],
+      "Hectorem curru quadriiugo raptarier"
+    ],
+    [
+      [
+        "andromacha",
+        "7",
+        "102"
+      ],
+      "Quantis cum aerumnis illum exanclavi diem",
+      {
+        "speaker": "Andromacha"
+      }
+    ],
+    [
+      [
+        "andromacha",
+        "8",
+        "103"
+      ],
+      "Quid fit? seditio tabetne an numeros augificat suos?"
+    ],
+    [
+      [
+        "andromacha",
+        "9",
+        "104"
+      ],
+      "Sed quasi aut ferrum aut lapis durat, rarenter gemitum conatur trahens"
+    ],
+    [
+      [
+        "andromacha",
+        "10",
+        "105"
+      ],
+      "Andromachae nomen qui indidit, recte ei indidit."
+    ],
+    [
+      [
+        "andromacha",
+        "11",
+        "106"
+      ],
+      "Nam neque irati neque blandi quicquam sincere sonunt."
+    ],
+    [
+      [
+        "andromacha",
+        "12",
+        "107"
+      ],
+      "Acherusia templa alta Orci"
+    ],
+    [
+      [
+        "andromacha",
+        "12",
+        "108"
+      ],
+      "Salvete infera"
+    ],
+    [
+      [
+        "andromacha",
+        "12",
+        "109"
+      ],
+      "Pallida leti nubila tenebris"
+    ],
+    [
+      [
+        "andromacha",
+        "12",
+        "110"
+      ],
+      "Loca"
+    ],
+    [
+      [
+        "andromacha",
+        "13",
+        "111"
+      ],
+      "Dicere"
+    ],
+    [
+      [
+        "andromeda",
+        "1",
+        "112"
+      ],
+      "quae cava caeli",
+      {
+        "speaker": "Andromeda",
+        "stageNote": "saxo vincta"
+      }
+    ],
+    [
+      [
+        "andromeda",
+        "1",
+        "113"
+      ],
+      "Signitenentibus conficis bigis"
+    ],
+    [
+      [
+        "andromeda",
+        "2",
+        "114"
+      ],
+      "Corpus contemplatur unde corporaret vulnere"
+    ],
+    [
+      [
+        "andromeda",
+        "3",
+        "115"
+      ],
+      "Scrupeo investita saxo atque ostreis squamae scabrent"
+    ],
+    [
+      [
+        "andromeda",
+        "4",
+        "116"
+      ],
+      "rursus prorsus reciprocat fluctus, feram"
+    ],
+    [
+      [
+        "andromeda",
+        "5",
+        "117"
+      ],
+      "Circum sese urvat, ad pedes a terra quadringentos caput"
+    ],
+    [
+      [
+        "andromeda",
+        "6",
+        "118"
+      ],
+      "alia fluctus differt dissupat"
+    ],
+    [
+      [
+        "andromeda",
+        "6",
+        "119"
+      ],
+      "Visceratim membra, maria salsa spumant sanguine"
+    ],
+    [
+      [
+        "andromeda",
+        "7",
+        "120"
+      ],
+      "Liberum quaesendum causa familiae matrem tuae",
+      {
+        "speaker": "Andromeda",
+        "addressee": "Perseo"
+      }
+    ],
+    [
+      [
+        "andromeda",
+        "8",
+        "121"
+      ],
+      "Ut tibi Titanis Trivia dederit stirpem liberum",
+      {
+        "speaker": "Perseus",
+        "addressee": "Andromedae"
+      }
+    ],
+    [
+      [
+        "andromeda",
+        "9",
+        "122"
+      ],
+      "Filiis propter te obiecta sum innocens Nerei",
+      {
+        "speaker": "Andromeda",
+        "addressee": "Matri"
+      }
+    ],
+    [
+      [
+        "athamas",
+        "1",
+        "123"
+      ],
+      "His erat in ore Bromius, his Bacchus pater,"
+    ],
+    [
+      [
+        "athamas",
+        "1",
+        "124"
+      ],
+      "Illis Lyaeus vitis inventor sacrae:"
+    ],
+    [
+      [
+        "athamas",
+        "1",
+        "125"
+      ],
+      "Tum pariter euhan euhoe euhoe euhium"
+    ],
+    [
+      [
+        "athamas",
+        "1",
+        "126"
+      ],
+      "Ignotus iuvenum coetus alterna vice"
+    ],
+    [
+      [
+        "athamas",
+        "1",
+        "127"
+      ],
+      "Inibat, alacris Bacchico insultans modo."
+    ],
+    [
+      [
+        "cresphontes",
+        "1",
+        "128"
+      ],
+      "An inter se sortiunt urbem atque agros"
+    ],
+    [
+      [
+        "cresphontes",
+        "2",
+        "129"
+      ],
+      "Ducit me uxorem liberorum sibi quaesendum gratia.",
+      {
+        "speaker": "Meropa"
+      }
+    ],
+    [
+      [
+        "cresphontes",
+        "3",
+        "130"
+      ],
+      "O pietas, eam secum advocant, eunt ad fontem, nitidant corpora",
+      {
+        "speaker": "Meropa"
+      }
+    ],
+    [
+      [
+        "cresphontes",
+        "4",
+        "131"
+      ],
+      "Neque terram iniicere neque cruenta convestire corpora",
+      {
+        "speaker": "Meropa"
+      }
+    ],
+    [
+      [
+        "cresphontes",
+        "4",
+        "132"
+      ],
+      "Mihi licuit neque miserae lavere lacrimae salsum sanguinem."
+    ],
+    [
+      [
+        "cresphontes",
+        "5",
+        "133"
+      ],
+      "Audi atque auditis hostimentum adiungito.",
+      {
+        "speaker": "Cresphontes",
+        "addressee": "Polyphonti"
+      }
+    ],
+    [
+      [
+        "cresphontes",
+        "6",
+        "134"
+      ],
+      "Ego meae cum vitae parcam, letum inimico deprecer.",
+      {
+        "speaker": "Cresphontes",
+        "addressee": "Meropae"
+      }
+    ],
+    [
+      [
+        "erechtheus",
+        "1",
+        "135"
+      ],
+      "ut nos nostri liberi",
+      {
+        "speaker": "Praxithea"
+      }
+    ],
+    [
+      [
+        "erechtheus",
+        "1",
+        "136"
+      ],
+      "Defendant, pro nostra vita morti occumbant obviam"
+    ],
+    [
+      [
+        "erechtheus",
+        "2",
+        "137"
+      ],
+      "Cui nunc aerumna mea libertatem paro,",
+      {
+        "speaker": "Praxithea"
+      }
+    ],
+    [
+      [
+        "erechtheus",
+        "2",
+        "138"
+      ],
+      "Quibus servitutem mea miseria deprecor"
+    ],
+    [
+      [
+        "erechtheus",
+        "3",
+        "139"
+      ],
+      "Lapideo sunt corde multi quos non miseret neminis"
+    ],
+    [
+      [
+        "erechtheus",
+        "4",
+        "140"
+      ],
+      "Arma arrigunt, horrescunt tela"
+    ],
+    [
+      [
+        "eumenides",
+        "1",
+        "141"
+      ],
+      "Unde sibi populi et reges consilium expetunt",
+      {
+        "speaker": "Apollo"
+      }
+    ],
+    [
+      [
+        "eumenides",
+        "1",
+        "142"
+      ],
+      "Suarum rerum incerti, quos ego mea ope ex"
+    ],
+    [
+      [
+        "eumenides",
+        "1",
+        "143"
+      ],
+      "Incertis certos compotesque consili"
+    ],
+    [
+      [
+        "eumenides",
+        "1",
+        "144"
+      ],
+      "Dimitto, ut ne res temere tractent turbidas."
+    ],
+    [
+      [
+        "eumenides",
+        "2",
+        "145"
+      ],
+      "Tacere opino esse optumum, et pro viribus",
+      {
+        "speaker": "Orestes"
+      }
+    ],
+    [
+      [
+        "eumenides",
+        "2",
+        "146"
+      ],
+      "Sapere atque fabulari tute noveris"
+    ],
+    [
+      [
+        "eumenides",
+        "3",
+        "147"
+      ],
+      "Nisi patrem materno sanguine exanclando ulciscerem",
+      {
+        "speaker": "Orestes"
+      }
+    ],
+    [
+      [
+        "eumenides",
+        "4",
+        "148"
+      ],
+      "Id ego ius atque aecum fecisse expedibo atque eloquar",
+      {
+        "speaker": "Apollo"
+      }
+    ],
+    [
+      [
+        "eumenides",
+        "5",
+        "149"
+      ],
+      "dico vicisse Orestem: vos ab hoc facessite",
+      {
+        "speaker": "Minerva"
+      }
+    ],
+    [
+      [
+        "eumenides",
+        "6",
+        "150"
+      ],
+      "Areopagitae quid dedere quam pudam"
+    ],
+    [
+      [
+        "eumenides",
+        "7",
+        "151"
+      ],
+      "Caelum nitescere, arbores frondescere,"
+    ],
+    [
+      [
+        "eumenides",
+        "7",
+        "152"
+      ],
+      "Vites laetificae pampinis pubescere,"
+    ],
+    [
+      [
+        "eumenides",
+        "7",
+        "153"
+      ],
+      "Rami bacarum ubertate incurvescere,"
+    ],
+    [
+      [
+        "eumenides",
+        "7",
+        "154"
+      ],
+      "Segetes largiri fruges, florere omnia,"
+    ],
+    [
+      [
+        "eumenides",
+        "7",
+        "155"
+      ],
+      "Fontes scatere, herbis prata convestirier."
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "1",
+        "156"
+      ],
+      "Quid hoc híc clamoris, quid tumulti est? nomen qui usurpat meum?"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "1",
+        "157"
+      ],
+      "Quid in castris strepiti est?"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "2",
+        "158"
+      ],
+      "Hector vi summa armatos educit [in] foras"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "2",
+        "159"
+      ],
+      "Castrisque castra ultro iam conferre occupat"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "3",
+        "160"
+      ],
+      "Nos quiescere aequum est? nomus ambo Ulixem"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "161"
+      ],
+      "O Patricoles, ad vos adveniens auxilium et vestras manus",
+      {
+        "speaker": "Eurypylus"
+      }
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "162"
+      ],
+      "Peto priusquam oppeto malam pestem mandatam hostili manu,"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "163"
+      ],
+      "Neque sanguis ullo potis est pacto profluens consistere,"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "164"
+      ],
+      "Si qui sapientia magis vestra mors devitari potest:"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "165"
+      ],
+      "Namque Aesculapi liberorum saucii opplent porticus:"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "166a"
+      ],
+      "Non potest accedi."
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "166b"
+      ],
+      "certe Eurypylus hic quidem est: hominem exercitum!",
+      {
+        "speaker": "Patricoles"
+      }
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "167"
+      ],
+      "qui alteri exitium parat,",
+      {
+        "speaker": "Eurypylus"
+      }
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "168"
+      ],
+      "Eum scire oportet sibi paratum pestem ut participet parem."
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "169"
+      ],
+      "Eloquere eloquere, res Argivum proelio ut se sustinet.",
+      {
+        "speaker": "Patricoles"
+      }
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "170"
+      ],
+      "Non potest ecfari tantum dictis quantum factis suppetit",
+      {
+        "speaker": "Eurypylus"
+      }
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "171"
+      ],
+      "Laboris"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "4",
+        "172"
+      ],
+      "Úbi fortuna Hectoris nostram acrem aciem inclinatam"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "5",
+        "173"
+      ],
+      "Quis ibi non est vulneratus ferro Brugio"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "6",
+        "174"
+      ],
+      "ferro foedati iacent"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "7",
+        "175"
+      ],
+      "Hector qui haud cessat obsidionem obducere"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "8",
+        "176"
+      ],
+      "vi patefecerunt Bruges"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "9",
+        "177"
+      ],
+      "Át ego, ómnipotens, te exposco ut hoc consilium Achivis auxilio fuat"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "10",
+        "178"
+      ],
+      "Quae mea comminus machaera atque hasta hostibitis manu",
+      {
+        "speaker": "Achilles"
+      }
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "11",
+        "179"
+      ],
+      "Qui cupiant dare arma Achilli, ut ipsi cunctent?",
+      {
+        "speaker": "Achilles"
+      }
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "12",
+        "180"
+      ],
+      "Saeviter fortuna ferro cernunt de victoria"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "13",
+        "181"
+      ],
+      "Aes sonit, franguntur hastae, terra sudat sanguine"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "14",
+        "182"
+      ],
+      "Ecce autem caligo oborta est, omnem prospectum abstulit."
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "14",
+        "183"
+      ],
+      "derepente contulit sese in pedes"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "15",
+        "184"
+      ],
+      "sublime iter quadrupedantes flammam halitantes"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "16",
+        "185"
+      ],
+      "Constitit credo Scamander, arbores vento vacant"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "17",
+        "186"
+      ],
+      "Per vos et vostrum imperium et fidem, Myrmidonum vigiles, conmiserescite.",
+      {
+        "speaker": "Priamus"
+      }
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "18",
+        "187"
+      ],
+      "tueor te senex? pro Iuppiter",
+      {
+        "speaker": "Achilles"
+      }
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "19",
+        "188"
+      ],
+      "Melius est virtute ius: nam saepe virtutem mali"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "19",
+        "189"
+      ],
+      "Nanciscuntur: ius atque aecum se a malis spernit procul."
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "20",
+        "190"
+      ],
+      "duc et quadrupedum iugo: invitam doma:"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "20",
+        "191"
+      ],
+      "Infréna et iunge, valida quorum infrenari tenacia"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "20",
+        "192"
+      ],
+      "Minis"
+    ],
+    [
+      [
+        "hectoris-lytra",
+        "21",
+        "193"
+      ],
+      "inferum vastos specus"
+    ],
+    [
+      [
+        "hecuba",
+        "1",
+        "194"
+      ],
+      "Cissei",
+      {
+        "modelRef": "3",
+        "speaker": "Polydori Umbra"
+      }
+    ],
+    [
+      [
+        "hecuba",
+        "2",
+        "195"
+      ],
+      "undantem salum",
+      {
+        "modelRef": "26",
+        "speaker": "Polydori Umbra"
+      }
+    ],
+    [
+      [
+        "hecuba",
+        "3",
+        "196"
+      ],
+      "O magna templa caelitum commixta stellis splendidis",
+      {
+        "modelRef": "68",
+        "speaker": "Hecuba"
+      }
+    ],
+    [
+      [
+        "hecuba",
+        "4",
+        "197"
+      ],
+      "miserete, manus,"
+    ],
+    [
+      [
+        "hecuba",
+        "4",
+        "198"
+      ],
+      "Date ferrum, qui me anima privem."
+    ],
+    [
+      [
+        "hecuba",
+        "5",
+        "199"
+      ],
+      "Haec tu etsi perverse dices, facile Achivos flexeris:",
+      {
+        "modelRef": "293—295",
+        "speaker": "Hecuba",
+        "addressee": "Ulixi"
+      }
+    ],
+    [
+      [
+        "hecuba",
+        "5",
+        "200"
+      ],
+      "Nam cum opulenti loquuntur pariter atque ignobiles,"
+    ],
+    [
+      [
+        "hecuba",
+        "5",
+        "201"
+      ],
+      "Eadem dicta eademque oratio aequa non aeque valet."
+    ],
+    [
+      [
+        "hecuba",
+        "6",
+        "202"
+      ],
+      "Heu me miseram, interii: pergunt lavere sanguen sanguine."
+    ],
+    [
+      [
+        "hecuba",
+        "7",
+        "203"
+      ],
+      "Senex sum: utinam mortem obpetam prius quam evenat",
+      {
+        "modelRef": "497. 498",
+        "speaker": "Talthybius"
+      }
+    ],
+    [
+      [
+        "hecuba",
+        "7",
+        "204"
+      ],
+      "Quod in pauperie mea senex graviter gemam."
+    ],
+    [
+      [
+        "hecuba",
+        "8",
+        "205"
+      ],
+      "Nimium boni est, cui nihil est mali",
+      {
+        "modelRef": "627. 628",
+        "speaker": "Hecuba"
+      }
+    ],
+    [
+      [
+        "hecuba",
+        "9",
+        "206"
+      ],
+      "Vide hunc meae in quem lacrumae guttatim cadunt",
+      {
+        "modelRef": "760",
+        "speaker": "Hecuba",
+        "addressee": "Agamemnoni"
+      }
+    ],
+    [
+      [
+        "hecuba",
+        "10",
+        "207"
+      ],
+      "Quae tibi in concubio verecunde et modice morem gerit",
+      {
+        "modelRef": "826—830",
+        "speaker": "Hecuba",
+        "addressee": "Agamemnoni"
+      }
+    ],
+    [
+      [
+        "hecuba",
+        "11",
+        "208"
+      ],
+      "palm et crinibus",
+      {
+        "modelRef": "837",
+        "speaker": "Hecuba",
+        "addressee": "Agamemnoni"
+      }
+    ],
+    [
+      [
+        "hecuba",
+        "12",
+        "209"
+      ],
+      "Iuppiter tibi summe tandem male re gesta gratulor."
+    ],
+    [
+      [
+        "hecuba",
+        "13",
+        "210"
+      ],
+      "Amicus certus in re incerta cernitur.",
+      {
+        "modelRef": "1226",
+        "speaker": "Hecuba",
+        "addressee": "Polymestori"
+      }
+    ],
+    [
+      [
+        "hecuba",
+        "14",
+        "211"
+      ],
+      "Set numquam scripsistis qui parentem aut hospitem",
+      {
+        "modelRef": "1247",
+        "speaker": "Agamemno",
+        "addressee": "Polymestori"
+      }
+    ],
+    [
+      [
+        "hecuba",
+        "14",
+        "212"
+      ],
+      "Necasset quo quis cruciatu perbiteret."
+    ],
+    [
+      [
+        "iphigenia",
+        "1",
+        "213"
+      ],
+      "Procede, gradum proferre pedum,",
+      {
+        "modelRef": "1—3",
+        "speaker": "Agamemno"
+      }
+    ],
+    [
+      [
+        "iphigenia",
+        "1",
+        "214"
+      ],
+      "Nitere, cessas, o fide"
+    ],
+    [
+      [
+        "iphigenia",
+        "2",
+        "215"
+      ],
+      "Quid noctis videtur? in altisono",
+      {
+        "modelRef": "6—8",
+        "speaker": "Agamemno"
+      }
+    ],
+    [
+      [
+        "iphigenia",
+        "2",
+        "216"
+      ],
+      "Caeli clipeo superat temo"
+    ],
+    [
+      [
+        "iphigenia",
+        "2",
+        "217"
+      ],
+      "Stellas sublime agitans etiam atque"
+    ],
+    [
+      [
+        "iphigenia",
+        "2",
+        "218"
+      ],
+      "Etiam noctis iter"
+    ],
+    [
+      [
+        "iphigenia",
+        "3",
+        "219"
+      ],
+      "favent faucibus russis,"
+    ],
+    [
+      [
+        "iphigenia",
+        "3",
+        "220"
+      ],
+      "Missis cantu plausuque premunt"
+    ],
+    [
+      [
+        "iphigenia",
+        "3",
+        "221"
+      ],
+      "Alas"
+    ],
+    [
+      [
+        "iphigenia",
+        "4",
+        "222"
+      ],
+      "Quís homo te exsuperavit usquam gentium impudentia?",
+      {
+        "speaker": "Agamemno"
+      }
+    ],
+    [
+      [
+        "iphigenia",
+        "4",
+        "223"
+      ],
+      "Quis aútem malitia te?",
+      {
+        "speaker": "Menelaus"
+      }
+    ],
+    [
+      [
+        "iphigenia",
+        "5",
+        "224"
+      ],
+      "Ménelaus me obiurgat: id meis rebus regimen restitat.",
+      {
+        "speaker": "Agamemno"
+      }
+    ],
+    [
+      [
+        "iphigenia",
+        "6",
+        "225"
+      ],
+      "Ego proiector quod tu peccas, tu delinquis, ego arguor?",
+      {
+        "speaker": "Agamemno"
+      }
+    ],
+    [
+      [
+        "iphigenia",
+        "6",
+        "226"
+      ],
+      "Pro malefactis Helena redeat, virgo pereat innocens?"
+    ],
+    [
+      [
+        "iphigenia",
+        "6",
+        "227"
+      ],
+      "Tua reconcilietur uxor, mea necetur filia [mea]?"
+    ],
+    [
+      [
+        "iphigenia",
+        "7",
+        "228"
+      ],
+      "Plebes in hoc regi antistat loco: licet",
+      {
+        "modelRef": "446—449",
+        "speaker": "Agamemno"
+      }
+    ],
+    [
+      [
+        "iphigenia",
+        "7",
+        "229"
+      ],
+      "Lacrumare plebi, regi honeste non licet."
+    ],
+    [
+      [
+        "iphigenia",
+        "8",
+        "230"
+      ],
+      "Postquam abs te, Agamemno, ut venirem, tetigit aures nuntius,",
+      {
+        "speaker": "Clytaemnestra"
+      }
+    ],
+    [
+      [
+        "iphigenia",
+        "8",
+        "231"
+      ],
+      "Extemplo"
+    ],
+    [
+      [
+        "iphigenia",
+        "9",
+        "232"
+      ],
+      "Thetis illi mater",
+      {
+        "modelRef": "701. 708",
+        "speaker": "Agamemno"
+      }
+    ],
+    [
+      [
+        "iphigenia",
+        "10",
+        "233"
+      ],
+      "Quae nunc abs te viduae et vastae virgines sunt",
+      {
+        "modelRef": "737",
+        "speaker": "Agamemno"
+      }
+    ],
+    [
+      [
+        "iphigenia",
+        "11",
+        "234"
+      ],
+      "Otio qui nescit uti",
+      {
+        "speaker": "Chorus Militum"
+      }
+    ],
+    [
+      [
+        "iphigenia",
+        "11",
+        "235"
+      ],
+      "Plus negoti habet quam cum est negotium in negotio."
+    ],
+    [
+      [
+        "iphigenia",
+        "11",
+        "236"
+      ],
+      "Nam cui quod agat institutumst non ullo negotio"
+    ],
+    [
+      [
+        "iphigenia",
+        "11",
+        "237"
+      ],
+      "Id agit, id studet, ibi mentem atque animum delectat suum."
+    ],
+    [
+      [
+        "iphigenia",
+        "11",
+        "238"
+      ],
+      "Otioso in otio animus nescit quid velit."
+    ],
+    [
+      [
+        "iphigenia",
+        "11",
+        "239"
+      ],
+      "Hoc idem est: em neque domi nunc nos nec militiae sumus:"
+    ],
+    [
+      [
+        "iphigenia",
+        "11",
+        "240"
+      ],
+      "Imus huc, hinc illuc, cum illuc ventum est, ire illuc lubet."
+    ],
+    [
+      [
+        "iphigenia",
+        "11",
+        "241"
+      ],
+      "Incerte errat animus, praeter propter vitam vivitur."
+    ],
+    [
+      [
+        "iphigenia",
+        "12",
+        "242"
+      ],
+      "Astrologorum signa in caelo quid fit observationis,",
+      {
+        "speaker": "Achilles"
+      }
+    ],
+    [
+      [
+        "iphigenia",
+        "12",
+        "243"
+      ],
+      "Cum capra aut nepa aut exoritur nomen aliquod beluarum."
+    ],
+    [
+      [
+        "iphigenia",
+        "12",
+        "244"
+      ],
+      "Quod est ante pedes nemo spectat, caeli scrutantur plagas."
+    ],
+    [
+      [
+        "iphigenia",
+        "13",
+        "245"
+      ],
+      "Acherontem obibo, ubi Mortis thesauri obiacent.",
+      {
+        "speaker": "Iphigenia"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "1",
+        "246"
+      ],
+      "Utinam ne in nemore Pelio securibus",
+      {
+        "modelRef": "1—8",
+        "speaker": "Nutrix"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "1",
+        "247"
+      ],
+      "Caesa accedisset abiegna ad terram trabes,"
+    ],
+    [
+      [
+        "medea-exul",
+        "1",
+        "248"
+      ],
+      "Neve inde navis inchoandi exordium"
+    ],
+    [
+      [
+        "medea-exul",
+        "1",
+        "249"
+      ],
+      "Coepisset, quae nunc nominatur nomine"
+    ],
+    [
+      [
+        "medea-exul",
+        "1",
+        "250"
+      ],
+      "Argo, quia Argivi in ea delecti viri"
+    ],
+    [
+      [
+        "medea-exul",
+        "1",
+        "251"
+      ],
+      "Vecti petebant pellem inauratam arietis"
+    ],
+    [
+      [
+        "medea-exul",
+        "1",
+        "252"
+      ],
+      "Colchis imperio regis Peliae per dolum."
+    ],
+    [
+      [
+        "medea-exul",
+        "1",
+        "253"
+      ],
+      "Nam numquam era errans mea domo efferret pedem"
+    ],
+    [
+      [
+        "medea-exul",
+        "1",
+        "254"
+      ],
+      "Medea animo aegro amore saevo saucia."
+    ],
+    [
+      [
+        "medea-exul",
+        "2",
+        "255"
+      ],
+      "Antiqua erilis fida custos corporis,",
+      {
+        "modelRef": "49—51",
+        "speaker": "Paedagogus"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "2",
+        "256"
+      ],
+      "Quid sic te extra aedis exanimata eliminas?"
+    ],
+    [
+      [
+        "medea-exul",
+        "3",
+        "257"
+      ],
+      "Cupido cepit miseram nunc me proloqui",
+      {
+        "modelRef": "57. 58",
+        "speaker": "Nutrix"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "3",
+        "258"
+      ],
+      "Caelo atque terrae Medeai miserias."
+    ],
+    [
+      [
+        "medea-exul",
+        "4",
+        "259"
+      ],
+      "Quae Corinthum arcem altam habetis matronae opulentae optimates,",
+      {
+        "modelRef": "214—218",
+        "speaker": "Medea"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "4",
+        "260"
+      ],
+      "Multi suam rem bene gessere et publicam patria procul,"
+    ],
+    [
+      [
+        "medea-exul",
+        "4",
+        "261"
+      ],
+      "Multi qui domi aetatem agerent propterea sunt improbati."
+    ],
+    [
+      [
+        "medea-exul",
+        "5",
+        "262"
+      ],
+      "nam ter sub armis malim vitam cernere,",
+      {
+        "modelRef": "250. 251",
+        "speaker": "Medea"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "5",
+        "263"
+      ],
+      "Quam semel modo parere."
+    ],
+    [
+      [
+        "medea-exul",
+        "6",
+        "264"
+      ],
+      "Si te secundo lumine hic offendero,",
+      {
+        "modelRef": "352—354",
+        "speaker": "Creon"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "6",
+        "265"
+      ],
+      "Moriere."
+    ],
+    [
+      [
+        "medea-exul",
+        "7",
+        "266"
+      ],
+      "Nequaquam istuc istac ibit: magna inest certatio.",
+      {
+        "modelRef": "365—375",
+        "speaker": "Medea"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "7",
+        "267"
+      ],
+      "Nam ut ego illi supplicarem tanta blandiloquentia,"
+    ],
+    [
+      [
+        "medea-exul",
+        "7",
+        "268"
+      ],
+      "Ni ob rem?"
+    ],
+    [
+      [
+        "medea-exul",
+        "7",
+        "269"
+      ],
+      "Qui volt esse quod volt, ita dat se res, ut operam dabit."
+    ],
+    [
+      [
+        "medea-exul",
+        "7",
+        "270"
+      ],
+      "Ille traversa mente mi hodie tradidit repagula,"
+    ],
+    [
+      [
+        "medea-exul",
+        "7",
+        "271"
+      ],
+      "Quibus ego iram omnem recludam atque illi perniciem dabo,"
+    ],
+    [
+      [
+        "medea-exul",
+        "7",
+        "272"
+      ],
+      "Mihi maerores, illi luctum, exitium illi, exilium mihi."
+    ],
+    [
+      [
+        "medea-exul",
+        "8",
+        "273"
+      ],
+      "Qui ipse sibi sapiens prodesse non quit, nequiquam sapit.",
+      {
+        "speaker": "Medea"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "9",
+        "274"
+      ],
+      "Non commemoro quod draconis saevi sopivi impetum,",
+      {
+        "modelRef": "476—482",
+        "speaker": "Medea"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "9",
+        "275"
+      ],
+      "Non quod domui vim taurorum et segetis armatae manus."
+    ],
+    [
+      [
+        "medea-exul",
+        "10",
+        "276"
+      ],
+      "Quo nunc me vortam, quod iter incipiam ingredi?",
+      {
+        "modelRef": "502—504",
+        "speaker": "Medea"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "10",
+        "277"
+      ],
+      "Domum paternamne anne ad Peliae filias?"
+    ],
+    [
+      [
+        "medea-exul",
+        "11",
+        "278"
+      ],
+      "Tu me amoris magis quam honoris servavisti gratia.",
+      {
+        "modelRef": "530. 531",
+        "speaker": "Iason"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "12",
+        "279"
+      ],
+      "Utinam ne umquam Mede Colchis cupido corde pedem extulisses"
+    ],
+    [
+      [
+        "medea-exul",
+        "13",
+        "280"
+      ],
+      "Sol, qui candentem in caelo sublimat facem"
+    ],
+    [
+      [
+        "medea-exul",
+        "14",
+        "281"
+      ],
+      "fructus verborum aures aucupant"
+    ],
+    [
+      [
+        "medea-exul",
+        "15",
+        "282"
+      ],
+      "salvete, optima corpora,",
+      {
+        "modelRef": "1069. 1070",
+        "speaker": "Medea"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "15",
+        "283"
+      ],
+      "Cette manus vestras measque accipite."
+    ],
+    [
+      [
+        "medea-exul",
+        "16",
+        "284"
+      ],
+      "Iuppiter tuque adeo, summe Sol, qui res omnis spicis,",
+      {
+        "modelRef": "1251—1254; 1258 sq.",
+        "speaker": "Chorus"
+      }
+    ],
+    [
+      [
+        "medea-exul",
+        "16",
+        "285"
+      ],
+      "Quique tuo cum lumine mare terram caelum contines,"
+    ],
+    [
+      [
+        "medea-exul",
+        "16",
+        "286"
+      ],
+      "Inspice hoc facinus, prius quam fiat, prohibessis scelus."
+    ],
+    [
+      [
+        "medea-exul",
+        "17",
+        "287"
+      ],
+      "Asta atque Athenas anticum opulentum oppidum"
+    ],
+    [
+      [
+        "medea-exul",
+        "17",
+        "288"
+      ],
+      "Contempla et templum Cereris ad laevam aspice."
+    ],
+    [
+      [
+        "melanippa",
+        "1",
+        "289"
+      ],
+      "Certatio hic est nulla quin monstrum siet:"
+    ],
+    [
+      [
+        "melanippa",
+        "1",
+        "290"
+      ],
+      "Hoc ego tibi dico et coniectura auguro."
+    ],
+    [
+      [
+        "melanippa",
+        "2",
+        "291"
+      ],
+      "Mi ausculta, nate, pueros cremitari iube",
+      {
+        "speaker": "Hellen",
+        "addressee": "Aeolo"
+      }
+    ],
+    [
+      [
+        "melanippa",
+        "3",
+        "292"
+      ],
+      "Lumine sic tremulo terra et cava caerula candent"
+    ],
+    [
+      [
+        "melanippa",
+        "4",
+        "293"
+      ],
+      "cum saxum sciciderit"
+    ],
+    [
+      [
+        "melanippa",
+        "5",
+        "294"
+      ],
+      "stata forma"
+    ],
+    [
+      [
+        "melanippa",
+        "6",
+        "295"
+      ],
+      "Regnumque nostrum ut sospitent superstitentque"
+    ],
+    [
+      [
+        "nemea",
+        "1",
+        "296"
+      ],
+      "Pécudi dare vivam marito"
+    ],
+    [
+      [
+        "nemea",
+        "2",
+        "297"
+      ],
+      "Teneór consaepta, undique venor"
+    ],
+    [
+      [
+        "phoenix",
+        "1",
+        "298"
+      ],
+      "Stultus est, qui cupida mente cupiens cupienter cupit",
+      {
+        "speaker": "Amyntor"
+      }
+    ],
+    [
+      [
+        "phoenix",
+        "2",
+        "299"
+      ],
+      "Néque tu meum umquam in gremium extollas liberorum ex te genus.",
+      {
+        "speaker": "Amyntor"
+      }
+    ],
+    [
+      [
+        "phoenix",
+        "3",
+        "300"
+      ],
+      "Sed virum vera virtute vivere animatum addecet",
+      {
+        "speaker": "Phoenix"
+      }
+    ],
+    [
+      [
+        "phoenix",
+        "3",
+        "301"
+      ],
+      "Fortiterque innoxium stare adversum adversarios."
+    ],
+    [
+      [
+        "phoenix",
+        "3",
+        "302"
+      ],
+      "Ea libertas est, qui pectus purum et firmum gestitat:"
+    ],
+    [
+      [
+        "phoenix",
+        "3",
+        "303"
+      ],
+      "Aliae res obnoxiosae nocte in obscura latent."
+    ],
+    [
+      [
+        "phoenix",
+        "4",
+        "304"
+      ],
+      "Tum tu isti crede te atque exerce linguam ut argutarier",
+      {
+        "speaker": "Amyntor"
+      }
+    ],
+    [
+      [
+        "phoenix",
+        "4",
+        "305"
+      ],
+      "Possis"
+    ],
+    [
+      [
+        "phoenix",
+        "5",
+        "306"
+      ],
+      "Quam tibi ex ore orationem duriter dictis dedit."
+    ],
+    [
+      [
+        "phoenix",
+        "6",
+        "307"
+      ],
+      "Saeviter suspicionem ferre falsam futtilum est."
+    ],
+    [
+      [
+        "phoenix",
+        "7",
+        "308"
+      ],
+      "Plus miser sim si scelestum faxim quod dicam fore"
+    ],
+    [
+      [
+        "phoenix",
+        "8",
+        "309"
+      ],
+      "Ut quod factum est futtile, amici, vos feratis fortiter."
+    ],
+    [
+      [
+        "phoenix",
+        "9",
+        "310"
+      ],
+      "Ibi tum derepente ex alto in altum despexit mare."
+    ],
+    [
+      [
+        "telamo",
+        "1",
+        "311"
+      ],
+      "Strata terrae lavere lacrumis vestem squalam et sordidam"
+    ],
+    [
+      [
+        "telamo",
+        "2",
+        "312"
+      ],
+      "Ego cum genui tum morituros scivi et ei rei sustuli,",
+      {
+        "speaker": "Telamo"
+      }
+    ],
+    [
+      [
+        "telamo",
+        "2",
+        "313"
+      ],
+      "Praeterea ad Troiam cum misi ob defendendam Graeciam,"
+    ],
+    [
+      [
+        "telamo",
+        "2",
+        "314"
+      ],
+      "Scibam me in mortiferum bellum, non in epulas mittere."
+    ],
+    [
+      [
+        "telamo",
+        "3",
+        "315"
+      ],
+      "More antiquo audibo atque auris tibi contra utendas dabo.",
+      {
+        "speaker": "Telamo"
+      }
+    ],
+    [
+      [
+        "telamo",
+        "4",
+        "316"
+      ],
+      "Ego deum genus esse semper dixi et dicam caelitum,",
+      {
+        "speaker": "Telamo"
+      }
+    ],
+    [
+      [
+        "telamo",
+        "4",
+        "317"
+      ],
+      "Sed eos non curare opinor, quid agat humanum genus:"
+    ],
+    [
+      [
+        "telamo",
+        "4",
+        "318"
+      ],
+      "Nam si curent, bene bonis sit, male malis, quod nunc abest."
+    ],
+    [
+      [
+        "telamo",
+        "4",
+        "319"
+      ],
+      "superstitiosi vates inpudentesque harioli,"
+    ],
+    [
+      [
+        "telamo",
+        "4",
+        "320"
+      ],
+      "Aut inertes aut insani aut quibus egestas imperat,"
+    ],
+    [
+      [
+        "telamo",
+        "4",
+        "321"
+      ],
+      "Qui sibi semitam non sapiunt, alteri monstrant viam,"
+    ],
+    [
+      [
+        "telamo",
+        "4",
+        "322"
+      ],
+      "Quibus divitias pollicentur, ab iis drachumam ipsi petunt."
+    ],
+    [
+      [
+        "telamo",
+        "4",
+        "323"
+      ],
+      "De his divitiis sibi deducant drachumam, reddant cetera."
+    ],
+    [
+      [
+        "telamo",
+        "5",
+        "324"
+      ],
+      "Scibas natum ingenuum Aiacem, cui tu obsidionem paras.",
+      {
+        "speaker": "Telamo"
+      }
+    ],
+    [
+      [
+        "telamo",
+        "6",
+        "325"
+      ],
+      "Nam ita mihi Telamonis patris atque Aeaci et proavi Iovis",
+      {
+        "speaker": "Teucer"
+      }
+    ],
+    [
+      [
+        "telamo",
+        "6",
+        "326"
+      ],
+      "Gratia esse est atque hoc lumen candidum claret mihi"
+    ],
+    [
+      [
+        "telamo",
+        "7",
+        "327"
+      ],
+      "Eandem me in suspicionem sceleris partivit pater.",
+      {
+        "speaker": "Teucer"
+      }
+    ],
+    [
+      [
+        "telamo",
+        "8",
+        "328"
+      ],
+      "Deum me sentit facere pietas, civium porcet pudor."
+    ],
+    [
+      [
+        "telamo",
+        "9",
+        "329"
+      ],
+      "Abnuebunt"
+    ],
+    [
+      [
+        "telephus",
+        "1",
+        "330"
+      ],
+      "Cedo et caveo cum vestitus squalida saeptus stola",
+      {
+        "speaker": "Telephus"
+      }
+    ],
+    [
+      [
+        "telephus",
+        "2",
+        "331"
+      ],
+      "Palam muttire plebeio piaculum est",
+      {
+        "speaker": "Telephus"
+      }
+    ],
+    [
+      [
+        "telephus",
+        "3",
+        "332"
+      ],
+      "Et civitatem video Argivum incendere"
+    ],
+    [
+      [
+        "telephus",
+        "4",
+        "333"
+      ],
+      "Qui illúm di deaeque magno mactassint malo."
+    ],
+    [
+      [
+        "telephus",
+        "5",
+        "334"
+      ],
+      "verum quorum liberi leto dati"
+    ],
+    [
+      [
+        "telephus",
+        "5",
+        "335"
+      ],
+      "Sunt in bello, non lubenter haec enodari audiunt."
+    ],
+    [
+      [
+        "telephus",
+        "6",
+        "336"
+      ],
+      "Deumque de consilio hoc itiner credo conatum modo"
+    ],
+    [
+      [
+        "telephus",
+        "7",
+        "337"
+      ],
+      "Te ipsum hoc oportet profiteri et proloqui"
+    ],
+    [
+      [
+        "telephus",
+        "7",
+        "338"
+      ],
+      "Advorsum illam mihi"
+    ],
+    [
+      [
+        "telephus",
+        "8",
+        "339"
+      ],
+      "Regnum reliqui saeptus mendici stola.",
+      {
+        "speaker": "Telephus"
+      }
+    ],
+    [
+      [
+        "thyestes",
+        "1",
+        "340"
+      ],
+      "Ibi quid agat secum cogitat parat putat"
+    ],
+    [
+      [
+        "thyestes",
+        "2",
+        "341"
+      ],
+      "Sed sonitus auris meas pedum pulsu increpat"
+    ],
+    [
+      [
+        "thyestes",
+        "3",
+        "342"
+      ],
+      "Eho tu, di quibus est potestas motus superum atque inferum,",
+      {
+        "speaker": "Thesprotus"
+      }
+    ],
+    [
+      [
+        "thyestes",
+        "3",
+        "343"
+      ],
+      "Pacem inter sese conciliant, conferunt concordiam"
+    ],
+    [
+      [
+        "thyestes",
+        "4",
+        "344"
+      ],
+      "Sin flaccebunt condiciones, repudiato et reddito"
+    ],
+    [
+      [
+        "thyestes",
+        "5",
+        "345"
+      ],
+      "Aspice hoc sublime candens, quem vocant omnes Iovem."
+    ],
+    [
+      [
+        "thyestes",
+        "6",
+        "346"
+      ],
+      "impetrem"
+    ],
+    [
+      [
+        "thyestes",
+        "6",
+        "347"
+      ],
+      "Facile ab animo ut cernat vitalem habitum"
+    ],
+    [
+      [
+        "thyestes",
+        "7",
+        "348"
+      ],
+      "Quemnam te esse dicam, qui tarda in senectute"
+    ],
+    [
+      [
+        "thyestes",
+        "8",
+        "349"
+      ],
+      "Nolite, hospites, ad me adire, ilico istic,",
+      {
+        "speaker": "Thyestes"
+      }
+    ],
+    [
+      [
+        "thyestes",
+        "8",
+        "350"
+      ],
+      "Ne contagio mea bonis umbrave obsit."
+    ],
+    [
+      [
+        "thyestes",
+        "8",
+        "351"
+      ],
+      "Tanta vis sceleris in corpore haeret"
+    ],
+    [
+      [
+        "thyestes",
+        "8",
+        "352"
+      ],
+      "Quidnam est obsecro quod te adiri abnutas?",
+      {
+        "speaker": "Unus Hospitum"
+      }
+    ],
+    [
+      [
+        "thyestes",
+        "9",
+        "353"
+      ],
+      "Eheu, mea fortuna, ut omnia in me conglomeras mala",
+      {
+        "speaker": "Thyestes"
+      }
+    ],
+    [
+      [
+        "thyestes",
+        "10",
+        "354"
+      ],
+      "pol mihi fortuna magis nunc defit quam genus.",
+      {
+        "speaker": "Thyestes"
+      }
+    ],
+    [
+      [
+        "thyestes",
+        "10",
+        "355"
+      ],
+      "Namque regnum suppetebat mi, ut scias, quanto e loco,"
+    ],
+    [
+      [
+        "thyestes",
+        "10",
+        "356"
+      ],
+      "Quantis opibus, quibus de rebus lapsa fortuna accidat."
+    ],
+    [
+      [
+        "thyestes",
+        "11",
+        "357"
+      ],
+      "Tantalo prognatus, Pelope natus, qui quondam a socru"
+    ],
+    [
+      [
+        "thyestes",
+        "11",
+        "358"
+      ],
+      "Oenomao rege Hippodameam raptis nanctus nuptiis,"
+    ],
+    [
+      [
+        "thyestes",
+        "11",
+        "359"
+      ],
+      "Iovis iste quidem pronepos"
+    ],
+    [
+      [
+        "thyestes",
+        "12",
+        "360"
+      ],
+      "Quam mihi maxime hic hodie contigerit malum"
+    ],
+    [
+      [
+        "thyestes",
+        "13",
+        "361"
+      ],
+      "Set me Apollo ipse delectat ductat Delphicus"
+    ],
+    [
+      [
+        "thyestes",
+        "14",
+        "361a"
+      ],
+      "naufragio pereat Atreus",
+      {
+        "prose": true,
+        "speaker": "Thyestes"
+      }
+    ],
+    [
+      [
+        "thyestes",
+        "14",
+        "362"
+      ],
+      "Ipse summis saxis fixus asperis evisceratus"
+    ],
+    [
+      [
+        "thyestes",
+        "14",
+        "363"
+      ],
+      "Latere pendens saxa spargens tabo sanie et sanguine atro."
+    ],
+    [
+      [
+        "thyestes",
+        "14",
+        "364"
+      ],
+      "Neque sepulchrum quo recipiat habeat portum corporis,"
+    ],
+    [
+      [
+        "thyestes",
+        "14",
+        "365"
+      ],
+      "Ubi remissa humana vita corpus requiescat malis."
+    ],
+    [
+      [
+        "ambracia",
+        "1",
+        "366"
+      ],
+      "Esse per gentes cluebat omnium miserrimus"
+    ],
+    [
+      [
+        "ambracia",
+        "2",
+        "367"
+      ],
+      "et aequora salsa veges ingentibus ventis"
+    ],
+    [
+      [
+        "ambracia",
+        "3",
+        "368"
+      ],
+      "Bene mones: tute ipse cunctato: o vide fortem virum."
+    ],
+    [
+      [
+        "ambracia",
+        "4",
+        "369"
+      ],
+      "agros audaces depopulant servi dominorum minis"
+    ],
+    [
+      [
+        "sabinae",
+        "1",
+        "370"
+      ],
+      "Cum spólia generis detraxeritis"
+    ],
+    [
+      [
+        "sabinae",
+        "1",
+        "371"
+      ],
+      "Quam inscriptionem dabitis?"
+    ],
+    [
+      [
+        "cupuncula",
+        "1",
+        "372"
+      ],
+      "hinc est animus propitiabilis"
+    ],
+    [
+      [
+        "pancratiastes",
+        "1",
+        "373"
+      ],
+      "Quo nunc me ducis? ‖ Ubi molarum strepitum audibis maximum."
+    ],
+    [
+      [
+        "pancratiastes",
+        "2",
+        "374"
+      ],
+      "Quis est qui nostris foribus tam proterviter"
+    ],
+    [
+      [
+        "pancratiastes",
+        "3",
+        "375"
+      ],
+      "Cum desubito me orat mulier lacrimansque ad genua accidit"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "1",
+        "376"
+      ],
+      "Philosophari est mihi necesse, paucis: nam omnino haud placet.",
+      {
+        "speaker": "Neoptolemus"
+      }
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "1",
+        "377"
+      ],
+      "Degustandum ex philosophia, non in eam ingurgitandum",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "2",
+        "378"
+      ],
+      "Omnes dant consilium vanum atque ad voluptatem omnia"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "3",
+        "379"
+      ],
+      "Pervince pertinaci pervicacia"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "4",
+        "380"
+      ],
+      "Qui templa caeli summa sonitu concutit"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "5",
+        "381"
+      ],
+      "caeli ingentes fornices"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "6",
+        "382"
+      ],
+      "Crassa pulvis oritur, omnem pervolat caeli fretum"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "7",
+        "383"
+      ],
+      "Labat, labuntur saxa, caementae cadunt"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "8",
+        "384"
+      ],
+      "ager oppletus imbrium"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "8",
+        "385"
+      ],
+      "Fremitu"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "9",
+        "386"
+      ],
+      "et quis illaec est quae lugubri"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "9",
+        "387"
+      ],
+      "Succincta est stola"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "10",
+        "388"
+      ],
+      "O terra Thraeca, ubi Liberi fanum inclutum"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "10",
+        "389"
+      ],
+      "Maro locavit"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "11",
+        "390"
+      ],
+      "Eos reduci quam relinqui, devehi quam deseri"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "11",
+        "391"
+      ],
+      "Malui"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "12",
+        "392"
+      ],
+      "Animus aeger semper errat, neque pati neque perpeti"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "12",
+        "393"
+      ],
+      "Potest, cúpere numquam desinit."
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "13",
+        "394"
+      ],
+      "Qui sui quaestus causa fictas suscitant sententias"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "14",
+        "395"
+      ],
+      "Flagiti principium est nudare inter civis corpora"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "15",
+        "396"
+      ],
+      "Quin inde invitis sumpserint perduellibus"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "16",
+        "397"
+      ],
+      "Si voles advortere animum, comiter monstrabitur."
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "17",
+        "398"
+      ],
+      "Homo qui erranti comiter monstrat viam"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "17",
+        "399"
+      ],
+      "Quasi lumen de suo lumine accendat facit."
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "17",
+        "400"
+      ],
+      "Nihilo minus ipsi lucet, cum illi accenderit"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "18",
+        "401"
+      ],
+      "Cui quod in me est execrabor, hoc quod lucet, quidquid est"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "19",
+        "402"
+      ],
+      "Quem metuunt oderunt, quem quisque odit periisse expetit"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "20",
+        "403"
+      ],
+      "O Fides alma apta pinnis et ius iurandum Iovis"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "21",
+        "404"
+      ],
+      "nulla regni sancta societas"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "21",
+        "405"
+      ],
+      "Néc fides est"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "22",
+        "406"
+      ],
+      "Parentem et pa sospitem"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "23",
+        "407"
+      ],
+      "vivam an moriar nulla in me est metus"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "24",
+        "408"
+      ],
+      "Mulierem: quid potius dicam aut verius quam mulierem"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "25",
+        "409"
+      ],
+      "Benefacta male locata malefacta arbitror."
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "26",
+        "410"
+      ],
+      "induta fuit saeva stola"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "27",
+        "411"
+      ],
+      "cubitis pinsibant humum"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "28",
+        "412"
+      ],
+      "Flammam a sapienti facilius ore in ardente opprimi"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "28",
+        "413"
+      ],
+      "Quam bona dicta teneat."
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "29",
+        "414"
+      ],
+      "deos aevi integros"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "30",
+        "415"
+      ],
+      "angue villosi canis"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "31",
+        "416"
+      ],
+      "ille meae tam potis pacis potiri"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "32",
+        "417"
+      ],
+      "hehae"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "32",
+        "418"
+      ],
+      "Ipse clipeus cecidit"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "33",
+        "419"
+      ],
+      "Heu méa puella, spe quidem id succenset tibi"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "34",
+        "420"
+      ],
+      "Extemplo acceptum me necato et filium"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "35",
+        "421"
+      ],
+      "Vocíbus concide, facimus musset obrutus"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "36",
+        "422"
+      ],
+      "Quicquam quisquam [quemquam], quemque quisque conveniat, neget"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "37",
+        "423"
+      ],
+      "Illic ést nugator, nihili non nauci est homo"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "38",
+        "424"
+      ],
+      "An áliquid quod do nil morares? accipe."
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "39",
+        "425"
+      ],
+      "Ad eum aditavere"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "40",
+        "426"
+      ],
+      "festivum festinant diem"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "41",
+        "427"
+      ],
+      "imprimitque genae genam"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "42",
+        "428"
+      ],
+      "Toppér quam nemo melius scit"
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "43",
+        "429"
+      ],
+      "Somnia aliquot vera sunt, sed non necesse est omnia."
+    ],
+    [
+      [
+        "fabulae-incertae",
+        "44",
+        "430"
+      ],
+      "Ardúa tesca aspera saxa tuor"
+    ]
+  ]
+}

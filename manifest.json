@@ -160,6 +160,22 @@
       "wordCount": 466,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-11-30"
+    },
+    {
+      "workId": "ocr-ennius-scenica",
+      "phiId": "LAT0043.005",
+      "author": "Quintus Ennius",
+      "title": "Scenica",
+      "path": "works/ennius-scenica.json",
+      "diplomaticDir": "diplomatic/ennius_scen",
+      "editionYear": 1903,
+      "editor": "Johannes Vahlen",
+      "sourceUrl": "https://archive.org/details/ennianaepoesisre00enniuoft",
+      "pages": "118-203",
+      "rowCount": 433,
+      "wordCount": 2686,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-11-30"
     }
   ]
 }
