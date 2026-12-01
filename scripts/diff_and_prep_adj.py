@@ -23,8 +23,9 @@ MANIFEST = BASE / f"manifest/pages_{WORK_TAG}.jsonl"
 H_DIR = BASE / f"data/reads/{WORK_TAG}/H"
 O_DIR = BASE / f"data/reads/{WORK_TAG}/O"
 TESS_DIR = Path(os.environ.get("OCR_TESS_DIR", BASE / "data/tess"))
-# Cache for pages re-OCR'd with `lat+grc` on the inner page area (see line_locator.page_tess_lines).
-TESS_CACHE_DIR = Path(os.environ.get("OCR_TESS_CACHE_DIR", BASE / "data/tess_latgrc"))
+# Cache for pages re-OCR'd with `lat+grc` on the inner page area (see line_locator.page_tess_lines),
+# one subdirectory per work: several works in one BASE reuse page ids like p001.
+TESS_CACHE_DIR = Path(os.environ.get("OCR_TESS_CACHE_DIR", BASE / "data/tess_latgrc")) / WORK_TAG
 ADJ_DIR = BASE / f"data/adj/{WORK_TAG}"
 ITEMS_DIR = ADJ_DIR / "items"
 CROPS_DIR = ADJ_DIR / "crops"
@@ -82,21 +83,22 @@ def classify_diff(a: str, b: str) -> str:
     return "S1_WORD"
 
 
-def load_tess_lines(pid: str) -> List[dict]:
-    """Tesseract lines (with word boxes) from the page's TSV, top to bottom."""
-    return line_locator.load_tsv(TESS_DIR / f"{pid}.tsv")
+def page_tess(pid: str, page_texts: List[str], img: Image.Image) -> List[dict]:
+    """Tesseract lines (with word boxes) for a page, top to bottom.
 
-
-def locate_page(pid: str, page_texts: List[str], img: Image.Image) -> List[dict]:
-    """Locate every transcribed line of a page (see line_locator.locate_page_lines).
-
-    Re-runs Tesseract (lat+grc, inner page area) when the stored TSV is empty,
-    too sparse, or lacks Greek that the page has; the result is cached in
-    TESS_CACHE_DIR and reused on later runs.
+    Uses the stored TSV, or re-runs Tesseract (lat+grc, inner page area) when
+    it is empty, too sparse, or lacks Greek that the page has; the re-OCR is
+    cached in TESS_CACHE_DIR, stamped with the page image's hash.
     """
     tess_lines, _src = line_locator.page_tess_lines(
         page_texts, img, TESS_DIR / f"{pid}.tsv", TESS_CACHE_DIR / f"{pid}.tsv"
     )
+    return tess_lines
+
+
+def locate_page(pid: str, page_texts: List[str], img: Image.Image) -> List[dict]:
+    """Locate every transcribed line of a page (see line_locator.locate_page_lines)."""
+    tess_lines = page_tess(pid, page_texts, img)
     return line_locator.locate_page_lines(page_texts, tess_lines, img.width, img.height, img)
 
 
@@ -201,12 +203,14 @@ def main() -> None:
                 for oi in range(j1, j2):
                     aligned.append({"h": "", "o": o_lines[oi], "hi": None, "oi": oi})
 
-        tess_lines = load_tess_lines(pid)
         img = Image.open(p["path"])
+        img.load()
         img_h = img.height
         # Locate all aligned lines at once (monotonic page-level alignment), so
         # duplicate short lines and apparatus quotations can't match out of order.
-        page_locs = locate_page(pid, [rec["o"] or rec["h"] for rec in aligned], img)
+        page_texts = [rec["o"] or rec["h"] for rec in aligned]
+        tess_lines = page_tess(pid, page_texts, img)
+        page_locs = line_locator.locate_page_lines(page_texts, tess_lines, img.width, img.height, img)
         locs_by_page[pid] = page_locs
 
         page_items = []
@@ -305,6 +309,7 @@ def main() -> None:
 
         p = page_by_id[pid]
         img = Image.open(img_path)
+        img.load()
         loc = locs_by_page[pid][idx]
         item_num = len(p["_items"]) + 1
         item_id = f"{pid}-{item_num:02d}"

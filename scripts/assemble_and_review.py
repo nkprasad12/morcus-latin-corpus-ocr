@@ -27,7 +27,6 @@ ADJ_DIR = BASE / f"data/adj/{WORK_TAG}"
 ANS_DIR = ADJ_DIR / "answers"
 FINAL_DIR = BASE / f"data/final/{WORK_TAG}"
 RESULTS_DIR = BASE / "results"
-TESS_DIR = BASE / "data/tess"
 
 TAG_RE = re.compile(r"<m>[^<]*</m>\s*|</?(?:head|v|i|gr|sic(?:\s+corr=\"[^\"]*\")?)>|<(?:ch\s+n=\"\d+\"|p|gap\s+reason=\"[^\"]*\")/>")
 
@@ -444,10 +443,13 @@ def main() -> None:
     agreed_sample_dir.mkdir(parents=True, exist_ok=True)
     agreed_cards = []
     page_locs: Dict[str, List[dict]] = {}
+    page_imgs: Dict[str, Image.Image] = {}
     for k, (pid, lidx, total_l, txt, img_path) in enumerate(selected_agreed, 1):
-        img = Image.open(img_path)
-        if pid not in page_locs:
-            page_locs[pid] = locate_page(pid, [rec["o"] or rec["h"] for rec in alignment[pid]], img)
+        if pid not in page_imgs:
+            page_imgs = {pid: Image.open(img_path)}  # samples are page-ordered: keep one page open
+            page_imgs[pid].load()
+            page_locs[pid] = locate_page(pid, [rec["o"] or rec["h"] for rec in alignment[pid]], page_imgs[pid])
+        img = page_imgs[pid]
         loc = page_locs[pid][lidx]
         cpath = agreed_sample_dir / f"agreed_{k:02d}_{pid}_L{lidx+1:02d}.jpg"
         save_line_crop(img, loc["box"], cpath)

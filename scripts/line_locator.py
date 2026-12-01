@@ -11,7 +11,10 @@ visually checked against the page scans):
 
 * Tesseract is run with ``lat+grc`` on the inner page area (scanner borders
   cropped away), so Greek lines are recognised and bright white borders don't
-  produce empty TSVs (:func:`run_tesseract`, :func:`needs_reocr`).
+  produce empty TSVs (:func:`run_tesseract`, :func:`needs_reocr`). A missing
+  ``grc`` traineddata is an error, not a silent Latin-only fallback, and
+  re-OCR results are cached per page image (stamped with its hash, written
+  atomically; :func:`page_tess_lines`).
 * Speck words and margin glyphs (``|``, ``}``, stray digits, marginal MS
   references) are trimmed from the ends of each Tesseract line, so line
   boxes cover the text block only (:func:`build_layout`).
@@ -46,8 +49,10 @@ import base64
 import csv
 import difflib
 import functools
+import hashlib
 import io
 import json
+import os
 import re
 import statistics
 import subprocess
@@ -73,8 +78,8 @@ _ALNUM_RE = re.compile(r"\w", re.UNICODE)
 Box = Tuple[int, int, int, int]
 
 # Alignment parameters.
-MATCH_THRESHOLD = 0.45  # similarity above which a match adds to the score
-MIN_SIM = 0.30  # matches below this similarity are not allowed at all
+MATCH_THRESHOLD = 0.45  # only matches above this similarity are allowed (they add to the score)
+MIN_SIM = 0.30  # similarity pre-filter: clearly unrelated lines score 0 without a full diff
 SHARE_PENALTY = 0.05  # cost of letting a 2nd transcribed line reuse a TSV line
 APPARATUS_PENALTY = 0.30  # similarity penalty for TSV lines in the apparatus
 HIGH_CONF_SIM = 0.70
@@ -143,9 +148,18 @@ def edge_similarity(short: str, long: str) -> float:
     return best
 
 
+def _markup_values(s: str) -> Tuple[List[str], List[str]]:
+    return ([m.strip() for m in re.findall(r"<m>([^<]*)</m>", s)], re.findall(r'<ch\s+n="(\d+)"/>', s))
+
+
 def is_tag_only_dispute(a: str, b: str) -> bool:
-    """True if the two readings differ only in markup / cosmetic spacing."""
-    return plain_text(a) == plain_text(b)
+    """True if the two readings differ only in markup / cosmetic spacing.
+
+    Differences in marginal numbers (``<m>``) or chapter numbers (``<ch n>``)
+    are real disputes, not tag-only ones. They still get no zoom, because the
+    number sits in the margin: the full-width line crop already shows it.
+    """
+    return plain_text(a) == plain_text(b) and _markup_values(a) == _markup_values(b)
 
 
 def has_greek(s: str) -> bool:
@@ -228,37 +242,85 @@ def _shift_tsv(tsv_text: str, x_off: int, y_off: int) -> str:
     return "\n".join(out) + "\n"
 
 
+class TesseractError(RuntimeError):
+    """Tesseract is missing, failed, or lacks a requested language."""
+
+
+_LANG_ERROR_RE = re.compile(r"Failed loading language|Error opening data file|Could not initialize tesseract")
+
+
+@functools.lru_cache(maxsize=8)
+def available_langs(tesseract_bin: str = "tesseract") -> frozenset:
+    """Languages Tesseract can load (``tesseract --list-langs``)."""
+    try:
+        out = subprocess.run([tesseract_bin, "--list-langs"], capture_output=True, text=True, timeout=30)
+    except (OSError, subprocess.SubprocessError) as exc:
+        raise TesseractError(f"cannot run {tesseract_bin}: {exc}") from exc
+    lines = (out.stdout + "\n" + out.stderr).splitlines()
+    return frozenset(ln.strip() for ln in lines[1:] if ln.strip() and " " not in ln.strip())
+
+
+def _check_langs(lang: str, tesseract_bin: str) -> None:
+    missing = [lg for lg in lang.split("+") if lg not in available_langs(tesseract_bin)]
+    if missing:
+        raise TesseractError(
+            f"Tesseract has no traineddata for {', '.join(missing)} (needed for -l {lang}); "
+            "install it (e.g. the tesseract-ocr-" + missing[0] + " package)"
+        )
+
+
 def run_tesseract(
     img: Image.Image,
     lang: str = DEFAULT_LANG,
     inner: Tuple[float, float, float, float] = INNER_BOX,
     psms: Sequence[str] = ("6", "3"),
     tesseract_bin: str = "tesseract",
+    timeout: int = 180,
 ) -> Tuple[str, List[dict]]:
-    """OCR the inner page area; returns (TSV in full-page coordinates, parsed lines)."""
+    """OCR the inner page area; returns (TSV in full-page coordinates, parsed lines).
+
+    Raises TesseractError if Tesseract can't be run, times out, or lacks one of
+    the requested languages (Tesseract itself only warns on stderr and falls
+    back to the languages it has, which would silently drop Greek).
+    Tries each page-segmentation mode in turn and keeps the richest result.
+    """
+    _check_langs(lang, tesseract_bin)
     w, h = img.size
     x0, y0 = int(w * inner[0]), int(h * inner[1])
     x1, y1 = int(w * inner[2]), int(h * inner[3])
     cropped = img.crop((x0, y0, x1, y1))
     if cropped.mode not in ("L", "RGB"):
         cropped = cropped.convert("RGB")
+    env = dict(os.environ)
+    env.setdefault("OMP_THREAD_LIMIT", "1")
+    best: Tuple[str, List[dict]] = ("", [])
     with tempfile.NamedTemporaryFile(suffix=".png") as tf:
         cropped.save(tf.name)
         for psm in psms:
-            raw = subprocess.check_output(
-                [tesseract_bin, tf.name, "stdout", "-l", lang, "--psm", psm, "tsv"],
-                stderr=subprocess.DEVNULL,
-            ).decode("utf-8", "replace")
-            tsv = _shift_tsv(raw, x0, y0)
+            try:
+                proc = subprocess.run(
+                    [tesseract_bin, tf.name, "stdout", "-l", lang, "--psm", psm, "tsv"],
+                    capture_output=True, timeout=timeout, env=env,
+                )
+            except (OSError, subprocess.TimeoutExpired) as exc:
+                raise TesseractError(f"tesseract failed: {exc}") from exc
+            err = proc.stderr.decode("utf-8", "replace")
+            if proc.returncode != 0 or _LANG_ERROR_RE.search(err):
+                raise TesseractError(f"tesseract -l {lang} failed: {err.strip()[:300]}")
+            tsv = _shift_tsv(proc.stdout.decode("utf-8", "replace"), x0, y0)
             lines = parse_tsv(tsv)
-            if lines:
-                return tsv, lines
-    return "", []
+            if len(lines) > len(best[1]):
+                best = (tsv, lines)
+            if len(lines) >= 3:
+                break
+    return best
 
 
 def needs_reocr(page_texts: Iterable[str], tess_lines: List[dict]) -> bool:
     """True if the TSV is unusable: empty, too sparse, or missing Greek the page has."""
     texts = [t for t in page_texts if plain_text(t)]
+    if not texts:
+        return False
     if not tess_lines:
         return True
     if any(has_greek(t) for t in texts) and not any(has_greek(tl["text"]) for tl in tess_lines):
@@ -337,10 +399,11 @@ def _trim_line(words: List[dict], lh: float, block_l: float, block_r: float) -> 
     return ws
 
 
-def _find_gutters(lines: List[dict], img_w: int, med_lh: float) -> List[Tuple[float, int, int]]:
-    """Find column gutters: x where non-initial word starts line up over >= 3 lines.
+def _find_gutters(lines: List[dict], img_w: int, med_lh: float) -> List[Tuple[float, List[int]]]:
+    """Find column gutters: x where word or line starts line up over >= 3 nearby lines.
 
-    Returns (gutter_x, first_line_idx, last_line_idx) tuples.
+    Returns (gutter_x, indices of the lines with a start at the gutter), one
+    entry per vertical stretch.
     """
     tol = max(6.0, 0.006 * img_w)
     starts: List[Tuple[float, int]] = []
@@ -364,7 +427,7 @@ def _find_gutters(lines: List[dict], img_w: int, med_lh: float) -> List[Tuple[fl
                 starts.append((float(ln["l"]), i))
                 break
     starts.sort()
-    gutters: List[Tuple[float, int, int]] = []
+    gutters: List[Tuple[float, List[int]]] = []
     used = set()
     for a in range(len(starts)):
         if a in used:
@@ -382,42 +445,75 @@ def _find_gutters(lines: List[dict], img_w: int, med_lh: float) -> List[Tuple[fl
                 runs[-1].append(li)
             else:
                 runs.append([li])
-        best = max(runs, key=len)
-        if len(best) >= 3:
-            xs = [starts[g][0] for g in group if starts[g][1] in best]
-            gutters.append((statistics.median(xs), best[0], best[-1]))
+        found = False
+        for run in runs:
+            if len(run) >= 3:
+                xs = [starts[g][0] for g in group if starts[g][1] in run]
+                gutters.append((statistics.median(xs), run))
+                found = True
+        if found:
             used.update(group)
     return gutters
 
 
 def _split_columns(lines: List[dict], img_w: int, med_lh: float) -> Tuple[List[dict], bool]:
-    """Split two-column regions into per-column segments in column reading order."""
+    """Split two-column regions into per-column segments, read column by column.
+
+    Each region is a stretch of lines around a gutter. Lines spanning the
+    gutter without a gap end a region. Above a region it may take in lines
+    that are left-only (they are read first anyway); below it only right-only
+    lines, plus anything on the same row as its last line. Adjacent regions
+    form one block, read left column then right column. Segments get a
+    ``col`` (0/1) and a ``block`` id.
+    """
     gutters = _find_gutters(lines, img_w, med_lh)
     if not gutters:
         return lines, False
     tol = max(8.0, 0.008 * img_w)
-    region_of: Dict[int, Tuple[float, int]] = {}
-    for gi, (gx, i0, i1) in enumerate(gutters):
-        # Extend the region to neighbouring lines that also have a gap at the gutter
-        # or lie entirely on one side of it.
-        def compatible(ln: dict) -> bool:
-            if ln["r"] <= gx + tol or ln["l"] >= gx - tol:
-                return True
-            for k in range(1, len(ln["words"])):
-                a, b = ln["words"][k - 1], ln["words"][k]
-                if a["r"] <= gx + tol and b["l"] >= gx - tol:
-                    return True
-            return False
 
-        lo, hi = i0, i1
-        while lo - 1 >= 0 and compatible(lines[lo - 1]) and (lines[lo]["cy"] - lines[lo - 1]["cy"]) < 4 * med_lh:
-            lo -= 1
-        while hi + 1 < len(lines) and compatible(lines[hi + 1]) and (lines[hi + 1]["cy"] - lines[hi]["cy"]) < 4 * med_lh:
-            hi += 1
-        if not all(compatible(lines[k]) for k in range(lo, hi + 1)):
-            continue
-        for k in range(lo, hi + 1):
-            region_of.setdefault(k, (gx, gi))
+    def has_gap(ln: dict, gx: float) -> bool:
+        ws = ln["words"]
+        return any(ws[k - 1]["r"] <= gx + tol and ws[k]["l"] >= gx - tol for k in range(1, len(ws)))
+
+    def left_only(ln: dict, gx: float) -> bool:
+        return ln["r"] <= gx + tol
+
+    def right_only(ln: dict, gx: float) -> bool:
+        return ln["l"] >= gx - tol
+
+    def same_row(a: dict, b: dict) -> bool:
+        return min(a["b"], b["b"]) - max(a["t"], b["t"]) >= 0.5 * min(a["lh"], b["lh"])
+
+    def close(a: dict, b: dict) -> bool:
+        return abs(a["cy"] - b["cy"]) < 4 * med_lh
+
+    region_of: Dict[int, Tuple[float, int]] = {}
+    rid = 0
+    for gx, members in gutters:
+        member_set = set(members)
+        # Split the stretch at lines that cross the gutter without a gap.
+        subruns: List[List[int]] = [[]]
+        for k in range(members[0], members[-1] + 1):
+            ln = lines[k]
+            if has_gap(ln, gx) or left_only(ln, gx) or right_only(ln, gx):
+                subruns[-1].append(k)
+            elif subruns[-1]:
+                subruns.append([])
+        for sub in subruns:
+            if sum(1 for k in sub if k in member_set) < 3:
+                continue
+            lo, hi = sub[0], sub[-1]
+            while lo - 1 >= 0 and close(lines[lo - 1], lines[lo]) and (
+                has_gap(lines[lo - 1], gx) or left_only(lines[lo - 1], gx) or same_row(lines[lo - 1], lines[lo])
+            ):
+                lo -= 1
+            while hi + 1 < len(lines) and close(lines[hi + 1], lines[hi]) and (
+                has_gap(lines[hi + 1], gx) or right_only(lines[hi + 1], gx) or same_row(lines[hi + 1], lines[hi])
+            ):
+                hi += 1
+            for k in range(lo, hi + 1):
+                region_of.setdefault(k, (gx, rid))
+            rid += 1
     if not region_of:
         return lines, False
 
@@ -428,22 +524,21 @@ def _split_columns(lines: List[dict], img_w: int, med_lh: float) -> Tuple[List[d
             out.append(lines[k])
             k += 1
             continue
-        # One block per contiguous run of two-column lines (gutters found in
-        # separate stretches may differ slightly); read it column by column.
+        # Adjacent regions (gutters found in separate stretches may differ a
+        # little) form one block; a line spanning the gutter ends it.
+        block = region_of[k][1]
         left: List[dict] = []
         right: List[dict] = []
         while k < len(lines) and k in region_of:
             gx = region_of[k][0]
             lw = [w for w in lines[k]["words"] if (w["l"] + w["r"]) / 2 < gx]
             rw = [w for w in lines[k]["words"] if (w["l"] + w["r"]) / 2 >= gx]
-            if lw:
-                seg = _mkline(lw)
-                seg["col"] = 0
-                left.append(seg)
-            if rw:
-                seg = _mkline(rw)
-                seg["col"] = 1
-                right.append(seg)
+            for ws, col, dest in ((lw, 0, left), (rw, 1, right)):
+                if ws:
+                    seg = _mkline(ws)
+                    seg["col"] = col
+                    seg["block"] = block
+                    dest.append(seg)
             k += 1
         out.extend(left)
         out.extend(right)
@@ -452,9 +547,13 @@ def _split_columns(lines: List[dict], img_w: int, med_lh: float) -> Tuple[List[d
 
 def _detect_rule(img: Image.Image, y_from: int, y_to: int, x_from: int, x_to: int, boxes: List[dict]) -> Optional[int]:
     """Find a thin horizontal rule between y_from and y_to that isn't inside a text line."""
-    if img is None or y_to - y_from < 3 or x_to - x_from < 50:
+    if img is None:
         return None
-    gray = img.convert("L").crop((x_from, y_from, x_to, y_to))
+    x_from, x_to = max(0, x_from), min(img.width, x_to)
+    y_from, y_to = max(0, y_from), min(img.height, y_to)
+    if y_to - y_from < 3 or x_to - x_from < 50:
+        return None
+    gray = img.crop((x_from, y_from, x_to, y_to)).convert("L")
     cw = max(1, gray.width // 4)
     small = gray.resize((cw, gray.height), Image.Resampling.BOX)
     px = small.load()
@@ -493,8 +592,9 @@ def _detect_apparatus(segs: List[dict], img: Optional[Image.Image], img_h: int, 
     body = [s for s in segs if _alnum(s["text"]) >= 3]
     if len(body) < 4:
         return None
-    # Reference text height from the upper part of the text (the apparatus is at the foot).
-    ref = _median([s["wh"] for s in body[: max(2, int(len(body) * 0.4))]], med_lh)
+    # Reference text height from the upper part of the text (the apparatus is at the
+    # foot), capped so display headings on opening pages don't make the body "small".
+    ref = min(_median([s["wh"] for s in body[: max(2, int(len(body) * 0.4))]], med_lh), 1.25 * med_lh)
     small = [s["wh"] < 0.8 * ref for s in body]
     # Maximal bottom run where >= 75% of lines are small (and >= 2 small lines).
     top_idx = None
@@ -506,7 +606,13 @@ def _detect_apparatus(segs: List[dict], img: Optional[Image.Image], img_h: int, 
             top_idx = k
         if n_tot >= 4 and n_small < 0.5 * n_tot:
             break
-    if top_idx is None or top_idx < 2:
+    # Never split a row (two columns side by side) across the boundary.
+    while top_idx is not None and top_idx < len(body) and top_idx > 0 and (
+        min(body[top_idx]["b"], body[top_idx - 1]["b"]) - max(body[top_idx]["t"], body[top_idx - 1]["t"])
+        > 0.25 * med_lh
+    ):
+        top_idx += 1
+    if top_idx is None or top_idx < 2 or top_idx >= len(body):
         return None
     if body[top_idx]["cy"] < img_h * 0.15:
         return None
@@ -591,7 +697,7 @@ def _match_score(pkey: str, seg: dict) -> Tuple[float, float]:
     raw = sim
     if seg.get("apparatus"):
         sim -= APPARATUS_PENALTY
-    if sim < MIN_SIM:
+    if sim <= MATCH_THRESHOLD:
         return float("-inf"), raw
     return _line_weight(pkey) * (sim - MATCH_THRESHOLD), raw
 
@@ -812,6 +918,18 @@ def _fill_gaps(
     return extra
 
 
+_NO_SEG: dict = {}
+
+
+def _seg_of(loc: dict, segs: List[dict]) -> dict:
+    return segs[loc["seg"]] if loc.get("seg") is not None else _NO_SEG
+
+
+def _column_extent(segs: List[dict], seg: dict) -> Tuple[float, float]:
+    same = [s for s in segs if s.get("block") == seg.get("block") and s.get("col") == seg.get("col")]
+    return min(s["l"] for s in same), max(s["r"] for s in same)
+
+
 def locate_page_lines(
     page_texts: List[str],
     tess_lines: List[dict],
@@ -846,7 +964,8 @@ def locate_page_lines(
         j = assign[i]
         if j is not None:
             sg = segs[j]
-            conf = "high" if sims[i] >= HIGH_CONF_SIM else "medium"
+            # Very short lines (headings, numerals) match too easily to be "high".
+            conf = "high" if sims[i] >= HIGH_CONF_SIM and len(page_keys[i]) >= 6 else "medium"
             out[i] = {"box": (sg["l"], sg["t"], sg["r"], sg["b"]), "words": sg["words"], "conf": conf,
                       "method": "match", "sim": round(sims[i], 3), "seg": j}
         elif i in extra:
@@ -867,10 +986,31 @@ def locate_page_lines(
             continue
         prev_k = max((k for k in known if k < i), default=None)
         next_k = min((k for k in known if k > i), default=None)
+        hl, hr = lay["block_l"], lay["block_r"]
         if prev_k is not None and next_k is not None:
             pc = (out[prev_k]["box"][1] + out[prev_k]["box"][3]) / 2.0
             nc = (out[next_k]["box"][1] + out[next_k]["box"][3]) / 2.0
-            cy = pc + (nc - pc) * (i - prev_k) / (next_k - prev_k)
+            ps, ns = _seg_of(out[prev_k], segs), _seg_of(out[next_k], segs)
+            if ps.get("col") == ns.get("col") and nc >= pc:
+                cy = pc + (nc - pc) * (i - prev_k) / (next_k - prev_k)
+                if ps.get("col") is not None:
+                    hl, hr = _column_extent(segs, ps)
+            else:
+                # Column break between the neighbours: continue down the previous
+                # column while the line still fits in the two-column block, else
+                # count up from the top of the next column.
+                down = pc + (i - prev_k) * pitch
+                ref = ps if ps.get("col") is not None else ns
+                bottom = max((s["cy"] for s in segs if s.get("block") is not None and s.get("block") == ref.get("block")),
+                             default=main_bot)
+                if ps.get("col") is not None and down <= bottom + 0.5 * pitch:
+                    cy = down
+                    hl, hr = _column_extent(segs, ps)
+                elif ns.get("col") is not None:
+                    cy = nc - (next_k - i) * pitch
+                    hl, hr = _column_extent(segs, ns)
+                else:
+                    cy = min(down, main_bot - half)
             method = "interp"
         elif prev_k is not None:
             cy = (out[prev_k]["box"][1] + out[prev_k]["box"][3]) / 2.0 + (i - prev_k) * pitch
@@ -886,7 +1026,7 @@ def locate_page_lines(
             cy = top + half + (bot - top - 2 * half) * (i / max(1, n - 1))
             method = "fallback"
         cy = max(half, min(img_h - half, cy))
-        out[i] = {"box": (int(lay["block_l"]), int(cy - half), int(lay["block_r"]), int(cy + half)),
+        out[i] = {"box": (int(hl), int(cy - half), int(hr), int(cy + half)),
                   "words": [], "conf": "low", "method": method, "sim": 0.0, "seg": None}
     return out  # type: ignore[return-value]
 
@@ -948,18 +1088,27 @@ def _map_words_to_boxes(
                 acc += len(rk[k]) + 1
                 b = x0 + (x1 - x0) * acc / total
                 xs[k] = (a, b)
-    # Words with no counterpart: interpolate between located neighbours.
-    for k in range(len(xs)):
-        if xs[k] is None:
-            left = next((xs[q][1] for q in range(k - 1, -1, -1) if xs[q] is not None), None)
-            right = next((xs[q][0] for q in range(k + 1, len(xs)) if xs[q] is not None), None)
-            if left is None and right is None:
-                continue
-            if left is None:
-                left = line_l
-            if right is None:
-                right = line_r
-            xs[k] = (min(left, right), max(left, right))
+    # Runs of words with no counterpart share the gap between their located
+    # neighbours (or the line edge), split in proportion to their length.
+    if all(x is None for x in xs):
+        return xs
+    k = 0
+    while k < len(xs):
+        if xs[k] is not None:
+            k += 1
+            continue
+        a = k
+        while k < len(xs) and xs[k] is None:
+            k += 1
+        left = xs[a - 1][1] if a > 0 else line_l
+        right = xs[k][0] if k < len(xs) else line_r
+        left, right = min(left, right), max(left, right)
+        total = sum(len(rk[q]) + 1 for q in range(a, k)) or 1
+        acc = 0
+        for q in range(a, k):
+            x0 = left + (right - left) * acc / total
+            acc += len(rk[q]) + 1
+            xs[q] = (x0, left + (right - left) * acc / total)
     return xs
 
 
@@ -1031,6 +1180,8 @@ def zoom_window(
         x1 = min(img_w, int(cx + min_w / 2))
     y0 = max(0, t - int(lh * 0.7))
     y1 = min(img_h, b + int(lh * 0.7))
+    if x1 <= x0 or y1 <= y0:
+        return None
     return (x0, y0, x1, y1)
 
 
@@ -1056,6 +1207,52 @@ def jpeg_data_url(img: Image.Image, quality: int = 92) -> str:
 # ---------------------------------------------------------------------------
 
 
+def image_fingerprint(img: Image.Image) -> str:
+    """Content hash of a page image (pixels, size and mode)."""
+    h = hashlib.sha1(f"{img.mode}:{img.width}x{img.height}:".encode())
+    h.update(img.tobytes())
+    return h.hexdigest()
+
+
+def _cache_stamp(img: Image.Image) -> dict:
+    return {"image": image_fingerprint(img), "lang": DEFAULT_LANG, "inner": list(INNER_BOX)}
+
+
+def _atomic_write(path: Path, text: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=str(path.parent), prefix=path.name + ".", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write(text)
+        os.replace(tmp, path)
+    except BaseException:
+        if os.path.exists(tmp):
+            os.unlink(tmp)
+        raise
+
+
+def read_cached_tsv(cache_path: Path, img: Image.Image) -> Optional[List[dict]]:
+    """Lines from a cached ``lat+grc`` run, or None if absent or made from a different image/setup."""
+    cache_path = Path(cache_path)
+    stamp_path = cache_path.with_name(cache_path.name + ".json")
+    if not (cache_path.is_file() and stamp_path.is_file()):
+        return None
+    try:
+        stamp = json.loads(stamp_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    if stamp != _cache_stamp(img):
+        return None
+    return load_tsv(cache_path)
+
+
+def write_cached_tsv(cache_path: Path, img: Image.Image, tsv: str) -> None:
+    """Atomically cache a TSV with a stamp of the image and OCR settings (stamp written last)."""
+    cache_path = Path(cache_path)
+    _atomic_write(cache_path, tsv)
+    _atomic_write(cache_path.with_name(cache_path.name + ".json"), json.dumps(_cache_stamp(img)))
+
+
 def page_tess_lines(
     page_texts: List[str],
     img: Image.Image,
@@ -1065,30 +1262,30 @@ def page_tess_lines(
 ) -> Tuple[List[dict], str]:
     """Load the best available Tesseract lines for a page.
 
-    Uses ``cache_path`` (a previous ``lat+grc`` inner-area run) if present,
-    else ``tsv_path``; re-runs Tesseract when the TSV is unusable
-    (:func:`needs_reocr`) and writes the result to ``cache_path``.
+    Uses ``cache_path`` (a previous ``lat+grc`` inner-area run of this exact
+    image, see :func:`read_cached_tsv`) if valid, else ``tsv_path``; re-runs
+    Tesseract when the TSV is unusable (:func:`needs_reocr`) and caches the
+    result. ``cache_path`` must be unique per page image (e.g. keyed by work
+    and page id); a stale or foreign cache entry is ignored and overwritten.
+    Raises TesseractError if OCR is needed but Tesseract (or its ``grc``
+    data) is unavailable; pass ``allow_ocr=False`` to use stored TSVs only.
     Returns (lines, source) with source in {"cache", "tsv", "ocr", "none"}.
     """
-    if cache_path is not None and Path(cache_path).is_file():
-        lines = load_tsv(cache_path)
-        if lines:
-            return lines, "cache"
+    if cache_path is not None:
+        cached = read_cached_tsv(cache_path, img)
+        if cached:
+            return cached, "cache"
     lines = load_tsv(tsv_path) if tsv_path is not None else []
-    if not needs_reocr(page_texts, lines):
-        return lines, "tsv"
-    if not allow_ocr:
-        return lines, "tsv" if lines else "none"
-    try:
-        tsv, new_lines = run_tesseract(img)
-    except (OSError, subprocess.CalledProcessError):
-        return lines, "tsv" if lines else "none"
+    if not needs_reocr(page_texts, lines) or not allow_ocr:
+        return lines, ("tsv" if lines else "none")
+    tsv, new_lines = run_tesseract(img)
     if new_lines and cache_path is not None:
-        Path(cache_path).parent.mkdir(parents=True, exist_ok=True)
-        Path(cache_path).write_text(tsv, encoding="utf-8")
-    if len(new_lines) >= len(lines):
+        write_cached_tsv(cache_path, img, tsv)
+    if new_lines:
+        # The stored TSV was judged unusable; a stored Latin-only run often has
+        # *more* (garbage) lines, so line counts are no guide here.
         return new_lines, "ocr"
-    return lines, "tsv"
+    return lines, ("tsv" if lines else "none")
 
 
 def _cli() -> None:

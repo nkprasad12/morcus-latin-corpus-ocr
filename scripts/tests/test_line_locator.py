@@ -2,9 +2,12 @@
 
 from __future__ import annotations
 
+import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from PIL import Image
 
@@ -275,6 +278,139 @@ class MiscTest(unittest.TestCase):
         r, g, b = crop.getpixel((10, cy))
         self.assertGreater(r, 150)
         self.assertLess(g, 80)
+
+
+class TesseractCacheTest(unittest.TestCase):
+    """B1/B2/S3: the re-OCR cache is per image, atomic, and never holds degraded output."""
+
+    TEXTS = ["Linea Latina una satis longa", "ἀνὴρ εἶπεν ὅτι οὐκ ἔστιν"]
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.dir = Path(self.tmp.name)
+        self.img = Image.new("RGB", (300, 400), "white")
+        self.tsv = make_tsv(body_lines(["Linea Latina una satis longa", "ἀνὴρ εἶπεν ὅτι οὐκ ἔστιν"]))
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_cache_is_written_atomically_and_reused_for_the_same_image(self):
+        cache = self.dir / "work_a" / "p001.tsv"
+        with mock.patch.object(LL, "run_tesseract", return_value=(self.tsv, LL.parse_tsv(self.tsv))) as run:
+            lines, src = LL.page_tess_lines(self.TEXTS, self.img, None, cache)
+            self.assertEqual((src, run.call_count), ("ocr", 1))
+            lines2, src2 = LL.page_tess_lines(self.TEXTS, self.img, None, cache)
+            self.assertEqual((src2, run.call_count), ("cache", 1))
+        self.assertEqual(len(lines), len(lines2))
+        self.assertTrue(cache.with_name("p001.tsv.json").is_file())
+        self.assertEqual([p.name for p in cache.parent.iterdir() if p.suffix == ".tmp"], [])
+
+    def test_cache_from_a_different_image_is_ignored(self):
+        cache = self.dir / "shared" / "p001.tsv"
+        other = Image.new("RGB", (300, 400), "white")
+        other.putpixel((5, 5), (0, 0, 0))
+        with mock.patch.object(LL, "run_tesseract", return_value=(self.tsv, LL.parse_tsv(self.tsv))) as run:
+            LL.page_tess_lines(self.TEXTS, self.img, None, cache)
+            _lines, src = LL.page_tess_lines(self.TEXTS, other, None, cache)
+        self.assertEqual((src, run.call_count), ("ocr", 2))
+        self.assertIsNone(LL.read_cached_tsv(cache, self.img))  # overwritten for the other image
+
+    def test_missing_greek_traineddata_fails_loudly_and_caches_nothing(self):
+        cache = self.dir / "w" / "p001.tsv"
+        with mock.patch.object(LL, "available_langs", return_value=frozenset({"lat", "eng"})):
+            with self.assertRaises(LL.TesseractError):
+                LL.page_tess_lines(self.TEXTS, self.img, None, cache)
+        self.assertFalse(cache.exists())
+
+    def test_language_error_on_stderr_with_exit_0_is_an_error(self):
+        fake = subprocess.CompletedProcess([], 0, stdout=b"level\tpage_num\n", stderr=b"Failed loading language 'grc'")
+        with mock.patch.object(LL, "available_langs", return_value=frozenset({"lat", "grc"})), \
+                mock.patch.object(LL.subprocess, "run", return_value=fake):
+            with self.assertRaises(LL.TesseractError):
+                LL.run_tesseract(self.img)
+
+    def test_no_ocr_for_pages_without_text_and_empty_ocr_is_none(self):
+        with mock.patch.object(LL, "run_tesseract", return_value=("", [])) as run:
+            self.assertEqual(LL.page_tess_lines([], self.img, None, None), ([], "none"))
+            self.assertEqual(run.call_count, 0)
+            self.assertEqual(LL.page_tess_lines(self.TEXTS, self.img, None, None), ([], "none"))
+            self.assertEqual(run.call_count, 1)
+        self.assertFalse(LL.needs_reocr([], []))
+
+
+class ReviewFixesTest(unittest.TestCase):
+    def test_runs_of_unmatched_words_share_the_gap(self):
+        tsv_words = [{"text": "Alpha", "l": 100, "r": 200}, {"text": "Omega", "l": 700, "r": 800}]
+        xs = LL._map_words_to_boxes(["Alpha", "miss1", "miss2", "miss3", "Omega"], tsv_words, 50, 900)
+        self.assertEqual(xs[0], (100, 200))
+        self.assertEqual(xs[4], (700, 800))
+        mids = xs[1:4]
+        self.assertAlmostEqual(mids[0][0], 200)
+        self.assertAlmostEqual(mids[-1][1], 700)
+        for a, b in zip(mids, mids[1:]):
+            self.assertAlmostEqual(a[1], b[0])
+        self.assertTrue(all(b - a > 100 for a, b in mids))
+
+    def test_interpolation_does_not_jump_across_columns(self):
+        left = ["Gallia est omnis divisa in partes", "quarum unam incolunt Belgae aliam",
+                "Aquitani tertiam qui ipsorum lingua", "Celtae nostra Galli appellantur",
+                "hi omnes lingua institutis legibus", "inter se differunt Gallos ab Aquitanis"]
+        right = ["All Gaul is divided into three parts", "one of which the Belgae inhabit",
+                 "the Aquitani another, those who in", "their own language are called Celts",
+                 "in ours Gauls, the third. All these", "differ from each other in language"]
+        lines = []
+        for k in range(6):
+            words = words_from_text(right[k], left=760)
+            if k < 5:  # the last left-column line is missing from the TSV
+                words = words_from_text(left[k], left=40) + words
+            lines.append((200 + k * 60, 30, words))
+        tess = LL.parse_tsv(make_tsv(lines))
+        locs = LL.locate_page_lines(left + right, tess, IMG_W, IMG_H)
+        self.assertEqual(locs[5]["method"], "interp")
+        self.assertAlmostEqual(cy_of(locs[5]), 200 + 5 * 60 + 15, delta=10)
+        self.assertLess(locs[5]["box"][2], 760)  # stays in the left column
+
+    def test_two_separate_two_column_stretches(self):
+        def block(top, tag):
+            lt = [f"{tag} sinistra linea {k} satis longa" for k in range(4)]
+            rt = [f"{tag} right column line {k} long" for k in range(4)]
+            rows = [(top + k * 50, 30, words_from_text(lt[k], left=40) + words_from_text(rt[k], left=760)) for k in range(4)]
+            return lt, rt, rows
+        l1, r1, rows1 = block(200, "Alpha")
+        head = "CAPUT SECUNDUM DE REBUS GESTIS IN ITALIA ET IN GALLIA"
+        l2, r2, rows2 = block(500, "Beta")
+        lines = rows1 + [(420, 30, words_from_text(head, left=200))] + rows2
+        tess = LL.parse_tsv(make_tsv(lines))
+        texts = l1 + r1 + [head] + l2 + r2
+        locs = LL.locate_page_lines(texts, tess, IMG_W, IMG_H)
+        for k in range(4):
+            self.assertEqual(cy_of(locs[k]), 200 + k * 50 + 15)
+            self.assertEqual(cy_of(locs[4 + k]), 200 + k * 50 + 15)
+            self.assertEqual(cy_of(locs[9 + k]), 500 + k * 50 + 15)
+            self.assertEqual(cy_of(locs[13 + k]), 500 + k * 50 + 15)
+        self.assertEqual(cy_of(locs[8]), 435)
+
+    def test_display_title_does_not_make_the_body_an_apparatus(self):
+        lines = [(450, 58, words_from_text("INCIPIT LIBER")), (540, 56, words_from_text("PRIMUS FELICITER"))]
+        lines += [(640 + k * 50, 32, words_from_text(f"Linea {k} textus principalis cum verbis pluribus")) for k in range(4)]
+        tess = LL.parse_tsv(make_tsv(lines))
+        self.assertIsNone(LL.build_layout(tess, IMG_W, IMG_H)["apparatus_top"])
+
+    def test_one_letter_heading_is_never_high_confidence(self):
+        texts = ["Prima linea versuum hic incipit et pergit longius", "I",
+                 "Astrorumque globos et lucida sidera caeli"]
+        printed = [texts[0], "I Astrorumque globos et lucida sidera caeli"]
+        tess = LL.parse_tsv(make_tsv(body_lines(printed)))
+        locs = LL.locate_page_lines(texts, tess, IMG_W, IMG_H)
+        self.assertEqual(locs[1]["method"], "match")
+        self.assertEqual(locs[1]["conf"], "medium")
+
+    def test_marginal_number_dispute_is_not_tag_only_but_has_no_zoom(self):
+        a, b = "<m>12</m> Gallia est omnis divisa", "<m>13</m> Gallia est omnis divisa"
+        self.assertFalse(LL.is_tag_only_dispute(a, b))
+        self.assertTrue(LL.is_tag_only_dispute("<p/>Gallia est", "<p/> Gallia est"))
+        loc = {"box": (100, 200, 900, 230), "words": [], "conf": "high"}
+        self.assertIsNone(LL.zoom_window(IMG_W, IMG_H, loc, a, b))
 
 
 if __name__ == "__main__":
