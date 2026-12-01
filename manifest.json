@@ -256,6 +256,22 @@
       "wordCount": 144,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "workId": "ocr-varro-de-vita-populi-romani",
+      "phiId": "LAT0684.007",
+      "author": "M. Terentius Varro",
+      "title": "De Vita Populi Romani",
+      "path": "works/varro-de-vita-populi-romani.json",
+      "diplomaticDir": "diplomatic/varro_dvpr",
+      "editionYear": 1863,
+      "editor": "Hermann Kettner",
+      "sourceUrl": "https://archive.org/details/devitapopuliroma00varr",
+      "pages": "21-42",
+      "rowCount": 122,
+      "wordCount": 2161,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-12-01"
     }
   ]
 }

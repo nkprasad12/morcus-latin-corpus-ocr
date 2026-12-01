@@ -1,0 +1,980 @@
+{
+  "workId": "ocr-varro-de-vita-populi-romani",
+  "phiId": "LAT0684.007",
+  "author": "M. Terentius Varro",
+  "title": "De Vita Populi Romani",
+  "subtitle": "Libri I–IIII (Kettner 1863)",
+  "language": "la",
+  "meter": "prose",
+  "edition": {
+    "editor": "Hermann Kettner",
+    "title": "M. Terenti Varronis de vita populi Romani ad Q. Caecilium Pomponianum Atticum librorum quattuor quae extant",
+    "publisher": "Typis Hendeliis (Halle)",
+    "year": 1863,
+    "pages": "21-42",
+    "sourceUrl": "https://archive.org/details/devitapopuliroma00varr",
+    "publicDomain": true,
+    "phiComparison": {
+      "phiId": "LAT0684.007",
+      "phiEdition": "Benedetto Riposati (1972)",
+      "note": "PHI LAT0684.007 uses Riposati 1972 (1,993 words, 327 lines) with Riposati's fragment numbering; this public-domain text follows Kettner 1863 (Books I-IV) with Kettner's book and fragment numbering."
+    }
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-12-01",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.44,
+    "disputes": 1,
+    "agreedQaSampleSize": 25,
+    "humanFlagsResolved": 1,
+    "pageCoverage": "22/22 (100%)"
+  },
+  "textParts": [
+    "book",
+    "fragment"
+  ],
+  "sectionHeadings": {
+    "1": {
+      "title": "Liber I",
+      "startPage": "p021"
+    },
+    "2": {
+      "title": "Liber II",
+      "startPage": "p030"
+    },
+    "3": {
+      "title": "Liber III",
+      "startPage": "p034"
+    },
+    "4": {
+      "title": "Liber IIII",
+      "startPage": "p037"
+    }
+  },
+  "rows": [
+    [
+      [
+        "1",
+        "1"
+      ],
+      "Neque ille Callicles, quaternum digitum tabellis nobilis cum esset factus, tamen in pingendo ascendere potuit ad Euphranoris altitudinem."
+    ],
+    [
+      [
+        "1",
+        "2"
+      ],
+      "Neque enim obsonium in tota cena coemptum ex variis rebus, cum coniectum in unam sportam, perspicitur."
+    ],
+    [
+      [
+        "1",
+        "3"
+      ],
+      "Neque ita ut in singulis rebus diutius moremur, ut dixi, atque enodare subtilius velimus."
+    ],
+    [
+      [
+        "1",
+        "4"
+      ],
+      "Hanc deam Aelius putat esse Cererem, sed quod in asylum qui confugisset panis daretur, esse nomen fictum a pane dando pandere, quod est aperire."
+    ],
+    [
+      [
+        "1",
+        "5"
+      ],
+      "Sed quod ea et propter talem mixturam moderata exaciscunt, ita quoque temperatur moderatura Romuli vita triplicis civitatis."
+    ],
+    [
+      [
+        "1",
+        "6"
+      ],
+      "Mettium Fufetium propter perfidiam interemit paene imperiosius quam humanius: nam equis ad curriculum ex utraque parte deligatum distraxit."
+    ],
+    [
+      [
+        "1",
+        "7"
+      ],
+      "Et extra urbem in regiones XXVI agros viritim liberis adtribuit."
+    ],
+    [
+      [
+        "1",
+        "8"
+      ],
+      "Quibus erant pecuniae satis, locupletis, assiduos; contrarios proletarios."
+    ],
+    [
+      [
+        "1",
+        "9"
+      ],
+      "Cum Lucretia in lucubrando faceret iuxta ancillas lanam."
+    ],
+    [
+      [
+        "1",
+        "10"
+      ],
+      "Tullum Hostilium in Velis, ubi nunc est aedis deum Penatium; Ancum in Palatio ad portam Mugionis secundum viam sub sinistra."
+    ],
+    [
+      [
+        "1",
+        "11"
+      ],
+      "Pecunia quae erat parva, ab eo paupertas dicta, cuius paupertatis magnum testimonium est."
+    ],
+    [
+      [
+        "1",
+        "12"
+      ],
+      "Aut bovem aut ovem aut verbecem habet signum."
+    ],
+    [
+      [
+        "1",
+        "13"
+      ],
+      "Ut in cetero cultu: quae sunt consentanea, quod sunt paupertina sine elegantia ac cum castimonia."
+    ],
+    [
+      [
+        "1",
+        "14"
+      ],
+      "Haec aedis, quae nunc est, multis annis post facta sit, namque omnia regiis temporibus delubra parva facta."
+    ],
+    [
+      [
+        "1",
+        "15"
+      ],
+      "Quid inter hos Ioves intersit et eos qui ex marmore, ebore, auro nunc fiunt: potes animo advertere et horum temporum divitias et illorum paupertates."
+    ],
+    [
+      [
+        "1",
+        "16"
+      ],
+      "Et a quibusdam dicitur esse Virginis Fortunae, ab eo, quod duabus undulatis togis est opertum, proinde ut non reges nostri et undulatas et praetextas togas soliti sint habere."
+    ],
+    [
+      [
+        "1",
+        "17"
+      ],
+      "Itaque Kalendis kalabantur, id est vocabantur; et ab eo Kalendae appellatae, quod est tractum a Graecis, qui καλεῖν vocare dixerunt."
+    ],
+    [
+      [
+        "1",
+        "18"
+      ],
+      "In eorum enim sacris liba cum sunt facta incerni solent farris semine: ac dicere se ea februare, id est pura facere."
+    ],
+    [
+      [
+        "1",
+        "19"
+      ],
+      "Quibus temporibus in sacris fabam iactant noctu ac dicunt, se Lemures domo extra ianuam eicere."
+    ],
+    [
+      [
+        "1",
+        "20"
+      ],
+      "Quod Kalendis Iuniis et publice et privatim fabatam pultem dis mactant."
+    ],
+    [
+      [
+        "1",
+        "21"
+      ],
+      "Etiam pellis bubulas oleo perfusas percurrebant, ibique cernuabant; a quo ille versus vetus est in carminibus: „Ibi pastores ludos faciunt coriis Consualia.“"
+    ],
+    [
+      [
+        "1",
+        "22"
+      ],
+      "Primum de re familiari a partubus, secundo de victuis consuetudine primigenia, tertio de disciplinis priscis necessariis vitae."
+    ],
+    [
+      [
+        "1",
+        "23"
+      ],
+      "Nonius p. 531, 10: Nubentes veteri lege Romana asses III ad maritum venientes solere pervehere atque unum, quem in manu tenerent, tamquam emendi causa, marito dare; alium, quem in pede haberent, in foco Larum familiarium ponere; tertium, quem in sacciperione condidissent, compito vicinali solere sacrare. Inde Virg. Georg. lib. I: „teque sibi generum Tethys emat omnibus undis.“ Quos ritus Varro lib. I. de vita P. R. diligentissime percucurrit.",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "1",
+        "24"
+      ],
+      "Qui primus uxorem ducebat, duabus culcitis ac duabus toros plagulis cum strasset."
+    ],
+    [
+      [
+        "1",
+        "25"
+      ],
+      "Nonius p. 530, 26: Quod ludis pueri praesules essent glabri ac depiles propter aetatem, quos antiqui Romani lydios appellabant, ut est in lib. I. Varronis de vita P. R., ideo Plautus in Aulularia: „tu istum gallum, si sapis, glabriorem reddes mihi, quam vulsus lydius.“",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "1",
+        "26"
+      ],
+      "Qua fini sit antica et postica. In postica parte erat colina, dicta ab eo quod ibi colebant ignem. Locupletiorum domus quam fuerint angustiis paupertinis coactae, ipsa nomina declarant."
+    ],
+    [
+      [
+        "1",
+        "27"
+      ],
+      "Ad focum hieme ac frigoribus cenitabant, aestivo tempore in loco propatulo; rure in chorte, in urbe in tabulino, quod Maenianum possumus intellegere tabulis fabricatum."
+    ],
+    [
+      [
+        "1",
+        "28"
+      ],
+      "Isidorus origg. XX, 11, 9: Sedes dictae, quod apud veteres Romanos non erat usus accumbendi, unde et considere dicebantur. Postea, ut ait Varro de vita populi Romani, viri discumbere coeperunt, mulieres sedere, quia turpis visus est in muliere accubitus.",
+      {
+        "editorialMark": "*",
+        "prose": true
+      }
+    ],
+    [
+      [
+        "1",
+        "29"
+      ],
+      "Nonius p. 59, 5: Nefarii proprietatem in lib. I. de vita populi Romani Varro patefacit, a farre: „quod adoreum est, quo scelerati uti non debeant, non triticum sed far.“ Hoc quoque idem adsignificat, quod qui indigni sunt qui vivant nefarii vocantur. Adoreum quoque ab eo dictum putat, quod cibi ora, id est principium, sit far.",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "1",
+        "30"
+      ],
+      "Pastillos et panes, haec vocabula pastus, quod „esse“ tum „pascere“ dicebant."
+    ],
+    [
+      [
+        "1",
+        "31"
+      ],
+      "Proinde ut elixum panem ex farre et aqua frigida fingebant."
+    ],
+    [
+      [
+        "1",
+        "32"
+      ],
+      "Quantopere abstemias mulieres voluerint esse, vel ex uno exemplo potest videri."
+    ],
+    [
+      [
+        "1",
+        "33"
+      ],
+      "Ideoque hoc ab ore dicitur osculum, non a suavitate, unde savium quod suave sit savium.",
+      {
+        "editorialMark": "*"
+      }
+    ],
+    [
+      [
+        "1",
+        "34a"
+      ],
+      "Antiquae mulieres maiores natu bibebant loram aut sapam aut defrutum aut passum, quam murrinam quidam Plautum appellare putant."
+    ],
+    [
+      [
+        "1",
+        "34b"
+      ],
+      "tum autem murrina; loram dicebant in vindemia cum expressissent acinis mustum et folliculos in dolium coniecissent."
+    ],
+    [
+      [
+        "1",
+        "34c"
+      ],
+      "Passum nominabant si in vindemia uvam diutius coctam legerent eamque passi essent in sole aduri"
+    ],
+    [
+      [
+        "1",
+        "34d"
+      ],
+      "vino addito lorae passum vocare coeperunt: muriolam nominabant, cum quod ex uvis expressum erat passum et ad folliculos reliquos et vinacia adiciebant sapam."
+    ],
+    [
+      [
+        "1",
+        "34e"
+      ],
+      "Sapam appellabant, quod de musto ad mediam partem decoxerant: defrutum, si ex duabus partibus ad tertiam redegerant defervefaciendo."
+    ],
+    [
+      [
+        "1",
+        "35"
+      ],
+      "Nec pistoris nomen erat nisi eius qui ruri far pinsebat, nominati vero ab eo quod pinsunt."
+    ],
+    [
+      [
+        "1",
+        "36"
+      ],
+      "Praeterea quod in lecto togas ante habebant; ea enim olim fuit commune vestimentum, et diurnum et nocturnum, et muliebre et virile."
+    ],
+    [
+      [
+        "1",
+        "37"
+      ],
+      "Posteaquam binas tunicas habere coeperunt, instituerunt vocare subuculam et indusium."
+    ],
+    [
+      [
+        "1",
+        "38"
+      ],
+      "Castula est palliolum praecinctui, quo nudae infra papillas praecinguntur, quo mulieres nunc et eo magis utuntur, postquam subuculis desierunt."
+    ],
+    [
+      [
+        "1",
+        "39"
+      ],
+      "Et quod mulieres in adversis rebus ac luctibus, cum omnem vestitum delicatiorem ac luxuriosum postea institutum ponunt, ricinia sumunt."
+    ],
+    [
+      [
+        "1",
+        "40"
+      ],
+      "Minoris natu capite aperto erant, capillo pexo vittisque innexis crinibus."
+    ],
+    [
+      [
+        "1",
+        "41"
+      ],
+      "Cocula, qui coquebant panem primum sub cinerem postea in forno."
+    ],
+    [
+      [
+        "1",
+        "42"
+      ],
+      "Itaque ea sibi modo ponere ac suspendere, quae utilitas postularet: trulleum, matellionem, pelvim, nassiternam, non quae luxuriae causa essent parata."
+    ],
+    [
+      [
+        "1",
+        "43"
+      ],
+      "Dicuntur enim patellae, salini, acetabula, catini, patinae."
+    ],
+    [
+      [
+        "1",
+        "44"
+      ],
+      "Urceolum aquaemanalem vocamus, quod eo aqua in trulleum effundatur. Unde manalis lapis appellatur in pontificalibus sacris, qui tunc movetur, cum pluviae exoptantur: ita apud antiquissimos manalem sacrum vocari quis non noverit? unde nomen illius.",
+      {
+        "editorialMark": "*"
+      }
+    ],
+    [
+      [
+        "1",
+        "45"
+      ],
+      "Item ex aere, ut urnulae, aquales, matulae, sic ceterae."
+    ],
+    [
+      [
+        "1",
+        "46"
+      ],
+      "Item erant vasa vinaria: sini, cymbia, culignae, paterae, gutti, sextarii, simpuvium."
+    ],
+    [
+      [
+        "1",
+        "47"
+      ],
+      "Etiam nunc pocula quae vocant capulas ac capides; item armillum, quod est urceoli genus vinarii."
+    ],
+    [
+      [
+        "1",
+        "48"
+      ],
+      "Quod, antequam nomen dolii prolatum, cum etiam id genus vasorum calpar diceretur, id vinum calpar appellatum."
+    ],
+    [
+      [
+        "1",
+        "49"
+      ],
+      "Antiquissimi in conviviis utres vini primo, postea tinas ponebant, id est modiolos cum operculo, ac cupas, tertio amphoras."
+    ],
+    [
+      [
+        "1",
+        "50"
+      ],
+      "Lepestam dicebant, ubi erat vinum in mensa positum, aut galeolam aut sinum; tria enim haec similia sunt, pro quibus nunc acratophoron ponitur."
+    ],
+    [
+      [
+        "1",
+        "51"
+      ],
+      "Ut fere habent aeneum qui venditant oleum; lepistae etiam nunc Sabinorum fanis pauperioribus plerisque aut fictiles sunt aut aënae."
+    ],
+    [
+      [
+        "1",
+        "52"
+      ],
+      "Facibus aut candela, simplici aut ex funiculo facta cera vestita, quam ubi affigebant, appellarunt funalia.",
+      {
+        "editorialMark": "*"
+      }
+    ],
+    [
+      [
+        "1",
+        "53"
+      ],
+      "Qua frontem lecticae struebant, ex ea herba torta torum appellatum; hoc quod inicitur, etiam nunc toral dicitur; lecticam qui involvebant, segestria appellabant."
+    ],
+    [
+      [
+        "2",
+        "1"
+      ],
+      "Ut noster exercitus ita sit fugatus, ut Galli Romae sint potiti neque inde ante sex menses cesserint."
+    ],
+    [
+      [
+        "2",
+        "2"
+      ],
+      "Auri pondo duo milia acceperunt ex aedibus sacris et matronarum ornamentis, a quibus postea id aurum et torques aureae multae relatae Romam atque consecratae.",
+      {
+        "editorialMark": "†"
+      }
+    ],
+    [
+      [
+        "2",
+        "3"
+      ],
+      "Quibuscum turpe fecerant foedus sine publico consilio, dederunt hostibus. Quid quod Decius imperator pro exerciti salute se dis Manibus devovit."
+    ],
+    [
+      [
+        "2",
+        "4"
+      ],
+      "Qua abstinentia viri mulieresque Romanae fuerint, quod a rege munera eorum noluerit nemo accipere."
+    ],
+    [
+      [
+        "2",
+        "5"
+      ],
+      "Multi praediti pudore et pudicitia adulescentis perierunt, cum maiorem partem eius graduis aetatis stipendia facerent."
+    ],
+    [
+      [
+        "2",
+        "6"
+      ],
+      "Distractione civium elanguescit bonum proprium civitatis, atque aegrotare incipit et consenescit."
+    ],
+    [
+      [
+        "2",
+        "7"
+      ],
+      "Propter res secundas sublato metu non in commune spectant, sed suum quisque diversi commodum focilantur."
+    ],
+    [
+      [
+        "2",
+        "8"
+      ],
+      "Quod idem dicebantur consules et praetores: quod praeirent populo, praetores: quod consulerent senatum, consules."
+    ],
+    [
+      [
+        "2",
+        "9"
+      ],
+      "Itaque propter curam locus quoque, quo suam quisque domo senator confert, curia appellatur."
+    ],
+    [
+      [
+        "2",
+        "10"
+      ],
+      "Itaque quod hos arbitros instituerunt populi, censores appellarunt; idem enim valet censere et arbitrari."
+    ],
+    [
+      [
+        "2",
+        "11"
+      ],
+      "Cum in quintum gradum pervenerant atque habebant sexaginta annos, tum denique erant a publicis negotiis liberi atque otiosi. Ideo in proverbium quidam putant venisse ut diceretur sexagenarios de ponte deici oportere, id est, quod suffragium non ferant, quod per pontem ferebant."
+    ],
+    [
+      [
+        "2",
+        "12"
+      ],
+      "Hoc intervallo primum forensis dignitas crevit atque ex tabernis lanienis argentariae factae."
+    ],
+    [
+      [
+        "2",
+        "13"
+      ],
+      "Itaque bella et tarde et magna diligentia suscipiebant, quod bellum nullum nisi pium putabant geri oportere; priusquam indicerent bellum is, a quibus iniurias factas sciebant, fetiales legatos res repetitum mittebant quattuor, quos oratores vocabant."
+    ],
+    [
+      [
+        "2",
+        "14"
+      ],
+      "Verbenarius ferebat verbenam, id erat caduceus pacis signum, quam Mercuri virgam possumus aestimare."
+    ],
+    [
+      [
+        "2",
+        "15"
+      ],
+      "Stipendium appellabatur, quod aes militi semenstre aut annuum dabatur; cui datum non esset propter ignominiam, aere dirutus esset."
+    ],
+    [
+      [
+        "2",
+        "16"
+      ],
+      "Cum a nova nupta ignis in face adferretur foco eius sumptus, cum faxs ex spinu alba esset, ut eam puer ingenuus adferret, contra a novo marito cum idem e foco in titione ex felici arbore et in aquali aqua adlata esset."
+    ],
+    [
+      [
+        "2",
+        "17"
+      ],
+      "Mensae anteponebantur cum culleo ac vino quod quae veniebant ad foetam amicae gratulatum, dis mactabant."
+    ],
+    [
+      [
+        "2",
+        "18"
+      ],
+      "Natus si erat vitalis ac sublatus ab obstetrice, statuebatur in terra ut auspicaretur rectus esse; dis coniugalibus, Pilumno et Picumno, in aedibus lectus sternebatur."
+    ],
+    [
+      [
+        "2",
+        "19"
+      ],
+      "Sic in privatis domibus pueri liberi et puerae ministrabant."
+    ],
+    [
+      [
+        "2",
+        "20"
+      ],
+      "In conviviis pueri modesti ut cantarent carmina antiqua, in quibus laudis erant maiorum, et assa voce et cum tibicine."
+    ],
+    [
+      [
+        "2",
+        "21"
+      ],
+      "Nec minus alio in genere sunt ludi velitis Galli, Germani petauristae."
+    ],
+    [
+      [
+        "2",
+        "22"
+      ],
+      "Tunicas neque capitia neque strophia neque zonas."
+    ],
+    [
+      [
+        "2",
+        "23"
+      ],
+      "Neque id ab orbita matrum familias instituti, quod eae pectore ac lacertis erant apertis, nec capitia habebant."
+    ],
+    [
+      [
+        "2",
+        "24"
+      ],
+      "Nihilo magis propter argenti facti multitudinem manserat in curia, quod propter censorum severitatem nihil luxuriosum habere licebat."
+    ],
+    [
+      [
+        "2",
+        "25"
+      ],
+      "Aut aliqua ex argentaria trutina ant lingua pensum prae se omnes ferent."
+    ],
+    [
+      [
+        "3",
+        "1"
+      ],
+      "Asconius in Cicer. orat. in Pison. 22, 52 ed. Baiter. p. 13: Varro quoque in libro III de vita populi Romani, quo loco refert, quam gratus fuerit erga bene meritos, dicit Mutini quod in Sicilia cum equitatu suo transierat ad nos, civitatem Romae datam aedesque et pecuniam ex aerario.",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "3",
+        "2"
+      ],
+      "Delphos Apollini munera missa: corona aurea pondo ducentum."
+    ],
+    [
+      [
+        "3",
+        "3"
+      ],
+      "P. Aelius Paetus cum esset praetor urbanus et sedens in sella curuli ius diceret populo, picus Martius advolavit atque in capite eius adsedit."
+    ],
+    [
+      [
+        "3",
+        "4"
+      ],
+      "Cum Poenus in fretum obviam venisset nostris et quosdam cepisset, crudelissime pro palangis carinis subiecerat, quo metu debilitaret nostros.",
+      {
+        "editorialMark": "†"
+      }
+    ],
+    [
+      [
+        "3",
+        "5"
+      ],
+      "Posteaquam Q. Fabio Maximo dictatore . . senatuis .",
+      {
+        "editorialMark": "†"
+      }
+    ],
+    [
+      [
+        "3",
+        "6"
+      ],
+      "Nam lateres argentei atque aurei primum conflati atque in aerarium conditi."
+    ],
+    [
+      [
+        "3",
+        "7"
+      ],
+      "Animadvertendum primum, quibus de causis et quem ad modum constituerint pacis; secundum qua fide et iustitia eas coluerint."
+    ],
+    [
+      [
+        "3",
+        "8"
+      ],
+      "Si cuius legati violati essent, qui id fecissent, quamvis nobiles essent, uti dederentur civitati, statuerunt fetialesque viginti, qui de his rebus cognoscerent, iudicarent et statuerent, constituerunt."
+    ],
+    [
+      [
+        "3",
+        "9"
+      ],
+      "Tum appellatus est dilectus et ab electione legio; ab hac supervacaneorum consuetudine adscribuntur."
+    ],
+    [
+      [
+        "3",
+        "10"
+      ],
+      "Qui de ascriptivis, cum erant adtributi decurionibus et centurionibus, qui eorum habent numerum, accensi vocabantur. Eosdem etiam quidam vocabant ferentarios, qui depugnabant fundis et lapidibus, is armis, quae ferrentur, non quae tenerentur."
+    ],
+    [
+      [
+        "3",
+        "11"
+      ],
+      "Rorari appellati, quod imbribus fere primum rorare incipit."
+    ],
+    [
+      [
+        "3",
+        "12"
+      ],
+      "Referentibus centurionibus adoptati in cohortes subibant, ut semper plenae essent legiones; a quo optiones in turmis decurionum et in cohortibus centurionum appellati."
+    ],
+    [
+      [
+        "3",
+        "13"
+      ],
+      "Qui in exercitu donati essent et equo publico mererent."
+    ],
+    [
+      [
+        "3",
+        "14"
+      ],
+      "Qui gladiis cincti sine scuto cum binis gesis essent."
+    ],
+    [
+      [
+        "3",
+        "15"
+      ],
+      "Nam postea G. Lutatio consuli ad Aegatis insulas, cum ipse catapulta ictus esset."
+    ],
+    [
+      [
+        "3",
+        "16"
+      ],
+      "Ut eius convivium, qui triumpharet, in Capitolio videretur esse proprium, ut ipse potius domum reduceretur cenatus a convivio."
+    ],
+    [
+      [
+        "3",
+        "17"
+      ],
+      "Quod antiqui pluris tabulas coniunctas codices dicebant, a quo in Tiberi navis codicarias appellamus."
+    ],
+    [
+      [
+        "3",
+        "18"
+      ],
+      "Quod humatus non sit, heredi porca praecidanea suscipienda Telluri et Cereri; aliter familia pura non est."
+    ],
+    [
+      [
+        "3",
+        "19"
+      ],
+      "Ut dum supra terram esset, ricinis lugerent, funere ipso ut pullis pallis amictae."
+    ],
+    [
+      [
+        "3",
+        "20"
+      ],
+      "Proqinquae adulescentulae etiam anthracinis proxumae amiculo nigello capillo dimisso sequerentur luctum."
+    ],
+    [
+      [
+        "3",
+        "21"
+      ],
+      "Quod ex hereditate Attalica aulaea, clamides, plagae aureae."
+    ],
+    [
+      [
+        "3",
+        "22"
+      ],
+      "Ad Sybaritanam praedam, in qua sunt tripodes, creterrae, anancaea, pocula nobilium toreutarum."
+    ],
+    [
+      [
+        "3",
+        "23"
+      ],
+      "Quo facilius animadvertatur, per omnes articulos populi hanc mali gangrenam sanguinulentam permeasse."
+    ],
+    [
+      [
+        "4",
+        "1"
+      ],
+      "In spem adducebat, non plus soluturos quam vellent: iniquius equestri ordini iudicia tradidit ac bicipitem civitatem fecit, discordiarum civilium fontem."
+    ],
+    [
+      [
+        "4",
+        "2"
+      ],
+      "Ipsa Italiae oppida sunt vastata, quae prius fuerunt hominum referta."
+    ],
+    [
+      [
+        "4",
+        "3"
+      ],
+      "Ita huius belli horribilis finis facta."
+    ],
+    [
+      [
+        "4",
+        "4"
+      ],
+      "Quod Curio cum id fecisset dicebat amicis, ut illi renuntiaretur, se obstringillaturum, ne triumphus decerneretur aut ne iterum fieret consul."
+    ],
+    [
+      [
+        "4",
+        "5"
+      ],
+      "Neque id caeci consules fecissent, qui mandata arcana T. Ampio dedissent, nt discedentem Gn. Magnum —."
+    ],
+    [
+      [
+        "4",
+        "6"
+      ],
+      "Caesar reversionem fecit, ne post occipitium in Hispania exercitus qui erant relinqueret; quo se coniceret Pompeius, ut ancipiti urgeretur bello."
+    ],
+    [
+      [
+        "4",
+        "7"
+      ],
+      "Itaque multis civibus ex utraque parte sauciis, multis occisis fugatur."
+    ],
+    [
+      [
+        "4",
+        "8"
+      ],
+      "Itaque rettulit auri pondo mille octingentum septuaginta quinque."
+    ],
+    [
+      [
+        "4",
+        "9"
+      ],
+      "Tanta porro invasit cupiditas honorum plerisque, ut vel caelum ruere, dummodo magistratum adipiscantur, exoptent."
+    ],
+    [
+      [
+        "4",
+        "10"
+      ],
+      "Itaque propter amorem imperii magistratus gradatim seditionibus sanguinulentis aut dominatus, quo appellerent —."
+    ],
+    [
+      [
+        "4",
+        "11"
+      ],
+      "Si modo civili concordia exsequi rationem parent, rumores famam differant licebit nosque carpant."
+    ],
+    [
+      [
+        "4",
+        "12"
+      ],
+      "Ibi a muliere, quae optuma voce esset, perquam laudari, dein naeniam cantari solitam ad tibias et fides earum quae laudis tritas cantitassent. haec mulier vocitata olim praefica usque ad Poenicum bellum."
+    ],
+    [
+      [
+        "4",
+        "13"
+      ],
+      "L. Lucullus puer apud patrem numquam lautum convivium vidit, in quo plus semel Graecum vinum daretur: ipse cum rediit ex Asia, milia cadum congiarium divisit amplius centum. C. Sentius, quem praetorem vidimus, Chium vinum suam domum inlatum dicebat tum primum, cum sibi cardiaco medicus dedisset. Hortensius supra decem milia cadum heredi reliquit."
+    ],
+    [
+      [
+        "4",
+        "14"
+      ],
+      "Eadem postea carbasinea magis quam ut pellibus tegerentur."
+    ],
+    [
+      [
+        "4",
+        "15"
+      ],
+      "Eoque pecuniam magnam consumpsisset, quod arci, quos summo opere fecerat, fessi pondere diu facti celeriter corruissent."
+    ],
+    [
+      [
+        "4",
+        "16"
+      ],
+      "E Graecia suas in villas comportasse magnum pondus omnium artificum."
+    ],
+    [
+      [
+        "4",
+        "17"
+      ],
+      "In quo est supervacuum pro supervacaneo."
+    ]
+  ],
+  "editorialAppendix": {
+    "title": "Fragmenta Varronis de vita P. R. libris falso vindicata",
+    "pages": "40-42",
+    "note": "Kettner's 1863 critical discussion of seven passages falsely attributed to De Vita Populi Romani by earlier editors (excluded from canonical Varro rows).",
+    "items": [
+      {
+        "ref": "1",
+        "text": "P. Merula comment. in Ennii annal. p. 308 haec tradit: „Apud Calpurnium Pisonem lib. II quo loco agit de vocum sectione sive de tmesi: Sectio duplex simplicium et compositorum . . . Sectionum quas composita patiuntur nulla datur regula. Potius dicam cum Varrone libro III de vita populi Romani; Plebisque scito cautum ne qui legaret caussave mortis donaret, sopra assis mille, quam cum Ennio libro III, Deque totondit agros laetos, atque oppida cepit. Et quae multa ibi apud insignem auctorem alia sequuntur.“ His Merulae verbis fretus Popma in libri III Varronis de vita P. R. fragmentis ponit ex L. Calpurnii Pisonis lib. II de continentia veterum poetarum: „Plebisque scito cautum, ne qui legaret causave mortis donaret supra asses mille,“ quod recte esplicat de lege Furia de testamentis a. 571/183 lata. Illum vero scriptorem a Merula fictum esse iam satis constat, v. I. Lawickium, de fraude P. Merulae Ennianorum annalium editoris, diss. Bonn. 1853. p. 22 sqq."
+      },
+      {
+        "ref": "2",
+        "text": "Pompeii commentum artis Donati (ed. Fr. Lindemann, Lips. 1820) p. 9: „Istae literae apud maiores nostros non fuerunt XXIII, sed XVI. Postea additae sunt aliae. Ita etiam tractatoris est, ut doceat olim XVI fuisse, postea ex superfluo additas alias litteras et factas XXIII. Habemus hoc in libris ad Attium apud Varronem, et cur tot sint et quare eo ordine positae et quare isdem nominibus vocentur“ et p. 27: „Legimus, apud maiores nostros primas apud Romanos XI litteras fuisse tantummodo, ut dicit Caesar libro analogiarum primo. In libro analogiarum Caesar hoc dixit, XI fuisse. Varro docet in aliis libris, quos ad Actium scripsit, XVI fuisse, postea tamen crevisse et factas esse XXIII,“ v. huius epitomatorem apud Gaisford. scriptt. rei metricae (Oxon. 1837) p. 563. His in locis Ruhnkenius apud Heusingerum, Mall. Theod. de metr. p. 64 pro ad Actium vel ad Attium coniciebat scribendum esse ad Atticum, ut intelligerentur de vita P. R. libri. At rectissume oblocutus est Schneiderus, Scriptt. R. R. I, 2, p. 239, quem sequuntur Od. Müllerus, Ritschelius, B. ten Brinkius, Rothius."
+      },
+      {
+        "ref": "3",
+        "text": "Riccobonus in horum librorum fragmentis, ex incert. libr., collocat verba: „Olim XXV missi exhibebantur, sed vigesimus quinctus dicebatur aerarius, eo quod de collatione populi exhibebatur;“ sumpsit haec de ludis Circensibus e Servio in Virg. Georg. III, 18; sed ibi laudantur libri de gente P. R., quibus hoc fragmentum non est eripiendum."
+      },
+      {
+        "ref": "4",
+        "text": "Servius in Virg. Aen IX, 603: „Durum a stirpe genus.) Italiae disciplina et vita laudatur: quam et Cato in originibus et Varro in gente populi Romani commemorat,“ quo in loco Krahnerus, de Varr. antiqq. libb. p. 10. sine ulla dubitatione legendum esse censet: in vita populi Romani. At v. d. locum falso interpretatus est; Servius enim loquitur de disciplina Italiae non de Romanorum vita et disciplina, quae hic ab illa prorsus diversa habetur; namque verba apud Virgilium: Durum ab stirpe genus sunt Itali Numani, qui certat contra Romanum futurum et suae gentis duritiem celebrat contra Phrygum mollitiem. De Italorum autem vita et disciplina in opere de gente P. R., ut puta in libro III., non fuisse actum non concedo."
+      },
+      {
+        "ref": "5",
+        "text": "Servius in Virg. Aen. VII, 176: „Maiores enim nostri sedentes epulabantur, quem morem habuerunt a Laconibus et Cretensibus, ut Varro dicit in libris de gente populi Romani: in quibus dicit quid a quaque traxerint gente per imitationem.“ V. adnot. ad Varr. de vita P. R. I, 28."
+      },
+      {
+        "ref": "6",
+        "text": "Ludovicus Carrio, emendatt. et observatt. II, 3: „Mactare idem esse in sacrificiis quod immolare, Nonius aliique tradiderunt. non recte illi duas voces confuderunt, si recte Varro separaverit; aut potius, quia Varro recte separavit, illi perperam confuderunt. verba Varronis apud Porphyrionem, qui apud me plenior est et integrior, ad illud Horatii (sat. I, 2, 31): macte Virtute esto, inquit sententia dia Catonis ex libro secundo de moribus pop. R. nondum, quod sciam, publicata sunt haec: Mactare verbum est sacrorum κατ’ εὐφημισμὸν dictum, quasi magis augere ut adolere. unde et magmentum, quasi maius augmentum. nam hostiae tanguntur mola salsa; et tum immolatae dicuntur. cum vero ictae sunt, et aliquid ex illis in aram datum est: mactatae dicuntur, per laudationem, itemque boni ominis significationem. et cum illis mola salsa imponitur, dicitur: Macte esto. haec Varro.“ Verba illa Mactare verbum — dicitur Macte esto propter hoc testimonium Popma inter reliquias libri II. Varronis de vita P. R. retulit; non recte ut puto. Primum enim libri de moribus P. R. non iidem sunt atque de vita P. R., tum vero Carrio illa sibi e Servii codice adnotasse videtur, titulum libri Varronis e suo ingenio addidisse, nescio quo modo pro Virgiliano denique posuit Horatianum scholiastam. Apud Servium enim cum alibi tum in Virg. Aen. IV, 57 leguntur quae Carrio e Porphyrione profert."
+      },
+      {
+        "ref": "7",
+        "text": "Festus p. 285 a, 34 ed. Müll.: Religionis praecipuae habetur Censo(ria maiestas, cuius in libris de vita P. R.) Varro exe(mpla haec profert. cett. ex Ursini supplementis. V. proleg. p. 11."
+      }
+    ]
+  }
+}

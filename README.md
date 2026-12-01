@@ -37,3 +37,4 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 | Pseudo-Ovid, *Argumenta Aeneidis, Decasticha* (Praef., I–XII) | `LAT3211.001` | Riese 1894 (*AL* I.1², c. 1, pp. 7–15) | 130 | 797 | 99.48% | Human-reviewed (2026-12-01) |
 | Pseudo-Ovid, *Argumenta Aeneidis, Monosticha* (I–XII) | `LAT3211.002` | Riese 1894 (*AL* I.1², c. 1.Ia–XIIa, pp. 8–15) | 12 | 72 | 99.48% | Human-reviewed (2026-12-01) |
 | Pseudo-Ovid, *Tetrasticha in Vergilii Bucolica et Georgica* (partial) | `LAT3211.003` | Riese 1894 (*AL* I.1², c. 2, pp. 16–17) | 24 | 144 | 99.48% | Human-reviewed (2026-12-01) |
+| M. Terentius Varro, *De Vita Populi Romani* (Libri I–IIII) | `LAT0684.007` | Kettner 1863 (pp. 21–42) | 122 | 2,161 | 99.44% | Human-reviewed (2026-12-01) |
