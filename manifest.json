@@ -192,6 +192,22 @@
       "wordCount": 8958,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "workId": "ocr-ennius-annales",
+      "phiId": "LAT0043.001",
+      "author": "Quintus Ennius",
+      "title": "Annales",
+      "path": "works/ennius-annales.json",
+      "diplomaticDir": "diplomatic/ennius_ann",
+      "editionYear": 1903,
+      "editor": "Johannes Vahlen",
+      "sourceUrl": "https://archive.org/details/ennianaepoesisre00enniuoft",
+      "pages": "1-117",
+      "rowCount": 638,
+      "wordCount": 3665,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-12-01"
     }
   ]
 }

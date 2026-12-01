@@ -1,0 +1,5252 @@
+{
+  "workId": "ocr-ennius-annales",
+  "phiId": "LAT0043.001",
+  "author": "Quintus Ennius",
+  "title": "Annales",
+  "subtitle": "Libri I–XVIII, Libri Incerti",
+  "language": "la",
+  "meter": "dactylic_hexameter",
+  "edition": {
+    "editor": "Johannes Vahlen",
+    "title": "Ennianae Poesis Reliquiae (2nd ed.)",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1903,
+    "pages": "1-117",
+    "sourceUrl": "https://archive.org/details/ennianaepoesisre00enniuoft",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-12-01",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.55,
+    "disputes": 5,
+    "agreedQaSampleSize": 117,
+    "pageCoverage": "117/117 (100%)"
+  },
+  "textParts": [
+    "book",
+    "fragment",
+    "line"
+  ],
+  "sectionHeadings": {
+    "1": {
+      "title": "Liber I",
+      "startPage": "p001"
+    },
+    "2": {
+      "title": "Liber II",
+      "startPage": "p020"
+    },
+    "3": {
+      "title": "Liber III",
+      "startPage": "p026"
+    },
+    "4": {
+      "title": "Liber IV",
+      "startPage": "p028"
+    },
+    "5": {
+      "title": "Liber V",
+      "startPage": "p030"
+    },
+    "6": {
+      "title": "Liber VI",
+      "startPage": "p031"
+    },
+    "7": {
+      "title": "Liber VII",
+      "startPage": "p038"
+    },
+    "8": {
+      "title": "Liber VIII",
+      "startPage": "p046"
+    },
+    "9": {
+      "title": "Liber IX",
+      "startPage": "p053"
+    },
+    "10": {
+      "title": "Liber X",
+      "startPage": "p058"
+    },
+    "11": {
+      "title": "Liber XI",
+      "startPage": "p063"
+    },
+    "12": {
+      "title": "Liber XII",
+      "startPage": "p065"
+    },
+    "13": {
+      "title": "Liber XIII",
+      "startPage": "p068"
+    },
+    "14": {
+      "title": "Liber XIV",
+      "startPage": "p069"
+    },
+    "15": {
+      "title": "Liber XV",
+      "startPage": "p072"
+    },
+    "16": {
+      "title": "Liber XVI",
+      "startPage": "p074"
+    },
+    "17": {
+      "title": "Liber XVII",
+      "startPage": "p079"
+    },
+    "18": {
+      "title": "Liber XVIII",
+      "startPage": "p081"
+    },
+    "inc": {
+      "title": "Libri Incerti",
+      "startPage": "p082"
+    }
+  },
+  "rows": [
+    [
+      [
+        "1",
+        "1",
+        "1"
+      ],
+      "Musae quae pedibus magnum pulsatis Olympum"
+    ],
+    [
+      [
+        "1",
+        "2",
+        "2"
+      ],
+      "Musas quas memorant, nosce nos esse Camenas"
+    ],
+    [
+      [
+        "1",
+        "3",
+        "3"
+      ],
+      "Nam latos populos res atque poemata nostra"
+    ],
+    [
+      [
+        "1",
+        "3",
+        "4"
+      ],
+      "cluebant"
+    ],
+    [
+      [
+        "1",
+        "4",
+        "5"
+      ],
+      "somno leni placidoque revinctus"
+    ],
+    [
+      [
+        "1",
+        "5",
+        "6"
+      ],
+      "visus Homerus adesse poeta"
+    ],
+    [
+      [
+        "1",
+        "6",
+        "7"
+      ],
+      "Ei mihi qualis erat"
+    ],
+    [
+      [
+        "1",
+        "7",
+        "8"
+      ],
+      "«O pietas animi"
+    ],
+    [
+      [
+        "1",
+        "8",
+        "9"
+      ],
+      "Quae cava corpore caeruleo cortina receptat"
+    ],
+    [
+      [
+        "1",
+        "9",
+        "10"
+      ],
+      "Ova parire solet genus pennis condecoratum"
+    ],
+    [
+      [
+        "1",
+        "9",
+        "11"
+      ],
+      "Non animam: et post inde venit divinitus pullis"
+    ],
+    [
+      [
+        "1",
+        "9",
+        "12"
+      ],
+      "Ipsa anima"
+    ],
+    [
+      [
+        "1",
+        "10",
+        "13"
+      ],
+      "terraque corpus"
+    ],
+    [
+      [
+        "1",
+        "10",
+        "14"
+      ],
+      "Quae dedit ipsa capit neque dispendi facit hilum"
+    ],
+    [
+      [
+        "1",
+        "11",
+        "15"
+      ],
+      "memini me fiere pavum"
+    ],
+    [
+      [
+        "1",
+        "12",
+        "16"
+      ],
+      "«Lunai portum, est operae, cognoscite, cives."
+    ],
+    [
+      [
+        "1",
+        "13",
+        "17"
+      ],
+      "Cum veter occubuit Priamus sub Marte Pelasgo"
+    ],
+    [
+      [
+        "1",
+        "14",
+        "18"
+      ],
+      "Doctusque Anchisesque Venus quem pulchra dearum"
+    ],
+    [
+      [
+        "1",
+        "14",
+        "19"
+      ],
+      "Fari donavit, divinum pectus habere"
+    ],
+    [
+      [
+        "1",
+        "15",
+        "20"
+      ],
+      "Tum face vero quod tecum precibus pater orat"
+    ],
+    [
+      [
+        "1",
+        "16",
+        "21"
+      ],
+      "Transnavit cita per teneras caliginis auras"
+    ],
+    [
+      [
+        "1",
+        "17",
+        "22"
+      ],
+      "Constitit inde loci propter sos dia dearum"
+    ],
+    [
+      [
+        "1",
+        "18",
+        "23"
+      ],
+      "Est locus Hesperiam quam mortales perhibebant"
+    ],
+    [
+      [
+        "1",
+        "19",
+        "24"
+      ],
+      "Quam prisci casci populi tenuere Latini"
+    ],
+    [
+      [
+        "1",
+        "20",
+        "25"
+      ],
+      "Saturnia terra"
+    ],
+    [
+      [
+        "1",
+        "21",
+        "26"
+      ],
+      "Saturno"
+    ],
+    [
+      [
+        "1",
+        "21",
+        "27"
+      ],
+      "Quem Caelus genuit"
+    ],
+    [
+      [
+        "1",
+        "22",
+        "28"
+      ],
+      "Cum saevo obsidio magnus Titanu premebat"
+    ],
+    [
+      [
+        "1",
+        "23",
+        "29"
+      ],
+      "Qui caelum versat stellis fulgentibus aptum"
+    ],
+    [
+      [
+        "1",
+        "24",
+        "30"
+      ],
+      "«Assaraco natus Capys optimus isque pium ex se"
+    ],
+    [
+      [
+        "1",
+        "24",
+        "31"
+      ],
+      "Anchisen generat"
+    ],
+    [
+      [
+        "1",
+        "25",
+        "32"
+      ],
+      "«Accipe daque fidem foedusque feri bene firmum."
+    ],
+    [
+      [
+        "1",
+        "26",
+        "33"
+      ],
+      "Olli respondit rex Albai longai"
+    ],
+    [
+      [
+        "1",
+        "27",
+        "34"
+      ],
+      "Quos homines quondam Laurentis terra recepit"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "35"
+      ],
+      "Et cita cum tremulis anus attulit artubus lumen."
+    ],
+    [
+      [
+        "1",
+        "28",
+        "36"
+      ],
+      "Talia tum memorat lacrimans exterrita somno:"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "37"
+      ],
+      "«Eurydica prognata, pater quam noster amavit,"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "38"
+      ],
+      "Vires vitaque corpus meum nunc deserit omne."
+    ],
+    [
+      [
+        "1",
+        "28",
+        "39"
+      ],
+      "Nam me visus homo pulcher per amoena salicta"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "40"
+      ],
+      "Et ripas raptare locosque novos: ita sola"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "41"
+      ],
+      "Postilla, germana soror, errare videbar"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "42"
+      ],
+      "Tardaque vestigare et quaerere te neque posse"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "43"
+      ],
+      "Corde capessere: semita nulla pedem stabilibat."
+    ],
+    [
+      [
+        "1",
+        "28",
+        "44"
+      ],
+      "Exim compellare pater me voce videtur"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "45"
+      ],
+      "His verbis: ‘o gnata, tibi sunt ante gerendae"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "46"
+      ],
+      "Aerumnae, post ex fluvio fortuna resistet.’"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "47"
+      ],
+      "Haec effatus pater, germana, repente recessit"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "48"
+      ],
+      "Nec sese dedit in conspectum corde cupitus,"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "49"
+      ],
+      "Quamquam multa manus ad caeli caerula templa"
+    ],
+    [
+      [
+        "1",
+        "28",
+        "50"
+      ],
+      "Tendebam lacrumans et blanda voce vocabam."
+    ],
+    [
+      [
+        "1",
+        "28",
+        "51"
+      ],
+      "Vix aegro cum corde meo me somnus reliquit.»"
+    ],
+    [
+      [
+        "1",
+        "29",
+        "52"
+      ],
+      "«Te sale nata precor, Venus, et genetrix patris nostri,"
+    ],
+    [
+      [
+        "1",
+        "29",
+        "53"
+      ],
+      "Ut me de caelo visas cognata parumper."
+    ],
+    [
+      [
+        "1",
+        "30",
+        "54"
+      ],
+      "«Teque pater Tiberine tuo cum flumine sancto"
+    ],
+    [
+      [
+        "1",
+        "31",
+        "55"
+      ],
+      "«Ilia dia nepos quas aerumnas tetulisti."
+    ],
+    [
+      [
+        "1",
+        "32",
+        "56"
+      ],
+      "«cetera quos peperisti"
+    ],
+    [
+      [
+        "1",
+        "32",
+        "57"
+      ],
+      "Ne cures"
+    ],
+    [
+      [
+        "1",
+        "33",
+        "58"
+      ],
+      "ut Ilia reddita nuptum"
+    ],
+    [
+      [
+        "1",
+        "34",
+        "59"
+      ],
+      "Haec ecfatus, ibique latrones dicta facessunt."
+    ],
+    [
+      [
+        "1",
+        "35",
+        "60"
+      ],
+      "caenacula maxima caeli"
+    ],
+    [
+      [
+        "1",
+        "36",
+        "61"
+      ],
+      "bipatentibus"
+    ],
+    [
+      [
+        "1",
+        "37",
+        "62"
+      ],
+      "Iuno, Vesta, Minerva, Ceres, Diana, Venus, Mars,"
+    ],
+    [
+      [
+        "1",
+        "37",
+        "63"
+      ],
+      "Mercurius, Iovis, Neptunus, Vulcanus, Apollo"
+    ],
+    [
+      [
+        "1",
+        "38",
+        "64"
+      ],
+      "Respondit Iuno Saturnia sancta dearum"
+    ],
+    [
+      [
+        "1",
+        "39",
+        "65"
+      ],
+      "«Unus erit quem tu tolles in caerula caeli"
+    ],
+    [
+      [
+        "1",
+        "39",
+        "66"
+      ],
+      "Templa"
+    ],
+    [
+      [
+        "1",
+        "40",
+        "67"
+      ],
+      "Postquam consis....se fluvius, qui est omnibus princeps"
+    ],
+    [
+      [
+        "1",
+        "41",
+        "68"
+      ],
+      "lupus femina feta repente"
+    ],
+    [
+      [
+        "1",
+        "42",
+        "69"
+      ],
+      "desunt, rivos camposque remanant."
+    ],
+    [
+      [
+        "1",
+        "43",
+        "70"
+      ],
+      "Indotuetur ibi lupus femina, conspicit omnis:"
+    ],
+    [
+      [
+        "1",
+        "43",
+        "71"
+      ],
+      "Hinc campum celeri passu permensa parumper"
+    ],
+    [
+      [
+        "1",
+        "43",
+        "72"
+      ],
+      "Coniicit in silvam sese"
+    ],
+    [
+      [
+        "1",
+        "44",
+        "73"
+      ],
+      "pars ludicre saxa"
+    ],
+    [
+      [
+        "1",
+        "44",
+        "74"
+      ],
+      "Iactant, inter se licitantur"
+    ],
+    [
+      [
+        "1",
+        "45",
+        "75"
+      ],
+      "Occiduntur. ubi potitur ratus Romulus praedam"
+    ],
+    [
+      [
+        "1",
+        "46",
+        "76"
+      ],
+      "«Ast hic quem nunc tu tam torviter increpuisti"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "77"
+      ],
+      "Curantes magna cum cura tum cupientes"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "78"
+      ],
+      "Regni dant operam simul auspicio augurioque."
+    ],
+    [
+      [
+        "1",
+        "47",
+        "78a"
+      ],
+      "in monte",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "1",
+        "47",
+        "79"
+      ],
+      "Remus auspicio se devovet atque secundam"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "80"
+      ],
+      "Solus avem servat. at Romulus pulcher in alto"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "81"
+      ],
+      "Quaerit Aventino, servat genus altivolantum."
+    ],
+    [
+      [
+        "1",
+        "47",
+        "82"
+      ],
+      "Certabant urbem Romam Remoramne vocarent."
+    ],
+    [
+      [
+        "1",
+        "47",
+        "83"
+      ],
+      "Omnibus cura viris uter esset induperator."
+    ],
+    [
+      [
+        "1",
+        "47",
+        "84"
+      ],
+      "Expectant, veluti consul cum mittere signum"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "85"
+      ],
+      "Volt omnes avidi spectant ad carceris oras,"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "86"
+      ],
+      "Quam mox emittat pictis e faucibus currus,"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "87"
+      ],
+      "Sic expectabat populus atque ore timebat"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "88"
+      ],
+      "Rebus, utri magni victoria sit data regni."
+    ],
+    [
+      [
+        "1",
+        "47",
+        "89"
+      ],
+      "Interea sol albus recessit in infera noctis."
+    ],
+    [
+      [
+        "1",
+        "47",
+        "90"
+      ],
+      "Exin candida se radiis dedit icta foras lux"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "91"
+      ],
+      "Et simul ex alto longe pulcherruma praepes"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "92"
+      ],
+      "Laeva volavit avis. simul aureus exoritur sol,"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "93"
+      ],
+      "Cedunt de caelo ter quattuor corpora sancta"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "94"
+      ],
+      "Avium, praepetibus sese pulchrisque locis dant."
+    ],
+    [
+      [
+        "1",
+        "47",
+        "95"
+      ],
+      "Conspicit inde sibi data Romulus esse priora,"
+    ],
+    [
+      [
+        "1",
+        "47",
+        "96"
+      ],
+      "Auspicio regni stabilita scamna solumque."
+    ],
+    [
+      [
+        "1",
+        "48",
+        "97"
+      ],
+      "«Iuppiter, ut muro fretus magis quamde manus vi"
+    ],
+    [
+      [
+        "1",
+        "49",
+        "98"
+      ],
+      "«At tu non ut sum summam servare decet rem"
+    ],
+    [
+      [
+        "1",
+        "50",
+        "99"
+      ],
+      "«Nec pol homo quisquam faciet inpune animatus"
+    ],
+    [
+      [
+        "1",
+        "50",
+        "100"
+      ],
+      "Hoc nisi tu: nam mi calido das sanguine poenas."
+    ],
+    [
+      [
+        "1",
+        "51",
+        "100a"
+      ],
+      "Romulus cum aedificasset templum Iovi Feretrio, pelles unctas stravit et sic ludos edidit, ut caestibus (corr. Burmannus pro caelestibus) dimicarent et cursu (corr. Hagenus pro curru) contenderent, quam rem Ennius in annalibus testatur.",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "1",
+        "52",
+        "101"
+      ],
+      "Virgines, nam sibi quisque domi Romanus habet sas"
+    ],
+    [
+      [
+        "1",
+        "53",
+        "102"
+      ],
+      "Cum superum lumen nox intempesta teneret"
+    ],
+    [
+      [
+        "1",
+        "54",
+        "103"
+      ],
+      "Maerentes flentes lacrimantes commiserantes"
+    ],
+    [
+      [
+        "1",
+        "55",
+        "104"
+      ],
+      "«Nerienem Mavortis et Herem"
+    ],
+    [
+      [
+        "1",
+        "56",
+        "105"
+      ],
+      "«Nam vi depugnare sues stolidi soliti sunt."
+    ],
+    [
+      [
+        "1",
+        "57",
+        "106"
+      ],
+      "«Aeternum seritote diem concorditer ambo"
+    ],
+    [
+      [
+        "1",
+        "58",
+        "107"
+      ],
+      "«Ea mihi reliquae fidei regno vobisque, Quiritis,"
+    ],
+    [
+      [
+        "1",
+        "58",
+        "108"
+      ],
+      "Se fortunatim feliciter ac bene vortat."
+    ],
+    [
+      [
+        "1",
+        "59",
+        "108a"
+      ],
+      "Ager Romanus primum divisus in partis tris, a quo tribus appellata Titiensium (tatiensium Flor.), Ramnium, Lucerum: nominatae, ut ait Ennius, Titienses ab Tatio, Ramnenses ab Romulo, Luceres, ut Iunius, ab Lucumone.",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "1",
+        "60",
+        "109"
+      ],
+      "O Tite tute Tati tibi tanta tyranne tulisti."
+    ],
+    [
+      [
+        "1",
+        "61",
+        "110"
+      ],
+      "Pectora . . tenet desiderium, simul inter"
+    ],
+    [
+      [
+        "1",
+        "61",
+        "111"
+      ],
+      "Sese sic memorant «o Romule, Romule die,"
+    ],
+    [
+      [
+        "1",
+        "61",
+        "112"
+      ],
+      "Qualem te patriae custodem di genuerunt!"
+    ],
+    [
+      [
+        "1",
+        "61",
+        "113"
+      ],
+      "O pater o genitor o sanguen dis oriundum!"
+    ],
+    [
+      [
+        "1",
+        "61",
+        "114"
+      ],
+      "Tu produxisti nos intra luminis oras."
+    ],
+    [
+      [
+        "1",
+        "62",
+        "115"
+      ],
+      "«Romulus in caelo cum dis genitalibus aevum"
+    ],
+    [
+      [
+        "1",
+        "62",
+        "116"
+      ],
+      "Degit."
+    ],
+    [
+      [
+        "1",
+        "63",
+        "117"
+      ],
+      "«Quirine pater veneror Horamque Quirini."
+    ],
+    [
+      [
+        "1",
+        "64",
+        "118"
+      ],
+      "pede ruit"
+    ],
+    [
+      [
+        "2",
+        "1",
+        "119"
+      ],
+      "Olli respondit suavis sonus Egeriai"
+    ],
+    [
+      [
+        "2",
+        "2",
+        "120"
+      ],
+      "Mensas constituit idemque ancilia"
+    ],
+    [
+      [
+        "2",
+        "2",
+        "121"
+      ],
+      "Libaque fictores Argeos et tutulatos"
+    ],
+    [
+      [
+        "2",
+        "3",
+        "122"
+      ],
+      "Volturnalem Palatualem Furinalem"
+    ],
+    [
+      [
+        "2",
+        "3",
+        "123"
+      ],
+      "Floralemque Falacrem et Pomonalem fecit"
+    ],
+    [
+      [
+        "2",
+        "3",
+        "124"
+      ],
+      "Hic idem"
+    ],
+    [
+      [
+        "2",
+        "4",
+        "125"
+      ],
+      "«Si quid me fuerit humanitus, ut teneatis"
+    ],
+    [
+      [
+        "2",
+        "5",
+        "126"
+      ],
+      "Metioeo Fufetioeo"
+    ],
+    [
+      [
+        "2",
+        "6",
+        "127"
+      ],
+      "«quianam legiones caedimus ferro"
+    ],
+    [
+      [
+        "2",
+        "7",
+        "128"
+      ],
+      "Et simul effugit, speres ita funditus nostras"
+    ],
+    [
+      [
+        "2",
+        "8",
+        "129"
+      ],
+      "Hic occasus datus est: at Oratius inclutus saltu"
+    ],
+    [
+      [
+        "2",
+        "9",
+        "130"
+      ],
+      "«Qui ferro minitere atque in te ningulus"
+    ],
+    [
+      [
+        "2",
+        "10",
+        "131"
+      ],
+      "At sese, sum quae dederat in luminis oras"
+    ],
+    [
+      [
+        "2",
+        "11",
+        "132"
+      ],
+      "«Ingens cura mis cum concordibus aequiperare"
+    ],
+    [
+      [
+        "2",
+        "12",
+        "133"
+      ],
+      "«Adnuit sese mecum decernere ferro"
+    ],
+    [
+      [
+        "2",
+        "13",
+        "134"
+      ],
+      "«Ferro se caedei quam dictis his toleraret."
+    ],
+    [
+      [
+        "2",
+        "14",
+        "135"
+      ],
+      "Haec inter se totum egere diem tuditantes."
+    ],
+    [
+      [
+        "2",
+        "15",
+        "136"
+      ],
+      "«Quande tuas omnes legiones ac popularis"
+    ],
+    [
+      [
+        "2",
+        "16",
+        "137"
+      ],
+      "tractatus per aequora campi"
+    ],
+    [
+      [
+        "2",
+        "17",
+        "138"
+      ],
+      "Vulturus in spinis miserum mandebat homonem."
+    ],
+    [
+      [
+        "2",
+        "17",
+        "139"
+      ],
+      "Heu quam crudeli condebat membra sepulcro."
+    ],
+    [
+      [
+        "2",
+        "18",
+        "140"
+      ],
+      "At tuba terribili sonitu taratantara dixit."
+    ],
+    [
+      [
+        "2",
+        "19",
+        "141"
+      ],
+      "Isque dies post aut marcus quam regna recepit"
+    ],
+    [
+      [
+        "2",
+        "20",
+        "142"
+      ],
+      "et Tiberis flumen vomit in mare salsum"
+    ],
+    [
+      [
+        "2",
+        "21",
+        "143"
+      ],
+      "i caerula prata"
+    ],
+    [
+      [
+        "2",
+        "22",
+        "144"
+      ],
+      "Ostia munita est; idem loca navibus pulchris"
+    ],
+    [
+      [
+        "2",
+        "22",
+        "145"
+      ],
+      "Munda facit; nautisque mari quaesentibus vitam"
+    ],
+    [
+      [
+        "3",
+        "1",
+        "146"
+      ],
+      "Olim de caelo laevum dedit inclytus signum"
+    ],
+    [
+      [
+        "3",
+        "2",
+        "147"
+      ],
+      "Et densis aquila pennis obnixa volabat"
+    ],
+    [
+      [
+        "3",
+        "2",
+        "148"
+      ],
+      "Vento quem perhibent Graium genus aera lingua."
+    ],
+    [
+      [
+        "3",
+        "3",
+        "149"
+      ],
+      "Postquam lumina sis oculis bonus Ancus reliquit"
+    ],
+    [
+      [
+        "3",
+        "4",
+        "150"
+      ],
+      "Tarquinio dedit imperium simul et sola regni"
+    ],
+    [
+      [
+        "3",
+        "5",
+        "151"
+      ],
+      "Circum sos quae sunt magnae gentes opulentae"
+    ],
+    [
+      [
+        "3",
+        "6",
+        "152"
+      ],
+      "«Hac noctu filo pendebit Etruria tota."
+    ],
+    [
+      [
+        "3",
+        "7",
+        "153"
+      ],
+      "Postquam defessi sunt stare et spargere sese"
+    ],
+    [
+      [
+        "3",
+        "7",
+        "154"
+      ],
+      "Hastis, ansatis concurrunt undique telis"
+    ],
+    [
+      [
+        "3",
+        "8",
+        "155"
+      ],
+      "Exin Tarquinium bona femina lavit et unxit."
+    ],
+    [
+      [
+        "3",
+        "9",
+        "156"
+      ],
+      "Prodinunt famuli: tum candida lumina lucent."
+    ],
+    [
+      [
+        "3",
+        "10",
+        "157"
+      ],
+      "Et qui sextus erat Romae regnare quadratae"
+    ],
+    [
+      [
+        "3",
+        "11",
+        "158"
+      ],
+      "Inde sibi memorat unum super esse laborem."
+    ],
+    [
+      [
+        "3",
+        "12",
+        "159"
+      ],
+      "Caelum suspexit stellis fulgentibus aptum."
+    ],
+    [
+      [
+        "4",
+        "1",
+        "160"
+      ],
+      "«Nobis unde forent fructus vitaeque propagmen"
+    ],
+    [
+      [
+        "4",
+        "2",
+        "161"
+      ],
+      "Romani scalis: summa nituntur opum vi."
+    ],
+    [
+      [
+        "4",
+        "3",
+        "162"
+      ],
+      "Vulsculus perdidit Anxur."
+    ],
+    [
+      [
+        "4",
+        "4",
+        "163"
+      ],
+      "nonis Iunis soli luna obstitit et nox"
+    ],
+    [
+      [
+        "4",
+        "5",
+        "164"
+      ],
+      "Qua Galli furtim noctu summa arcis adorti"
+    ],
+    [
+      [
+        "4",
+        "5",
+        "165"
+      ],
+      "Moenia concubia vigilesque repente cruentant"
+    ],
+    [
+      [
+        "5",
+        "1",
+        "166"
+      ],
+      "Iniicit inritatus: tenet occasus, iuvat res."
+    ],
+    [
+      [
+        "5",
+        "2",
+        "167"
+      ],
+      "Bellum aequis manibus nox intempesta diremit."
+    ],
+    [
+      [
+        "5",
+        "3",
+        "168"
+      ],
+      "euax aquast aspersa Latinis"
+    ],
+    [
+      [
+        "5",
+        "4",
+        "169"
+      ],
+      "Cives Romani tunc facti sunt Campani."
+    ],
+    [
+      [
+        "5",
+        "5",
+        "170"
+      ],
+      "Cum nihil horridius umquam lex ulla iuberet"
+    ],
+    [
+      [
+        "5",
+        "6",
+        "171"
+      ],
+      "Cogebant hostes lacrimantes ut misererent."
+    ],
+    [
+      [
+        "5",
+        "7",
+        "172"
+      ],
+      "ansatas mittunt de turribus"
+    ],
+    [
+      [
+        "5",
+        "8",
+        "173"
+      ],
+      "Quod per amoenam urbem leni fluit agmine flumen."
+    ],
+    [
+      [
+        "6",
+        "1",
+        "174"
+      ],
+      "Quis potis ingentis oras evolvere belli"
+    ],
+    [
+      [
+        "6",
+        "2",
+        "175"
+      ],
+      "Tum cum corde suo divum pater atque hominum rex"
+    ],
+    [
+      [
+        "6",
+        "2",
+        "176"
+      ],
+      "Effatur"
+    ],
+    [
+      [
+        "6",
+        "3",
+        "177"
+      ],
+      "Navus repertus homo Graio patre Graius homo rex"
+    ],
+    [
+      [
+        "6",
+        "4",
+        "178"
+      ],
+      "Nomine Burrus uti memorant a stirpe supremo"
+    ],
+    [
+      [
+        "6",
+        "5",
+        "179"
+      ],
+      "«Aiio te Aeacida Romanos vincere posse."
+    ],
+    [
+      [
+        "6",
+        "6",
+        "180"
+      ],
+      "stolidum genus Aeacidarum:"
+    ],
+    [
+      [
+        "6",
+        "6",
+        "181"
+      ],
+      "Bellipotentes sunt magis quam sapientipotentes."
+    ],
+    [
+      [
+        "6",
+        "7",
+        "182"
+      ],
+      "Intus in occulto mussabant"
+    ],
+    [
+      [
+        "6",
+        "8",
+        "183"
+      ],
+      "Proletarius publicitus scutisque feroque"
+    ],
+    [
+      [
+        "6",
+        "8",
+        "184"
+      ],
+      "Ornatur ferro, muros urbemque forumque"
+    ],
+    [
+      [
+        "6",
+        "8",
+        "185"
+      ],
+      "Excubiis curant"
+    ],
+    [
+      [
+        "6",
+        "9",
+        "186"
+      ],
+      "Balantum pecudes quatit, omnes arma requirunt"
+    ],
+    [
+      [
+        "6",
+        "10",
+        "187"
+      ],
+      "Incedunt arbusta per alta, securibus caedunt,"
+    ],
+    [
+      [
+        "6",
+        "10",
+        "188"
+      ],
+      "Percellunt magnas quercus, exciditur ilex,"
+    ],
+    [
+      [
+        "6",
+        "10",
+        "189"
+      ],
+      "Fraxinus frangitur atque abies consternitur alta,"
+    ],
+    [
+      [
+        "6",
+        "10",
+        "190"
+      ],
+      "Pinus proceras pervortunt: omne sonabat"
+    ],
+    [
+      [
+        "6",
+        "10",
+        "191"
+      ],
+      "Arbustum fremitu silvai frondosai."
+    ],
+    [
+      [
+        "6",
+        "11",
+        "192"
+      ],
+      "«Qui antehac invicti fuere viri, pater optime Olympi,"
+    ],
+    [
+      [
+        "6",
+        "11",
+        "193"
+      ],
+      "Hos ego in pugna vici victusque sum ab isdem."
+    ],
+    [
+      [
+        "6",
+        "12",
+        "194"
+      ],
+      "«Nec mi aurum posco nec mi pretium dederitis:"
+    ],
+    [
+      [
+        "6",
+        "12",
+        "195"
+      ],
+      "Non cauponantes bellum sed belligerantes,"
+    ],
+    [
+      [
+        "6",
+        "12",
+        "196"
+      ],
+      "Ferro, non auro, vitam cernamus utrique."
+    ],
+    [
+      [
+        "6",
+        "12",
+        "197"
+      ],
+      "Vosne velit an me regnare era quidve ferat Fors"
+    ],
+    [
+      [
+        "6",
+        "12",
+        "198"
+      ],
+      "Virtute experiamur. et hoc simul accipe dictum:"
+    ],
+    [
+      [
+        "6",
+        "12",
+        "199"
+      ],
+      "Quorum virtuti belli fortuna pepercit,"
+    ],
+    [
+      [
+        "6",
+        "12",
+        "200"
+      ],
+      "Eorundem libertati me parcere certum est."
+    ],
+    [
+      [
+        "6",
+        "12",
+        "201"
+      ],
+      "Dono, ducite, doque volentibus cum magnis dis."
+    ],
+    [
+      [
+        "6",
+        "13",
+        "202"
+      ],
+      "«Quo vobis mentes, rectae quae stare solebant"
+    ],
+    [
+      [
+        "6",
+        "13",
+        "203"
+      ],
+      "Antehac, dementes sese flexere viai?"
+    ],
+    [
+      [
+        "6",
+        "14",
+        "204"
+      ],
+      "«sed ego hic animo lamentor"
+    ],
+    [
+      [
+        "6",
+        "15",
+        "205"
+      ],
+      "Aut animos superant atque asp rima era belli"
+    ],
+    [
+      [
+        "6",
+        "15",
+        "206"
+      ],
+      "Spernunt"
+    ],
+    [
+      [
+        "6",
+        "16",
+        "207"
+      ],
+      "Orator sine pace redit regique refert rem."
+    ],
+    [
+      [
+        "6",
+        "17",
+        "208"
+      ],
+      "«divi hoc audite parumper,"
+    ],
+    [
+      [
+        "6",
+        "17",
+        "209"
+      ],
+      "Ut pro Romano populo prognariter armis"
+    ],
+    [
+      [
+        "6",
+        "17",
+        "210"
+      ],
+      "Certando prudens animam de corpore mitto."
+    ],
+    [
+      [
+        "6",
+        "18",
+        "211"
+      ],
+      "Vertitur interea caelum cum ingentibus signis."
+    ],
+    [
+      [
+        "6",
+        "19",
+        "212"
+      ],
+      "Ut primum tenebris abiectis indalbabat"
+    ],
+    [
+      [
+        "7",
+        "1",
+        "213"
+      ],
+      "scripsere alii rem"
+    ],
+    [
+      [
+        "7",
+        "1",
+        "214"
+      ],
+      "Versibus quos olim Faunei vatesque canebant,"
+    ],
+    [
+      [
+        "7",
+        "1",
+        "215"
+      ],
+      "Cum neque Musarum scopulos"
+    ],
+    [
+      [
+        "7",
+        "1",
+        "216"
+      ],
+      "nec dicti studiosus quisquam erat ante hunc."
+    ],
+    [
+      [
+        "7",
+        "1",
+        "217"
+      ],
+      "Nos ausi reserare"
+    ],
+    [
+      [
+        "7",
+        "2",
+        "218"
+      ],
+      "Nec quisquam sophiam sapientia quae perhibetur"
+    ],
+    [
+      [
+        "7",
+        "2",
+        "219"
+      ],
+      "In somnis vidit prius quam sam discere coepit."
+    ],
+    [
+      [
+        "7",
+        "3",
+        "220"
+      ],
+      "Poenos Sarra oriundos"
+    ],
+    [
+      [
+        "7",
+        "4",
+        "221"
+      ],
+      "Poeni suos soliti dis sacrificare puellos"
+    ],
+    [
+      [
+        "7",
+        "5",
+        "222"
+      ],
+      "Qualis consiliis quantumque potesset in armis"
+    ],
+    [
+      [
+        "7",
+        "6",
+        "223"
+      ],
+      "Appius indixit Karthaginiensibus bellum."
+    ],
+    [
+      [
+        "7",
+        "7",
+        "224"
+      ],
+      "Explorant Numidae totum: quatit ungula terram"
+    ],
+    [
+      [
+        "7",
+        "8",
+        "225"
+      ],
+      "Mulserat huc navem conpulsam fluctibus pontus"
+    ],
+    [
+      [
+        "7",
+        "9",
+        "226"
+      ],
+      "Et melior navis quam quae stlataria portat"
+    ],
+    [
+      [
+        "7",
+        "10",
+        "227"
+      ],
+      "tonsas ante tenentes"
+    ],
+    [
+      [
+        "7",
+        "10",
+        "228"
+      ],
+      "Parerent, observarent, portisculus signum"
+    ],
+    [
+      [
+        "7",
+        "10",
+        "229"
+      ],
+      "Cum dare coepisset"
+    ],
+    [
+      [
+        "7",
+        "11",
+        "230"
+      ],
+      "«Poste recumbite vestraque pectora pellite tonsis."
+    ],
+    [
+      [
+        "7",
+        "12",
+        "231"
+      ],
+      "Pone petunt: exim referunt ad pectora tonsas."
+    ],
+    [
+      [
+        "7",
+        "13",
+        "232"
+      ],
+      "Denique vi magna quadrupes eques atque elephanti"
+    ],
+    [
+      [
+        "7",
+        "13",
+        "233"
+      ],
+      "Proiciunt sese"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "234"
+      ],
+      "Haece locutus vocat, quocum bene saepe libenter"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "235"
+      ],
+      "Mensam sermonesque suos rerumque suarum"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "236"
+      ],
+      "Comiter impertit magnam cum lassus diei"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "237"
+      ],
+      "Partem fuisset de summis rebus regundis"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "238"
+      ],
+      "Consilio indu foro lato sanctoque senatu,"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "239"
+      ],
+      "Cui res audacter magnas parvasque iocumque"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "240"
+      ],
+      "Eloqueretur et cuncta malaque et bona dictu"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "241"
+      ],
+      "Evomeret si qui vellet tutoque locaret,"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "242"
+      ],
+      "Quocum multa volup [gaudia] clamque palamque,"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "243"
+      ],
+      "Ingenium cui nulla malum sententia suadet"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "244"
+      ],
+      "Ut faceret facinus, levis, haud malus, doctus, fidelis,"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "245"
+      ],
+      "Suavis homo, facundus, suo contentus, beatus,"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "246"
+      ],
+      "Scitus, secunda loquens in tempore, commodus, verbum"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "247"
+      ],
+      "Paucum, multa tenens, antiqua sepulta vetustas"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "248"
+      ],
+      "Quae facit; et mores veteresque novosque tenentem,"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "249"
+      ],
+      "Multorum veterum leges divumque hominumque,"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "250"
+      ],
+      "Prudentem, qui dicta loquive tacereve posset,"
+    ],
+    [
+      [
+        "7",
+        "14",
+        "251"
+      ],
+      "Hunc inter pugnas Servilius sic conpellat."
+    ],
+    [
+      [
+        "7",
+        "15",
+        "252"
+      ],
+      "Alter nare cupit: alter pugnare paratust."
+    ],
+    [
+      [
+        "7",
+        "16",
+        "253"
+      ],
+      "Deducunt habiles gladios filo gracilento."
+    ],
+    [
+      [
+        "7",
+        "17",
+        "254"
+      ],
+      "legio reddit murumque ruinas,"
+    ],
+    [
+      [
+        "7",
+        "17",
+        "255"
+      ],
+      "Mox auferre domos populi rumore secundo"
+    ],
+    [
+      [
+        "7",
+        "18",
+        "256"
+      ],
+      "Dum censent terrere minis, hortantur ibei sos."
+    ],
+    [
+      [
+        "7",
+        "19",
+        "257"
+      ],
+      "«Fortibus est fortuna viris data"
+    ],
+    [
+      [
+        "7",
+        "20",
+        "258"
+      ],
+      "«Non semper vestra evertit: nunc Iuppiter hac stat."
+    ],
+    [
+      [
+        "7",
+        "21",
+        "259"
+      ],
+      "«quianam dictis nostris sententia flexa est?"
+    ],
+    [
+      [
+        "7",
+        "22",
+        "260"
+      ],
+      "Sulphureas posuit spiramina Naris ad undas."
+    ],
+    [
+      [
+        "7",
+        "23",
+        "261"
+      ],
+      "Russescunt frundes"
+    ],
+    [
+      [
+        "7",
+        "24",
+        "262"
+      ],
+      "longique cupressi"
+    ],
+    [
+      [
+        "7",
+        "24",
+        "263"
+      ],
+      "Stant rectis foliis et amaro corpore buxum"
+    ],
+    [
+      [
+        "7",
+        "25",
+        "264"
+      ],
+      "Fici dulciferae lactantes ubere toto"
+    ],
+    [
+      [
+        "8",
+        "1",
+        "265"
+      ],
+      "Poeni stipendia pendunt"
+    ],
+    [
+      [
+        "8",
+        "2",
+        "266"
+      ],
+      "postquam Discordia taetra"
+    ],
+    [
+      [
+        "8",
+        "2",
+        "267"
+      ],
+      "Belli ferratos postes portasque refregit,"
+    ],
+    [
+      [
+        "8",
+        "3",
+        "268"
+      ],
+      "Pellitur e medio sapientia, vi geritur res,"
+    ],
+    [
+      [
+        "8",
+        "3",
+        "269"
+      ],
+      "Spernitur orator bonus, horridus miles amatur."
+    ],
+    [
+      [
+        "8",
+        "3",
+        "270"
+      ],
+      "Haut doctis dictis certantes nec maledictis"
+    ],
+    [
+      [
+        "8",
+        "3",
+        "271"
+      ],
+      "Miscent inter sese inimicitiam agitantes,"
+    ],
+    [
+      [
+        "8",
+        "3",
+        "272"
+      ],
+      "Non ex iure manum consertum, sed magis ferro"
+    ],
+    [
+      [
+        "8",
+        "3",
+        "273"
+      ],
+      "Rem repetunt regnumque petunt, vadunt solida vi."
+    ],
+    [
+      [
+        "8",
+        "4",
+        "274"
+      ],
+      "at non sic dubius fuit hostis"
+    ],
+    [
+      [
+        "8",
+        "4",
+        "275"
+      ],
+      "Aeacida Burrus"
+    ],
+    [
+      [
+        "8",
+        "5",
+        "276"
+      ],
+      "Marsa manus, Peligna cohors, Vestina virum vis"
+    ],
+    [
+      [
+        "8",
+        "6",
+        "277"
+      ],
+      "Consequitur. summo sonitu quatit ungula terram."
+    ],
+    [
+      [
+        "8",
+        "7",
+        "278"
+      ],
+      "«praecox pugna est"
+    ],
+    [
+      [
+        "8",
+        "8",
+        "279"
+      ],
+      "«Certare abnueo: metuo legionibus labem."
+    ],
+    [
+      [
+        "8",
+        "9",
+        "280"
+      ],
+      "«Hostem qui feriet mihi erit Carthaginiensis"
+    ],
+    [
+      [
+        "8",
+        "9",
+        "281"
+      ],
+      "Quisquis erit; cuiatis siet"
+    ],
+    [
+      [
+        "8",
+        "10",
+        "282"
+      ],
+      "Iamque fere pulvis ad caelum vasta videtur"
+    ],
+    [
+      [
+        "8",
+        "11",
+        "283"
+      ],
+      "Amplius exaugere obstipo lumine solis"
+    ],
+    [
+      [
+        "8",
+        "12",
+        "284"
+      ],
+      "Hastati spargunt hastas, fit ferreus imber."
+    ],
+    [
+      [
+        "8",
+        "13",
+        "285"
+      ],
+      "Densantur campis horrentia tela virorum."
+    ],
+    [
+      [
+        "8",
+        "14",
+        "286"
+      ],
+      "Is pernas succidit iniqua superbia Poeni"
+    ],
+    [
+      [
+        "8",
+        "15",
+        "286a"
+      ],
+      "In Ennio inducitur Iuppiter promittens Romanis excidium Carthaginis.",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "8",
+        "16",
+        "287"
+      ],
+      "«multa dies in bello conficit unus:"
+    ],
+    [
+      [
+        "8",
+        "16",
+        "288"
+      ],
+      "Et rursus multae fortunae forte recumbunt:"
+    ],
+    [
+      [
+        "8",
+        "16",
+        "289"
+      ],
+      "Haudquaquam quemquam semper fortuna secuta est."
+    ],
+    [
+      [
+        "8",
+        "17",
+        "290"
+      ],
+      "Poenos Didone oriundos"
+    ],
+    [
+      [
+        "8",
+        "18",
+        "291"
+      ],
+      "Romanis Iuno coepit placata favere"
+    ],
+    [
+      [
+        "8",
+        "19",
+        "292"
+      ],
+      "«Nunc hostes vino domiti somnoque sepulti"
+    ],
+    [
+      [
+        "8",
+        "19",
+        "293"
+      ],
+      "Consiluere"
+    ],
+    [
+      [
+        "8",
+        "20",
+        "294"
+      ],
+      "«Aut occasus ubi tempusve audere repressit"
+    ],
+    [
+      [
+        "8",
+        "21",
+        "295"
+      ],
+      "Quintus pater quartum fit consul"
+    ],
+    [
+      [
+        "8",
+        "22",
+        "296"
+      ],
+      "de muris rem gerit Opscus."
+    ],
+    [
+      [
+        "8",
+        "23",
+        "297"
+      ],
+      "Ob Romam noctu legiones ducere coepit."
+    ],
+    [
+      [
+        "8",
+        "24",
+        "298"
+      ],
+      "Summus ibi capitur meddix: occiditur alter."
+    ],
+    [
+      [
+        "8",
+        "25",
+        "299"
+      ],
+      "Tibia Musarum pangit melos"
+    ],
+    [
+      [
+        "9",
+        "1",
+        "300"
+      ],
+      "Fortuna varia validis cum viribus luctant."
+    ],
+    [
+      [
+        "9",
+        "2",
+        "301"
+      ],
+      "Livius inde redit magno mactatus triumpho"
+    ],
+    [
+      [
+        "9",
+        "3",
+        "302"
+      ],
+      "Europam Libyamque rapax ubi dividit unda"
+    ],
+    [
+      [
+        "9",
+        "4",
+        "303"
+      ],
+      "Additur orator Cornelius suaviloquenti"
+    ],
+    [
+      [
+        "9",
+        "4",
+        "304"
+      ],
+      "Ore Cethegus Marcus Tuditano collega"
+    ],
+    [
+      [
+        "9",
+        "4",
+        "305"
+      ],
+      "Marci filius"
+    ],
+    [
+      [
+        "9",
+        "4",
+        "306"
+      ],
+      "is dictust ollis popularibus olim"
+    ],
+    [
+      [
+        "9",
+        "4",
+        "307"
+      ],
+      "Qui tum vivebant homines atque aevum agitabant"
+    ],
+    [
+      [
+        "9",
+        "4",
+        "308"
+      ],
+      "Flos delibatus populi suadaeque medulla."
+    ],
+    [
+      [
+        "9",
+        "5",
+        "309"
+      ],
+      "Navibus explebant sese terrasque replebant."
+    ],
+    [
+      [
+        "9",
+        "6",
+        "310"
+      ],
+      "Africa terribili tremit horrida terra tumultu"
+    ],
+    [
+      [
+        "9",
+        "7",
+        "311"
+      ],
+      "perculsi pectora Poeni"
+    ],
+    [
+      [
+        "9",
+        "8",
+        "312"
+      ],
+      "«mortalem summum Fortuna repente"
+    ],
+    [
+      [
+        "9",
+        "8",
+        "313"
+      ],
+      "Reddidit e summo regno ut famul infimus esset."
+    ],
+    [
+      [
+        "9",
+        "9",
+        "314"
+      ],
+      "«Sed quid ego haec memoro? dictum factumque facit frux"
+    ],
+    [
+      [
+        "9",
+        "10",
+        "315"
+      ],
+      "Pulvis fulva volat"
+    ],
+    [
+      [
+        "9",
+        "11",
+        "316"
+      ],
+      "praeda exercitus undat"
+    ],
+    [
+      [
+        "9",
+        "12",
+        "317"
+      ],
+      "libertatemque ut perpetuita"
+    ],
+    [
+      [
+        "9",
+        "12",
+        "318"
+      ],
+      "Sint quae maxime"
+    ],
+    [
+      [
+        "9",
+        "13",
+        "319"
+      ],
+      "Rastros dentefabres capsit causa poliendi"
+    ],
+    [
+      [
+        "9",
+        "13",
+        "320"
+      ],
+      "Agri"
+    ],
+    [
+      [
+        "9",
+        "14",
+        "321"
+      ],
+      "Cyclopis venter velut olim turserat alte"
+    ],
+    [
+      [
+        "9",
+        "14",
+        "322"
+      ],
+      "Carnibus humanis distentus"
+    ],
+    [
+      [
+        "9",
+        "15",
+        "323"
+      ],
+      "Florebant flammis lychnorum lumina bis sex"
+    ],
+    [
+      [
+        "9",
+        "16",
+        "324"
+      ],
+      "Debil homo"
+    ],
+    [
+      [
+        "9",
+        "17",
+        "325"
+      ],
+      "tunicata iuventus"
+    ],
+    [
+      [
+        "10",
+        "1",
+        "326"
+      ],
+      "Insece Musa manu Romanorum induperator"
+    ],
+    [
+      [
+        "10",
+        "1",
+        "327"
+      ],
+      "Quod quisque in bello gessit cum rege Philippo."
+    ],
+    [
+      [
+        "10",
+        "2",
+        "328"
+      ],
+      "Leucatam campsant"
+    ],
+    [
+      [
+        "10",
+        "3",
+        "329"
+      ],
+      "Graecia Sulpicio sorti data, Gallia Cottae"
+    ],
+    [
+      [
+        "10",
+        "4",
+        "330"
+      ],
+      "Acanthus"
+    ],
+    [
+      [
+        "10",
+        "5",
+        "331"
+      ],
+      "Egregie cordatus homo catus Aelius Sextus"
+    ],
+    [
+      [
+        "10",
+        "6",
+        "332"
+      ],
+      "Insignita fere tum milia militum octo"
+    ],
+    [
+      [
+        "10",
+        "6",
+        "333"
+      ],
+      "Duxit delectos bellum tolerare potentes"
+    ],
+    [
+      [
+        "10",
+        "7",
+        "334"
+      ],
+      "«Sollicitari te Tite sic noctesque diesque"
+    ],
+    [
+      [
+        "10",
+        "7",
+        "335"
+      ],
+      "«O Tite si quid ego adiuero curamve levasso"
+    ],
+    [
+      [
+        "10",
+        "7",
+        "336"
+      ],
+      "Quae nunc te coquit et versat in pectore fixa,"
+    ],
+    [
+      [
+        "10",
+        "7",
+        "337"
+      ],
+      "Ecquid erit praemi?"
+    ],
+    [
+      [
+        "10",
+        "7",
+        "338"
+      ],
+      "Ille vir haud magna cum re sed plenus fidei"
+    ],
+    [
+      [
+        "10",
+        "8",
+        "339"
+      ],
+      "Hinc Nox processit stellis ardentibus apta."
+    ],
+    [
+      [
+        "10",
+        "9",
+        "340"
+      ],
+      "Veluti si quando vinclis venatica velox"
+    ],
+    [
+      [
+        "10",
+        "9",
+        "341"
+      ],
+      "Apta solet, si forte feras ex nare sagaci"
+    ],
+    [
+      [
+        "10",
+        "9",
+        "342"
+      ],
+      "Sensit, voce sua nictit ululatque ibi acute"
+    ],
+    [
+      [
+        "10",
+        "10",
+        "343"
+      ],
+      "Aspectabat virtutem legionis suai"
+    ],
+    [
+      [
+        "10",
+        "10",
+        "344"
+      ],
+      "Expectans si mussaret [dubitaret], quae denique causa"
+    ],
+    [
+      [
+        "10",
+        "10",
+        "345"
+      ],
+      "Pugnandi fieret aut duri finis laboris."
+    ],
+    [
+      [
+        "10",
+        "11",
+        "346"
+      ],
+      "horitatur"
+    ],
+    [
+      [
+        "10",
+        "11",
+        "347"
+      ],
+      "Induperator"
+    ],
+    [
+      [
+        "10",
+        "12",
+        "348"
+      ],
+      "Regni versatum summam venere columnam"
+    ],
+    [
+      [
+        "10",
+        "13",
+        "349"
+      ],
+      "Aegro corde comis passis"
+    ],
+    [
+      [
+        "10",
+        "13",
+        "350"
+      ],
+      "passis late palmis pater"
+    ],
+    [
+      [
+        "10",
+        "14",
+        "351"
+      ],
+      "pinsunt terram genibus"
+    ],
+    [
+      [
+        "10",
+        "15",
+        "352"
+      ],
+      "Et simul erubuit ceu lacte et purpura mixta."
+    ],
+    [
+      [
+        "10",
+        "16",
+        "353"
+      ],
+      "cursus quingentos saepe veruti"
+    ],
+    [
+      [
+        "10",
+        "17",
+        "354"
+      ],
+      "fiere"
+    ],
+    [
+      [
+        "11",
+        "1",
+        "355"
+      ],
+      "Quippe solent reges omnes in rebus secundis"
+    ],
+    [
+      [
+        "11",
+        "2",
+        "356"
+      ],
+      "Contendunt Graecos, Graios memorare solent sos,"
+    ],
+    [
+      [
+        "11",
+        "2",
+        "357"
+      ],
+      "lingua longos per"
+    ],
+    [
+      [
+        "11",
+        "3",
+        "358"
+      ],
+      "Quae neque Dardaniis campis potuere perire",
+      {
+        "heading": "Pergama"
+      }
+    ],
+    [
+      [
+        "11",
+        "3",
+        "359"
+      ],
+      "Nec cum capta capi nec cum combusta cremari"
+    ],
+    [
+      [
+        "11",
+        "4",
+        "360"
+      ],
+      "«malo cruce» fatur «uti des,"
+    ],
+    [
+      [
+        "11",
+        "4",
+        "361"
+      ],
+      "Iuppiter,"
+    ],
+    [
+      [
+        "11",
+        "5",
+        "362"
+      ],
+      "Pendent peniculamenta unum ad quemque pedum"
+    ],
+    [
+      [
+        "11",
+        "6",
+        "363"
+      ],
+      "Tum clipei resonunt et ferri stridit acumen."
+    ],
+    [
+      [
+        "11",
+        "7",
+        "364"
+      ],
+      "Missaque per pectus dum transit striderat hasta"
+    ],
+    [
+      [
+        "11",
+        "8",
+        "365"
+      ],
+      "Alte delata petrisque ingentibus tecta"
+    ],
+    [
+      [
+        "11",
+        "9",
+        "366"
+      ],
+      "rimantur utrique"
+    ],
+    [
+      [
+        "12",
+        "1",
+        "367"
+      ],
+      "Omnes mortales victores, cordibus vivis"
+    ],
+    [
+      [
+        "12",
+        "1",
+        "368"
+      ],
+      "Laetantes, vino curatos, somnus repente"
+    ],
+    [
+      [
+        "12",
+        "1",
+        "369"
+      ],
+      "In campo passim mollissimus perculit acris."
+    ],
+    [
+      [
+        "12",
+        "2",
+        "370"
+      ],
+      "Unus homo nobis cunctando restituit rem."
+    ],
+    [
+      [
+        "12",
+        "2",
+        "371"
+      ],
+      "Non enim rumores ponebat ante salutem."
+    ],
+    [
+      [
+        "12",
+        "2",
+        "372"
+      ],
+      "Ergo postque magisque viri nunc gloria claret."
+    ],
+    [
+      [
+        "12",
+        "3",
+        "373"
+      ],
+      "Quem nemo ferro potuit superare nec auro",
+      {
+        "heading": "M' Curius"
+      }
+    ],
+    [
+      [
+        "12",
+        "4",
+        "373a"
+      ],
+      "Carus fuit Africano superiori noster Ennius, itaque etiam in sepulcro Scipionum putatur is esse constitutus ex marmore: cuius laudibus certe non solum ipse qui laudatur sed etiam populi Romani nomen ornatur. in caelum huius proavus Cato tollitur: magnus honos populi Romani rebus adiungitur. omnes denique illi Maximi, Marcelli, Fulvii non sine communi omnium nostrum laude decorantur. ergo illum qui haec fecerat, Rudinum hominem, maiores nostri in civitatem receperunt.",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "12",
+        "5",
+        "373b"
+      ],
+      "Claudium et Tuditanum consules sequuntur Q. Valerius et C. Mamilius (Manilius libri) quibus natum esse Q. Ennium poetam M. Varro in primo de poetis libro scripsit eumque cum septimum et sexagesimum (s..agesimum cum interstitio II vel III vel IV litterarum nonnulli libri) annum haberet, duodecimum (* XIIᵐᵘ̃ eraso X Voss. min.) annalem scripsisse idque ipsum Ennium in eodem libro dicere.",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "12",
+        "6",
+        "374"
+      ],
+      "Sicut fortis equus, spatio qui saepe supremo"
+    ],
+    [
+      [
+        "12",
+        "6",
+        "375"
+      ],
+      "Vicit Olympia, nunc senio confectus quiescit"
+    ],
+    [
+      [
+        "12",
+        "7",
+        "376"
+      ],
+      "Messapus"
+    ],
+    [
+      [
+        "12",
+        "8",
+        "377"
+      ],
+      "Nos sumus Romani, qui fuimus ante Rudini"
+    ],
+    [
+      [
+        "13",
+        "1",
+        "378"
+      ],
+      "«Isque Hellesponto pontem contendit in alto."
+    ],
+    [
+      [
+        "13",
+        "2",
+        "379"
+      ],
+      "«Contempsit fontes quibus exerugit aquae vis"
+    ],
+    [
+      [
+        "13",
+        "3",
+        "380"
+      ],
+      "«satin vates verant aetate in agunda?"
+    ],
+    [
+      [
+        "13",
+        "4",
+        "381"
+      ],
+      "«Hannibal audaci cum pectore de me hortatur,"
+    ],
+    [
+      [
+        "13",
+        "4",
+        "382"
+      ],
+      "Ne bellum faciam, quem credidit esse meum cor"
+    ],
+    [
+      [
+        "13",
+        "4",
+        "383"
+      ],
+      "Suasorem summum et studiosum robore belli."
+    ],
+    [
+      [
+        "14",
+        "1",
+        "384"
+      ],
+      "Verrunt extemplo placide mare: marmore flavo"
+    ],
+    [
+      [
+        "14",
+        "1",
+        "385"
+      ],
+      "Caeruleum spumat sale conferta rate pulsum"
+    ],
+    [
+      [
+        "14",
+        "2",
+        "386"
+      ],
+      "Labitur uncta carina, volat super impetus undas"
+    ],
+    [
+      [
+        "14",
+        "3",
+        "387"
+      ],
+      "Cum procul aspiciunt hostes accedere ventis"
+    ],
+    [
+      [
+        "14",
+        "3",
+        "388"
+      ],
+      "Navibus velivolis"
+    ],
+    [
+      [
+        "14",
+        "4",
+        "389"
+      ],
+      "Litora lata sonunt"
+    ],
+    [
+      [
+        "14",
+        "5",
+        "390"
+      ],
+      "rumpia"
+    ],
+    [
+      [
+        "14",
+        "6",
+        "391"
+      ],
+      "«Nunc est ille dies cum gloria maxima sese"
+    ],
+    [
+      [
+        "14",
+        "6",
+        "392"
+      ],
+      "Nobis ostendat si vivimus sive morimur."
+    ],
+    [
+      [
+        "14",
+        "7",
+        "393"
+      ],
+      "Horrescit telis exercitus asper utrimque."
+    ],
+    [
+      [
+        "14",
+        "8",
+        "394"
+      ],
+      "Infit «o cives quae me fortuna ferocis"
+    ],
+    [
+      [
+        "14",
+        "8",
+        "395"
+      ],
+      "Contudit, indigno bello confecit acerbo"
+    ],
+    [
+      [
+        "14",
+        "9",
+        "396"
+      ],
+      "Omnes occisi obcensique in nocte serena"
+    ],
+    [
+      [
+        "15",
+        "1",
+        "396a"
+      ],
+      "M. Fulvius Nobilior . . . consul Aetolos . . proeliis frequentibus victos et in Ambraciam oppidum coactos in deditionem accepit . . de quibus triumphavit: quam victoriam per se magnificam Q. Ennius amicus eius insigni laude celebravit.",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "15",
+        "2",
+        "397"
+      ],
+      "Malos defindunt, fiunt tabulata falaeque"
+    ],
+    [
+      [
+        "15",
+        "3",
+        "398"
+      ],
+      "Occumbunt multi letum ferroque lapique"
+    ],
+    [
+      [
+        "15",
+        "3",
+        "399"
+      ],
+      "Aut intra muros aut extra praecipe casu."
+    ],
+    [
+      [
+        "15",
+        "4",
+        "399a"
+      ],
+      "De Pandaro et Bitia aperientibus portas locus acceptus est ex libro quinto decimo Ennii qui induxit Histros duos in obsidione erupisse porta et stragem de obsidente hoste fecisse.",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "15",
+        "5",
+        "400"
+      ],
+      "succincti corda machaeris"
+    ],
+    [
+      [
+        "15",
+        "6",
+        "401"
+      ],
+      "Undique conveniunt velut imber tela tribuno:"
+    ],
+    [
+      [
+        "15",
+        "6",
+        "402"
+      ],
+      "Configunt parmam, tinnit hastilibus umbo,"
+    ],
+    [
+      [
+        "15",
+        "6",
+        "403"
+      ],
+      "Aerato sonitu galeae, sed nec pote quisquam"
+    ],
+    [
+      [
+        "15",
+        "6",
+        "404"
+      ],
+      "Undique nitendo corpus discerpere ferro."
+    ],
+    [
+      [
+        "15",
+        "6",
+        "405"
+      ],
+      "Semper abundantes hastas frangitque quatitque."
+    ],
+    [
+      [
+        "15",
+        "6",
+        "406"
+      ],
+      "Totum sudor habet corpus, multumque laborat,"
+    ],
+    [
+      [
+        "15",
+        "6",
+        "407"
+      ],
+      "Nec respirandi fit copia: praepete ferro"
+    ],
+    [
+      [
+        "15",
+        "6",
+        "408"
+      ],
+      "Histri tela manu iacientes sollicitabant."
+    ],
+    [
+      [
+        "15",
+        "7",
+        "409"
+      ],
+      "Arcus subspiciunt, mortalibus quae perhibentur"
+    ],
+    [
+      [
+        "16",
+        "1",
+        "409a"
+      ],
+      "Q. Ennius T. Caecilium Teucrum fratremque eius praecipue miratus propter eos sextum decimum adiecit annalem.",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "16",
+        "2",
+        "410"
+      ],
+      "Quippe vetusta virum non est satis bella moveri"
+    ],
+    [
+      [
+        "16",
+        "3",
+        "411"
+      ],
+      "Reges per regnum statuasque sepulcraque quaerunt,"
+    ],
+    [
+      [
+        "16",
+        "3",
+        "412"
+      ],
+      "Aedificant nomen: summa nituntur opum vi."
+    ],
+    [
+      [
+        "16",
+        "4",
+        "413"
+      ],
+      "Postremo longinqua dies confecerit aetas"
+    ],
+    [
+      [
+        "16",
+        "5",
+        "414"
+      ],
+      "Ingenio forti dextra latus pertudit hasta"
+    ],
+    [
+      [
+        "16",
+        "6",
+        "415"
+      ],
+      "Concidit, et sonitum simul insuper arma dederunt"
+    ],
+    [
+      [
+        "16",
+        "7",
+        "416"
+      ],
+      "tamen induvolans secum abstulit hasta"
+    ],
+    [
+      [
+        "16",
+        "7",
+        "417"
+      ],
+      "Insigne"
+    ],
+    [
+      [
+        "16",
+        "8",
+        "418"
+      ],
+      "Tunc timido manat ex omni corpore sudor"
+    ],
+    [
+      [
+        "16",
+        "9",
+        "419"
+      ],
+      "Matronae moeros complent spectare faventes."
+    ],
+    [
+      [
+        "16",
+        "10",
+        "420"
+      ],
+      "Montibus obstipis obstantibus unde oritur nox"
+    ],
+    [
+      [
+        "16",
+        "11",
+        "421"
+      ],
+      "Quos ubi rex epulo spexit de cotibus celsis"
+    ],
+    [
+      [
+        "16",
+        "12",
+        "422"
+      ],
+      "Qui clamos oppugnantis vagore volanti"
+    ],
+    [
+      [
+        "16",
+        "13",
+        "423"
+      ],
+      "Primus senex bradys in regimen bellique peritus"
+    ],
+    [
+      [
+        "16",
+        "14",
+        "424"
+      ],
+      "«Aestatem autumnus sequitur, post acer hiemps it"
+    ],
+    [
+      [
+        "16",
+        "15",
+        "425"
+      ],
+      "«post aetate pigret sufferre laborem"
+    ],
+    [
+      [
+        "16",
+        "16",
+        "426"
+      ],
+      "«hebem"
+    ],
+    [
+      [
+        "16",
+        "17",
+        "427"
+      ],
+      "«Navorum imperium servare est induperantum"
+    ],
+    [
+      [
+        "16",
+        "18",
+        "428"
+      ],
+      "«Non in sperando cupide rem prodere summam"
+    ],
+    [
+      [
+        "16",
+        "19",
+        "429"
+      ],
+      "«Spero si speres quicquam prodesse potis sunt"
+    ],
+    [
+      [
+        "16",
+        "20",
+        "430"
+      ],
+      "«Quo res sapsa loco sese ostentatque iubetque"
+    ],
+    [
+      [
+        "16",
+        "21",
+        "431"
+      ],
+      "«Si luci, si nox, si mox, si iam data sit frux"
+    ],
+    [
+      [
+        "16",
+        "22",
+        "432"
+      ],
+      "prandere iubet horiturque"
+    ],
+    [
+      [
+        "16",
+        "23",
+        "433"
+      ],
+      "«Nox quando mediis signis praecincta volabit"
+    ],
+    [
+      [
+        "16",
+        "24",
+        "434"
+      ],
+      "interea fax"
+    ],
+    [
+      [
+        "16",
+        "24",
+        "435"
+      ],
+      "Occidit oceanumque rubra tractim obruit aethra."
+    ],
+    [
+      [
+        "16",
+        "25",
+        "436"
+      ],
+      "Hic insidiantes vigilant, partim requiescunt"
+    ],
+    [
+      [
+        "16",
+        "25",
+        "437"
+      ],
+      "Tecti, cum gladiis, sub scutis ore faventes."
+    ],
+    [
+      [
+        "16",
+        "26",
+        "438"
+      ],
+      "Lumen scitus agaso"
+    ],
+    [
+      [
+        "17",
+        "1",
+        "439"
+      ],
+      "It eques et plausu cava concutit ungula terram."
+    ],
+    [
+      [
+        "17",
+        "2",
+        "440"
+      ],
+      "Tum cava sub monte late specus intus patebat"
+    ],
+    [
+      [
+        "17",
+        "3",
+        "441"
+      ],
+      "dux ipse vias"
+    ],
+    [
+      [
+        "17",
+        "4",
+        "442"
+      ],
+      "Tollitur in caelum clamor exortus utrisque"
+    ],
+    [
+      [
+        "17",
+        "5",
+        "443"
+      ],
+      "Concurrunt veluti venti cum spiritus austri"
+    ],
+    [
+      [
+        "17",
+        "5",
+        "444"
+      ],
+      "Imbricitor aquiloque suo cum flamine contra"
+    ],
+    [
+      [
+        "17",
+        "5",
+        "445"
+      ],
+      "Indu mari magno fluctus extollere certant"
+    ],
+    [
+      [
+        "17",
+        "6",
+        "446"
+      ],
+      "«Noenu decet mussare bonos qui facta labore"
+    ],
+    [
+      [
+        "17",
+        "6",
+        "447"
+      ],
+      "Nixi militiae peperere"
+    ],
+    [
+      [
+        "17",
+        "7",
+        "448"
+      ],
+      "«viresque valentes"
+    ],
+    [
+      [
+        "17",
+        "7",
+        "449"
+      ],
+      "Contudit crudelis hiemps"
+    ],
+    [
+      [
+        "17",
+        "8",
+        "450"
+      ],
+      "«neque corpora firma"
+    ],
+    [
+      [
+        "17",
+        "8",
+        "451"
+      ],
+      "Longiscunt quicquam"
+    ],
+    [
+      [
+        "17",
+        "9",
+        "452"
+      ],
+      "«Cum soles eadem facient longiscere longe"
+    ],
+    [
+      [
+        "17",
+        "10",
+        "452a"
+      ],
+      "An vero M. ille Lepidus, qui bis consul et pontifex maximus fuit, non solum memoriae testimonio sed etiam annalium litteris et summi poetae voce laudatus est quod cum M. Fulvio collega, quo die censor est factus, homine inimicissimo, in campo statim rediit in gratiam.",
+      {
+        "prose": true
+      }
+    ],
+    [
+      [
+        "18",
+        "1",
+        "453"
+      ],
+      "Degrumare forum"
+    ],
+    [
+      [
+        "18",
+        "2",
+        "454"
+      ],
+      "aere fulva"
+    ],
+    [
+      [
+        "inc",
+        "1",
+        "455"
+      ],
+      "Sed sola terrarum postquam permensa parumper"
+    ],
+    [
+      [
+        "inc",
+        "2",
+        "456"
+      ],
+      "«O genitor noster Saturnie, maxime divum"
+    ],
+    [
+      [
+        "inc",
+        "3",
+        "457"
+      ],
+      "Iuppiter hic risit tempestatesque serenae"
+    ],
+    [
+      [
+        "inc",
+        "3",
+        "458"
+      ],
+      "Riserunt omnes risu Iovis omnipotentis."
+    ],
+    [
+      [
+        "inc",
+        "4",
+        "459"
+      ],
+      "Iam cata signa fere sonitum dare voce parabant."
+    ],
+    [
+      [
+        "inc",
+        "5",
+        "460"
+      ],
+      "Exin per terras postquam celerissimus rumor"
+    ],
+    [
+      [
+        "inc",
+        "6",
+        "461"
+      ],
+      "rex deinde citatus"
+    ],
+    [
+      [
+        "inc",
+        "6",
+        "462"
+      ],
+      "Convellit sese"
+    ],
+    [
+      [
+        "inc",
+        "7",
+        "463"
+      ],
+      "«Quis pater aut cognatus volet vos contra tueri"
+    ],
+    [
+      [
+        "inc",
+        "8",
+        "464"
+      ],
+      "«Aversabuntur semper vos vostraque vulta"
+    ],
+    [
+      [
+        "inc",
+        "9",
+        "465"
+      ],
+      "«Audire est operae pretium procedere recte"
+    ],
+    [
+      [
+        "inc",
+        "9",
+        "466"
+      ],
+      "Qui rem Romanam Latiumque augescere vultis"
+    ],
+    [
+      [
+        "inc",
+        "10",
+        "467"
+      ],
+      "«tibi vita"
+    ],
+    [
+      [
+        "inc",
+        "10",
+        "468"
+      ],
+      "Seu mors in mundo est"
+    ],
+    [
+      [
+        "inc",
+        "11",
+        "469"
+      ],
+      "Cum sese exsiccat somno Romana iuventus"
+    ],
+    [
+      [
+        "inc",
+        "12",
+        "470"
+      ],
+      "Omnes corde patrem debent animoque benigno"
+    ],
+    [
+      [
+        "inc",
+        "12",
+        "471"
+      ],
+      "Circum sum"
+    ],
+    [
+      [
+        "inc",
+        "13",
+        "472"
+      ],
+      "Oscitat in campis caput a cervice revulsum"
+    ],
+    [
+      [
+        "inc",
+        "13",
+        "473"
+      ],
+      "Semianimesque micant oculi lucemque requirunt."
+    ],
+    [
+      [
+        "inc",
+        "14",
+        "474"
+      ],
+      "It nigrum campis agmen"
+    ],
+    [
+      [
+        "inc",
+        "15",
+        "475"
+      ],
+      "redinunt"
+    ],
+    [
+      [
+        "inc",
+        "15",
+        "476"
+      ],
+      "In patriam"
+    ],
+    [
+      [
+        "inc",
+        "16",
+        "477"
+      ],
+      "Idem campus habet textrinum navibus longis"
+    ],
+    [
+      [
+        "inc",
+        "17",
+        "478"
+      ],
+      "Labitur uncta carina per aequora cana celocis"
+    ],
+    [
+      [
+        "inc",
+        "18",
+        "479"
+      ],
+      "Ingenti vadit cursu qua redditus termo est"
+    ],
+    [
+      [
+        "inc",
+        "19",
+        "480"
+      ],
+      "Hortatore bono prius quam qui finibus termo"
+    ],
+    [
+      [
+        "inc",
+        "20",
+        "481"
+      ],
+      "Impetus haut longe mediis regionibus restat"
+    ],
+    [
+      [
+        "inc",
+        "21",
+        "482"
+      ],
+      "«Haud temere est quod tu tristi cum corde gubernas"
+    ],
+    [
+      [
+        "inc",
+        "22",
+        "483"
+      ],
+      "«Dum clavum rectum teneam navemque gubernem"
+    ],
+    [
+      [
+        "inc",
+        "23",
+        "484"
+      ],
+      "cum a carcere fusi"
+    ],
+    [
+      [
+        "inc",
+        "23",
+        "485"
+      ],
+      "Currus cum sonitu magno permittere certant"
+    ],
+    [
+      [
+        "inc",
+        "24",
+        "486"
+      ],
+      "Cumque gubernator magna contorsit equos vi"
+    ],
+    [
+      [
+        "inc",
+        "25",
+        "487"
+      ],
+      "Cum magno strepitu Volcanum ventus vegebat"
+    ],
+    [
+      [
+        "inc",
+        "26",
+        "488"
+      ],
+      "Brundisium pulcro praecinctum praepete portu"
+    ],
+    [
+      [
+        "inc",
+        "27",
+        "489"
+      ],
+      "terrai frugiferai"
+    ],
+    [
+      [
+        "inc",
+        "28",
+        "490"
+      ],
+      "Capitibus nutantis pinos rectosque cupressos"
+    ],
+    [
+      [
+        "inc",
+        "29",
+        "491"
+      ],
+      "«Optima caelicolum, Saturnia, magna dearum"
+    ],
+    [
+      [
+        "inc",
+        "30",
+        "492"
+      ],
+      "Multa foro ponit et agea longa repletur"
+    ],
+    [
+      [
+        "inc",
+        "31",
+        "493"
+      ],
+      "«Qui vincit non est victor nisi victus fatetur"
+    ],
+    [
+      [
+        "inc",
+        "32",
+        "494"
+      ],
+      "«Dum quidem unus homo Romanus toga superescit"
+    ],
+    [
+      [
+        "inc",
+        "33",
+        "495"
+      ],
+      "Et detondit agros laetos atque oppida cepit"
+    ],
+    [
+      [
+        "inc",
+        "34",
+        "496"
+      ],
+      "Bruttace bilingui"
+    ],
+    [
+      [
+        "inc",
+        "35",
+        "497"
+      ],
+      "ratibusque fremebat"
+    ],
+    [
+      [
+        "inc",
+        "35",
+        "498"
+      ],
+      "Imber Neptuni"
+    ],
+    [
+      [
+        "inc",
+        "36",
+        "499"
+      ],
+      "Tonsillas rapiunt, configunt litus, aduncas"
+    ],
+    [
+      [
+        "inc",
+        "37",
+        "500"
+      ],
+      "Moribus antiquis res stat Romana virisque."
+    ],
+    [
+      [
+        "inc",
+        "38",
+        "501"
+      ],
+      "Septingenti sunt paulo plus aut minus anni,"
+    ],
+    [
+      [
+        "inc",
+        "38",
+        "502"
+      ],
+      "Augusto augurio postquam inclita condita Roma est."
+    ],
+    [
+      [
+        "inc",
+        "39",
+        "503"
+      ],
+      "Hispane, non Romane, memoretis loqui me."
+    ],
+    [
+      [
+        "inc",
+        "40",
+        "504"
+      ],
+      "Illyrii restant sicis sybinisque fodantes"
+    ],
+    [
+      [
+        "inc",
+        "41",
+        "505"
+      ],
+      "Succincti gladiis media regione cracentes"
+    ],
+    [
+      [
+        "inc",
+        "42",
+        "506"
+      ],
+      "levesque secuntur in hastis"
+    ],
+    [
+      [
+        "inc",
+        "43",
+        "507"
+      ],
+      "Incedit veles vulgo sicilibus latis"
+    ],
+    [
+      [
+        "inc",
+        "44",
+        "508"
+      ],
+      "tergus igitur sagus pinguis opertat"
+    ],
+    [
+      [
+        "inc",
+        "45",
+        "509"
+      ],
+      "sagus caerulus"
+    ],
+    [
+      [
+        "inc",
+        "46",
+        "510"
+      ],
+      "spiras legionibus nexit"
+    ],
+    [
+      [
+        "inc",
+        "47",
+        "511"
+      ],
+      "vertunt crateras aenos"
+    ],
+    [
+      [
+        "inc",
+        "48",
+        "512"
+      ],
+      "dictis Romanis incutit iram"
+    ],
+    [
+      [
+        "inc",
+        "49",
+        "513"
+      ],
+      "irarum effunde quadrigas"
+    ],
+    [
+      [
+        "inc",
+        "50",
+        "514"
+      ],
+      "Et tum sicut equus qui de praesepibus fartus"
+    ],
+    [
+      [
+        "inc",
+        "50",
+        "515"
+      ],
+      "Vincla suis magnis animis abrupit et inde"
+    ],
+    [
+      [
+        "inc",
+        "50",
+        "516"
+      ],
+      "Fert sese campi per caerula laetaque prata,"
+    ],
+    [
+      [
+        "inc",
+        "50",
+        "517"
+      ],
+      "Celso pectore saepe iubam quassat simul altam,"
+    ],
+    [
+      [
+        "inc",
+        "50",
+        "518"
+      ],
+      "Spiritus ex anima calida spumas agit albas"
+    ],
+    [
+      [
+        "inc",
+        "51",
+        "519"
+      ],
+      "Cumque caput caderet, carmen tuba sola peregit"
+    ],
+    [
+      [
+        "inc",
+        "51",
+        "520"
+      ],
+      "Et pereunte viro raucum sonus aere cucurrit"
+    ],
+    [
+      [
+        "inc",
+        "52",
+        "521"
+      ],
+      "Corpore tartarino prognata Paluda virago,"
+    ],
+    [
+      [
+        "inc",
+        "52",
+        "522"
+      ],
+      "Cui par imber et ignis, spiritus et gravis terra"
+    ],
+    [
+      [
+        "inc",
+        "53",
+        "523"
+      ],
+      "rigido"
+    ],
+    [
+      [
+        "inc",
+        "54",
+        "524"
+      ],
+      "Inde Parum ulabant"
+    ],
+    [
+      [
+        "inc",
+        "55",
+        "525"
+      ],
+      "Surum unum unus ferre, tamen defendere possent"
+    ],
+    [
+      [
+        "inc",
+        "56",
+        "526"
+      ],
+      "Eripuere patres pueris plorantibus offam"
+    ],
+    [
+      [
+        "inc",
+        "57",
+        "527"
+      ],
+      "Tum tonuit laevum bene tempestate serena."
+    ],
+    [
+      [
+        "inc",
+        "58",
+        "528"
+      ],
+      "Tantidem quasi feta canes sine dentibus latrat"
+    ],
+    [
+      [
+        "inc",
+        "59",
+        "529"
+      ],
+      "Tunc coepit memorare simul cata dicta"
+    ],
+    [
+      [
+        "inc",
+        "60",
+        "530"
+      ],
+      "Inde loci lituus sonitus effudit acutos."
+    ],
+    [
+      [
+        "inc",
+        "61",
+        "531"
+      ],
+      "Clamor ad caelum volvendus per aethera vagit."
+    ],
+    [
+      [
+        "inc",
+        "62",
+        "532"
+      ],
+      "«Pandite sulti genas et corde relinquite somnum."
+    ],
+    [
+      [
+        "inc",
+        "63",
+        "533"
+      ],
+      "Invictus canis nare sagax et viribus fretus"
+    ],
+    [
+      [
+        "inc",
+        "64",
+        "534"
+      ],
+      "Aut permarceret paries percussus trifaci"
+    ],
+    [
+      [
+        "inc",
+        "65",
+        "535"
+      ],
+      "Cum illud quo iam semel est imbuta veneno"
+    ],
+    [
+      [
+        "inc",
+        "66",
+        "536"
+      ],
+      "Sicut siquis ferat vas vini dimidiatum"
+    ],
+    [
+      [
+        "inc",
+        "67",
+        "537"
+      ],
+      "Atque atque accedit muros Romana iuventus"
+    ],
+    [
+      [
+        "inc",
+        "68",
+        "538"
+      ],
+      "fortunasque suas coepere latrones"
+    ],
+    [
+      [
+        "inc",
+        "68",
+        "539"
+      ],
+      "Inter se memorare"
+    ],
+    [
+      [
+        "inc",
+        "69",
+        "540"
+      ],
+      "Effudit voces proprio cum pectore sancto"
+    ],
+    [
+      [
+        "inc",
+        "70",
+        "541"
+      ],
+      "Contremuit templum magnum Iovis altitonantis"
+    ],
+    [
+      [
+        "inc",
+        "71",
+        "542"
+      ],
+      "qui fulmine claro"
+    ],
+    [
+      [
+        "inc",
+        "71",
+        "543"
+      ],
+      "Omnia per sonitus arcet, terram mare caelum"
+    ],
+    [
+      [
+        "inc",
+        "72",
+        "544"
+      ],
+      "Quae valide veniunt falarica missa"
+    ],
+    [
+      [
+        "inc",
+        "73",
+        "545"
+      ],
+      "Vix solum complere cohum terroribus caeli"
+    ],
+    [
+      [
+        "inc",
+        "74",
+        "546"
+      ],
+      "Fortis Romani sunt quamquam caelus profundus"
+    ],
+    [
+      [
+        "inc",
+        "75",
+        "547"
+      ],
+      "At Romanus homo, tamen etsi res bene gesta est,"
+    ],
+    [
+      [
+        "inc",
+        "75",
+        "548"
+      ],
+      "Corde suo trepidat"
+    ],
+    [
+      [
+        "inc",
+        "76",
+        "549"
+      ],
+      "Ni metus ulla tenet virtutem, rite quiescunt"
+    ],
+    [
+      [
+        "inc",
+        "77",
+        "550"
+      ],
+      "Optima cum pulchris animis Romana iuventus"
+    ],
+    [
+      [
+        "inc",
+        "78",
+        "551"
+      ],
+      "«nam me gravis impetus Orci"
+    ],
+    [
+      [
+        "inc",
+        "78",
+        "552"
+      ],
+      "Percutit in latus"
+    ],
+    [
+      [
+        "inc",
+        "79",
+        "553"
+      ],
+      "Tanto sublatae sunt agmine tunc lapides"
+    ],
+    [
+      [
+        "inc",
+        "80",
+        "554"
+      ],
+      "«quo tam temere itis?"
+    ],
+    [
+      [
+        "inc",
+        "81",
+        "555"
+      ],
+      "Olli cernebant magnis de rebus agentes."
+    ],
+    [
+      [
+        "inc",
+        "82",
+        "556"
+      ],
+      "Perque fabam repunt et mollia crura reponunt"
+    ],
+    [
+      [
+        "inc",
+        "83",
+        "557"
+      ],
+      "Interea fugit albus iubar Hyperionis cursum"
+    ],
+    [
+      [
+        "inc",
+        "84",
+        "558"
+      ],
+      "Inde patefecit radiis rota candida caelum"
+    ],
+    [
+      [
+        "inc",
+        "85",
+        "559"
+      ],
+      "«Hos pestis necuit, pars occidit illa duellis."
+    ],
+    [
+      [
+        "inc",
+        "86",
+        "560"
+      ],
+      "Omnes mortales sese laudarier optant."
+    ],
+    [
+      [
+        "inc",
+        "87",
+        "561"
+      ],
+      "Non si, lingua loqui saperet quibus, ora decem sint,"
+    ],
+    [
+      [
+        "inc",
+        "87",
+        "562"
+      ],
+      "Innumerum, ferro cor sit pectusque revinctum"
+    ],
+    [
+      [
+        "inc",
+        "88",
+        "563"
+      ],
+      "Contra carinantes verba atque obscena profatus"
+    ],
+    [
+      [
+        "inc",
+        "89",
+        "564"
+      ],
+      "neque me decet hanc carinantibus edere chartis"
+    ],
+    [
+      [
+        "inc",
+        "90",
+        "565"
+      ],
+      "Cum legionibus quom proficiscitur induperator"
+    ],
+    [
+      [
+        "inc",
+        "91",
+        "566"
+      ],
+      "Flamma loci postquam concussa est turbine saevo"
+    ],
+    [
+      [
+        "inc",
+        "92",
+        "567"
+      ],
+      "Huic statuam statui maiorum obatu athenis"
+    ],
+    [
+      [
+        "inc",
+        "93",
+        "568"
+      ],
+      "Silvarum saltus latebras lamasque lutosas"
+    ],
+    [
+      [
+        "inc",
+        "94",
+        "569"
+      ],
+      "Atque manu magna Romanos inpulit amnis"
+    ],
+    [
+      [
+        "inc",
+        "95",
+        "570"
+      ],
+      "Pila retunduntur venientibus obvia pilis"
+    ],
+    [
+      [
+        "inc",
+        "96",
+        "571"
+      ],
+      "Decretum est stare et fossari corpora telis"
+    ],
+    [
+      [
+        "inc",
+        "97",
+        "572"
+      ],
+      "pes premitur pede et armis arma teruntur"
+    ],
+    [
+      [
+        "inc",
+        "98",
+        "573"
+      ],
+      "Carbasus alta volat pandam ductura carinam"
+    ],
+    [
+      [
+        "inc",
+        "99",
+        "574"
+      ],
+      "laetificum gau"
+    ],
+    [
+      [
+        "inc",
+        "100",
+        "575"
+      ],
+      "divum domus altisonum cael"
+    ],
+    [
+      [
+        "inc",
+        "101",
+        "576"
+      ],
+      "endo suam do"
+    ],
+    [
+      [
+        "inc",
+        "102",
+        "577"
+      ],
+      "populea fruns"
+    ],
+    [
+      [
+        "inc",
+        "103",
+        "578"
+      ],
+      "«Ausus es hoc ex ore tuo"
+    ],
+    [
+      [
+        "inc",
+        "104",
+        "579"
+      ],
+      "urbes magnas atque inperiosas"
+    ],
+    [
+      [
+        "inc",
+        "105",
+        "580"
+      ],
+      "«divumque hominumque pater rex"
+    ],
+    [
+      [
+        "inc",
+        "106",
+        "581"
+      ],
+      "patrem divomque hominumque"
+    ],
+    [
+      [
+        "inc",
+        "107",
+        "582"
+      ],
+      "oratores"
+    ],
+    [
+      [
+        "inc",
+        "107",
+        "583"
+      ],
+      "Doctiloqui"
+    ],
+    [
+      [
+        "inc",
+        "108",
+        "584"
+      ],
+      "animus cum pectore latrat"
+    ],
+    [
+      [
+        "inc",
+        "109",
+        "585"
+      ],
+      "clamore bovantes"
+    ],
+    [
+      [
+        "inc",
+        "110",
+        "586"
+      ],
+      "pausam facere ore fremendi"
+    ],
+    [
+      [
+        "inc",
+        "111",
+        "587"
+      ],
+      "nostri cessere parumper"
+    ],
+    [
+      [
+        "inc",
+        "112",
+        "588"
+      ],
+      "adgretus fari"
+    ],
+    [
+      [
+        "inc",
+        "113",
+        "589"
+      ],
+      "runata recedit"
+    ],
+    [
+      [
+        "inc",
+        "114",
+        "590"
+      ],
+      "quo sospite liber"
+    ],
+    [
+      [
+        "inc",
+        "115",
+        "591"
+      ],
+      "equitatus"
+    ],
+    [
+      [
+        "inc",
+        "115",
+        "592"
+      ],
+      "Ut celerissimus"
+    ],
+    [
+      [
+        "inc",
+        "116",
+        "593"
+      ],
+      "Iamque fere quattuor partum"
+    ],
+    [
+      [
+        "inc",
+        "117",
+        "594"
+      ],
+      "furentibus ventis"
+    ],
+    [
+      [
+        "inc",
+        "118",
+        "595"
+      ],
+      "«vestro sine momine, venti"
+    ],
+    [
+      [
+        "inc",
+        "119",
+        "596"
+      ],
+      "fluctusque natantes"
+    ],
+    [
+      [
+        "inc",
+        "120",
+        "597"
+      ],
+      "«heia machaeras"
+    ],
+    [
+      [
+        "inc",
+        "121",
+        "598"
+      ],
+      "ad armentas ipsius eosdem"
+    ],
+    [
+      [
+        "inc",
+        "122",
+        "599"
+      ],
+      "quem non virtutis egentem"
+    ],
+    [
+      [
+        "inc",
+        "123",
+        "600"
+      ],
+      "funduntque elatis naribus lucem"
+    ],
+    [
+      [
+        "inc",
+        "124",
+        "601"
+      ],
+      "teloque trabali"
+    ],
+    [
+      [
+        "inc",
+        "125",
+        "602"
+      ],
+      "aplustria"
+    ],
+    [
+      [
+        "inc",
+        "126",
+        "603"
+      ],
+      "Anionem"
+    ],
+    [
+      [
+        "inc",
+        "127",
+        "604"
+      ],
+      "Cretenses"
+    ],
+    [
+      [
+        "inc",
+        "128",
+        "605"
+      ],
+      "ambactus"
+    ],
+    [
+      [
+        "inc",
+        "129",
+        "606"
+      ],
+      "salsas lamas"
+    ],
+    [
+      [
+        "inc",
+        "130",
+        "607"
+      ],
+      "tetros elephantos"
+    ],
+    [
+      [
+        "inc",
+        "131",
+        "608"
+      ],
+      "stant pulvere campi"
+    ],
+    [
+      [
+        "inc",
+        "132",
+        "609"
+      ],
+      "saxo cere comminuit brum"
+    ],
+    [
+      [
+        "inc",
+        "133",
+        "610"
+      ],
+      "Massili portabant iuvenes ad litora tanas"
+    ],
+    [
+      [
+        "inc",
+        "134",
+        "611"
+      ],
+      "nec retrahi potestur"
+    ],
+    [
+      [
+        "inc",
+        "134",
+        "612"
+      ],
+      "Imperiis"
+    ],
+    [
+      [
+        "inc",
+        "135",
+        "613"
+      ],
+      "ab laeva rite probatum"
+    ],
+    [
+      [
+        "inc",
+        "136",
+        "614"
+      ],
+      "quem super ingens"
+    ],
+    [
+      [
+        "inc",
+        "136",
+        "615"
+      ],
+      "Porta tonat caeli"
+    ],
+    [
+      [
+        "inc",
+        "137",
+        "616"
+      ],
+      "trabes remis rostrata per altum"
+    ],
+    [
+      [
+        "inc",
+        "138",
+        "617"
+      ],
+      "«Qua murum fieri voluit, urgemur in unum"
+    ],
+    [
+      [
+        "inc",
+        "139",
+        "618"
+      ],
+      "Rex ambas ultra fossam protendere coepit"
+    ],
+    [
+      [
+        "inc",
+        "140",
+        "619"
+      ],
+      "spoliantur eos et corpora nuda relinquunt."
+    ],
+    [
+      [
+        "inc",
+        "141",
+        "620"
+      ],
+      "«Vosque lares tectum nostrum qui funditus curant"
+    ],
+    [
+      [
+        "inc",
+        "142",
+        "621"
+      ],
+      "Machina multa minax minitatur maxima muris"
+    ],
+    [
+      [
+        "inc",
+        "143",
+        "622"
+      ],
+      "vita illa dignus locoque"
+    ],
+    [
+      [
+        "inc",
+        "144",
+        "623"
+      ],
+      "Introducuntur legati Minturnenses."
+    ],
+    [
+      [
+        "inc",
+        "145",
+        "624"
+      ],
+      "Olli crateris ex auratis hauserunt."
+    ],
+    [
+      [
+        "inc",
+        "146",
+        "625"
+      ],
+      "O multum ante alias infelix littera theta"
+    ],
+    [
+      [
+        "inc",
+        "147",
+        "626"
+      ],
+      "Quod bonus et liber populus"
+    ],
+    [
+      [
+        "inc",
+        "148",
+        "627"
+      ],
+      "Saturno sancte create"
+    ],
+    [
+      [
+        "inc",
+        "149",
+        "628"
+      ],
+      "Apud emporium in campo hostium pro moene"
+    ]
+  ]
+}

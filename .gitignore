@@ -6,6 +6,7 @@
 *.tiff
 *.pdf
 *.tsv
+!diplomatic/*/tesseract/*.tsv
 *_review.html
 data/
 .venv/

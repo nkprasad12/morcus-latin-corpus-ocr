@@ -14,7 +14,7 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 
 - `manifest.json` — index of all reviewed works, edition metadata, row/word counts, and review status.
 - `works/*.json` — normalized Morcus-ready JSON files (`meter`, `textParts`, and `rows: [[ref, text], ...]` with optional 3rd metadata object e.g. `{"speaker": "Corydon", "speakerAbbr": "C."}` for dialogue turns, `{"lacuna": true}` for editorial lacuna lines, and `{"indent": true}` for indented pentameters in elegiac couplets).
-- `diplomatic/<run>/` — page-faithful transcripts (`pages/p*.txt`), compact line-level audit log (`provenance.jsonl`, omitting redundant per-pass copies on `AGREE` lines), and QA summary (`report.json`).
+- `diplomatic/<run>/` — page-faithful transcripts (`pages/p*.txt`), compact line-level audit log (`provenance.jsonl`, omitting redundant per-pass copies on `AGREE` lines), QA summary (`report.json`), and (where available) Tesseract word-box TSVs (`tesseract/p*.tsv`) paired with `page_geometry.jsonl` (mapping printed pages to pipeline/PDF/IIIF pages and pixel dimensions) so line offsets and printed margin numbers can be recovered later without re-OCR.
 - `scripts/` — reusable alignment, cropping, adjudication assembly, and review HTML generation scripts.
 
 ## Works Included
@@ -33,3 +33,4 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 | Sulpicia, *De Statu Rei Publicae* | `LAT1023.002` | Baehrens 1883 (PLM V, pp. 93–97) | 71 | 466 | 100.0% | Human-reviewed (2026-11-30) |
 | Quintus Ennius, *Scenica* (25 plays / incerta) | `LAT0043.005` | Vahlen 1903 (*Enn. Poes. Rel.*², pp. 118–203) | 433 | 2,686 | 99.75% | Human-reviewed (2026-11-30) |
 | Apuleius Madaurensis, *De Platone et Eius Dogmate* (Bks I–II) | `LAT1212.009` | Thomas 1908 (Teubner III, pp. 82–134) | 46 | 8,958 | 99.57% | Human-reviewed (2026-12-01) |
+| Quintus Ennius, *Annales* (Libri I–XVIII, Libri Incerti) | `LAT0043.001` | Vahlen 1903 (*Enn. Poes. Rel.*², pp. 1–117) | 638 | 3,665 | 99.55% | Human-reviewed (2026-12-01) |
