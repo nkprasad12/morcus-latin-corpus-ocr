@@ -208,6 +208,54 @@
       "wordCount": 3665,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "workId": "ocr-arg-aeneidis-decasticha",
+      "phiId": "LAT3211.001",
+      "author": "Pseudo-Ovid",
+      "title": "Argumenta Aeneidis, Decasticha",
+      "path": "works/arg-aeneidis-decasticha.json",
+      "diplomaticDir": "diplomatic/arg_aeneidis",
+      "editionYear": 1894,
+      "editor": "Alexander Riese",
+      "sourceUrl": "https://archive.org/details/anthologialatin01lommgoog",
+      "pages": "7-15",
+      "rowCount": 130,
+      "wordCount": 797,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "workId": "ocr-arg-aeneidis-monosticha",
+      "phiId": "LAT3211.002",
+      "author": "Pseudo-Ovid",
+      "title": "Argumenta Aeneidis, Monosticha",
+      "path": "works/arg-aeneidis-monosticha.json",
+      "diplomaticDir": "diplomatic/arg_aeneidis",
+      "editionYear": 1894,
+      "editor": "Alexander Riese",
+      "sourceUrl": "https://archive.org/details/anthologialatin01lommgoog",
+      "pages": "8-15",
+      "rowCount": 12,
+      "wordCount": 72,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "workId": "ocr-tetrasticha-bucolica-georgica",
+      "phiId": "LAT3211.003",
+      "author": "Pseudo-Ovid",
+      "title": "Tetrasticha in Vergilii Bucolica et Georgica",
+      "path": "works/tetrasticha-bucolica-georgica.json",
+      "diplomaticDir": "diplomatic/arg_aeneidis",
+      "editionYear": 1894,
+      "editor": "Alexander Riese",
+      "sourceUrl": "https://archive.org/details/anthologialatin01lommgoog",
+      "pages": "16-17",
+      "rowCount": 24,
+      "wordCount": 144,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-12-01"
     }
   ]
 }

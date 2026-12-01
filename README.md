@@ -34,3 +34,6 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 | Quintus Ennius, *Scenica* (25 plays / incerta) | `LAT0043.005` | Vahlen 1903 (*Enn. Poes. Rel.*², pp. 118–203) | 433 | 2,686 | 99.75% | Human-reviewed (2026-11-30) |
 | Apuleius Madaurensis, *De Platone et Eius Dogmate* (Bks I–II) | `LAT1212.009` | Thomas 1908 (Teubner III, pp. 82–134) | 46 | 8,958 | 99.57% | Human-reviewed (2026-12-01) |
 | Quintus Ennius, *Annales* (Libri I–XVIII, Libri Incerti) | `LAT0043.001` | Vahlen 1903 (*Enn. Poes. Rel.*², pp. 1–117) | 638 | 3,665 | 99.55% | Human-reviewed (2026-12-01) |
+| Pseudo-Ovid, *Argumenta Aeneidis, Decasticha* (Praef., I–XII) | `LAT3211.001` | Riese 1894 (*AL* I.1², c. 1, pp. 7–15) | 130 | 797 | 99.48% | Human-reviewed (2026-12-01) |
+| Pseudo-Ovid, *Argumenta Aeneidis, Monosticha* (I–XII) | `LAT3211.002` | Riese 1894 (*AL* I.1², c. 1.Ia–XIIa, pp. 8–15) | 12 | 72 | 99.48% | Human-reviewed (2026-12-01) |
+| Pseudo-Ovid, *Tetrasticha in Vergilii Bucolica et Georgica* (partial) | `LAT3211.003` | Riese 1894 (*AL* I.1², c. 2, pp. 16–17) | 24 | 144 | 99.48% | Human-reviewed (2026-12-01) |

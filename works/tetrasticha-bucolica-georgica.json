@@ -1,0 +1,233 @@
+{
+  "workId": "ocr-tetrasticha-bucolica-georgica",
+  "phiId": "LAT3211.003",
+  "author": "Pseudo-Ovid",
+  "title": "Tetrasticha in Vergilii Bucolica et Georgica",
+  "subtitle": "Riese AL 2 (Praefatio, Bucolica, Georgica I–IV; partial coverage of LAT3211.003)",
+  "language": "la",
+  "meter": "dactylic_hexameter",
+  "edition": {
+    "editor": "Alexander Riese",
+    "title": "Anthologia Latina, Part I, Fasc. 1: Carmina in codicibus scripta (2nd ed.)",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1894,
+    "pages": "16-17",
+    "sourceUrl": "https://archive.org/details/anthologialatin01lommgoog",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-12-01",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.48,
+    "disputes": 1,
+    "agreedQaSampleSize": 25,
+    "pageCoverage": "11/11 (100%)"
+  },
+  "textParts": [
+    "section",
+    "line"
+  ],
+  "sectionHeadings": {
+    "praef": {
+      "title": "Argumenta Bucolicon et Georgicon (Praefatio)",
+      "rieseRef": "AL 2.1-4",
+      "startPage": "p016"
+    },
+    "buc": {
+      "title": "Bucolica",
+      "rieseRef": "AL 2.5-8",
+      "startPage": "p016"
+    },
+    "georg1": {
+      "title": "Georgica I",
+      "rieseRef": "AL 2.9-12",
+      "startPage": "p016"
+    },
+    "georg2": {
+      "title": "Georgica II",
+      "rieseRef": "AL 2.13-16",
+      "startPage": "p017"
+    },
+    "georg3": {
+      "title": "Georgica III",
+      "rieseRef": "AL 2.17-20",
+      "startPage": "p017"
+    },
+    "georg4": {
+      "title": "Georgica IV",
+      "rieseRef": "AL 2.21-24",
+      "startPage": "p017"
+    }
+  },
+  "rows": [
+    [
+      [
+        "praef",
+        "1"
+      ],
+      "Qualis bucolicis, quantus tellure domanda,"
+    ],
+    [
+      [
+        "praef",
+        "2"
+      ],
+      "Vitibus arboribusque, satis pecorique apibusque"
+    ],
+    [
+      [
+        "praef",
+        "3"
+      ],
+      "Aeneadum fuerit vates, tetrasticha dicent."
+    ],
+    [
+      [
+        "praef",
+        "4"
+      ],
+      "Contineat quae quisque liber, lege carmina nostra."
+    ],
+    [
+      [
+        "buc",
+        "1"
+      ],
+      "Tityrus agresti modulatus carmine ruris,"
+    ],
+    [
+      [
+        "buc",
+        "2"
+      ],
+      "Formosum per quod Corydon dilexit Alexin,"
+    ],
+    [
+      [
+        "buc",
+        "3"
+      ],
+      "Silenumque senem sertisque meroque ligavit,"
+    ],
+    [
+      [
+        "buc",
+        "4"
+      ],
+      "Pastorumque melos facili deduxit avena."
+    ],
+    [
+      [
+        "georg1",
+        "1"
+      ],
+      "Quid faciat laetas segetes, quae sidera servet"
+    ],
+    [
+      [
+        "georg1",
+        "2"
+      ],
+      "Agricola, ut facilem terram proscindat aratro,"
+    ],
+    [
+      [
+        "georg1",
+        "3"
+      ],
+      "Semina quae iacienda, modos cultusque locorum,"
+    ],
+    [
+      [
+        "georg1",
+        "4"
+      ],
+      "Et docuit messes magno cum fenore reddi."
+    ],
+    [
+      [
+        "georg2",
+        "1"
+      ],
+      "Hactenus arvorum cultus et sidera caeli,"
+    ],
+    [
+      [
+        "georg2",
+        "2"
+      ],
+      "Pampineas canit inde comas collisque virentis"
+    ],
+    [
+      [
+        "georg2",
+        "3"
+      ],
+      "Descriptasque locis vites et dona Lyaei"
+    ],
+    [
+      [
+        "georg2",
+        "4"
+      ],
+      "Atque oleae ramos, pomorum et condere fetus."
+    ],
+    [
+      [
+        "georg3",
+        "1"
+      ],
+      "Teque Pales et te, pastor memorande per orbem,"
+    ],
+    [
+      [
+        "georg3",
+        "2"
+      ],
+      "Et pecorum cultus et gramine pascua laeta,"
+    ],
+    [
+      [
+        "georg3",
+        "3"
+      ],
+      "Quis habitent armenta locis stabulentur et agni,"
+    ],
+    [
+      [
+        "georg3",
+        "4"
+      ],
+      "Omnia divino monstravit carmine vates."
+    ],
+    [
+      [
+        "georg4",
+        "1"
+      ],
+      "Protinus aërii mellis redolentia regna,"
+    ],
+    [
+      [
+        "georg4",
+        "2"
+      ],
+      "Hyblaeas et apes, alveorum et cerea texta,"
+    ],
+    [
+      [
+        "georg4",
+        "3"
+      ],
+      "Quique apti flores, examina quaeque legenda,"
+    ],
+    [
+      [
+        "georg4",
+        "4"
+      ],
+      "Indicat humentisque favos, caelestia dona."
+    ]
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "work": "arg_aeneidis",
+  "works": [
+    "ocr-arg-aeneidis-decasticha",
+    "ocr-arg-aeneidis-monosticha",
+    "ocr-tetrasticha-bucolica-georgica"
+  ],
+  "pages": 11,
+  "page_range": "7-17",
+  "counts": {
+    "total_lines": 193,
+    "agreed": 192,
+    "s4_auto": 0,
+    "adj_A": 0,
+    "adj_B": 1,
+    "adj_OWN": 0,
+    "adj_UNSURE": 0,
+    "adj_MISSING": 0,
+    "picked_H": 0,
+    "picked_O": 1
+  },
+  "agree_pct": 99.48,
+  "disputes": 1,
+  "agreed_qa_sample_size": 25,
+  "human_review": {
+    "reviewed_at": "2026-12-01",
+    "disputes_reviewed": 1,
+    "agreed_qa_reviewed": 25,
+    "agreed_qa_accepted": 25,
+    "flags_resolved": 0,
+    "human_notes_resolved": 0,
+    "human_overrides": [],
+    "pages_covered": "11/11"
+  },
+  "planted_s1": {
+    "right": 6,
+    "total": 6,
+    "wrong": 0,
+    "unsure": 0,
+    "details": [
+      {
+        "id": "p004-01",
+        "page": "p010",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p005-01",
+        "page": "p011",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p007-01",
+        "page": "p013",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p008-01",
+        "page": "p014",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p009-01",
+        "page": "p015",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p010-01",
+        "page": "p016",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      }
+    ]
+  },
+  "morceus_oov": {
+    "total_unique": 808,
+    "oov_count": 14,
+    "oov": [
+      "Achaemeniden",
+      "Aeneadum",
+      "Alexin",
+      "Camertem",
+      "Creten",
+      "Diomeden",
+      "Drances",
+      "Laucontis",
+      "Pandaron",
+      "Semet",
+      "Strophadas",
+      "Thracen",
+      "adlapsa",
+      "aërii"
+    ],
+    "total_tokens": 1013
+  },
+  "work_rows": 166,
+  "work_breakdown": {
+    "ocr-arg-aeneidis-decasticha": {
+      "phiId": "LAT3211.001",
+      "rows": 130,
+      "words": 797,
+      "riese": "AL 1 (Praefatio + I-XII)"
+    },
+    "ocr-arg-aeneidis-monosticha": {
+      "phiId": "LAT3211.002",
+      "rows": 12,
+      "words": 72,
+      "riese": "AL 1.Ia-XIIa"
+    },
+    "ocr-tetrasticha-bucolica-georgica": {
+      "phiId": "LAT3211.003",
+      "rows": 24,
+      "words": 144,
+      "riese": "AL 2 (partial: omits AL 654.1-4)"
+    }
+  },
+  "phi_mapping_note": "Riese AL 1 (pp. 7-15) interleaves each book's monostich (AL 1.Ia-XIIa = LAT3211.002) immediately before its decastich (AL 1.I-XII + Praefatio = LAT3211.001); both are split cleanly into separate works/*.json files while sharing diplomatic/arg_aeneidis/. Riese AL 2 (pp. 16-17, 24 verses) partially covers LAT3211.003 (the remaining verses in Riese AL 654.1-4, I.2 pp. 125-126, and LAT3211.004 Tetrasticha in Vergilii Aeneida = Riese AL 654.5-52, I.2 pp. 126-128, are outside these 11 pages).",
+  "page_coverage": "11/11 (100%)",
+  "status": "human-reviewed",
+  "reviewed_at": "2026-12-01",
+  "todo": [
+    "Italics are not transcribed (plain-text diplomatic prompt omitted italics; deferred to a later pass).",
+    "Line layout (partial-verse offsets/indentation, including elegiac pentameter indentation in AL 1 Praefatio) and verification of Riese's margin verse/anthology numbers are recoverable from the committed Tesseract TSVs (diplomatic/arg_aeneidis/tesseract/) and page_geometry.jsonl without re-OCR.",
+    "LAT3211.003 (Tetrasticha in Vergilii Bucolica et Georgica) is partial here (AL 2, 24 verses); the continuation in Riese AL 654.1-4 (I.2 pp. 125-126) and LAT3211.004 (Tetrasticha in Vergilii Aeneida = AL 654.5-52, I.2 pp. 126-128) remain for a separate scan."
+  ]
+}

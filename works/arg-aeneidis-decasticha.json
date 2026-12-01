@@ -1,0 +1,1010 @@
+{
+  "workId": "ocr-arg-aeneidis-decasticha",
+  "phiId": "LAT3211.001",
+  "author": "Pseudo-Ovid",
+  "title": "Argumenta Aeneidis, Decasticha",
+  "subtitle": "Riese AL 1 (Praefatio and Books I–XII decastichs)",
+  "language": "la",
+  "meter": "polymetric",
+  "edition": {
+    "editor": "Alexander Riese",
+    "title": "Anthologia Latina, Part I, Fasc. 1: Carmina in codicibus scripta (2nd ed.)",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1894,
+    "pages": "7-15",
+    "sourceUrl": "https://archive.org/details/anthologialatin01lommgoog",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-12-01",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.48,
+    "disputes": 1,
+    "agreedQaSampleSize": 25,
+    "pageCoverage": "11/11 (100%)"
+  },
+  "textParts": [
+    "section",
+    "line"
+  ],
+  "sectionHeadings": {
+    "praef": {
+      "title": "Praefatio",
+      "rieseRef": "AL 1.praef",
+      "startPage": "p007"
+    },
+    "1": {
+      "title": "I",
+      "rieseRef": "AL 1.I",
+      "startPage": "p008"
+    },
+    "2": {
+      "title": "II",
+      "rieseRef": "AL 1.II",
+      "startPage": "p009"
+    },
+    "3": {
+      "title": "III",
+      "rieseRef": "AL 1.III",
+      "startPage": "p009"
+    },
+    "4": {
+      "title": "IV",
+      "rieseRef": "AL 1.IV",
+      "startPage": "p010"
+    },
+    "5": {
+      "title": "V",
+      "rieseRef": "AL 1.V",
+      "startPage": "p011"
+    },
+    "6": {
+      "title": "VI",
+      "rieseRef": "AL 1.VI",
+      "startPage": "p011"
+    },
+    "7": {
+      "title": "VII",
+      "rieseRef": "AL 1.VII",
+      "startPage": "p012"
+    },
+    "8": {
+      "title": "VIII",
+      "rieseRef": "AL 1.VIII",
+      "startPage": "p013"
+    },
+    "9": {
+      "title": "IX",
+      "rieseRef": "AL 1.IX",
+      "startPage": "p013"
+    },
+    "10": {
+      "title": "X",
+      "rieseRef": "AL 1.X",
+      "startPage": "p014"
+    },
+    "11": {
+      "title": "XI",
+      "rieseRef": "AL 1.XI",
+      "startPage": "p014"
+    },
+    "12": {
+      "title": "XII",
+      "rieseRef": "AL 1.XII",
+      "startPage": "p015"
+    }
+  },
+  "rows": [
+    [
+      [
+        "praef",
+        "1"
+      ],
+      "Vergilius magno quantum concessit Homero,"
+    ],
+    [
+      [
+        "praef",
+        "2"
+      ],
+      "Tantum ego Vergilio 'Naso poeta meo'."
+    ],
+    [
+      [
+        "praef",
+        "3"
+      ],
+      "Nec me praelatum cupio tibi ferre, poeta:"
+    ],
+    [
+      [
+        "praef",
+        "4"
+      ],
+      "Ingenio si te subsequor, hoc satis est."
+    ],
+    [
+      [
+        "praef",
+        "5"
+      ],
+      "Argumenta quidem librorum prima notavi,"
+    ],
+    [
+      [
+        "praef",
+        "6"
+      ],
+      "Errorem ignarus ne quis habere queat."
+    ],
+    [
+      [
+        "praef",
+        "7"
+      ],
+      "Bis quinos feci legerent quos carmine versus,"
+    ],
+    [
+      [
+        "praef",
+        "8"
+      ],
+      "Aeneidos totum corpus ut esse putent."
+    ],
+    [
+      [
+        "praef",
+        "9"
+      ],
+      "Adfirmo gravitate mea, me carmine nullum"
+    ],
+    [
+      [
+        "praef",
+        "10"
+      ],
+      "Livoris titulum praeposuisse tibi."
+    ],
+    [
+      [
+        "1",
+        "1"
+      ],
+      "Vir magnus bello, nulli pietate secundus"
+    ],
+    [
+      [
+        "1",
+        "2"
+      ],
+      "Aeneas odiis Iunonis pressus iniquae"
+    ],
+    [
+      [
+        "1",
+        "3"
+      ],
+      "Italiam quaerens Siculis erravit in undis."
+    ],
+    [
+      [
+        "1",
+        "4"
+      ],
+      "Iactatus tandem Libyae pervenit ad oras"
+    ],
+    [
+      [
+        "1",
+        "5"
+      ],
+      "Ignarusque loci, fido comitatus Achate"
+    ],
+    [
+      [
+        "1",
+        "6"
+      ],
+      "Indicio matris regnum cognovit Elissae,"
+    ],
+    [
+      [
+        "1",
+        "7"
+      ],
+      "Quin etiam nebula saeptus pervenit ad urbem"
+    ],
+    [
+      [
+        "1",
+        "8"
+      ],
+      "Abreptosque undis socios cum classe recepit."
+    ],
+    [
+      [
+        "1",
+        "9"
+      ],
+      "Hospitioque usus Didus per cuncta benignae"
+    ],
+    [
+      [
+        "1",
+        "10"
+      ],
+      "Excidium Troiae iussus narrare parabat."
+    ],
+    [
+      [
+        "2",
+        "1"
+      ],
+      "Conticuere omnes. tum sic fortissimus heros"
+    ],
+    [
+      [
+        "2",
+        "2"
+      ],
+      "Fata recensebat patriae casusque suorum:"
+    ],
+    [
+      [
+        "2",
+        "3"
+      ],
+      "Fallaces Graios simulataque dona Minervae,"
+    ],
+    [
+      [
+        "2",
+        "4"
+      ],
+      "Laucontis poenam et laxantem claustra Sinonem,"
+    ],
+    [
+      [
+        "2",
+        "5"
+      ],
+      "Somnum, quo monitus acceperit Hectoris atri,"
+    ],
+    [
+      [
+        "2",
+        "6"
+      ],
+      "Iam flammas caeli, Troum patriaeque ruinas"
+    ],
+    [
+      [
+        "2",
+        "7"
+      ],
+      "Et regis Priami fatum miserabile semper"
+    ],
+    [
+      [
+        "2",
+        "8"
+      ],
+      "Impositumque patrem collo dextraque prehensum"
+    ],
+    [
+      [
+        "2",
+        "9"
+      ],
+      "Ascanium, frustra a tergo comitante Creusa;"
+    ],
+    [
+      [
+        "2",
+        "10"
+      ],
+      "Ereptam hanc fato, socios in monte receptos."
+    ],
+    [
+      [
+        "3",
+        "1"
+      ],
+      "Post eversa Phrygum regna ut fuga coepta moveri"
+    ],
+    [
+      [
+        "3",
+        "2"
+      ],
+      "Vtque sit in Thracen primo devectus ibique"
+    ],
+    [
+      [
+        "3",
+        "3"
+      ],
+      "Moenia condiderit Polydori caede piata,"
+    ],
+    [
+      [
+        "3",
+        "4"
+      ],
+      "Regis Ani hospitium et Phoebi responsa canentis,"
+    ],
+    [
+      [
+        "3",
+        "5"
+      ],
+      "Coeptum iter in Creten, rursus nova fata reperta,"
+    ],
+    [
+      [
+        "3",
+        "6"
+      ],
+      "Naufragus utque foret Strophadas compulsus ad undas."
+    ],
+    [
+      [
+        "3",
+        "7"
+      ],
+      "Inde fugam et dirae narrat praecepta Celaenus,"
+    ],
+    [
+      [
+        "3",
+        "8"
+      ],
+      "Liquerit utque Helenum perceptis ordine fatis,"
+    ],
+    [
+      [
+        "3",
+        "9"
+      ],
+      "Supplicem Achaemeniden Polyphemo urgente receptum"
+    ],
+    [
+      [
+        "3",
+        "10"
+      ],
+      "Amissumque patrem Drepani. sic deinde quievit."
+    ],
+    [
+      [
+        "4",
+        "1"
+      ],
+      "At regina gravi Veneris iam carpitur igni."
+    ],
+    [
+      [
+        "4",
+        "2"
+      ],
+      "Consulitur soror Anna; placet succumbere amori."
+    ],
+    [
+      [
+        "4",
+        "3"
+      ],
+      "Fiunt sacra deis, onerantur numina donis."
+    ],
+    [
+      [
+        "4",
+        "4"
+      ],
+      "Itur venatum, Veneris clam foedera iungunt."
+    ],
+    [
+      [
+        "4",
+        "5"
+      ],
+      "Facti fama volat. monitus tum numine divum"
+    ],
+    [
+      [
+        "4",
+        "6"
+      ],
+      "Aeneas classemque fugae sociosque parabat."
+    ],
+    [
+      [
+        "4",
+        "7"
+      ],
+      "Sensit amans Dido, precibus conata morari."
+    ],
+    [
+      [
+        "4",
+        "8"
+      ],
+      "Postquam fata iubent nec iam datur ulla facultas,"
+    ],
+    [
+      [
+        "4",
+        "9"
+      ],
+      "Conscenditque pyram dixitque novissima verba"
+    ],
+    [
+      [
+        "4",
+        "10"
+      ],
+      "Et vitam infelix multo cum sanguine fudit."
+    ],
+    [
+      [
+        "5",
+        "1"
+      ],
+      "Navigat Aeneas. Siculas defertur ad oras."
+    ],
+    [
+      [
+        "5",
+        "2"
+      ],
+      "Hic manes celebrat patrios. una hospes Acestes."
+    ],
+    [
+      [
+        "5",
+        "3"
+      ],
+      "Ludos ad tumulum faciunt, certamina ponunt."
+    ],
+    [
+      [
+        "5",
+        "4"
+      ],
+      "Prodigium est cunctis ardens adlapsa sagitta."
+    ],
+    [
+      [
+        "5",
+        "5"
+      ],
+      "Iris tum Beroen habitu mentita senili"
+    ],
+    [
+      [
+        "5",
+        "6"
+      ],
+      "Incendit naves, subitus quas vindicat imber."
+    ],
+    [
+      [
+        "5",
+        "7"
+      ],
+      "In somnis pater Anchises, quae bella gerenda"
+    ],
+    [
+      [
+        "5",
+        "8"
+      ],
+      "Quoque duce ad Manes possit descendere, monstrat."
+    ],
+    [
+      [
+        "5",
+        "9"
+      ],
+      "Transcribit matres urbi populumque volentem"
+    ],
+    [
+      [
+        "5",
+        "10"
+      ],
+      "Et placidum Aeneas Palinurum quaerit in undis."
+    ],
+    [
+      [
+        "6",
+        "1"
+      ],
+      "Cumas deinde venit. fert hinc responsa Sibyllae."
+    ],
+    [
+      [
+        "6",
+        "2"
+      ],
+      "Misenum sepelit; mons servat nomen humati."
+    ],
+    [
+      [
+        "6",
+        "3"
+      ],
+      "Ramum etiam divum placato numine portat."
+    ],
+    [
+      [
+        "6",
+        "4"
+      ],
+      "At vates longaeva una descendit Avernum."
+    ],
+    [
+      [
+        "6",
+        "5"
+      ],
+      "Agnoscit Palinurum et ibi solatur Elissam"
+    ],
+    [
+      [
+        "6",
+        "6"
+      ],
+      "Deiphobumque videt lacerum crudeliter ora."
+    ],
+    [
+      [
+        "6",
+        "7"
+      ],
+      "Vmbrarum poenas audit narrante Sibylla."
+    ],
+    [
+      [
+        "6",
+        "8"
+      ],
+      "Convenit Anchisen penitus convalle virenti"
+    ],
+    [
+      [
+        "6",
+        "9"
+      ],
+      "Agnoscitque suam prolem monstrante parente."
+    ],
+    [
+      [
+        "6",
+        "10"
+      ],
+      "Haec ubi percepit, graditur classemque revisit."
+    ],
+    [
+      [
+        "7",
+        "1"
+      ],
+      "Hic quoque Caietam sepelit, tum deinde profectus"
+    ],
+    [
+      [
+        "7",
+        "2"
+      ],
+      "Laurentum venit: hanc verbis cognoscit Iuli"
+    ],
+    [
+      [
+        "7",
+        "3"
+      ],
+      "Fatalem terram: 'mensis en vescimur' inquit."
+    ],
+    [
+      [
+        "7",
+        "4"
+      ],
+      "Centum oratores pacem veniamque petentes"
+    ],
+    [
+      [
+        "7",
+        "5"
+      ],
+      "Ad regem mittit Latii tum forte Latinum,"
+    ],
+    [
+      [
+        "7",
+        "6"
+      ],
+      "Qui cum pace etiam natae conubia pactus."
+    ],
+    [
+      [
+        "7",
+        "7"
+      ],
+      "Hos furia Allecto Iunonis dissipat ira:"
+    ],
+    [
+      [
+        "7",
+        "8"
+      ],
+      "Concurrunt dictis, quamvis pia fata repugnent."
+    ],
+    [
+      [
+        "7",
+        "9"
+      ],
+      "Belli causa fuit violatus vulnere cervus."
+    ],
+    [
+      [
+        "7",
+        "10"
+      ],
+      "Tum gentes sociae arma parant, fremit arma iuventus."
+    ],
+    [
+      [
+        "8",
+        "1"
+      ],
+      "Dat belli signum Laurenti Turnus ab arce,"
+    ],
+    [
+      [
+        "8",
+        "2"
+      ],
+      "Mittitur et magni Venulus Diomedis ad urbem,"
+    ],
+    [
+      [
+        "8",
+        "3"
+      ],
+      "Qui petat auxilium et doceat, quae causa petendi."
+    ],
+    [
+      [
+        "8",
+        "4"
+      ],
+      "Aeneas divum monitu adit Arcada regem,"
+    ],
+    [
+      [
+        "8",
+        "5"
+      ],
+      "Euandrum Arcadia profugum nova regna tenentem."
+    ],
+    [
+      [
+        "8",
+        "6"
+      ],
+      "Accipit auxilium: huic natum et socia agmina iungit"
+    ],
+    [
+      [
+        "8",
+        "7"
+      ],
+      "Euander. Pallas fatis comes ibat iniquis."
+    ],
+    [
+      [
+        "8",
+        "8"
+      ],
+      "Iamque habilis bello et maternis laetus in armis"
+    ],
+    [
+      [
+        "8",
+        "9"
+      ],
+      "Fataque fortunasque ducum casusque suorum"
+    ],
+    [
+      [
+        "8",
+        "10"
+      ],
+      "Sortitus clipeo divina intentus in arte est."
+    ],
+    [
+      [
+        "9",
+        "1"
+      ],
+      "Atque ea diversa penitus dum parte geruntur,"
+    ],
+    [
+      [
+        "9",
+        "2"
+      ],
+      "Iunonis monitu Turnus festinat in hostem."
+    ],
+    [
+      [
+        "9",
+        "3"
+      ],
+      "Teucrorum naves Rutulis iaculantibus ignem"
+    ],
+    [
+      [
+        "9",
+        "4"
+      ],
+      "Nympharum in speciem divino numine versae."
+    ],
+    [
+      [
+        "9",
+        "5"
+      ],
+      "Euryali et Nisi coeptis fuit exitus impar."
+    ],
+    [
+      [
+        "9",
+        "6"
+      ],
+      "Pugnatur: castra Aeneadae vallumque tuentur."
+    ],
+    [
+      [
+        "9",
+        "7"
+      ],
+      "Audacem Remulum dat leto pulcher Iulus."
+    ],
+    [
+      [
+        "9",
+        "8"
+      ],
+      "Fit via vi. Turnus Bitian et Pandaron altum"
+    ],
+    [
+      [
+        "9",
+        "9"
+      ],
+      "Deicit et totis victor dat funera castris,"
+    ],
+    [
+      [
+        "9",
+        "10"
+      ],
+      "Iamque fatigatus recipit se in castra suorum."
+    ],
+    [
+      [
+        "10",
+        "1"
+      ],
+      "Concilium divis hominum de rebus habetur."
+    ],
+    [
+      [
+        "10",
+        "2"
+      ],
+      "Interea Rutuli portis circum omnibus instant."
+    ],
+    [
+      [
+        "10",
+        "3"
+      ],
+      "Advenit Aeneas multis cum milibus heros."
+    ],
+    [
+      [
+        "10",
+        "4"
+      ],
+      "Mars vocat et totis in pugnam viribus itur."
+    ],
+    [
+      [
+        "10",
+        "5"
+      ],
+      "Interimit Pallanta potens in proelia Turnus"
+    ],
+    [
+      [
+        "10",
+        "6"
+      ],
+      "Caedunturque duces, cadit et sine nomine vulgus."
+    ],
+    [
+      [
+        "10",
+        "7"
+      ],
+      "Subtrahitur pugnae Iunonis numine Turnus."
+    ],
+    [
+      [
+        "10",
+        "8"
+      ],
+      "†Aeneas perstat Mezenti caede piata†"
+    ],
+    [
+      [
+        "10",
+        "9"
+      ],
+      "Et Lausum invicta perimit per vulnera dextra."
+    ],
+    [
+      [
+        "10",
+        "10"
+      ],
+      "Mox ultor nati Mezentius occidit ipse."
+    ],
+    [
+      [
+        "11",
+        "1"
+      ],
+      "Constituit Marti spoliorum ex hoste tropaeum"
+    ],
+    [
+      [
+        "11",
+        "2"
+      ],
+      "Exanimumque patri natum Pallanta remittit."
+    ],
+    [
+      [
+        "11",
+        "3"
+      ],
+      "Iura sepulturae tribuit tempusque Latinis."
+    ],
+    [
+      [
+        "11",
+        "4"
+      ],
+      "Euander patrios adfectus edit in urbe."
+    ],
+    [
+      [
+        "11",
+        "5"
+      ],
+      "Corpora caesa virum passim digesta cremantur."
+    ],
+    [
+      [
+        "11",
+        "6"
+      ],
+      "Legati referunt, Diomeden arma negasse."
+    ],
+    [
+      [
+        "11",
+        "7"
+      ],
+      "Drances et Turnus leges aequante Latino"
+    ],
+    [
+      [
+        "11",
+        "8"
+      ],
+      "Concurrunt dictis. Aeneas imminet urbi."
+    ],
+    [
+      [
+        "11",
+        "9"
+      ],
+      "Pugnatur. vincunt Troes. cadit icta Camilla."
+    ],
+    [
+      [
+        "11",
+        "10"
+      ],
+      "Deinde duces castris, donec cessere, minantur."
+    ],
+    [
+      [
+        "12",
+        "1"
+      ],
+      "Turnus iam fractis adverso Marte Latinis"
+    ],
+    [
+      [
+        "12",
+        "2"
+      ],
+      "Semet in arma parat pacem cupiente Latino."
+    ],
+    [
+      [
+        "12",
+        "3"
+      ],
+      "Foedus percutitur, passuros omnia victos."
+    ],
+    [
+      [
+        "12",
+        "4"
+      ],
+      "Hoc Turni Iuturna soror confundit et ambos"
+    ],
+    [
+      [
+        "12",
+        "5"
+      ],
+      "In pugnam populos agit ementita Camertem."
+    ],
+    [
+      [
+        "12",
+        "6"
+      ],
+      "Aenean volucri tardatum membra sagitta"
+    ],
+    [
+      [
+        "12",
+        "7"
+      ],
+      "Anxia pro nato servavit cura parentis."
+    ],
+    [
+      [
+        "12",
+        "8"
+      ],
+      "Vrbs capitur. vitam laqueo sibi finit Amata."
+    ],
+    [
+      [
+        "12",
+        "9"
+      ],
+      "Aeneas Turnum campo congressus utrimque"
+    ],
+    [
+      [
+        "12",
+        "10"
+      ],
+      "Circumfusa acie vita spoliavit et armis."
+    ]
+  ]
+}

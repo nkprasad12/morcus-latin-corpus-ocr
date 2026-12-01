@@ -1,0 +1,16 @@
+<head>2</head>
+<head>OVIDII NASONIS</head>
+<head>Argumenta Bucolicon et Georgicon.</head>
+Qualis bucolicis, quantus tellure domanda,
+Vitibus arboribusque, satis pecorique apibusque
+Aeneadum fuerit vates, tetrasticha dicent.
+Contineat quae quisque liber, lege carmina nostra.
+<head>Bucolica.</head>
+Tityrus agresti modulatus carmine ruris,
+Formosum per quod Corydon dilexit Alexin,
+Silenumque senem sertisque meroque ligavit,
+Pastorumque melos facili deduxit avena.
+<head>[Georgica.]</head>
+<head>I</head>
+Quid faciat laetas segetes, quae sidera servet
+Agricola, ut facilem terram proscindat aratro,

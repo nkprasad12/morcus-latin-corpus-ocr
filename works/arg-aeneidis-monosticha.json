@@ -1,0 +1,166 @@
+{
+  "workId": "ocr-arg-aeneidis-monosticha",
+  "phiId": "LAT3211.002",
+  "author": "Pseudo-Ovid",
+  "title": "Argumenta Aeneidis, Monosticha",
+  "subtitle": "Riese AL 1.Ia–XIIa (book-opening monostichs)",
+  "language": "la",
+  "meter": "dactylic_hexameter",
+  "edition": {
+    "editor": "Alexander Riese",
+    "title": "Anthologia Latina, Part I, Fasc. 1: Carmina in codicibus scripta (2nd ed.)",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1894,
+    "pages": "8-15",
+    "sourceUrl": "https://archive.org/details/anthologialatin01lommgoog",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-12-01",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.48,
+    "disputes": 1,
+    "agreedQaSampleSize": 25,
+    "pageCoverage": "11/11 (100%)"
+  },
+  "textParts": [
+    "book"
+  ],
+  "sectionHeadings": {
+    "1": {
+      "title": "I a",
+      "rieseRef": "AL 1.Ia",
+      "startPage": "p008"
+    },
+    "2": {
+      "title": "II a",
+      "rieseRef": "AL 1.IIa",
+      "startPage": "p009"
+    },
+    "3": {
+      "title": "III a",
+      "rieseRef": "AL 1.IIIa",
+      "startPage": "p009"
+    },
+    "4": {
+      "title": "IV a",
+      "rieseRef": "AL 1.IVa",
+      "startPage": "p010"
+    },
+    "5": {
+      "title": "V a",
+      "rieseRef": "AL 1.Va",
+      "startPage": "p011"
+    },
+    "6": {
+      "title": "VI a",
+      "rieseRef": "AL 1.VIa",
+      "startPage": "p011"
+    },
+    "7": {
+      "title": "VII a",
+      "rieseRef": "AL 1.VIIa",
+      "startPage": "p012"
+    },
+    "8": {
+      "title": "VIII a",
+      "rieseRef": "AL 1.VIIIa",
+      "startPage": "p013"
+    },
+    "9": {
+      "title": "IX a",
+      "rieseRef": "AL 1.IXa",
+      "startPage": "p013"
+    },
+    "10": {
+      "title": "X a",
+      "rieseRef": "AL 1.Xa",
+      "startPage": "p014"
+    },
+    "11": {
+      "title": "XI a",
+      "rieseRef": "AL 1.XIa",
+      "startPage": "p014"
+    },
+    "12": {
+      "title": "XII a",
+      "rieseRef": "AL 1.XIIa",
+      "startPage": "p015"
+    }
+  },
+  "rows": [
+    [
+      [
+        "1"
+      ],
+      "Aeneas primo Libyes adpellitur oris. —"
+    ],
+    [
+      [
+        "2"
+      ],
+      "Funera Dardaniae narrat fletusque secundo."
+    ],
+    [
+      [
+        "3"
+      ],
+      "Tertius errores pelagi terraeque requirit."
+    ],
+    [
+      [
+        "4"
+      ],
+      "Vritur in quarto Dido flammasque fatetur."
+    ],
+    [
+      [
+        "5"
+      ],
+      "Quintus habet ludos et classem corripit ignis."
+    ],
+    [
+      [
+        "6"
+      ],
+      "Quaeruntur sexto Manes et Tartara Ditis."
+    ],
+    [
+      [
+        "7"
+      ],
+      "Septimus Aeneam reddit fatalibus arvis."
+    ],
+    [
+      [
+        "8"
+      ],
+      "Praeparat octavo bellum [et] quos mittat in hostis."
+    ],
+    [
+      [
+        "9"
+      ],
+      "Nonus habet pugnas nec adest dux ipse tumultu."
+    ],
+    [
+      [
+        "10"
+      ],
+      "Occidit Aeneae decimo Mezentius ira."
+    ],
+    [
+      [
+        "11"
+      ],
+      "Vndecimo victa est non aequo Marte Camilla."
+    ],
+    [
+      [
+        "12"
+      ],
+      "Duodecimo Turnus divinis occidit armis."
+    ]
+  ]
+}

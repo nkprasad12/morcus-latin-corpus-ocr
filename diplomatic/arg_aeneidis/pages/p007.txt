@@ -1,0 +1,10 @@
+<head>CARMINA</head>
+<head>CODICIS VERGILIANI VATICANI 3867.</head>
+<head>1</head>
+<head>OVIDII NASONIS</head>
+<head>Argumenta Aeneidis.</head>
+<head>Praefatio.</head>
+Vergilius magno quantum concessit Homero,
+Tantum ego Vergilio 'Naso poeta meo'.
+Nec me praelatum cupio tibi ferre, poeta:
+Ingenio si te subsequor, hoc satis est.
