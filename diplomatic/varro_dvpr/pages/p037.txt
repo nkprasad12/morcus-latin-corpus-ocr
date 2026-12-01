@@ -12,4 +12,4 @@ referta.
 <p/> 4. Quod Curio cum id fecisset dicebat amicis, ut illi renuntiaretur,
 se obstringillaturum, ne triumphus decerneretur aut ne iterum fieret consul.
 <p/> 5. Neque id caeci consules fecissent, qui mandata arcana T. Ampio
-dedissent, nt discedentem Gn. Magnum —.
+dedissent, <sic corr="ut">nt</sic> discedentem Gn. Magnum —.

@@ -1,4 +1,4 @@
-<p/> 25. Aut aliqua ex argentaria trutina ant lingua pensum prae se
+<p/> 25. Aut aliqua ex argentaria trutina <sic corr="aut">ant</sic> lingua pensum prae se
 omnes ferent.
 <head>LIBER III.</head>
 <p/> 1. Asconius in Cicer. orat. in Pison. 22, 52 ed. Baiter. p. 13: Varro

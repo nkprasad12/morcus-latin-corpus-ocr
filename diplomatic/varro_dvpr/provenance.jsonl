@@ -189,7 +189,7 @@
 {"page": "p033", "line_idx": 10, "tier": "AGREE", "source": "AGREE", "final": "ac lacertis erant apertis, nec capitia habebant."}
 {"page": "p033", "line_idx": 11, "tier": "AGREE", "source": "AGREE", "final": "<p/> 24. Nihilo magis propter argenti facti multitudinem manserat in cu-"}
 {"page": "p033", "line_idx": 12, "tier": "AGREE", "source": "AGREE", "final": "ria, quod propter censorum severitatem nihil luxuriosum habere licebat."}
-{"page": "p034", "line_idx": 1, "tier": "AGREE", "source": "AGREE", "final": "<p/> 25. Aut aliqua ex argentaria trutina ant lingua pensum prae se"}
+{"page": "p034", "line_idx": 1, "tier": "AGREE", "source": "HUMAN_OVERRIDE", "final": "<p/> 25. Aut aliqua ex argentaria trutina <sic corr=\"aut\">ant</sic> lingua pensum prae se"}
 {"page": "p034", "line_idx": 2, "tier": "AGREE", "source": "AGREE", "final": "omnes ferent."}
 {"page": "p034", "line_idx": 3, "tier": "AGREE", "source": "AGREE", "final": "<head>LIBER III.</head>"}
 {"page": "p034", "line_idx": 4, "tier": "AGREE", "source": "AGREE", "final": "<p/> 1. Asconius in Cicer. orat. in Pison. 22, 52 ed. Baiter. p. 13: Varro"}
@@ -231,7 +231,7 @@
 {"page": "p036", "line_idx": 8, "tier": "AGREE", "source": "AGREE", "final": "luri et Cereri; aliter familia pura non est."}
 {"page": "p036", "line_idx": 9, "tier": "AGREE", "source": "AGREE", "final": "<p/> 19. Ut dum supra terram esset, ricinis lugerent, funere ipso ut pul-"}
 {"page": "p036", "line_idx": 10, "tier": "AGREE", "source": "AGREE", "final": "lis pallis amictae."}
-{"page": "p036", "line_idx": 11, "tier": "AGREE", "source": "AGREE", "final": "<p/> 20. Proqinquae adulescentulae etiam anthracinis proxumae amiculo"}
+{"page": "p036", "line_idx": 11, "tier": "AGREE", "source": "HUMAN_OVERRIDE", "final": "<p/> 20. <sic corr=\"Propinquae\">Proqinquae</sic> adulescentulae etiam anthracinis proxumae amiculo"}
 {"page": "p036", "line_idx": 12, "tier": "AGREE", "source": "AGREE", "final": "nigello capillo dimisso sequerentur luctum."}
 {"page": "p036", "line_idx": 13, "tier": "AGREE", "source": "AGREE", "final": "<p/> 21. Quod ex hereditate Attalica aulaea, clamides, plagae aureae."}
 {"page": "p037", "line_idx": 1, "tier": "AGREE", "source": "AGREE", "final": "<p/> 22. Ad Sybaritanam praedam, in qua sunt tripodes, creterrae, anan-"}
@@ -248,7 +248,7 @@
 {"page": "p037", "line_idx": 12, "tier": "AGREE", "source": "AGREE", "final": "<p/> 4. Quod Curio cum id fecisset dicebat amicis, ut illi renuntiaretur,"}
 {"page": "p037", "line_idx": 13, "tier": "AGREE", "source": "AGREE", "final": "se obstringillaturum, ne triumphus decerneretur aut ne iterum fieret consul."}
 {"page": "p037", "line_idx": 14, "tier": "AGREE", "source": "AGREE", "final": "<p/> 5. Neque id caeci consules fecissent, qui mandata arcana T. Ampio"}
-{"page": "p037", "line_idx": 15, "tier": "S4_COSMETIC", "source": "S4_AUTO_O", "final": "dedissent, nt discedentem Gn. Magnum —.", "H": "dedissent, nt discedentem Gn. Magnum — .", "O": "dedissent, nt discedentem Gn. Magnum —."}
+{"page": "p037", "line_idx": 15, "tier": "S4_COSMETIC", "source": "HUMAN_OVERRIDE", "adj_source": "S4_AUTO_O", "final": "dedissent, <sic corr=\"ut\">nt</sic> discedentem Gn. Magnum —.", "H": "dedissent, nt discedentem Gn. Magnum — .", "O": "dedissent, nt discedentem Gn. Magnum —."}
 {"page": "p038", "line_idx": 1, "tier": "AGREE", "source": "AGREE", "final": "<p/> 6. Caesar reversionem fecit, ne post occipitium in Hispania exercitus"}
 {"page": "p038", "line_idx": 2, "tier": "AGREE", "source": "AGREE", "final": "qui erant relinqueret; quo se coniceret Pompeius, ut ancipiti urgeretur bello."}
 {"page": "p038", "line_idx": 3, "tier": "AGREE", "source": "AGREE", "final": "<p/> 7. Itaque multis civibus ex utraque parte sauciis, multis occisis fugatur."}

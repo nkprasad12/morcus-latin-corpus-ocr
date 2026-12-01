@@ -8,6 +8,6 @@ Tiberi navis codicarias appellamus.
 luri et Cereri; aliter familia pura non est.
 <p/> 19. Ut dum supra terram esset, ricinis lugerent, funere ipso ut pul-
 lis pallis amictae.
-<p/> 20. Proqinquae adulescentulae etiam anthracinis proxumae amiculo
+<p/> 20. <sic corr="Propinquae">Proqinquae</sic> adulescentulae etiam anthracinis proxumae amiculo
 nigello capillo dimisso sequerentur luctum.
 <p/> 21. Quod ex hereditate Attalica aulaea, clamides, plagae aureae.

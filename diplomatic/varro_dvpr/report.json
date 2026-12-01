@@ -219,10 +219,55 @@
   "status": "human-reviewed",
   "reviewed_at": "2026-12-01",
   "phi_edition_note": "PHI LAT0684.007 uses Benedetto Riposati's 1972 edition (1,993 words, 327 lines) with Riposati's numbering; this public-domain digitization follows Hermann Kettner's 1863 edition (pp. 21-42; Books I-IV: 122 fragment rows including 34a-e).",
+  "sic": [
+    {
+      "ref": [
+        "2",
+        "9"
+      ],
+      "page": "p031",
+      "line_idx": 7,
+      "printed": "uisque",
+      "corr": "quisque",
+      "source": "FLAG p011-01"
+    },
+    {
+      "ref": [
+        "2",
+        "25"
+      ],
+      "page": "p034",
+      "line_idx": 1,
+      "printed": "ant",
+      "corr": "aut",
+      "source": "print error"
+    },
+    {
+      "ref": [
+        "3",
+        "20"
+      ],
+      "page": "p036",
+      "line_idx": 11,
+      "printed": "Proqinquae",
+      "corr": "Propinquae",
+      "source": "print error"
+    },
+    {
+      "ref": [
+        "4",
+        "5"
+      ],
+      "page": "p037",
+      "line_idx": 15,
+      "printed": "nt",
+      "corr": "ut",
+      "source": "print error"
+    }
+  ],
   "todo": [
     "Italics are not transcribed (plain-text diplomatic prompt omitted italics; deferred to a later pass).",
     "Page layout, exact line coordinates, and apparatus regions below the horizontal rules (pp. 21-39) are recoverable from the committed Tesseract TSVs (diplomatic/varro_dvpr/tesseract/) and page_geometry.jsonl without re-OCR.",
-    "Five witness-report fragments (1.23, 1.25, 1.28, 1.29, 3.1, tagged {\"prose\": true}) retain the quoting author's citation prefix (e.g., Nonius p. 531, 10:) and Kettner's inline quotations verbatim; a later pass may split citation prefixes from Varro's text.",
-    "Kettner's 1863 print has minor typographical anomalies preserved verbatim on agreed lines (e.g., 1.48, comma after numeral; 2.25 ant for aut; 3.20 Proqinquae; 4.5 nt for ut) that can be annotated with <sic> in a later pass; 2.9 uisque (missing q in print) is already tagged <sic corr=\"quisque\">uisque</sic>."
+    "Five witness-report fragments (1.23, 1.25, 1.28, 1.29, 3.1, tagged {\"prose\": true}) retain the quoting author's citation prefix (e.g., Nonius p. 531, 10:) and Kettner's inline quotations verbatim; a later pass may split citation prefixes from Varro's text."
   ]
 }
