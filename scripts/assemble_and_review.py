@@ -510,6 +510,19 @@ def main() -> None:
     title_str = sys.argv[4] if len(sys.argv) > 4 else f"{WORK_TAG} — Human Review &amp; QA"
     source_label = sys.argv[5] if len(sys.argv) > 5 else "Blind Dual-Pass VLM OCR → Crop Adjudication"
     export_slug = sys.argv[6] if len(sys.argv) > 6 else WORK_TAG
+    page_base = ""
+    if pages:
+        p0 = Path(pages[0]["path"])
+        for parent in p0.parents:
+            if parent.name == "pages" and parent.parent.name == "data":
+                run_name = parent.parent.parent.name
+                if re.fullmatch(r"[a-z0-9_-]+", run_name):
+                    rel = p0.parent.relative_to(parent).as_posix()
+                    if rel == ".":
+                        page_base = f"/pages/{run_name}/"
+                    elif re.fullmatch(r"[a-z0-9_]+", rel):
+                        page_base = f"/pages/{run_name}/{rel}/"
+                break
 
     html_doc = f"""<!DOCTYPE html>
 <html lang="en">
@@ -532,6 +545,7 @@ def main() -> None:
       --rv-warn: #d97706;
       --rv-indigo: #4f46e5;
       --rv-custom: #7c3aed;
+      --rv-badcrop: #e11d48;
     }}
     @media (prefers-color-scheme: dark) {{
       :root {{
@@ -547,6 +561,7 @@ def main() -> None:
         --rv-warn: #f59e0b;
         --rv-indigo: #6366f1;
         --rv-custom: #a78bfa;
+        --rv-badcrop: #f43f5e;
       }}
     }}
     body {{ background: var(--rv-bg); color: var(--rv-fg); }}
@@ -576,6 +591,7 @@ def main() -> None:
     .review-card[data-status="H"] {{ border-left-color: var(--rv-primary); }}
     .review-card[data-status="O"] {{ border-left-color: var(--rv-indigo); }}
     .review-card[data-status="FLAG"] {{ border-left-color: var(--rv-warn); }}
+    .review-card[data-status="BAD_CROP"] {{ border-left-color: var(--rv-badcrop); }}
     .review-card[data-status="CUSTOM"] {{ border-left-color: var(--rv-custom); }}
 
     .card-btn {{
@@ -597,6 +613,7 @@ def main() -> None:
     .card-btn.active[data-act="H"] {{ background: var(--rv-primary) !important; }}
     .card-btn.active[data-act="O"] {{ background: var(--rv-indigo) !important; }}
     .card-btn.active[data-act="FLAG"] {{ background: var(--rv-warn) !important; }}
+    .card-btn.active[data-act="BAD_CROP"] {{ background: var(--rv-badcrop) !important; }}
 
     .status-pill {{
       display: inline-flex;
@@ -621,6 +638,9 @@ def main() -> None:
     }}
     .status-pill[data-status="FLAG"] {{
       color: #ffffff; background: var(--rv-warn); border-color: var(--rv-warn);
+    }}
+    .status-pill[data-status="BAD_CROP"] {{
+      color: #ffffff; background: var(--rv-badcrop); border-color: var(--rv-badcrop);
     }}
     .status-pill[data-status="CUSTOM"] {{
       color: #ffffff; background: var(--rv-custom); border-color: var(--rv-custom);
@@ -677,7 +697,7 @@ def main() -> None:
         </div>
       </div>
       <div class="text-xs text-[var(--muted-foreground)] bg-[var(--card)] border border-[var(--border)] rounded-lg px-3 py-2 space-y-1">
-        <div><strong class="text-[var(--foreground)]">Adjudicator picks:</strong> Pass A={counts['picked_H']}, Pass B={counts['picked_O']}, Own={counts['adj_OWN']}, Unsure={counts['adj_UNSURE']}, Auto-S4={counts['s4_auto']}. Use filters below or keys <code>1</code> (Accept Adjudicated), <code>2</code> (Pick Pass A), <code>3</code> (Pick Pass B), <code>u</code> (Flag/Unsure), <code>j</code>/<code>n</code>/<code>→</code> (Next), <code>k</code>/<code>p</code>/<code>←</code> (Prev), then Export JSON.</div>
+        <div><strong class="text-[var(--foreground)]">Adjudicator picks:</strong> Pass A={counts['picked_H']}, Pass B={counts['picked_O']}, Own={counts['adj_OWN']}, Unsure={counts['adj_UNSURE']}, Auto-S4={counts['s4_auto']}. Use filters below or keys <code>1</code> (Accept Adjudicated), <code>2</code> (Pick Pass A), <code>3</code> (Pick Pass B), <code>u</code> (Flag/Unsure), <code>c</code> (Bad crop), <code>j</code>/<code>n</code>/<code>→</code> (Next), <code>k</code>/<code>p</code>/<code>←</code> (Prev), then Export JSON.</div>
         <div><strong class="text-[var(--foreground)]">Morceus OOV tokens ({oov_report.get('oov_count', '?')}, mostly proper names &amp; rare technical/archaic Latin):</strong> {oov_list_html}</div>
       </div>
     </header>
@@ -736,6 +756,7 @@ def main() -> None:
     }})();
 
     const STORAGE_KEY = "morcus_ocr_{export_slug}_review_v2";
+    const PAGE_BASE = "{page_base}";
     let answers = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{{}}");
     const hasDisputes = CARDS.some(c => c.kind === "dispute");
     let currentFilter = hasDisputes ? "dispute" : "agreed_qa";
@@ -745,7 +766,8 @@ def main() -> None:
       ACCEPT: "1: Accept Final",
       H: "2: Use H",
       O: "3: Use O",
-      FLAG: "u: Flag / Edit",
+      FLAG: "u: Flag / Unsure",
+      BAD_CROP: "c: Bad crop",
     }};
 
     function statusMeta(ans) {{
@@ -754,7 +776,8 @@ def main() -> None:
         case "ACCEPT": return {{ status: "ACCEPT", label: "✓ Accepted Final" }};
         case "H": return {{ status: "H", label: "✓ Selected Pass A (H)" }};
         case "O": return {{ status: "O", label: "✓ Selected Pass B (O)" }};
-        case "FLAG": return {{ status: "FLAG", label: "⚑ Flagged for Edit" }};
+        case "FLAG": return {{ status: "FLAG", label: "⚑ Flagged / Unsure" }};
+        case "BAD_CROP": return {{ status: "BAD_CROP", label: "✂ Bad Crop" }};
         case "CUSTOM": return {{ status: "CUSTOM", label: "✎ Custom Override Saved" }};
         default: return {{ status: ans.action, label: "✓ " + ans.action }};
       }}
@@ -803,7 +826,7 @@ def main() -> None:
         const isActive = ans?.action === act;
         btn.classList.toggle("active", isActive);
         btn.setAttribute("aria-pressed", isActive ? "true" : "false");
-        const prefix = isActive ? (act === "FLAG" ? "⚑ " : "✓ ") : "";
+        const prefix = isActive ? (act === "FLAG" ? "⚑ " : act === "BAD_CROP" ? "✂ " : "✓ ") : "";
         btn.textContent = prefix + (BTN_LABELS[act] || act);
       }});
       const clearBtn = el.querySelector(".clear-btn");
@@ -854,6 +877,7 @@ def main() -> None:
             <div class="flex flex-wrap items-center gap-2">
               <span class="font-semibold">${{c.id}}</span>
               <span class="text-[var(--muted-foreground)]">${{c.page}} L${{c.line}}</span>
+              ${{PAGE_BASE ? `<a href="${{PAGE_BASE}}${{c.page}}.jpg#line=${{c.line}}" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="text-[var(--primary)] hover:underline">Full page ↗</a>` : ""}}
               <span class="${{badgeColor}} font-semibold">${{c.tier}}</span>
               <span class="status-pill">Unreviewed</span>
             </div>
@@ -876,40 +900,66 @@ def main() -> None:
               <button type="button" data-act="H" class="card-btn px-2.5 py-1 rounded border border-[var(--border)]">2: Use H</button>
               <button type="button" data-act="O" class="card-btn px-2.5 py-1 rounded border border-[var(--border)]">3: Use O</button>
             ` : ""}}
-            <button type="button" data-act="FLAG" class="card-btn px-2.5 py-1 rounded border border-[var(--border)]">u: Flag / Edit</button>
-            <input type="text" placeholder="Optional custom override line..." value="${{escapeHtml(ans?.custom || "")}}" class="flex-1 min-w-[200px] px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] mono text-xs" />
+            <button type="button" data-act="FLAG" class="card-btn px-2.5 py-1 rounded border border-[var(--border)]">u: Flag / Unsure</button>
+            <button type="button" data-act="BAD_CROP" class="card-btn px-2.5 py-1 rounded border border-[var(--border)]">c: Bad crop</button>
+            <input type="text" data-field="custom" placeholder="Exact replacement line (sets CUSTOM)..." value="${{escapeHtml(ans?.custom || "")}}" class="flex-1 min-w-[200px] px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] mono text-xs" />
             <button type="button" class="clear-btn" title="Clear selection" style="display:none">✕ Clear</button>
             <span class="saved-flash mono" aria-live="polite">Saved ✓</span>
           </div>
+          <div class="flex items-center gap-2 text-xs">
+            <span class="text-[var(--muted-foreground)] shrink-0">Note / Question:</span>
+            <input type="text" data-field="note" placeholder="Optional question or context for agent (e.g. crop clipped, check full page)..." value="${{escapeHtml(ans?.note || "")}}" class="flex-1 px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-xs" />
+          </div>
         `;
         el.addEventListener("click", () => setFocused(idx, false));
+        const customInp = el.querySelector('input[data-field="custom"]');
+        const noteInp = el.querySelector('input[data-field="note"]');
         el.querySelectorAll("button[data-act]").forEach(btn => {{
           btn.onclick = (e) => {{
             e.stopPropagation();
             setFocused(idx, false);
-            const inp = el.querySelector("input");
-            answers[c.id] = {{ action: btn.dataset.act, custom: inp.value }};
+            answers[c.id] = {{ action: btn.dataset.act, custom: customInp.value, note: noteInp.value }};
             save();
             syncCardUI(el, c.id, true);
+            if (btn.dataset.act === "FLAG" && !noteInp.value.trim()) {{
+              noteInp.focus();
+            }}
           }};
         }});
         el.querySelector(".clear-btn").onclick = (e) => {{
           e.stopPropagation();
           delete answers[c.id];
-          el.querySelector("input").value = "";
+          customInp.value = "";
+          noteInp.value = "";
           save();
           syncCardUI(el, c.id, true);
         }};
-        el.querySelector("input").addEventListener("change", (e) => {{
+        customInp.addEventListener("change", (e) => {{
           const val = e.target.value;
           if (val.trim()) {{
-            answers[c.id] = {{ action: "CUSTOM", custom: val }};
+            answers[c.id] = {{ action: "CUSTOM", custom: val, note: noteInp.value }};
           }} else if (answers[c.id]?.action === "CUSTOM") {{
-            delete answers[c.id];
+            if (noteInp.value.trim()) {{
+              answers[c.id] = {{ action: "FLAG", custom: "", note: noteInp.value }};
+            }} else {{
+              delete answers[c.id];
+            }}
           }}
           save();
           syncCardUI(el, c.id, true);
         }});
+        noteInp.addEventListener("input", (e) => {{
+          const noteVal = e.target.value;
+          const prev = answers[c.id];
+          if (noteVal.trim()) {{
+            answers[c.id] = {{ action: prev?.action || "FLAG", custom: customInp.value, note: noteVal }};
+          }} else if (prev) {{
+            answers[c.id] = {{ action: prev.action, custom: customInp.value, note: "" }};
+          }}
+          save();
+          syncCardUI(el, c.id, false);
+        }});
+        noteInp.addEventListener("change", () => syncCardUI(el, c.id, true));
         syncCardUI(el, c.id, false);
         root.appendChild(el);
       }});
@@ -929,7 +979,16 @@ def main() -> None:
     }});
 
     document.addEventListener("keydown", (e) => {{
-      if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA" || e.target.isContentEditable)) return;
+      const t = e.target;
+      const inField = t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable);
+      if (inField) {{
+        // Esc leaves the text field so keyboard navigation resumes immediately.
+        if (e.key === "Escape") {{
+          e.preventDefault();
+          t.blur();
+        }}
+        return;
+      }}
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const cards = document.querySelectorAll("#cards article.review-card");
       if (!cards.length) return;
@@ -939,8 +998,8 @@ def main() -> None:
       }} else if (e.key === "k" || e.key === "p" || e.key === "ArrowLeft") {{
         e.preventDefault();
         setFocused(focusedIdx - 1, true);
-      }} else if (e.key === "1" || e.key === "2" || e.key === "3" || e.key === "u") {{
-        const actMap = {{ "1": "ACCEPT", "2": "H", "3": "O", "u": "FLAG" }};
+      }} else if (e.key === "1" || e.key === "2" || e.key === "3" || e.key === "u" || e.key === "c") {{
+        const actMap = {{ "1": "ACCEPT", "2": "H", "3": "O", "u": "FLAG", "c": "BAD_CROP" }};
         const act = actMap[e.key];
         const cardEl = cards[focusedIdx];
         const btn = cardEl?.querySelector(`button[data-act="${{act}}"]`);
