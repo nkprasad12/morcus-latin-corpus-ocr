@@ -1,0 +1,368 @@
+{
+  "workId": "ocr-apuleius-de-platone",
+  "phiId": "LAT1212.009",
+  "author": "Apuleius Madaurensis",
+  "title": "De Platone et Eius Dogmate",
+  "language": "la",
+  "meter": "prose",
+  "edition": {
+    "editor": "Paul Thomas",
+    "title": "Apulei Platonici Madaurensis Opera quae supersunt, Vol. III: De philosophia libri",
+    "publisher": "B. G. Teubner (Leipzig)",
+    "year": 1908,
+    "pages": "82-134",
+    "oudendorpPages": "180-263",
+    "sourceUrl": "https://archive.org/details/dephilosophiali00apulgoog",
+    "publicDomain": true
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-12-01",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.57,
+    "disputes": 5,
+    "agreedQaSampleSize": 53,
+    "humanFlagsResolved": 3,
+    "pageCoverage": "53/53 (100%)"
+  },
+  "textParts": [
+    "book",
+    "chapter"
+  ],
+  "sectionHeadings": {
+    "1": {
+      "title": "Liber I",
+      "startPage": "p082",
+      "oudendorpRange": "180-218"
+    },
+    "2": {
+      "title": "Liber II",
+      "startPage": "p103",
+      "oudendorpRange": "219-263"
+    }
+  },
+  "rows": [
+    [
+      [
+        "1",
+        "1"
+      ],
+      "Platoni habitudo corporis cognomentum dedit, namque Aristocles prius est nominatus. ei Ariston fuisse pater dictus est; ceterum Perictione, Glauci filia, mater fuit; et de utroque nobilitas satis clara. nam Ariston pater per Codrum ab ipso Neptuno originem duxit, a Solone sapientissimo, qui legum Atticarum fundator fuit, maternus derivatus est sanguis. sunt qui Platonem augustiore conceptu prosatum dicant, cum quidem Apollinis figuratio Perictionae se miscuisset. mense etiam, qui apud Atticos Thargelion dicitur, natus est, die, qua apud Delum Latona fertur Apollinem Dianamque peperisse. pridie Socraten genitum accepimus. somnium etiam Socratis scitum ferunt. nam vidisse sibi visus est cygni pullum ex altari, quod in Academia Cupidini consecratum est, evolasse et in eius gremio resedisse et postea olorem illum pinnis caelum petisse canore musico auditus hominum deorumque mulcentem. cum hoc Socrates in conventu amicorum referret, Ariston Platonem puerum oblaturus Socrati magistro commodum prosequebatur. quem ubi adspexit ille ingeniumque intimum de exteriore conspicatus est facie: 'hic ille erat, amici' inquit 'de Academia Cupidinis cygnus'."
+    ],
+    [
+      [
+        "1",
+        "2"
+      ],
+      "Talis igitur ac de talibus Plato non solum heroum virtutibus praestitit, verum etiam aequiperavit divum potestatibus. nam Speusippus domesticis documentis instructus et pueri eius acre in perci⟨pi⟩endo ingenium et admirandae verecundiae indolem laudat et pubescentis primitias labore atque amore studendi inbutas refert et in viro harum incrementa virtutum et ceterarum convenisse testatur. ex isdem genitoribus Glaucus et Adimantus ei fratres fuerunt. doctores habuit in prima litteratura Dionysium, at in palaestra Aristonem Argis oriundum tantosque progressus exercitatio ei contulit, ut Pythia et Isthmia de lucta[ta] certaverit. picturae non aspernatus artem tragoediis et dithyrambis se utilem finxit. iamque carminum confidentia elatus certatorem se profiteri cupiebat, ni Socrates humilitatem cupidinis ex eius mentibus expulisset et verae laudis gloriam in eius animum inserere curasset. et antea quidem Heracliti secta fuerat inbutus. verum cum se Socrati dedisset, non solum ingenio atque doctrina Socraticos ceteros vicit, verum etiam labore et elegantia inlustravit sapientiam ab eo sibi traditam: labore, quo adserere eam nisus est, elegantia, per quam venustate et maiestate verborum ei plurimum adhibuit dignitatis."
+    ],
+    [
+      [
+        "1",
+        "3"
+      ],
+      "sed posteaquam Socrates homines reliquit, quaesivit, unde proficeret, et ad Pythagorae disciplinam se contulit. quam etsi ratione diligenti et magnifica instructam videbat, rerum tamen continentiam et castitatem magis cupiebat imitari et, quod Pythagoreorum ingenium adiutum disciplinis aliis sentiebat, ad Theodorum Cyrenas, ut geometriam disceret, est profectus et astrologiam adusque Aegyptum ivit petitum, ut inde prophetarum etiam ritus addisceret. et ad Italiam iterum venit et Pythagoreos Eury[ta]tum Tarentinum et seniorem Archytam sectatus est. atque ad Indos et Magos intendisset animum, nisi tunc eum bella vetuissent † caletica. quapropter inventa Parmenidae ac Zenonis studiosius exsecutus ita omnibus, quae admirationi sunt singula, suos libros explevit, ut primus tripertitam philosophiam copularet sibique invicem necessarias partes nec pugnare inter se tantummodo sed etiam mutuis adiuvare auxiliis ostenderet. nam quamvis de diversis officinis haec ei essent philosophiae membra suscepta, naturalis a Pythagoreis, [dialectica] rationalis *** atque moralis ex ipso Socratis fonte, unum tamen ex omnibus et quasi proprii partus corpus effecit et, cum principes harum familiarum inpolitas sententias et inchoatas auditoribus tradidissent, eas hic cum ratione limando tum ad orationis augustae honestissimam speciem induendo perfectas atque etiam admirabiles fecit."
+    ],
+    [
+      [
+        "1",
+        "4"
+      ],
+      "Multi auditorum eius utriusque sexus in philosophia floruerunt. patrimonium in hortulo, qui Academiae iunctus fuit, et in duobus ministris et in patera, qua diis supplicabat, reliquit; auri tantum, quantum puer nobilitatis insigne in auricula gestavit. ceterum tres ad Siciliam adventus mali quidem carpunt diversis opinionibus disserentes. sed ille primo historiae gratia, ut naturam Aetnae et incendia concavi montis intellegeret, secundo petitu Dionysi, ut Syracusanis adsisteret, est profectus, et ut municipales leges eius provinciae disceret; tertius eius adventus fugientem Dionem inpetrata a Dionysio venia patriae suae reddidit. quae autem consulta, quae δόγματα Graece licet dici, ad utilitatem hominum vivendique et intellegendi ac loquendi rationem extulerit, hinc ordiemur. nam quoniam tres partes philosophiae congruere inter se primus obtinuit, nos quoque separatim dicemus de singulis a naturali philosophia facientes exordium."
+    ],
+    [
+      [
+        "1",
+        "5"
+      ],
+      "Initia rerum tria esse arbitratur Plato: deum et materiam rerumque formas, quas ἰδέας idem vocat, inabsolutas, informes, nulla specie nec qualitatis significatione distinctas. sed haec de deo sentit, quod sit incorporeus. is unus, ait, ἀπερίμετρος *** genitor rerumque omnium † extortor, beatus et beatificus, optimus, nihil indigens, ipse conferens cuncta. quem quidem caelestem pronuntiat, indictum, innominabilem et, ut ait ipse, ἀόρατον, ἀδάμαστον, cuius naturam invenire difficile est, si inventa sit, in multos eam enuntiari non posse. Platonis haec verba sunt: θεὸν εὑρεῖν τε ἔργον εὑρόντα τε εἰς πολλοὺς ἐκφέρειν ἀδύνατον. materiam vero inprocreabilem incorruptamque commemorat, non ignem neque aquam nec aliud de principiis et absolutis elementis esse, sed ex omnibus primam, figurarum capacem fictionique subiectam, adhuc rudem et figurationis qualitate viduatam deus artifex conformat universa⟨m⟩. infinitam vero idcirco, quod ei sit interminata magnitudo. nam quod infinitum est, indistinctam magnitudinis habet finem atque ideo, cum viduata sit fine, infinibilis recte videri potest. sed neque corpoream [sed] nec sane incorpoream concedit esse. ideo autem non putat corpus, quod omne corpus specie qualicumque non careat; sine corpore vero esse non potest dicere, quod nihil incorporale corpus exhibeat, sed vi et ratione sibi eam videri corpoream; atque ideo nec ⟨t⟩actu solo neque tamen sola opinione cogitationis intellegi. namque corpora propter insignem evidentiam sui simili iudicio cognosci; sed quae substantiam non habent corporum, ea cogitationibus videri. unde adulterata opinione ambiguam materiae huius intellegi qualitatem."
+    ],
+    [
+      [
+        "1",
+        "6"
+      ],
+      "ἰδέας vero, id est formas omnium, simplices et aeternas esse nec corporales tamen; esse autem ex his, quae deus sumpserit, exempla rerum, quae sunt eruntve, nec posse amplius quam singularum specierum singulas imagines in exemplaribus inveniri gignentiumque omnium ad instar cerae formas et figurationes ex illa exemplorum inpressione signari. οὐσίας, quas essentias dicimus, duas esse ait, per quas cuncta gignantur mundusque ipse; quarum una cogitatione sola concipitur, altera sensibus subici potest. sed illa, quae mentis oculis conprehenditur, semper et eodem modo et sui par ac similis invenitur, ut quae vere sit; at enim altera opinione sensibili et inrationabili aestimanda est, quam nasci et interire ait. et sicut superior vere esse memoratur, hanc non esse vere possumus dicere. et primae quidem substantiae vel essentiae primum deum esse et mentem formasque rerum et animam; secundae substantiae omnia, quae informantur quaeque gignuntur et quae ab substantiae superioris exemplo originem ducunt, quae mutari et converti possunt, labentia et ad instar fluminum profuga. adhuc illa, quam dixi, intellegendi substantia quoniam constanti nititur robore, etiam quae de ea disputantur, ratione stabili et fide plena sunt; at eius, quae veluti umbra et imago est superioris, rationes quoque et verba, quae de ea disputantur, inconstanti sunt disciplina."
+    ],
+    [
+      [
+        "1",
+        "7"
+      ],
+      "Initium omnium corporum materiam esse memoravit; hanc et signari inpressione formarum. hinc prima elementa esse progenita, ignem et aquam et terram et aëra. quae si elementa sunt, simplicia esse debent neque ad instar syllabarum nexu mutuo copulari, quod istis evenit, quarum substantia † multi potestatem coitione conficitur. quae cum inordinata permixtaque essent, ab illo aedificatore mundi deo ad ordinem numeris et mensuris in ambitum deducta sunt. haec e plurimis elementis ad unum redacta esse. et ignem quidem et aëra et aquam habere originem atque principium ex trigono, qui sit anguli recti, imparibus ⟨lateribus⟩; terram vero de recti quidem anguli trigonis, sed fastigiis paribus, esse. et prioris quidem formae tres species existere: pyramidem, octangulam et vigintiangulam sphaeram. et pyramidem figuram ignis in se habere, octangulam vero aëris, angulatam vicies sphaeram aquae dicatam esse, aequipedum vero trigonum efficere ex sese quadratum, κύβον, quae terrae sit propria. quapropter mobilem pyramidis formam igni dedit, quod eius celeritas agitationi huius videatur esse consimilis. secundae velocitatis octangula sphaera est; hanc aëri detulit, qui levitate et pernicitate post ignem secundus esset. vicenalis sphaera loco tertio est; huius forma fluvida et volubilis aquae similior est visa. restat tesserarum figura, quae cum sit inmobilis, terrae constantiam non absurde sortita est. et alia initia inveniri forsitan posse ait, quae deo nota sint vel ei, qui sit diis amicus."
+    ],
+    [
+      [
+        "1",
+        "8"
+      ],
+      "sed de primis elementis, igni et aqua ceterisque, et illa constare particulatim animalium et inanimantium corpora mundumque omnem ex omni aqua totoque igni et aëris universitate cunctaque terra esse factum et non solum nullam horum partem extra orbem relinqui, sed ⟨ne⟩ vim quidem eius [et] extrinsecus inveniri. haec autem invicem ex se intra se apta et conexa esse; idcircoque in igne atque terra aqua⟨e⟩ et aëri est situs et, sicut ignis aëri cognatione coniungitur, ita umor adfinitati terrenae iugatur. hinc unum esse mundum in eoque omnia nec relictum locum, in quo alius, nec elementa superesse, ex quibus alterius mundi corpus possit esse. ad haec ei adtributa est perpetua iuventas et inviolata valitudo eoque nihil praeterea extrinsecus est relictum, quod corrumpere posset ingenium eius et, si superesset, non eum laederet, cum ita apud se ex omni parte conpositus atque ordinatus foret, ut adversantia et contraria naturae disciplinaeque eius officere non possent. idcirco autem perfectissimo et pulcherrimo mundo instar pulchrae et perfectae sphaerae a fabricatore deo quaesitum est, ut sit nihil indigens, sed operiens omnia coërcensque contineat, pulcher et admirabilis, sui similis sibique respondens. hinc illud etiam: ⟨cum⟩ septem locorum motus habeantur, progressus et retrocessus, dexteriores ac sinistri, sursum etiam deorsumque nitentium et quae in gyrum circuitumque torquentur, sex superioribus remotis haec una mundo relicta est sapientiae et prudentiae propria, ut rationabiliter volveretur. et hunc quidem mundum nunc sine initio esse dicit, alias originem habere natumque esse. nullum autem eius exordium atque initium esse ideo, quod semper fuerit; nativum vero videri, quod ex his rebus substantia eius et natura constet, quae nascendi sortitae sunt qualitatem. hinc et tangitur et videtur sensibusque corporeis est obvius. sed quod ei nascendi causam deus praestitit, ideo inmortali perseverantia est semper futurus."
+    ],
+    [
+      [
+        "1",
+        "9"
+      ],
+      "Animam vero animantium omnium non esse corpoream nec sane perituram, cum corpore fuerit absoluta, omniumque gignentium esse seniorem; atque ideo et imperitare et regere ea, quorum curam fuerit diligentiamque sortita, ipsamque semper et per se moveri, agitatricem aliorum, quae natura sui inmota sunt atque pigra. sed illam, fontem animarum omnium, caelestem animam optimam et sapientissimam virtute esse genetricem, subservire etiam fabricatori deo et praesto esse ad omnia inventa eius pronuntiat. verum substantiam mentis huius numeris et modis confici congeminatis ac multiplicatis augmentis incrementisque per se et extrinsecus partis et hinc fieri, ut musice mundus et canore moveatur. naturasque rerum binas esse et earum alteram esse, quam quidem δοξαστὴν appellat ille et quae videri oculis et adtingi manu possit, alteram, quae veniat in mentem, cogitabilem et intellegibilem; detur enim venia novitati verborum rerum obscuritatibus servienti. et superiorem quidem partem mutabilem esse ac facilem contuenti, hanc autem, quae mentis acie videtur et penetrabili cogitatione percipitur atque concipitur, incorruptam, inmutabilem, constantem eandemque et semper esse. hinc et duplicem rationem interpretationemque dicit; namque illa visibilis fortuita et non ita perseveranti suspicione colligitur, at haec intellegibilis vera, perenni et constanti ratione probatur esse."
+    ],
+    [
+      [
+        "1",
+        "10"
+      ],
+      "Tempus vero aevi esse imaginem, si quidem tempus movetur, perennitatis fixa et inmota natura est; et ire in eam tempus et in eius magnitudinem fluere ac dissolvi posse, si quando hoc decreverit fabricator mundi deus. eiusdem temporis spatiis mensuras mundanae conversionis intellegi. solis quippe et lunae globum hoc agere ceterasque stellas, quas nos non recte erroneas et vagas dicimus; nostrae enim super earum cursibus opiniones disputationesque possunt in errorem intellectum inducere. ceterum ille rerum ordinator ita reversiones earum, ortus, obitus, recessus, moras progressusque constituit, ut ne modico quidem errori locus esset. dies quippe cum noctibus mensium spatia conplere, menses vicissim annorum orbes involvunt, nec prius quam signa haec luce siderea ardere coeperunt, iniri potuerunt temporum numeri, perituramque esse observationem conputationis huius, si hic olim chorus antiquus steterit. namque ut mensurae et reversiones temporum noscerentur circuitusque mundi videretur, solis incensa sunt lumina et vicissim, ut quies desiderata proveniret animantibus, opacitas est inventa noctis. mensesque effici, cum luna circuli sui conpleto curriculo ad eundem locum, a quo discesserit, revertatur, anni vero spatia concludi, cum sol quadrinas temporum contigerit vices et ad idem signum fuerit invectus. horum enumeratio in se revertentium et a se proficiscentium intellectum cogitationis invenit. esse autem stellarum nihilo minus certos ambitus legitimis curriculis perpetuo servatos, quos vix hominum sollertia conprehendit. unde fit, ut et magnus ille vocitatus annus facile noscatur, cuius tempus inplebitur, cum vagantium stellarum comitatus ad eundem pervenerit finem novumque sibi exordium et itinera per vias mundi reparaverit."
+    ],
+    [
+      [
+        "1",
+        "11"
+      ],
+      "Globorum vero caelestium nexorum inter se per vices mutuas omnium supremum esse eum, qui inerrabili meatu censetur; eius amplexu ceteros coërceri. et esse ἀπλανέσι primum ordinem, secundum Saturno datum, Iovi tertium, Martem quartum tenere, quintum Mercurio dari, sextum Veneris esse, septimum Solis itineribus incendi, octavum metiri Lunam. exinde elementis omnia ac principiis occupari. ignem ante alia superiorem esse, mox aëris locum, hinc aquae proximum et tunc globum terrae in medio situm, aequalem loco ac figura, inmobilem stare. hos astrorum ignes sphaeris adfixos perpetuis atque indefessis cursibus labi. et hos animalis deos dicit esse, sphaerarum vero ingenium ex igni coalitum et fabricatum. iam ipsa animantium genera in quattuor species dividuntur, quarum una est ex natura ignis eiusmodi, qualem solem ac lunam videmus ceterasque siderum stellas, alterum ex aëria qualitate — hanc etiam daemonum dicit —, tertium ex aqua terraque coalescere et mortale genus corporum ex eo dividi terrenum atque terrestre — sic enim πεζὸν et χερσαῖον censui[t] nuncupanda — terrenumque esse arborum ceterarumque frugum, quae humi fixae vitam trahunt, terrestria vero, quae alit ac sustinet tellus. deorum trinas nuncupat species, quarum est prima unus et solus summus ille, ultramundanus, incorporeus, quem patrem et architectum huius divini orbis superius ostendimus; aliud genus est, quale astra habent ceteraque numina, quos caelicolas nominamus; tertium habent, quos medioximos Romani veteres appellant, quod [est] sui ratione, sed ⟨et⟩ loco et potestate diis summis sint minores, natura hominum profecto maiores."
+    ],
+    [
+      [
+        "1",
+        "12"
+      ],
+      "sed omnia, quae naturaliter et propterea recte feruntur, providentiae custodia gubernantur nec ullius mali causa deo poterit adscribi. quare nec omnia ad fati sortem arbitratur esse referenda. ita enim definit: providentiam esse divinam sententiam, conservatricem prosperitatis eius, cuius causa tale suscepit officium; divinam legem esse fatum, per quod inevitabiles cogitationes dei atque incepta conplentur. unde si quid providentia geritur, id agitur et fato, et quod fato terminatur, providentia debet susceptum videri. et primam quidem providentiam esse summi exsuperantissimique deorum omnium, qui non solum deos caelicolas ordinavit, quos ad tutelam et decus per omnia mundi membra dispersit, sed natura etiam mortales eos, qui praestarent sapientia ceteris terrenis animantibus, ad aevitatem temporis [s]e⟨di⟩dit fundatisque legibus reliquarum dispositionem ac tutelam rerum, quas cotidie fieri necesse est, diis ceteris tradidit. unde susceptam provinciam dii secundae providentiae ita naviter retinent, ut omnia, etiam quae caelitus mortalibus exhibentur, inmutabilem ordinationis paternae statum teneant. daemonas vero, quos Genios et Lares possumus nuncupare, ministros deorum arbitra[n]tur custodesque hominum et interpretes, si quid a diis velint. nec sane omnia referenda esse ad vim fati puta[n]t, sed esse aliquid in nobis et in fortuna esse non nihil. et fortunae quidem inprovidos casus ignorari a nobis fatetur. instabile enim quiddam et incurrens intercedere solere, quae consilio fuerint et meditatione suscepta, quae non patiatur meditata ad finem venire. et tunc quidem cum inpedimentum istud utiliter provenit, res illa felicitas nominatur; at ubi repugnationes istae nocivae erunt, infelicitas dicitur. omnium vero terrenorum nihil homine praestabilius providentia dedit."
+    ],
+    [
+      [
+        "1",
+        "13"
+      ],
+      "Quare idem bene hominis pronuntia[n]t esse animam corporis dominam. at enim cum tres partes animae ducat esse, rationabilem, id est mentis optumam portionem, hanc ait capitis arcem tenere, irascentiam vero procul a ratione ad domicilium cordis deductam esse obsequique eam in loco respondere sapientiae, cupidinem atque adpetitus, postremam mentis portionem, infernas abdominis sedes tenere ut popinas quasdam et latrinarum latebras, deversoria nequitiae atque luxuriae; relegatam vero idcirco longius a sapientia hanc partem videri, ne inportuna vicinitate rationem consulturam desuper cunctorum saluti in ipsa cogitationum utilitate turbaret. totum vero hominem in capite vultuque esse; nam prudentiam sensusque omnis non alias quam illa parte corporis contineri. cetera enim membra ancillari et subservire capiti, cibos et alia subministrare, vectare etiam sublime pos[s]it⟨um⟩ ut dominum atque rectorem providentiaque eius a periculis vindicari. sed machinamenta, quibus ad sentiendas et diiudicandas qualitates sensus instructi sunt, ibidem erga regiam capitis constituta esse in conspectu rationis, ut intellegendi ac persentiscendi veritas adiuvetur."
+    ],
+    [
+      [
+        "1",
+        "14"
+      ],
+      "Sensus vero ipsi ad ea, quae sunt sensibilia, apte conposita natura intellegentiam cognatam tenent. ac primo oculorum acies gemellas perlucidas et quadam luce visionis inlustres noscendi luminis officium tenere. auditionem vero aëriae naturae participem aëris nuntiis percipere sonores. iam gustatus solutiores esse sensus ideoque umidioribus et aquosis potius commodatos. tactum etiam terrenum atque corporeum solidiora quaeque contingi offendique possunt sentire. eorum etiam, quae corrupta mutantur, separata intellegentia est. in media namque regione oris nares natura constituit, quarum bifori via odor cum spiritu commeat. conversiones autem mutationesque odoratus causas dare easque de corruptis vel adustis vel mitescentibus aut madefactis sentiri, cum quidem ea, quae ⟨fe⟩runtur vapore vel fumo exhalantur, † odore viis iudicium sensusque succedunt; nam res integrae et aër purus numquam eiusmodi auris inficiunt eos. sensus quidem ipsi communes nobis sunt cum ceteris animantibus. at enim hominis sollertia eiusmodi divino beneficio instructior auctiorque, quod auditus illi est visusque praestantior. oculis namque metitus est caelum siderumque circuitus et astrorum obitus atque ortus eorumque cum significatibus spatia conprehendit, ex quo pulcherrimus et uberrimus fons ille philosophiae profluxit. auditu vero quid homini magnificentius potuit evenire, per quem prudentiam sapientiamque condisceret numerosque orationis metiretur ac modos faceret fieretque ipse totus modulatus ac musicus? lingua et dentium vallum et ipsius osculi venustas accessit. quod quidem aliis animantibus ad explendam victus necessitatem inferendasque ventri copias conparatum est, sed homini promptuarium potius rectae rationis et suavissimae orationis hoc datum est, ut, quae prudentia corde conceperit, ea sensa promat oratio."
+    ],
+    [
+      [
+        "1",
+        "15"
+      ],
+      "Sed totius corporis habitus et figura membrorum alia condicione sunt optuma, alia longe peiora. inferiora reguntur optimatium praestantia et ipsa ministerium suggerunt victuale. pedes denique *** umerorum tenus capiti oboediunt. at superciliorum saepes praemuniunt oculis, ne desuper proruat, quod teneras visiones mollesque perturbet. pulmones loco ac sui genere cordi plurimum consulunt, cum exardescit ira trepidansque celerioribus motibus vertex cordis ipsius madens sanguine pulmonum excipitur mollitia, siti, frigore. lienem vero iocineri non frustra esse finitimum, ut eius redundantiam participatis haustibus relevet abstergeatque ea, quae sordium fuerint, purumque ac sincerum praestet, quod maxime fibris est commodum. ventrem hiris intestinorum circumplexum et nexibus inpeditum esse, ne esculenta et potulenta sese penetrarent, sed ut retenta paulisper utilitatem sui ac censum animantibus exhiberent; nam [ne] exhaustis et labentibus usque, ⟨quae⟩ inferuntur, momentis omnibus adpetendi cibi necessitas inmineret et ad hoc unum occupari nobis dies noctesque esset necesse."
+    ],
+    [
+      [
+        "1",
+        "16"
+      ],
+      "visceribus ossa sunt tecta; eadem revincta sunt nervis. et tamen ea, quae sunt internuntia sentiendi, sic sunt operta visceribus, ne crassitudine sensus hebetentur. illa etiam, quae iuncturis et copulis nexa sunt, ad celeritatem facilius se movendi, haud multis sunt inpedita visceribus. denique ipsius capitis verticem specta: contectum tenui cute capillisque hirsutum videbis adversum vim frigoris et caloris. at enim illae opimae sunt partes, quas labor subigit, ut femina ipsaque sessitandi regio est. quid de cibatu ipso loquar, quem itinera ex utero manantia, fibris iecoris adiuncta, dispertiunt in cruoris habitudinem versum, ut eum ex eo loco per omnes artus natura sollers derivari faci⟨a⟩t? sed e regione cordis venarum meatus oriuntur per pulmonum spiracula vivacitatem transferentes, quam de corde susceperint, et rursus ex illo loco divisae per membra totum hominem iuvant spiritu[m]. hinc illae anhelandi vices haustae redditaeque alterno modo, ne mutuis inpediantur occursibus. venarum diversae sunt qualitates, quas ad procreandum e regione cervicum per medullas renum commeare et suscipi inguinum loco certum est et † rursum venarum genitale seminium humanitatis exire."
+    ],
+    [
+      [
+        "1",
+        "17"
+      ],
+      "at cum totius corporis ⟨tres⟩ dicat esse substantias, primam vult videri ex igni et aqua et ceteris elementis, aliam ex consimilibus partibus viscerum, ossiculorum, cruoris et ceterorum, tertiam de discrepantibus diversisque membris, id est capite, utero et articulis disparibus. unde et substantia, quae de simplicibus constat elementis, si id, quod necessitate victus extrinsecus adrogatur, quomodo congruit et generi singulorum, qualitatem corporis temperiemque custodit, et illis, quae de consimilibus, robur auget et iis, quae inter se disparia supra diximus, pulchritudinem nutrit; et † simulabo aequalitas ista sicci, umidi, ferventis ac frigidi sanitatem, vires speciemque largitur, sicuti illa intemperans atque inmoderata permixtio singulis universisque vitiatis animal celeri exitio corrumpit."
+    ],
+    [
+      [
+        "1",
+        "18"
+      ],
+      "Tripertitam animam idem dicit: primam eius rationabilem esse partem, aliam excandescentiam vel inritabilitatem, tertiam adpetitus; eandem cupiditatem possumus nuncupare. sed tunc animanti sanitatem adesse, vires, pulchritudinem, cum ratio totam regit parentesque ei inferiores duae partes concordantesque inter se iracundia et voluptas nihil adpetunt, nihil commovent, quod inutile esse duxeri[n]t ratio. eiusmodi ad aequabilitatem partibus animae temperatis corpus nulla turbatione frangitur. alioquin invehit aegritudinem atque invalentiam et foeditatem, cum inconpositae et inaequales inter se erunt, cum irascentiam et consilium subegerit sibique subiecerit cupiditas aut cum dominam illam reginamque rationem obsequente licet et pacata cupidine ira flagrantior vicerit. sed aegritudinem mentis stultitiam esse dicit eamque in partes duas dividit. harum unam inperitiam nominat, aliam insaniam vocat; et inperitiae morbum ex gloriosa iactatione contingere, cum eorum, quorum ignarus est, doctrinam aliquis scientiamque mentitur; furorem vero pessima consuetudine et libidinosa vita solere evenire hancque insaniam nominari, quam vitiosa qualitas corporis prodit, cum ea, quae rationi sunt parata in ipso vertice, inportunis angustiis coartantur. at enim hominem tunc esse perfectum, cum anima et corpus aequaliter copulantur et inter se conveniunt sibique respondent, ut firmitas mentis praevalentibus corporis viribus non sit inferior; corporis vero tunc nativis incrementis augetur, cum valitudinis ratio procurata salubriter modum necessarii victus nescit excedere nec valitudo obteritur magnitudine externorum laborum nec pabuli sarcina inmoderatius invecti vel non, ut oportet, digesti distributique per corpus. tunc enim artus ac membra vigoris debiti modum et vires retinent, cum id, quod infertur, ad totius corporis conservationem veluti singillatim exaequatum cunctis partibus diditur. verum enimvero tunc exitium † copo ***"
+    ],
+    [
+      [
+        "2",
+        "1"
+      ],
+      "Moralis philosophiae caput est, Faustine fili, ut scias, quibus ad beatam vitam perveniri rationibus possit. verum † ad beatitudinem bonorum fine ante alia contingeret ut ostendam, quae de hoc Plato senserit. bonorum igitur alia eximia ac prima per se ducebat esse, per perceptionem cetera bona fieri existimabat. prima bona esse deum summum mentemque illam, quam νοῦν idem vocat; secundum ea, quae ex priorum fonte profluerent, esse animi virtutes, prudentiam, iustitiam, pudicitiam, fortitudinem. sed his omnibus praestare prudentiam, secundam numero ac potestate continentiam posuit, has iustitiam sequi, fortitudinem quartam esse. differentiam hanc bonorum esse constituit: partim divina per se et prima simplicia duci bona; alia hominum nec eadem omnium existimari. divina quapropter esse atque simplicia virtutes animi, humana autem bona ea, quae quorundam essent, quae cum corporis commodis congruunt, et illa, quae nominamus externa, quae sapientibus et cum ratione ac modo viventibus sunt sane bona, stolidis et eorum usum ignorantibus esse oportet mala."
+    ],
+    [
+      [
+        "2",
+        "2"
+      ],
+      "bonum primum est verum et divinum illud, optimum et amabile et concupiscendum, cuius pulchritudinem rationabiles adpetunt mentes natura duce instinctae ad eius ardorem. et quod non omnes id adipisci queunt neque primi boni adipiscendi facultatem possunt habere, ad id feruntur, quod hominum est. secundum nec commune multis est nec [quod] omnibus similiter bonum. namque adpetitus et agendi aliquid cupido aut ver[b]o bono incitatur aut eo, quod videatur bonum. unde natura duce cognatio quaedam est cum bonis ei animae portioni[s], quae cum ratione consentit. accidens autem bonum est et putatur, quod corpori rebusque venientibus extrinsecus copulatur. et illum quidem, qui natura inbutus est ad sequendum bonum, non modo sibimet ipsi natum putat, sed omnibus etiam hominibus, nec pari aut simili modo, verum [etiam] *** unumquemque † acceptum esse, dehinc proximis et mox ceteris, qui familiari usu vel notitia iunguntur."
+    ],
+    [
+      [
+        "2",
+        "3"
+      ],
+      "Hominem ab stirpe ipsa neque absolute malum nec bonum nasci, sed ad utrumque proclive ingenium eius esse; habere semina quidem quaedam utrarumque rerum cum nascendi origine copulata, quae educationis disciplina in partem alteram debeant emicare, doctoresque puerorum nihil antiquius curare oportet, quam ut amatores virtutum velint esse, moribus, institutis eos ad id prorsus inbuere, ut regere et regi discant magistra iustitia. quare praeter cetera induci ad hoc eos oportere, ut sciant, quae sequenda fugiendaque sint, esse honesta et turpia, ⟨plena⟩ illa voluptatis ac laudis, † hactenus dedecoris ac turpitudinis; honesta eadem, quae sunt bona, confidenter optare nos oportere. tria genera ingeniorum ab eo sunt conprehensa, quorum praestans et egregium appellat unum, alterum deterrimum pessimumque, tertium ex utroque modice temperatum medium nuncupavit mediocritatis huius vult esse participes puerum docilem et virum progredientem ad modestiam eundemque commodum ac venustum. eiusmodi quippe medietatis inter virtutes et vitia intercedere dicebat tertium quiddam, ex quo alia laudanda, alia culpanda essent. inter scientiam *** validam alteram falsam pervicaciae vanitate iactatam, inter pudicitiam libidinosamque vitam abstinentiam et intemperantiam posuit, fortitudini ac timori medios pudorem et ignaviam fecit. horum quippe, quos mediocres vult videri, neque sinceras esse virtutes nec vitia tamen mera et intemperata, sed hinc atque inde permixta esse."
+    ],
+    [
+      [
+        "2",
+        "4"
+      ],
+      "Malitiam vero deterrimi et omnibus vitiis inbuti hominis ducebat esse. quod accidere censebat, cum optima et rationabilis portio et quae etiam imperitare ceteris debet, servit aliis, illae vero vitiorum ducatrices, iracundia et libido, ratione sub iugum missa dominantur. eandem malitiam de diversis, abundantia inopiaque, constare. nec solum eam inaequalitatis vitio claudicare arbitratur, sed etiam incumbere ⟨ad⟩ dissimilitudine⟨m⟩. neque enim posse[t] cum bonitate congruere, quae a semetipsa tot modis discrepet et non solum disparilitatem sed etiam inconcinnitatem prae se gerat. tres quapropter partes animae tribus dicit vitiis urgueri: prudentiam indocilitas inpugnat, quae non abolitionem infert scientiae, sed contraria est disciplinae discendi — huius duas ab eo species accipimus, inperitiam et fatuitatem, quarum inperitia sapientiae, fatuitas prudentiae inveniuntur inimicae — iracundiam audacia; in eius comitatu[m] secuntur indignatio et incommobilitas — ἀοργησίαν sic interim dixerim —, quae non extinguit incitamenta irarum, sed ea stupore defigit inmobili. cupiditatibus luxuriam, id est adpetitus adplicat voluptatum et desideriorum ad fruendum potiendumque haustus inexplebiles. ex hac manat avaritia atque lascivia, quarum altera liberalitatem coërcet, altera inmoderatius fundendo patrimonia prodigit facultates."
+    ],
+    [
+      [
+        "2",
+        "5"
+      ],
+      "Sed virtutem Plato habitum esse dicit mentis optime et nobiliter figuratum, quae concordem sibi, quietem, constantem etiam eum facit, cui fuerit fideliter intimata, non verbis modo sed factis etiam secum et cum ceteris congruentem: haec vero proclivius, si ratio in regni sui solio constituta adpetitus et iracundias semper [in]domitas et in frenis habet ipsaeque ita oboediunt, ut tranquillo ministerio fungantur. unimodam vero esse virtutem, quod bonum suapte natura adminiculo non indiget, perfectum autem quod sit, solitudine debet esse contentum. nec solum ⟨ae⟩qualitas verum etiam similitudo cum virtutis ingenio coniungitur: ita enim secum ex parte omni congruit, ut ex se apta sit sibique respondeat. hinc et medietates easdemque virtutes ac summitates vocat, non solum quod careant redundantia et egestate, sed quod in meditullio quodam vitiorum sitae sint. fortitudo quippe circumsistitur hinc audacia, inde timiditate: audacia quidem confidentiae fit abundantia, metus vero vitio deficientis audaciae."
+    ],
+    [
+      [
+        "2",
+        "6"
+      ],
+      "virtutum perfectae quaedam, inperfectae sunt aliae. et inperfectae illae, quae in omnibus beneficio solo naturae proveniunt vel quae solis disciplinis traduntur et magistra ratione discuntur; eas igitur, quae ex omnibus constent, dicemus esse perfectas. inperfectas virtutes semet comitari negat; eas vero, quae perfectae sint, individuas sibi et inter se conexas esse ideo maxime arbitratur, quod ei, cui sit egregium ingenium, si accedat industria, usus etiam et disciplina, quam dux rerum ratio fundaverit, nihil relinquetur, quod non virtus administret. virtutes omnes cum animae partibus dividit et illam virtutem, quae ratione sit nixa et est spectatrix diiudicatrixque omnium rerum, prudentiam dicit atque sapientiam. quarum sapientiam disciplinam vult videri divinarum humanarumque rerum, prudentiam vero scientiam esse intellegendorum bonorum et malorum, eorum etiam, quae media dicuntur. in ea vero parte, quae iracundior habeatur, fortitudinis sedes esse et vires animae nervosque ad ea inplenda, quae nobis severius agenda legum inponuntur imperio. tertia pars mentis est cupidinum et desideriorum, cui necessario abstinentia comes est, quam vult esse servatricem convenientiae eorum, quae natura recta pravaque sunt in homine. ad placentiam, ad mediocritatem libido flectitur actusque voluptarios ratione huius dicit ac modestia coërceri."
+    ],
+    [
+      [
+        "2",
+        "7"
+      ],
+      "per has tres animae partes quartam virtutem, iustitiam, aequaliter dividente⟨m⟩ s⟨e⟩ scientiamque causam esse dicit, ut unaquaeque po⟨r⟩tio[ra] ratione ac modo ad fungendum munus oboediat. hanc ille heros modo iustitiam nominat, nunc universae virtutis nuncupatione conplectitur et item fidelitatis vocabulo nuncupat; sed cum ei, a quo possidetur, est utilis, benivolentia est, at cum foras spectat et est fida speculatrix utilitatis alienae, iustitia nominatur. est et illa iustitia, quae quartum ⟨in⟩ vulgata divisione virtutum locum possidet, quae cum religiositate, id est ὁσιότητι, copulatur. quarum religiositas deum honori ac suppliciis divinae rei mancipata est, illa vero hominum societatis et concordiae remedium atque medicina est. duabus autem aequalibus de causis utilitatem hominum iustitia regit, quarum est prima numerorum observantia et divisionum aequalitas et eorum, quae pacta sunt, symbole, ad haec ponderum mensurarumque custos et communicatio opum publicarum; secunda finalis est et veniens ex aequitate partitio, ut singulis in agros dominatus congruens deferatur ac servetur, bonus optimis † optior, minor non bonis, ad hoc bonus quisque natura et industria in honoribus et officiis praeferatur, pessimi cives luce careant dignitatis. sed ille iustus in deferendo honore ac servando modus est ei, qui est suffragator bonorum et malorum subiugator, ut semper in civitate emineant, quae sunt omnibus profutura, iaceant et subiecta sint cum suis auctoribus vitia."
+    ],
+    [
+      [
+        "2",
+        "8"
+      ],
+      "Quod facilius obtinebitur, si duobus exemplis instruamur: unius divini ac tranquilli ac beati, alterius inreligiosi et inhumani ac merito intestabilis, ut pessimo quidem alienus et av⟨er⟩sus, a⟨t⟩ recta vivendi ratione ⟨pro⟩ facultate[s] sua[s] divino illi et caelesti bonus similior esse velit. hinc rhetoricae duae sunt apud eum partes, quarum una est disciplina contemplatrix bonorum, iusti tenax, apta et conveniens cum secta eius, qui politicus vult videri; alia vero adulandi scientia est, captatrix verisimilium, usus nulla ratione collectus — sic enim ἄλογον τριβὴν elocuti sumus —, quae persuasum velit, quod docere non valeat. hanc δύναμιν τοῦ πείθειν ἄνευ τοῦ διδάσκειν definivit Plato, quam civil⟨itati⟩s articuli umbram, id est imaginem, nominavit. civilitatem, quam πολιτικὴν vocat, ita vult a nobis intellegi, ut eam esse ex virtutum numero sentiamus. nec solum agentem atque in ipsis administrationibus rerum † spectari ab ea universae discerni, nec solum providentiam prodesse civilibus rebus, sed omnem sensum eius atque propositum fortunatum et beatum statum facere civitatis."
+    ],
+    [
+      [
+        "2",
+        "9"
+      ],
+      "haec eadem utilitati animae procurat duobus modis; altera namque legalis est, iuridicialis altera. sed prior consimilis est exercitationi, per quam pulchritudo animae et robur adquiritur, sicut exercitatione valitudo corporis gratiaque retinetur; iuridicialis illa medicinae par[s] est, nam morbis animae medetur sicut illa corporis. has disciplinas vocat plurimumque earum curationem commoditatis adferre profitetur. harum imitatrices esse [coquinam et unguentariam. sed] artem sophisticam professionemque iuris blandas et adsentationum inlecebris turpes profitentibus, inutiles cunctis. quarum sophisticam coquinae coniungit; nam ut illa medicinae professione interdum opinionem inprudentium captat, quasi ea, quae agit, cum morborum medela conveniant, sic sophistice imitata iuridicialem statum dat opinionem stultis, quasi iustitiae studeat, quam iniquitati favere constat. unguentariam vero professio[nes] iuris imita[n]tur; nam sicut illa remedio ⟨dum⟩ vult esse, per quod species corporibus ac valitudo serventur, non modo utilitatem corporum minuit, sed robur etiam viresque frangit et verum colorem ad desidiam sanguinis mutat, sic haec [in]scientiam imitata iuris simulat quidem virtutem se animis augere, enervat aut⟨e⟩m, quod in illis nativae fuerit industriae. virtutes eas doceri et studeri posse arbitrabatur, quae ad rationabilem animum pertinent, id est sapientiam et prudentiam. et illas, quae vitiosis partibus pro remedio resistunt, id est fortitudinem et continentiam, rationabiles quidem esse, sed superiores virtutes pro disciplinis haberi; ceteras, si perfectae sunt, virtutes appellat, si semiperfectae sunt, non illas quidem disciplinas vocandas esse censet, sed nec in totum existimat disciplinis alienas. iustitiam vero, quod trinis animae regionibus sparsa sit, artem vivendi ac disciplinam putat et nunc docilem esse, nunc usu et experiendo provenire."
+    ],
+    [
+      [
+        "2",
+        "10"
+      ],
+      "Bonorum autem quaedam sui gratia adserit adpetenda, ut beatitudinem, ut bonum gaudium; alia non sui, ut medicinam; alia et sui et alterius, ut providentiam ceterasque virtutes, quas et sui causa expetimus ut praestantes per se et honestas et alterius, id est beatitudinis, qui virtutum exoptatissimus fructus est. hoc pacto etiam mala quaedam sui causa fugitanda sunt, alia ceterorum, pleraque et sui et aliorum, ut stultitia et eiusmodi vitia, quae et sui causa vitanda sunt et eorum, quae accidere ex his possunt, id est miseriae atque infelicitatis. eorum, quae adpetenda sunt, quaedam absolute bona dicimus, quae semper atque omnibus, cum adsunt, invehunt commoda, ut virtutes, quarum beatitas fructus est, alia quibusdam nec cunctis vel perpetuo bona, ut vires, valitudo, divitiae et quaecumque corporis et fortunae sunt. pari pacto et eorum, quae declinanda sunt, quaedam omnibus ac semper videri mala, quando nocent atque obsunt, ut sunt vitia et infortunia, quaedam aliis nec ea semper nocere, ut aegritudinem, egestatem et cetera."
+    ],
+    [
+      [
+        "2",
+        "11"
+      ],
+      "sed virtutem liberam et in nobis sitam et nobis voluntate adpetendam; peccata vero esse non minus libera et in nobis sita, non tamen ea suscipi voluntate. namque ille virtutis spectator cum eam penitus intellexerit bonam esse et benignitate praestare, ad eam adfectabit profecto et sectandam existimabit sui causa; ut item ille, qui senserit vitia non solum turpitudinem existimationi invehere, sed nocere alio pacto fraudique esse, qui potest sponte se ad eorum consortium iungere? sed si ad eiusmodi mala pergit ac sibi usuram eorum utilem credit, deceptus errore et imagine boni sollicitatus quidem, sciens vero ad mala praecipitatur. discrepes quippe a communi sententia, si non quidem ignores, quid pauperiem ac divitias intersit, et, cum haec in proclivi sita sint nec pauperies honestatem vel turpitudinem divitiae adlaturae sint, si egestatem rerum victui necessariarum copiis praeferas, ineptire videaris; et adhuc illud absurdius, si quis sanitatem corporis spernat eligens morbos; sed illud postremae dementiae est, cum, qui virtutis pulchritudinem oculis animae viderit utilitatemque eius usu et ratione perspexerit, non ignarus, quantum dedecoris atque incommodi adipiscatur ex participatione vitiorum, tamen addictum se velit vitiis."
+    ],
+    [
+      [
+        "2",
+        "12"
+      ],
+      "corporis sanitatem, vires, indolentiam ceteraque eius bona extraria, item divitias et cetera, quae fortunae commoda ducimus, ea non simpliciter bona nuncupanda sunt. nam si quis ea possidens usu se abdicet, ea illi inutilia erunt; si quis autem † eius usum converterit ad malas artes, ea illi etiam noxia videbuntur † vitiis erit, qui ea possidet, haberi haec etiam obit. unde colligitur simpliciter bona haec dici non oportere, ut ea etiam, quae sunt ***, morbos atque pauperiem ceteraque *** existimari oportet. nam qui tenuis est, si modificetur in sumptibus, nullam noxam ex eo sentiet et, qui recte pauperie sua utitur, non solum nihil capiet incommodi, verum ad tollenda cetera melior ac praestantior fiet. si igitur nec habere pauperiem neque eam ratione regere contrarium est, paupertas per se malum non est. voluptatem vero neque bonum esse absolute neque simpliciter malum, sed eam, quae sit honesta nec pudendis rebus sed gloriosis actibus veniat, non esse fugiendam, illam vero, quam aspernetur natura ipsa turpi delectatione quaesitam, vitari oportere censebat. sollicitudinem et laborem, si naturabiles essent et ab ipsa virtute descenderent et essent pro aliqua praeclara administratione susceptae, adpetibiles ducebat esse, sed si adversum naturam turpissimarum ⟨rerum⟩ causa gignerentur, malas intestabilesque esse. non sola † vitia sed voluntate accidere animis et venire corporibus, sed esse medium quendam statum, qualis est, cum abest tristitia nec tamen laetitiam adesse sentimus."
+    ],
+    [
+      [
+        "2",
+        "13"
+      ],
+      "Ex his, quae in nobis sunt, primum bonum atque laudabile est virtus, bonum studenti. ideo honestum appellari oportet; solum quippe quod honestum est, bonum ducimus, ut e[s]t malum turpe; ac merito, quod turpe est, bonum non potest esse. amicitiam ait sociam eamque consensu consistere reciprocamque esse ac delectationis vicem reddere, quando aequaliter redamat. hoc amicitiae commodum provenit, cum amicus eum, quem diligit, pariter ac se cupit prosperis rebus potiri. aequalitas ista non aliter provenit, nisi similitudo utroque parili caritate conveniat. nam ut pares paribus inresolubili nexu iunguntur, ita discrepantes et inter se disiuncti sunt nec aliorum amici. inimicitiarum autem vitia gignuntur ex malivolentia per dissimilitudinem morum et distantiam vitae et sectas atque ingenia contraria. alia etiam amicitiae genera dicit esse, quarum pars voluptatis gignitur causa, pars necessitatis. necessitudinum et liberorum amor naturae congruus est, ille alius abhorrens ab humanitatis clementia, qui vulgo amor dicitur, est adpetitus ardens, cuius instinctu per libidinem capti amatores corporum in eo, quod viderint, totum hominem putant. eiusmodi calamitates animarum amicitias idem appellari vetat, quod nec mutuae sint nec reciprocari queant, ut ament ⟨at⟩que redamentur, nec constantia illis adsit et diuturnitas desit amoresque eiusmodi satietate ac paenitentia terminentur."
+    ],
+    [
+      [
+        "2",
+        "14"
+      ],
+      "Plato tres amores hoc genere dinumerat, quod sit unus divinus cum incorrupta mente et virtutis ratione conveniens, non paenitendus; alter degeneris animi et corruptissimae voluptatis; tertius ex utroque permixtus, mediocris ingenii et cupidinis modicae. animas vero fusciores inpelli cupidine corporum unumque illis propositum esse, ut eorum usura potiantur atque eiusmodi voluptate et delectatione ardorem suum mulceant. illas vero, ⟨quae⟩ facetae et urbanae sint, animas bonorum deamare et studere illis factumque velle, uti quam plurimum potiantur bonis artibus et meliores praestantioresque reddantur. medias ex utroque constare nec delectationibus corporum prorsus carere et lepidis animarum ingeniis capi posse. ut ille igitur amor taeterrimus et inhumanissimus atque turpis non ex rerum natura sed aegritudine corporali morboque colligitur, sic ille divinus deorum munere beneficioque concessus adspirante caelesti cupidine in animos hominum credatur venire. est amoris tertia species, quam diximus mediam, divini atque terreni proximitate collectus nexuque et consortio parili copulatus et ut rationi propinquus est divinus ille, ita terrenus ille cupidini iunctus est ⟨et⟩ voluptati."
+    ],
+    [
+      [
+        "2",
+        "15"
+      ],
+      "Culpabilium autem virorum quattuor formae sunt, quarum prima honoripetarum est, sequens abstemiorum, tertia popularis, tyrannicae dominationis est ultima. evenit quapropter primum illud mentibus vitium, cum vigor rationis elanguerit superiorque et robustior fuerit animae portio, in qua ira dominatur. ⟨at quae⟩ ὀλιγαρχία dicitur, ea sic nascitur, cum propter pessimum pastum eius partis animae, quae ex cupiditatibus constat, non solum rationabil⟨itat⟩is et irascentiae loca possidentur sed etiam eius quae non † necessarias cupidine sunt. hunc talem Plato lucricupidinem atque accipitrem pecuniae nominavit. qualitas popularis existit, cum indulgentia cupidines roboratae non solum iustis desideriis exardescunt, sed sibi etiam quasi obviae atque occursantes et illam consiliariam et illam alteram iratiorem animam condicionibus suis presserint. tyrannidis genus ex luxuriosa et plena libidinis vita, quae ex ⟨in⟩finitis et diversis et inlicitis voluptatibus conflata mente tota dominatur."
+    ],
+    [
+      [
+        "2",
+        "16"
+      ],
+      "qui sit autem pessimus, eum non solum turpem et damnosum et contemptorem deorum et inmoderatum et inhumanam atque insociabilem vitam ait vivere, sed nec cum proximis secumve congruere atque ideo non a ceteris modo verum etiam a se discrepare nec aliis tantum sed sibi etiam inimicum esse et idcirco hunc talem neque bonis nec omnino cuiquam nec sibi quidem amicum esse. sed eum pessimum videri, quem nulla malignitatis superlatio possit excedere. hunc talem numquam in agendis rebus expedire se posse non solum propter inscientiam, sed quod ipse etiam sibimet sit ignotus et quod malitia perfecta seditionem mentibus pariat inpediens incepta eius atque meditata consilia nec permittens quicquam eorum, quae volet. pessimo quapropter deterrimoque non ea tantum vitia, quae contra naturam sunt, pariunt exsecrabilitatem, ut est invidentia, ut est de alienis incommodis gaudium, sed etiam quae natura non respuit, voluptatem dico atque aegritudinem, desiderium, amorem, misericordiam, metum, pudorem, iracundiam idcirco autem hoc evenit, quod inmoderatum ingenium, in quaecumque proruerit, modum non habet atque ideo semper ei aut deest aliquid aut redundat. hinc eiusmodi homini est amor omni tenore corruptus, quod non solum effrenatis cupiditatibus et inexplebili[s] siti haurire avet omnia genera voluptatis, sed quod ipso etiam formae iudicio inrationabili errore distrahitur ignorans veram pulchritudinem et corporis effetam et enervem et fluxam cutem deamans, nec saltem coloratos sole aut exercitatione solidatos sed opacos umbra vel desidia molles et cura nimia ⟨e⟩medullatos artus magni facit."
+    ],
+    [
+      [
+        "2",
+        "17"
+      ],
+      "Non sponte grassari malitiam multis modis constat. namque iniuriam inordinatam passionem et aegritudinem mentis esse ait. unde ad delinquendum arbitratur homines non sponte ferri. quis enim tantum mali voluntate susciperet, ut in optima mentis suae parte scelus et flagitium sciens veheret? cum igitur possessio mali ab inprudentibus capitur, usum eius et actiones oportet ab ignorantibus sustineri idcircoque peius est ⟨nocere⟩ quam noceri, quod enim his rebus nocetur, quae sunt viliores, corporis et externis, quae vel inminui possunt vel fraudibus interire, inlaesis potioribus, quae ad ipsam attinent animam. sed nocere longe peius esse ex eo intellegi potest, quod animi[s] bonis eo vitio pernicies infertur plusque sibi obest, qui alium cupit perditum, quam illi nocet, adversum quem talia machinatur; et cum nocere alteri malorum omnium maximum sit, multo gravius, si, qui nocet, habeat inpune, graviusque est et acerbius omni supplicio, si noxio inpunitas deferatur nec hominum interim animadversione plectatur, sicut gravius est acerbissimorum morborum carere medicina, medentes fallere nec uri aut secari eas partes, quarum dolore incolumitati residuarum partium consulatur."
+    ],
+    [
+      [
+        "2",
+        "18"
+      ],
+      "quare ut optumi medici conclamatis desperatisque corporibus non adhibent medentes manus, ne nihil profutura ⟨cu⟩ratio doloribus spatia promulget, ita eos, quorum animae vitiis inbutae sunt nec curari queunt medicina sapientiae, e[o]mori praesta[n]t. namque eum, cui non ex natura nec ex industria recte vivendi studium conciliari potest, vita existimat Plato esse pellendum vel, si cupido vitae eum teneat, oportere sapientibus tradi, quorum arte quadam ad rectiora flectatur. et est sane melius talem regi nec ipsum regendi habere alios potestatem nec dominari, sed servire servitium, inpotem ipsum aliorum addici potestati parendi potius quam iubendi officia sortitum. virum pessimum non solum deteriorem ⟨sed miseriorem⟩ etiam dicebat esse, quod distrahatur semper ⟨s⟩editione vitiorum et [si] desiderium aestibus differatur; qui quanto pluri[m]um cupitor est, tanto egentior sibimet et propterea aliis videri potest. sperata quippe atque exoptata vix pauca et cum maxima aerumna proveniunt iisque flagrantiores cupidines furoresque succedunt nec futuris modo angitur malis, verum etiam praeteritis transactisque torquetur. quos omnes morte sola ab eiusmodi mali⟨s⟩ deduci posse manifestum est."
+    ],
+    [
+      [
+        "2",
+        "19"
+      ],
+      "Sed adprime bonos et sine mediocritate deterrimos paucos admodum rarioresque et, ut ipse ait, numerabiles esse, eos autem, qui nec plane optimi nec oppido deterrimi sint sed quasi medie morati, plures esse. sed neque superiores obtinere recta omnia neque culpabiles in omnibus labi. horum vitia nec gravata nec intempestiva sunt aut nimium criminosa, quorum substantia est ex redundantia vel defectu, quibus et adprobationis integritas et modus est et qui inter laudem vituperationemque mediam viam vadunt. hisque rerum capessendarum eiusmodi studia excitantur, ut nunc boni atque honesti eos ratione⟨s⟩ invitent, nunc inhonesta lucra et turpes inliciant voluptates. talibus viris nec amicitiarum fides perseverat et amores non semper inprobi nec honesti tamen eorum animos incurrunt."
+    ],
+    [
+      [
+        "2",
+        "20"
+      ],
+      "Perfecte sapientem esse non posse dicit Plato, nisi ceteris ingenio praestet, artibus et prudentiae partibus absolutus atque † enim iam tum a pueris inbutus, factis congruentibus et dictis adsuetus, purgata et efficata animi voluptate, eiectis ex animo hinc *** abstinentia atque patientia *** † obque doctrinis ex rerum scientia eloquentiaque venientibus. eum, qui per haec profectus fidenti et securo gradu virtutis via graderetur, adeptum solidam vivendi rationem repente fieri perfectum. hunc repente praeteriti futurique aevi ultimas partes adtingere et esse quodammodo intemporalem. tum post hoc vitiis exclusis insertisque et inmissis *** omnia, quae ad beatam vitam f[u]erunt, non ex aliis pendere nec ab aliis deferri sibi posse, sed in sua manu esse sapiens recte putat. quare nec in secundis rebus effertur nec contrahitur in adversis, cum se ornamentis suis ita instructum sciat, ut ab his nulla vi segregetur. hunc talem non solum inferre sed ne referre quidem oportet iniuriam. non enim eam contumeliam putat, quam inprobus faciat, sed [eam non putat, quam] patientia firmiter toleret, qua⟨ndo⟩ quidem naturae lege in animo eius sculptum sit, quod nihil horum possit nocere sapienti, quae opinantur ceteri mala esse. equidem sapientem illum conscientia sua fretum, securum et confidentem in omni vita dici⟨t⟩ futurum, quod et omnia accidentia reputet ad meliores rationes trahens et quod nihil morose vel difficulter excipiat sibique persuadeat pertinere res suas ad inmortales deos. iam ille diem mortis suae propitius nec invitus expectat, quod de animae inmortalitate confidat; nam vinculis liberata corporeis sapientis anima remigrat ad deos et pro merito vitae purius castiusque transactae hoc ipso nisu deorum se condicioni conciliat."
+    ],
+    [
+      [
+        "2",
+        "21"
+      ],
+      "eundem sapientem optimum nominat ac bonum ac prudentem recte arbitratur, cuius sana consilia cum factis rectissimis congruunt et cui principia profecta sunt a iusti ratione. ad hoc sapientem et fortissimum dicit esse, ut qui vigore mentis ad omnia perpetienda sit paratus. inde est, quod fortitudinem nervos animi ipsasque cervices ait, ut ignaviam animae dicit inbecillitati esse finitimam. divitem hunc solum quidem recte putat, quippe cum thensauris omnibus pretiosiorem solus videatur possidere virtutem. opes etiam quia solus sapiens potest in usibus necessariis regere, videri ditissimus debet. nam ceteri quamvis sint opibus adfluentes, tamen quod vel usum earum nesciant vel deducant eas ad pessimas [p]artes, inopes videntur. egestatem namque non abs[tin]entia pecuniae sed praesentia inmoderatarum cupidinum gignit. philosophum oportet, si nihil indigens erit et omnium contumax et superior iis, quae homines acerba toleratu arbitrantur, nihil sic agere, quam ut semper studeat animam ⟨a⟩ corporis consortio separare, et ideo existimandam philosophiam esse mortis adfectum consuetudinemque moriendi."
+    ],
+    [
+      [
+        "2",
+        "22"
+      ],
+      "bonos omnes oportet inter se amicos esse, etsi sunt minus noti, et potestate ipsa, qua mores eorum sectaeque conveniunt, amici sunt habendi; paria quippe a similibus non abhorrent. unde inter solos bonos fidem amicitiae esse constat. sapientia amatorem boni adulescentem facit, sed eum, qui probitate ingenii sit ad artes bonas promptior. nec deformitas corporis talem abigere poterit adpetitum. nam cum ipsa anima conplacita est, homo totus adamatur; cum corpus expetitur, pars eius deterior est cordi. iure igitur putandum est eum, qui sit gnarus bonorum, cupitorem quoque eiusmodi rerum esse; is enim solus boni[s] desideriis accenditur, qui bonum illud oculis animi videt: hunc esse sapientem. [i]stu⟨l⟩t⟨us⟩ vero quoniam est ignarus, osor quoque nec amicus virtutum sit necesse est. nec frustra hic talis amator est turpium voluptatum. sapiens non modo merae voluptatis quidem alicuius gratia veniet ad agendum, nisi praesto fuerint honesta emolumenta virtutis. hunc eundem cum eiusmodi voluntate oportet vitam vivere honestam et admirabilem plenamque laudis et gloriae neque harum modo rerum causa ceteris omnibus praeferri, verum etiam iucunditate et securitate solum et semper frui. nec angetur carissimis orbatus adfectibus, vel quod ex se omnia sunt apta, quae ad beatitudinem pergunt, vel quod decreto et lege rectae rationis interdicitur eiusmodi adflictatio et quod, si de tali se causa discruciet, illam aegritudinem vel propter eum, qui est emortuus, suscipiat, quasi in peiore sit parte, aut sua gratia, quod tali necessitudine doleat se privatum esse. sed neque obiti causa lamentationes suscipi oportet, si sciamus illum neque aliquid mali passum ac, si bonae fuerit voluntatis, etiam melioribus adgregatum, neque sui gratia, ut qui in se reponit omnia nec cuiusquam absentia virtutis esse indigens potest, cuius perpetuam possessionem sibi vindicat. igitur sapiens non erit tristis."
+    ],
+    [
+      [
+        "2",
+        "23"
+      ],
+      "sapientiae finis est, ut ⟨ad⟩ dei meritum sapiens provehatur hancque futuram eius operam, ut aemulatione vitae ad deorum actus accedat. verum hoc ei poterit provenire, si virum perfecte iustum, pium, prudentem se praebeat. unde non solum in perspectandi cognitione verum etiam agendi opera sequi eum convenit, quae diis atque hominibus sint probata, quippe cum summus deorum cuncta haec non solum cogitationum ratione consideret, sed prima, media, ultima obeat conpertaque intime providae ordinationis universitate et constantia regat. verum enimvero illud omnibus beatum videri, cui[us] et bona suppetunt et, quemadmodum carere vitiis debeat, callet. una quidem beatitudo est, cum ingenii nostri praesentia tutamur, quae perficimus; alia, cum ad perfectionem vi⟨t⟩ae nihil deest atque ipsa sumus contemplatione contenti. utrarumque autem felicitatum origo ex virtute manat. et ad ornamentum quidem genialis loci, ⟨id⟩ est virtutis, nullis extrinsecus eorum, quae bona ducimus, adminiculis indigemus. ad usum autem vitae communis corporis cura et eorum, quae extrinsecus veniunt, praesidiis opus est, ita tamen, ut haec eadem fiant virtute meliora eiusque suffragio beatitudinis commodis copulentur, sine qua haec in bonis minime sunt habenda. nec frustra est, quod sola virtus fortunatissimos potest facere, cum absque hac ex aliis prosperis non possit felicitas inveniri. sapientem quippe pedisequum et imitatorem dei dicimus et sequi arbitramur deum, id est enim ἕπου θεῷ. *** non solum oportet, dum vitam colit, digna dis gerere nec agere ea, quae eorum maiestati displiceant, verum et tunc, cum corpus relinquit, quod non faciet invito deo. nam etsi in eius manu est mortis facultas, quamvis sciat se terrenis relictis consecuturum esse meliora, ⟨non⟩ accerset sibi tamen eam, nisi necessario perpetiendum esse istud lex divina decreverit. mortem eius etsi anteactae vitae ornamenta cohonestant, honestior⟨em⟩ tamen et rumoris secundi oportet esse. cum securus de posteritatis suae vita ad inmortalitatem animam permittit ire, eam, quod pie vixerit, praecipit fortunatorum habituram loca deorum choreis semideumque permixtam."
+    ],
+    [
+      [
+        "2",
+        "24"
+      ],
+      "De civitatum vero constitutione et de observatione regendarum rerum publicarum ita censet Plato. iam principio civitatis formam definit ad hunc modum: civitatem esse convictum inter se hominum plurimorum, in quibus sint regentes alii, ceteri ⟨inferi⟩ores, coniuncti inter se concordia et invicem sibi opem atque auxilium deferentes, isdem legibus, rectis tamen, officia sua temperantes; unamque civitatem isdem moenibus illam futuram, *** et eadem velle atque eadem nolle incolarum mentes adsueverint. quare suadendum est fundatoribus rerum publicarum, ut usque ad id locorum plebes suas ad eundem *** rectori omnes noti esse possunt nec sibimet incogniti; sic enim fiet, ut omnes una mente sint invicemque sibi factum velint. magnam sane civitatem non habitantium multitudine eorumque magis vir⟨tut⟩ibus niti oportet. vires enim non corporis nec pecuniae collectas dominatione multorum existimandas putat cum vecordia inpotentiaque, sed cum decreto communi virtutibus omnibus ornati viri incolae et omnes fundati legibus obsecuntur. ceteras vero, quae non ad hunc modum forent constitutae, non arbitrabatur sanas civitates sed taetras et morbis tumentes. res publicas eas demum fundatas ratione dicebat esse, quae ordinatae ad instar animarum forent, ut pars optima, quae prudentia sapientiaque praecellit, imperitet multitudini et, ut illa totius habet curam corporis, ita prudentiae dilectus tueatur universae commoda civitatis. fortitudo etiam, pars virtutis secunda, ut vi sua adpetentiam castigat et reprimit, ita in civitate vigilet. excubitorum loco quidem militet iuventus pro utilitate cunctorum, sed inquietos et indomitos ac propterea pessimos cives refrenet, contineat ac, si necesse sit, frangat potioris ex consilii disciplina. illam vero desideriorum tertiam partem plebi et agricolis parem ducit, quam existimat moderatis utilitatibus sustinendam. at enim rem publicam negat posse consistere, nisi is, qui imperitat, habeat sapientiae studium, aut is ad imperandum deligatur, quem esse inter omnes sapientissimum constat."
+    ],
+    [
+      [
+        "2",
+        "25"
+      ],
+      "moribus et huiuscemodi cunctos cives inbuendos esse dicit, ut iis, in quorum tutelam et fidem res publica illa creditur, auri atque argenti habendi cupido nulla sit, ne specie communi privatas opes adpetant, nec eiusmodi hospitia succedant, ut ceteris non reclu⟨sa⟩ sit ianua; cibos victumque ita sibi curent, ut acceptam mercedem ab his, quos protegunt, communibus epulis insumant. matrimonia quoque non privatim maritanda esse, sed fieri communia despondente ipsa eiusmodi nuptias publice civitate[s], sapientibus magistratibus sorte quadam ei negotio praeditis idque praecipue curantibus, ne dispares sui vel inter se dissimiles copulentur. his adnectitur utilis necessariaque confusio, ut permixta nutrimenta puerorum ignotorum adhuc agnitionis parentibus adfera⟨n⟩t difficultatem, ut, dum suos liberos nesciunt, omnes, quos viderint aetatis eius, suos credant et veluti communium liberorum omnes omnium sint parentes. ⟨ad⟩ hoc ipsorum conubiorum quaeritur tempestiva coniunctio, cuius futuram stabilem fidem credit, si cum harmonia musicae dierum consonent numeri. et qui de nuptiis talibus erunt orti, studiis congruentibus inbuentur et optimis disciplinis communi praeceptorum magisterio docebuntur, non virile secus modo verum etiam feminarum, quas vult Plato omnibus [p]artibus, quae propriae virorum putantur, coniungendas esse, bellicis et ***: quippe utrisque cum natura una sit, eandem esse virtutem. eiusmodi civitatem nullis extrinsecus latis legibus indigere; regi ⟨e⟩am quippe prudentia et eiusmodi institutis ac moribus, quibus fundata ceteras leges non requirat. et hanc quidem ut figmentum aliquod veritatis exempli causa per se conpositam vult esse rem publicam."
+    ],
+    [
+      [
+        "2",
+        "26"
+      ],
+      "Est et alia optima quidem et satis iusta quidem et ipsa specie et dicis causa civitas fabricata, non ut superior sine evidenti⟨a⟩, sed iam cum aliqua substantia. in hac non suo nomine de statu et de commodis civitatis requirens originis eius principia et fundamenta disponit, sed eo tendit, quemadmodum civilis gubernator eiusmodi locum conventusque multitudinum nactus iuxta naturam praesentium rerum et convenarum debeat facere civitatem plenam bonarum legum et morum bonorum. in hac equidem easdem puerorum nutricationes, easdem vult esse artium disciplinas. sed in conubiis et partubus et patrimoniis ac domibus desciscit a prioris observatione rei publicae matrimonia privata et singularia faciens; procorumque ipsorum, etsi in contrahendo matrimonio consulere ex voluntate sua debeant, universae tamen civitatis principibus ut communis commodi causam decernit spectandam esse. quare et dites inferiores nuptias non recusent et locupletium consortium inopes consequantur; et, si vires opum congruunt, ingenia tamen diversa miscenda esse, ut iracundo tranquilla iungatur et sedato homini incitatior mulier adplicetur, ut talibus observationum remediis et profectibus suboles natura discrepante confecta morum proventu meliore coalescat et ita conpositarum domorum opibus civitas augeatur; puerperiaque ipsa morum dissimili seminio concepta cum utriusque instar similitudinis traxerint, neque illis vigorem in rebus gerendis neque tamen spectandis consilium defuturum. instituendos vero eos esse, utcumque parentes † nec ita sexus esse tus censuerint civitatis. domus vero et possessiones habeant privatas, ut queunt singuli, quae quidem nec inmensum augeri per avaritiam nec prodigi per luxuriam aut deseri per neglegentiam sinit. legesque huic civitati promulgari iubet et legum moderatorem, cum aliquid tale concipiet, ad contemplandas virtutes hortatur."
+    ],
+    [
+      [
+        "2",
+        "27"
+      ],
+      "imperitandi autem modum eum esse utilem censet, qui ex tribus fuerit temperatus. nec enim vel optimatium vel etiam popularis imperii solos et meros status utiles arbitratur nec inpunitas rectorum culpas relinquit, sed magis censet his debere constare rationem, qui sint potestate potiores. et alii publicarum rerum status definiti ab eo putantur nitentes ad bonos mores et super ea ⟨re⟩ publica, quam vult emendatione constare, rectori mandat, non prius residuas conpleat aut vitiosas leges correctas velit † enim mores perniciosos et disciplinas corrumpentes commoda civitatis ad meliora converterit. a quibus si consilio et suadela depravata multitudo deflecti non poterit, abducenda est tamen ab incepto vi et ingratis. in actuosa vero civitate describit, quemadmodum simul omnis hominum multitudo bonitate et iustitia conducta habeatur. hi tales conplectentur proximos, honores custodient, intemperantiam arcebunt, iniuriam refrenabunt pudicitiae ornamentisque ceteris vitae honores maximos deferentes. nec temere multitudo † convellet ad eiusmodi rerum publicarum status, nisi qui optimis legibus et egregiis institutis fuerint educati, moderati erga ceteros, inter se congruentes."
+    ],
+    [
+      [
+        "2",
+        "28"
+      ],
+      "quattuor culpabilium civium genera esse: unum eorum, qui sunt honore praecipui, alterum paucorum, penes quos rerum est potestas, tertium omnium, ultimum dominationis tyrannicae. et primum quidem confit, cum prudentiores viri per magistratus seditiosos civitate pelluntur deferturque ad illos potestas, qui sint manu tantummodo strenui, nec ii, qui blandiore consilio agere res possint, adipiscuntur imperii facultatem, sed qui turbidi violentique sunt. paucorum vero status obtinetur, cum inopes criminosi multi simul paucorum divitum inpotentiae subiacentes dederint se atque permiserint omnemque regendi potestatem non mores boni sed opulentia fuerit consecuta. popularis factio roboratur, cum inops multitudo viribus obtinuerit adversus divitum facultates lexque iussu populi fuerit promulgata, ut ex aequo liceat omnibus honores capessere. ad haec tyrannis illa, singulare dominationis caput, tunc oritur, cum is, qui leges contumacia sua ruperit, simili legum coniuratione adoptatus imperium invaserit constituens deinceps, uti omnis civium multitudo desideriis eius et cupiditatibus parens obsequium suum tali fine moderetur."
+    ]
+  ]
+}

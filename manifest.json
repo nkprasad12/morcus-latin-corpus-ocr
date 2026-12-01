@@ -176,6 +176,22 @@
       "wordCount": 2686,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-11-30"
+    },
+    {
+      "workId": "ocr-apuleius-de-platone",
+      "phiId": "LAT1212.009",
+      "author": "Apuleius Madaurensis",
+      "title": "De Platone et Eius Dogmate",
+      "path": "works/apuleius-de-platone.json",
+      "diplomaticDir": "diplomatic/apuleius_plat",
+      "editionYear": 1908,
+      "editor": "Paul Thomas",
+      "sourceUrl": "https://archive.org/details/dephilosophiali00apulgoog",
+      "pages": "82-134",
+      "rowCount": 46,
+      "wordCount": 8958,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-12-01"
     }
   ]
 }
