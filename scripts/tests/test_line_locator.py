@@ -1,0 +1,281 @@
+"""Unit tests for scripts/line_locator.py (run: python -m unittest discover -s scripts/tests)."""
+
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+from PIL import Image
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import line_locator as LL  # noqa: E402
+
+TSV_HEADER = "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext"
+
+IMG_W, IMG_H = 1400, 2400
+
+
+def make_tsv(lines):
+    """lines: list of (top, height, [(left, text), ...]); word width = 18 px per char."""
+    rows = [TSV_HEADER]
+    for ln_no, (top, height, words) in enumerate(lines, 1):
+        for w_no, (left, text) in enumerate(words, 1):
+            width = 18 * len(text)
+            rows.append(f"5\t1\t1\t1\t{ln_no}\t{w_no}\t{left}\t{top}\t{width}\t{height}\t90\t{text}")
+    return "\n".join(rows) + "\n"
+
+
+def words_from_text(text, left=100, gap=14):
+    out, x = [], left
+    for w in text.split():
+        out.append((x, w))
+        x += 18 * len(w) + gap
+    return out
+
+
+def body_lines(texts, top=200, pitch=50, height=30, left=100):
+    return [(top + k * pitch, height, words_from_text(t, left=left)) for k, t in enumerate(texts)]
+
+
+def cy_of(loc):
+    l, t, r, b = loc["box"]
+    return (t + b) / 2.0
+
+
+class MonotonicAlignmentTest(unittest.TestCase):
+    def test_duplicate_short_headings_follow_page_order(self):
+        texts = [
+            "Magistro meo.",
+            "Quod mihi scripsisti de oratione tua gratissimum fuit valde",
+            "Ad M. Caes. ii. 13",
+            "Domino meo.",
+            "Ego vero cotidie te desidero et epistulas tuas exspecto",
+            "Magistro meo.",
+            "Vale mi magister carissime et iucundissime semper",
+        ]
+        tess = LL.parse_tsv(make_tsv(body_lines(texts)))
+        locs = LL.locate_page_lines(texts, tess, IMG_W, IMG_H)
+        expected_cy = [200 + k * 50 + 15 for k in range(len(texts))]
+        self.assertEqual([cy_of(lc) for lc in locs], expected_cy)
+        # The second "Magistro meo." must not snap to the first occurrence.
+        self.assertEqual(cy_of(locs[5]), 200 + 5 * 50 + 15)
+
+    def test_near_duplicate_numeral_headings(self):
+        texts = [
+            "Ex lib. XVII.",
+            "Romani legatos ad regem miserunt qui pacem peterent",
+            "Ex lib. XVIII.",
+            "Hannibal interim in Apulia hiemabat cum exercitu suo",
+        ]
+        # TSV for the 2nd heading has trailing speck noise, as on real scans.
+        lines = body_lines(texts)
+        lines[2] = (lines[2][0], 30, words_from_text("Ex. lib. XVIII, 3"))
+        tess = LL.parse_tsv(make_tsv(lines))
+        locs = LL.locate_page_lines(texts, tess, IMG_W, IMG_H)
+        self.assertEqual(cy_of(locs[0]), 215)
+        self.assertEqual(cy_of(locs[2]), 315)
+
+    def test_merged_heading_and_verse_share_one_printed_line(self):
+        texts = [
+            "Prima linea versuum hic incipit et pergit longius",
+            "I",
+            "Astrorumque globos et lucida sidera caeli",
+            "Tertia linea versuum hic sequitur et finitur",
+        ]
+        printed = [texts[0], "I Astrorumque globos et lucida sidera caeli", texts[3]]
+        tess = LL.parse_tsv(make_tsv(body_lines(printed)))
+        locs = LL.locate_page_lines(texts, tess, IMG_W, IMG_H)
+        self.assertEqual(cy_of(locs[1]), cy_of(locs[2]))
+        self.assertEqual(cy_of(locs[2]), 265)
+
+    def test_weak_match_far_from_strong_neighbours_is_dropped(self):
+        texts = [f"Linea {k} textus principalis satis longa ut congruat bene" for k in range(6)]
+        texts[3] = "rem in sin"
+        lines = body_lines(texts[:3] + ["xx yy zz"] + texts[4:])
+        # A note far below the text happens to contain the garbled line's words.
+        lines.append((1500, 30, words_from_text("cf. rem in sinu codd.")))
+        tess = LL.parse_tsv(make_tsv(lines))
+        locs = LL.locate_page_lines(texts, tess, IMG_W, IMG_H)
+        self.assertEqual(cy_of(locs[3]), 200 + 3 * 50 + 15)
+
+    def test_unmatched_line_fills_free_tsv_line_between_anchors(self):
+        texts = [
+            "Prima linea textus Latini satis longa ut bene congruat",
+            "ὁ δὲ ἀνὴρ εἶπεν ὅτι οὐκ ἔστιν οὐδὲν τοιοῦτον",
+            "Tertia linea textus Latini satis longa ut bene congruat",
+        ]
+        printed = [texts[0], "6 8e avnp eimev Gti ovk Eotiv ovdev", texts[2]]
+        tess = LL.parse_tsv(make_tsv(body_lines(printed)))
+        locs = LL.locate_page_lines(texts, tess, IMG_W, IMG_H)
+        self.assertEqual(cy_of(locs[1]), 265)
+        self.assertIn(locs[1]["method"], ("match", "fill"))
+
+
+class ApparatusTest(unittest.TestCase):
+    def _page(self):
+        main = [f"Linea textus principalis numero {k} cum verbis pluribus" for k in range(1, 9)]
+        app = [
+            "1 numero] numeris codd. cf. Linea textus principalis numero 7 cum verbis pluribus",
+            "3 pluribus] plurimis B, om. A",
+            "5 verbis] uerbis P rec. manus",
+        ]
+        lines = body_lines(main, top=200, pitch=60, height=34)
+        lines += [(1500 + k * 36, 20, words_from_text(t)) for k, t in enumerate(app)]
+        return main, LL.parse_tsv(make_tsv(lines))
+
+    def test_apparatus_detected(self):
+        _main, tess = self._page()
+        lay = LL.build_layout(tess, IMG_W, IMG_H)
+        self.assertIsNotNone(lay["apparatus_top"])
+        self.assertGreater(lay["apparatus_top"], 200 + 7 * 60 + 34)
+        self.assertLessEqual(lay["apparatus_top"], 1500)
+
+    def test_quoted_line_matches_main_text_not_apparatus(self):
+        main, tess = self._page()
+        locs = LL.locate_page_lines(main, tess, IMG_W, IMG_H)
+        self.assertEqual(cy_of(locs[6]), 200 + 6 * 60 + 17)
+
+    def test_trailing_unmatched_line_does_not_land_in_apparatus(self):
+        main, tess = self._page()
+        texts = main + ["Haec linea in tabula Tesseract omnino deest"]
+        locs = LL.locate_page_lines(texts, tess, IMG_W, IMG_H)
+        lay = LL.build_layout(tess, IMG_W, IMG_H)
+        self.assertLess(cy_of(locs[-1]), lay["apparatus_top"])
+        self.assertEqual(locs[-1]["conf"], "low")
+
+
+class TwoColumnTest(unittest.TestCase):
+    def test_merged_columns_are_split_and_read_column_by_column(self):
+        left = ["Seleukus w Kolchach", "krolujac zwyciestwo znaczne", "odniosl z nieprzyjaciela Kol-",
+                "chowie zawdzieczajac prace"]
+        right = ["Seleucus Colchorum rex", "ingentem de hostibus victo-", "riam reportavit Huius la-",
+                 "bores atque aerumnas Col-"]
+        top_text = ["Linea communis supra columnas posita et satis longa"]
+        lines = body_lines(top_text, top=150)
+        for k, (lt, rt) in enumerate(zip(left, right)):
+            words = words_from_text(lt, left=40) + words_from_text(rt, left=700)
+            lines.append((250 + k * 55, 32, words))
+        tess = LL.parse_tsv(make_tsv(lines))
+        texts = top_text + left + right
+        locs = LL.locate_page_lines(texts, tess, IMG_W, IMG_H)
+        for k in range(4):
+            lloc, rloc = locs[1 + k], locs[5 + k]
+            self.assertEqual(cy_of(lloc), cy_of(rloc))
+            self.assertEqual(cy_of(lloc), 250 + k * 55 + 16)
+            self.assertLess(lloc["box"][2], 700)  # left segment ends before the gutter
+            self.assertGreaterEqual(rloc["box"][0], 700)  # right segment starts at the gutter
+            self.assertEqual(lloc["conf"], "high")
+            self.assertEqual(rloc["conf"], "high")
+
+    def test_columns_returned_as_separate_tsv_lines(self):
+        left = ["Prima linea columnae sinistrae", "Secunda linea columnae sinistrae",
+                "Tertia linea columnae sinistrae", "Quarta linea columnae sinistrae"]
+        right = ["First line of the right column", "Second line of the right column",
+                 "Third line of the right column", "Fourth line of the right column"]
+        lines = []
+        for k, (lt, rt) in enumerate(zip(left, right)):
+            lines.append((300 + k * 50, 30, words_from_text(lt, left=40)))
+            lines.append((300 + k * 50, 30, words_from_text(rt, left=760)))
+        # Separate TSV lines (different line_num) at the same height, interleaved by y.
+        tess = LL.parse_tsv(make_tsv(lines))
+        locs = LL.locate_page_lines(left + right, tess, IMG_W, IMG_H)
+        for k in range(4):
+            self.assertEqual(cy_of(locs[k]), 300 + k * 50 + 15)
+            self.assertEqual(cy_of(locs[4 + k]), 300 + k * 50 + 15)
+            self.assertGreaterEqual(locs[4 + k]["box"][0], 760)
+
+    def test_single_column_page_is_not_split(self):
+        texts = [f"Linea {k} textus continui sine columnis et sine intervallo" for k in range(10)]
+        tess = LL.parse_tsv(make_tsv(body_lines(texts)))
+        lay = LL.build_layout(tess, IMG_W, IMG_H)
+        self.assertFalse(lay["columns"])
+
+
+class TrimAndZoomTest(unittest.TestCase):
+    def test_margin_specks_and_marginalia_are_trimmed(self):
+        texts = [f"Linea {k} textus principalis cum verbis pluribus" for k in range(6)]
+        lines = body_lines(texts, top=200, left=200)
+        t, h, words = lines[2]
+        lines[2] = (t, h, [(20, "Vat."), (150, "|")] + words + [(1330, "}")])
+        tess = LL.parse_tsv(make_tsv(lines))
+        locs = LL.locate_page_lines(texts, tess, IMG_W, IMG_H)
+        l, _t, r, _b = locs[2]["box"]
+        self.assertEqual(l, 200)
+        self.assertLess(r, 1330)
+
+    def test_tag_only_dispute_has_no_zoom(self):
+        loc = {"box": (100, 200, 900, 230), "words": [], "conf": "high"}
+        self.assertTrue(LL.is_tag_only_dispute("<p/> Seleucus Colchorum rex", "<p/>Seleucus Colchorum rex"))
+        self.assertIsNone(LL.zoom_window(IMG_W, IMG_H, loc, "<p/>Seleucus Colchorum rex", "<head>Seleucus Colchorum rex</head>"))
+        self.assertIsNone(LL.zoom_window(IMG_W, IMG_H, loc, "<p/> Ad M. Caes.", "Ad M. Caes."))
+
+    def test_zoom_window_uses_word_boxes(self):
+        text = "ducere adversus Pompeium neque in aciem descensurum eum credebat"
+        tess = LL.parse_tsv(make_tsv([(200, 30, words_from_text(text))]))
+        loc = LL.locate_page_lines([text], tess, IMG_W, IMG_H)[0]
+        other = text.replace("descensurum", "descendurum")
+        win = LL.zoom_window(IMG_W, IMG_H, loc, text, other)
+        self.assertIsNotNone(win)
+        word = next(w for w in loc["words"] if w["text"] == "descensurum")
+        self.assertLess(win[0], word["l"])
+        self.assertGreater(win[2], word["r"])
+        self.assertLess(win[2] - win[0], loc["box"][2] - loc["box"][0])
+
+    def test_zoom_window_keeps_line_final_numeral(self):
+        text = "Haec acta sunt a. d. VIIII"
+        tess = LL.parse_tsv(make_tsv([(200, 30, words_from_text(text, left=900))]))
+        loc = LL.locate_page_lines([text], tess, IMG_W, IMG_H)[0]
+        win = LL.zoom_window(IMG_W, IMG_H, loc, text, "Haec acta sunt a. d. VIII")
+        self.assertIsNotNone(win)
+        self.assertGreaterEqual(win[2], loc["box"][2])
+
+    def test_spacing_only_dispute_keeps_zoom(self):
+        text = "Ἀκυιτανοὺς δ’ οὕσπερ κἀκεῖνος Iulius Caesar dixit"
+        tess = LL.parse_tsv(make_tsv([(200, 30, words_from_text(text))]))
+        loc = LL.locate_page_lines([text], tess, IMG_W, IMG_H)[0]
+        self.assertIsNotNone(LL.zoom_window(IMG_W, IMG_H, loc, text, text.replace("δ’ οὕσπερ", "δ’οὕσπερ")))
+
+    def test_dot_run_difference_covers_whole_run(self):
+        ref = "Sed haec . . . . . . nefaria fuerunt omnia et cetera multa"
+        other = "Sed haec . . . . nefaria fuerunt omnia et cetera multa"
+        tess = LL.parse_tsv(make_tsv([(200, 30, words_from_text("Sed haec nefaria fuerunt omnia et cetera multa"))]))
+        loc = LL.locate_page_lines([ref], tess, IMG_W, IMG_H)[0]
+        win = LL.zoom_window(IMG_W, IMG_H, loc, ref, other)
+        self.assertIsNotNone(win)
+        haec = next(w for w in loc["words"] if w["text"] == "haec")
+        nefaria = next(w for w in loc["words"] if w["text"] == "nefaria")
+        self.assertLessEqual(win[0], haec["r"])
+        self.assertGreaterEqual(win[2], nefaria["l"])
+
+    def test_whole_line_difference_has_no_zoom(self):
+        loc = {"box": (100, 200, 900, 230), "words": [], "conf": "high"}
+        self.assertIsNone(LL.zoom_window(IMG_W, IMG_H, loc, "abcdefgh ijklmnop", "zyxwvuts rqponmlk"))
+
+
+class MiscTest(unittest.TestCase):
+    def test_needs_reocr(self):
+        tess = LL.parse_tsv(make_tsv(body_lines(["Latina linea una", "Latina linea altera"])))
+        self.assertTrue(LL.needs_reocr(["Latina linea una"], []))
+        self.assertTrue(LL.needs_reocr(["Latina linea una", "ἀνὴρ εἶπεν"], tess))
+        self.assertFalse(LL.needs_reocr(["Latina linea una", "Latina linea altera"], tess))
+
+    def test_no_tsv_falls_back_inside_page(self):
+        texts = [f"Linea {k}" for k in range(5)]
+        locs = LL.locate_page_lines(texts, [], IMG_W, IMG_H)
+        cys = [cy_of(lc) for lc in locs]
+        self.assertEqual(cys, sorted(cys))
+        self.assertTrue(all(lc["conf"] == "low" for lc in locs))
+
+    def test_render_line_crop_marks_line_centre(self):
+        img = Image.new("RGB", (400, 600), "white")
+        crop = LL.render_line_crop(img, (50, 300, 350, 330))
+        self.assertEqual(crop.width, 1000)
+        cy = int(round((315 - (300 - int(34 * 1.4))) * 2.5))
+        r, g, b = crop.getpixel((10, cy))
+        self.assertGreater(r, 150)
+        self.assertLess(g, 80)
+
+
+if __name__ == "__main__":
+    unittest.main()

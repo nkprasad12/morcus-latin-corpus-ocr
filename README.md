@@ -15,7 +15,7 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 - `manifest.json` — index of all reviewed works, edition metadata, row/word counts, and review status.
 - `works/*.json` — normalized Morcus-ready JSON files (`meter`, `textParts`, and `rows: [[ref, text], ...]` with optional 3rd metadata object e.g. `{"speaker": "Corydon", "speakerAbbr": "C."}` for dialogue turns, `{"lacuna": true}` for editorial lacuna lines, and `{"indent": true}` for indented pentameters in elegiac couplets).
 - `diplomatic/<run>/` — page-faithful transcripts (`pages/p*.txt`), compact line-level audit log (`provenance.jsonl`, omitting redundant per-pass copies on `AGREE` lines), QA summary (`report.json`), and (where available) Tesseract word-box TSVs (`tesseract/p*.tsv`) paired with `page_geometry.jsonl` (mapping printed pages to pipeline/PDF/IIIF pages and pixel dimensions) so line offsets and printed margin numbers can be recovered later without re-OCR.
-- `scripts/` — reusable alignment, cropping, adjudication assembly, and review HTML generation scripts.
+- `scripts/` — reusable alignment, cropping, adjudication assembly, and review HTML generation scripts. `scripts/line_locator.py` locates each transcribed line on the page scan for the review crops (Tesseract `lat+grc` on the inner page area when the stored TSV is unusable; monotonic line alignment; apparatus, two-column and margin-speck handling; word-box zoom windows; a per-card `crop_conf`). Tests: `python -m unittest discover -s scripts/tests`.
 
 ## Works Included
 

@@ -389,6 +389,7 @@ def main() -> None:
                     "chosen_src": src,
                     "crop": kr["crop"],
                     "zoom": kr.get("zoom"),
+                    "crop_conf": kr.get("crop_conf"),
                 })
 
             if chosen:
@@ -414,7 +415,7 @@ def main() -> None:
     )
 
     # Page-stratified agreed-line sample: max(25, 1 line per page) with 2.5x crops for shared-error QA
-    from diff_and_prep_adj import load_tess_lines, locate_line_bbox, save_line_crop
+    from diff_and_prep_adj import locate_page, save_line_crop
     rng = random.Random(2026112901)
     page_order = {p["id"]: i for i, p in enumerate(pages)}
     selected_agreed: List[Tuple[str, int, int, str, str]] = []
@@ -442,12 +443,14 @@ def main() -> None:
     agreed_sample_dir = ADJ_DIR / "agreed_crops"
     agreed_sample_dir.mkdir(parents=True, exist_ok=True)
     agreed_cards = []
+    page_locs: Dict[str, List[dict]] = {}
     for k, (pid, lidx, total_l, txt, img_path) in enumerate(selected_agreed, 1):
         img = Image.open(img_path)
-        tess_lines = load_tess_lines(pid)
-        l, t, r, b, _ = locate_line_bbox(lidx, total_l, txt, tess_lines, img.width, img.height)
+        if pid not in page_locs:
+            page_locs[pid] = locate_page(pid, [rec["o"] or rec["h"] for rec in alignment[pid]], img)
+        loc = page_locs[pid][lidx]
         cpath = agreed_sample_dir / f"agreed_{k:02d}_{pid}_L{lidx+1:02d}.jpg"
-        save_line_crop(img, (l, t, r, b), cpath)
+        save_line_crop(img, loc["box"], cpath)
         agreed_cards.append({
             "id": f"AGREED-{k:02d}",
             "kind": "agreed_qa",
@@ -461,6 +464,7 @@ def main() -> None:
             "chosen_src": "AGREE",
             "crop": str(cpath),
             "zoom": None,
+            "crop_conf": loc["conf"],
         })
 
     # Run Morceus OOV check on full assembled text (join across page breaks too!)
@@ -500,6 +504,9 @@ def main() -> None:
             "crop_b64": b64_img(card["crop"]),
             "zoom_b64": b64_img(card["zoom"]) if card.get("zoom") and Path(card["zoom"]).exists() else None,
         })
+        # Optional locator confidence ("high" / "medium" / "low"); absent for older key.json files.
+        if card.get("crop_conf"):
+            all_cards_payload[-1]["crop_conf"] = card["crop_conf"]
 
     agree_pct = 100.0 * counts["agreed"] / max(1, counts["total_lines"])
     oov_str = f"{oov_report.get('oov_count', '?')} / {oov_report.get('total_unique', '?')} unique"

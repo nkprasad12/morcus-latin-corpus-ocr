@@ -3,7 +3,6 @@
 
 from __future__ import annotations
 
-import csv
 import difflib
 import json
 import os
@@ -14,14 +13,18 @@ import unicodedata
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
-from PIL import Image, ImageDraw
+from PIL import Image
+
+import line_locator
 
 BASE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(os.environ.get("OCR_WORK_DIR", "."))
 WORK_TAG = sys.argv[2] if len(sys.argv) > 2 else "dgr"
 MANIFEST = BASE / f"manifest/pages_{WORK_TAG}.jsonl"
 H_DIR = BASE / f"data/reads/{WORK_TAG}/H"
 O_DIR = BASE / f"data/reads/{WORK_TAG}/O"
-TESS_DIR = BASE / "data/tess"
+TESS_DIR = Path(os.environ.get("OCR_TESS_DIR", BASE / "data/tess"))
+# Cache for pages re-OCR'd with `lat+grc` on the inner page area (see line_locator.page_tess_lines).
+TESS_CACHE_DIR = Path(os.environ.get("OCR_TESS_CACHE_DIR", BASE / "data/tess_latgrc"))
 ADJ_DIR = BASE / f"data/adj/{WORK_TAG}"
 ITEMS_DIR = ADJ_DIR / "items"
 CROPS_DIR = ADJ_DIR / "crops"
@@ -80,124 +83,37 @@ def classify_diff(a: str, b: str) -> str:
 
 
 def load_tess_lines(pid: str) -> List[dict]:
-    tsv_path = TESS_DIR / f"{pid}.tsv"
-    if not tsv_path.exists():
-        return []
-    lines_map: Dict[Tuple[int, int, int], List[dict]] = {}
-    with open(tsv_path, encoding="utf-8", errors="replace") as f:
-        reader = csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)
-        for row in reader:
-            txt = (row.get("text") or "").strip()
-            if not txt:
-                continue
-            try:
-                key = (int(row["block_num"]), int(row["par_num"]), int(row["line_num"]))
-                l, t, w, h = int(row["left"]), int(row["top"]), int(row["width"]), int(row["height"])
-                conf = float(row.get("conf", -1))
-            except (ValueError, KeyError):
-                continue
-            lines_map.setdefault(key, []).append({"text": txt, "l": l, "t": t, "r": l + w, "b": t + h, "conf": conf})
-    out = []
-    for key, words in lines_map.items():
-        words.sort(key=lambda x: x["l"])
-        l = min(x["l"] for x in words)
-        t = min(x["t"] for x in words)
-        r = max(x["r"] for x in words)
-        b = max(x["b"] for x in words)
-        text = " ".join(x["text"] for x in words)
-        out.append({"l": l, "t": t, "r": r, "b": b, "cy": (t + b) / 2.0, "text": text, "words": words})
-    out.sort(key=lambda x: x["cy"])
-    # Drop top running header (y < 145) and bottom quire signature (y > 1830) when estimating body lines
-    return out
+    """Tesseract lines (with word boxes) from the page's TSV, top to bottom."""
+    return line_locator.load_tsv(TESS_DIR / f"{pid}.tsv")
 
 
-def locate_line_bbox(
-    line_idx: int, total_lines: int, target_text: str, tess_lines: List[dict], img_w: int, img_h: int
-) -> Tuple[int, int, int, int, Optional[dict]]:
-    """Find best (l, t, r, b) in original page pixels for a target transcription line."""
-    clean_target = strip_tags(target_text).lower()
-    # Filter tess lines to likely body region (exclude top running header & bottom quire signature)
-    body_tess = [tl for tl in tess_lines if tl["cy"] > img_h * 0.06 and tl["cy"] < img_h * 0.92]
-    if not body_tess:
-        body_tess = tess_lines
+def locate_page(pid: str, page_texts: List[str], img: Image.Image) -> List[dict]:
+    """Locate every transcribed line of a page (see line_locator.locate_page_lines).
 
-    best_score = 0.0
-    best_tl = None
-    expected_y = img_h * (0.12 + 0.76 * (line_idx / max(1, total_lines - 1)))
-    for tl in body_tess:
-        sim = difflib.SequenceMatcher(None, clean_target, tl["text"].lower()).ratio()
-        # Slight proximity bonus so duplicate short lines (like "a. 750.") pick the right y
-        dist_pen = abs(tl["cy"] - expected_y) / img_h
-        score = sim - 0.15 * dist_pen
-        if score > best_score:
-            best_score = score
-            best_tl = tl
-
-    if best_tl and best_score >= 0.35:
-        return best_tl["l"], best_tl["t"], best_tl["r"], best_tl["b"], best_tl
-
-    # Fallback: proportional y position
-    cy = int(expected_y)
-    lh = max(36, int((img_h * 0.76) / max(1, total_lines)))
-    return int(img_w * 0.08), max(0, cy - lh // 2), int(img_w * 0.92), min(img_h, cy + lh // 2), None
+    Re-runs Tesseract (lat+grc, inner page area) when the stored TSV is empty,
+    too sparse, or lacks Greek that the page has; the result is cached in
+    TESS_CACHE_DIR and reused on later runs.
+    """
+    tess_lines, _src = line_locator.page_tess_lines(
+        page_texts, img, TESS_DIR / f"{pid}.tsv", TESS_CACHE_DIR / f"{pid}.tsv"
+    )
+    return line_locator.locate_page_lines(page_texts, tess_lines, img.width, img.height, img)
 
 
-def save_line_crop(
-    img: Image.Image, bbox: Tuple[int, int, int, int], out_path: Path, scale: float = 2.5
-) -> None:
-    w, h = img.size
-    _, t, _, b = bbox
-    lh = max(34, b - t)
-    pad_y = int(lh * 1.4)
-    y0 = max(0, t - pad_y)
-    y1 = min(h, b + pad_y)
-    crop = img.crop((0, y0, w, y1))
-    nw, nh = int(round(crop.width * scale)), int(round(crop.height * scale))
-    up = crop.resize((nw, nh), Image.Resampling.LANCZOS)
-
-    # Draw red triangles in both margins pointing to exact target line center
-    draw = ImageDraw.Draw(up)
-    cy_local = int(round(((t + b) / 2.0 - y0) * scale))
-    tri = max(14, int(10 * scale))
-    draw.polygon([(6, cy_local - tri // 2), (6 + tri, cy_local), (6, cy_local + tri // 2)], fill=(210, 20, 20))
-    draw.polygon([(nw - 6, cy_local - tri // 2), (nw - 6 - tri, cy_local), (nw - 6, cy_local + tri // 2)], fill=(210, 20, 20))
-    up.save(out_path, format="JPEG", quality=92)
+def save_line_crop(img: Image.Image, bbox: Tuple[int, int, int, int], out_path: Path, scale: float = 2.5) -> None:
+    """Full-width 2.5x crop around the line, with red triangles in both margins at the line centre."""
+    line_locator.render_line_crop(img, bbox, scale=scale).save(out_path, format="JPEG", quality=92)
 
 
-def save_diff_zoom(
-    img: Image.Image,
-    bbox: Tuple[int, int, int, int],
-    a: str,
-    b: str,
-    out_path: Path,
-) -> bool:
-    """Save a 4x zoom centered horizontally on the differing character span."""
-    sa, sb = strip_tags(a), strip_tags(b)
-    if not sa or not sb:
+def save_diff_zoom(img: Image.Image, loc: dict, ref: str, other: str, out_path: Path) -> bool:
+    """Save a 4x close-up of the span where `ref` (the located reading) differs from `other`.
+
+    Returns False (no zoom) for markup-only disputes and whole-line differences.
+    """
+    window = line_locator.zoom_window(img.width, img.height, loc, ref, other)
+    if window is None:
         return False
-    # Find first and last differing char index in sa
-    sm = difflib.SequenceMatcher(None, sa, sb)
-    diff_ranges = [(i1, i2) for tag, i1, i2, j1, j2 in sm.get_opcodes() if tag != "equal"]
-    if not diff_ranges:
-        return False
-    d0 = diff_ranges[0][0]
-    d1 = diff_ranges[-1][1]
-    frac0 = max(0.0, (d0 - 6) / max(1, len(sa)))
-    frac1 = min(1.0, (d1 + 6) / max(1, len(sa)))
-    if frac1 - frac0 > 0.65:
-        return False  # Whole-line difference; full-width crop is better
-
-    w, h = img.size
-    l, t, r, bot = bbox
-    span_w = max(100, r - l)
-    x0 = max(0, int(l + span_w * frac0) - 40)
-    x1 = min(w, int(l + span_w * frac1) + 40)
-    lh = max(34, bot - t)
-    y0 = max(0, t - int(lh * 0.7))
-    y1 = min(h, bot + int(lh * 0.7))
-    crop = img.crop((x0, y0, x1, y1))
-    up = crop.resize((crop.width * 4, crop.height * 4), Image.Resampling.LANCZOS)
-    up.save(out_path, format="JPEG", quality=93)
+    line_locator.render_zoom(img, window).save(out_path, format="JPEG", quality=93)
     return True
 
 
@@ -242,10 +158,12 @@ def main() -> None:
         "s1_word": 0,
         "s0_structural": 0,
         "planted_s1": 0,
+        "low_conf_crops": 0,
         "per_page": {},
     }
     key_records = {}
     alignment_dump = {}
+    locs_by_page: Dict[str, List[dict]] = {}
     agreed_candidates = []
 
     for p in pages:
@@ -285,7 +203,11 @@ def main() -> None:
 
         tess_lines = load_tess_lines(pid)
         img = Image.open(p["path"])
-        img_w, img_h = img.size
+        img_h = img.height
+        # Locate all aligned lines at once (monotonic page-level alignment), so
+        # duplicate short lines and apparatus quotations can't match out of order.
+        page_locs = locate_page(pid, [rec["o"] or rec["h"] for rec in aligned], img)
+        locs_by_page[pid] = page_locs
 
         page_items = []
         page_stats = {"h_lines": len(h_lines), "o_lines": len(o_lines), "aligned": len(aligned), "disputes": 0, "tess_body_lines": len([t for t in tess_lines if img_h * 0.085 < t["cy"] < img_h * 0.92])}
@@ -318,15 +240,17 @@ def main() -> None:
                 rec["item_id"] = item_id
                 page_stats["disputes"] += 1
 
-                ref_txt = o_txt or h_txt
-                l, t, r, b, _ = locate_line_bbox(idx, len(aligned), ref_txt, tess_lines, img_w, img_h)
+                loc = page_locs[idx]
                 crop_path = CROPS_DIR / f"{item_id}.jpg"
-                save_line_crop(img, (l, t, r, b), crop_path)
+                save_line_crop(img, loc["box"], crop_path)
+                if loc["conf"] == "low":
+                    summary["low_conf_crops"] += 1
 
                 zoom_path = CROPS_DIR / f"{item_id}_zoom.jpg"
                 has_zoom = False
                 if h_txt and o_txt:
-                    has_zoom = save_diff_zoom(img, (l, t, r, b), h_txt, o_txt, zoom_path)
+                    # Character offsets come from the reading the crop was located with (O).
+                    has_zoom = save_diff_zoom(img, loc, o_txt, h_txt, zoom_path)
 
                 # Blind randomized A/B order
                 if rng.random() < 0.5:
@@ -354,6 +278,7 @@ def main() -> None:
                     "B_text": b_txt,
                     "crop": str(crop_path),
                     "zoom": str(zoom_path) if has_zoom else None,
+                    "crop_conf": loc["conf"],
                 }
 
         alignment_dump[pid] = aligned
@@ -380,14 +305,13 @@ def main() -> None:
 
         p = page_by_id[pid]
         img = Image.open(img_path)
-        tess_lines = load_tess_lines(pid)
-        l, t, r, b, _ = locate_line_bbox(idx, total_lines, good_txt, tess_lines, img.width, img.height)
+        loc = locs_by_page[pid][idx]
         item_num = len(p["_items"]) + 1
         item_id = f"{pid}-{item_num:02d}"
         crop_path = CROPS_DIR / f"{item_id}.jpg"
-        save_line_crop(img, (l, t, r, b), crop_path)
+        save_line_crop(img, loc["box"], crop_path)
         zoom_path = CROPS_DIR / f"{item_id}_zoom.jpg"
-        has_zoom = save_diff_zoom(img, (l, t, r, b), good_txt, bad_txt, zoom_path)
+        has_zoom = save_diff_zoom(img, loc, good_txt, bad_txt, zoom_path)
 
         if rng.random() < 0.5:
             a_txt, b_txt, truth = good_txt, bad_txt, "A"
@@ -415,6 +339,7 @@ def main() -> None:
             "B_text": b_txt,
             "crop": str(crop_path),
             "zoom": str(zoom_path) if has_zoom else None,
+            "crop_conf": loc["conf"],
         }
 
     # Shuffle item ordering within each page so planted items aren't always last, then write items/<pid>.md

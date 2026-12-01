@@ -1,0 +1,1111 @@
+#!/usr/bin/env python3
+"""Shared line-location, crop and zoom geometry for OCR review crops.
+
+Given the transcribed lines of a page (in order) and Tesseract word boxes for
+the page image, find where each transcribed line sits on the page, then render
+the full-width line crop (with red margin markers) and the close-up "zoom" of
+the disputed span.
+
+Robustness measures (each addresses a failure seen when line crops were
+visually checked against the page scans):
+
+* Tesseract is run with ``lat+grc`` on the inner page area (scanner borders
+  cropped away), so Greek lines are recognised and bright white borders don't
+  produce empty TSVs (:func:`run_tesseract`, :func:`needs_reocr`).
+* Speck words and margin glyphs (``|``, ``}``, stray digits, marginal MS
+  references) are trimmed from the ends of each Tesseract line, so line
+  boxes cover the text block only (:func:`build_layout`).
+* Two-column pages (parallel texts) are detected from a gutter where word
+  starts line up across consecutive lines; merged lines are split into
+  per-column segments and read column by column. The split layout is only
+  used when it aligns better than the unsplit one.
+* The apparatus / footnote block at the foot of the page is detected from a
+  run of smaller lines (and a horizontal rule, if present); matches there are
+  penalised and gap-filling never lands there.
+* Transcribed lines are aligned to Tesseract lines with a monotonic global
+  alignment (dynamic programming), so duplicate or near-duplicate short lines
+  (repeated letter headings, ``Ex lib. XVII.`` / ``XVIII.``, shared citation
+  prefixes, apparatus quotations) can't match out of order. One Tesseract
+  line may absorb several consecutive transcribed lines (heading + verse
+  merged on one printed line).
+* Unmatched lines are filled one-to-one into the unmatched Tesseract lines
+  between their matched neighbours, and only interpolated when that fails.
+* Zoom windows are computed from word boxes, padded so edge letters, dot runs
+  and line-final numerals aren't clipped, and suppressed for disputes that
+  differ only in markup.
+* Every located line carries a confidence (``high`` / ``medium`` / ``low``).
+
+Only PIL and the standard library are required. Tesseract (with the ``lat``
+and ``grc`` traineddata) is needed only for :func:`run_tesseract`.
+"""
+
+from __future__ import annotations
+
+import argparse
+import base64
+import csv
+import difflib
+import functools
+import io
+import json
+import re
+import statistics
+import subprocess
+import sys
+import tempfile
+import unicodedata
+from pathlib import Path
+from typing import Dict, Iterable, List, Optional, Sequence, Tuple
+
+from PIL import Image, ImageDraw
+
+# Inner page area (fractions of width/height) passed to Tesseract. Bright
+# scanner borders outside it make Tesseract's binarisation fail.
+INNER_BOX = (0.08, 0.04, 0.92, 0.96)
+DEFAULT_LANG = "lat+grc"
+
+TAG_RE = re.compile(
+    r"<m>[^<]*</m>\s*|</?(?:head|v|i|gr|m|sic(?:\s+corr=\"[^\"]*\")?)>|<(?:ch\s+n=\"\d+\"|p|gap\s+reason=\"[^\"]*\")/>"
+)
+GREEK_RE = re.compile(r"[\u0370-\u03ff\u1f00-\u1fff]")
+_ALNUM_RE = re.compile(r"\w", re.UNICODE)
+
+Box = Tuple[int, int, int, int]
+
+# Alignment parameters.
+MATCH_THRESHOLD = 0.45  # similarity above which a match adds to the score
+MIN_SIM = 0.30  # matches below this similarity are not allowed at all
+SHARE_PENALTY = 0.05  # cost of letting a 2nd transcribed line reuse a TSV line
+APPARATUS_PENALTY = 0.30  # similarity penalty for TSV lines in the apparatus
+HIGH_CONF_SIM = 0.70
+
+
+# ---------------------------------------------------------------------------
+# Text normalisation
+# ---------------------------------------------------------------------------
+
+
+def strip_tags(s: str) -> str:
+    """Remove transcription markup (and marginal ``<m>`` notes)."""
+    return TAG_RE.sub("", s)
+
+
+def plain_text(s: str) -> str:
+    """Markup-free text with collapsed whitespace and cosmetic spacing removed."""
+    t = strip_tags(s)
+    t = re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"\s+([,.;:?!])", r"\1", t)
+    return t
+
+
+def match_key(s: str) -> str:
+    """Aggressive normalisation for comparing transcriptions with OCR output."""
+    t = unicodedata.normalize("NFKD", s)
+    t = "".join(ch for ch in t if not unicodedata.combining(ch))
+    t = t.lower().replace("ſ", "s").replace("æ", "ae").replace("œ", "oe")
+    t = t.replace("j", "i").replace("v", "u")
+    t = re.sub(r"[^\w ]+", " ", t, flags=re.UNICODE)
+    t = re.sub(r"_", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+@functools.lru_cache(maxsize=65536)
+def _trigrams(s: str) -> frozenset:
+    t = f"  {s} "
+    return frozenset(t[k : k + 3] for k in range(len(t) - 2))
+
+
+@functools.lru_cache(maxsize=262144)
+def similarity(a: str, b: str) -> float:
+    """difflib ratio of two match keys, with a cheap trigram pre-filter for unrelated lines."""
+    if not a or not b:
+        return 0.0
+    if min(len(a), len(b)) / max(len(a), len(b)) < MIN_SIM / 2:
+        return 0.0
+    if len(a) >= 8 and len(b) >= 8:
+        ta, tb = _trigrams(a), _trigrams(b)
+        if 2 * len(ta & tb) / (len(ta) + len(tb)) < 0.12:
+            return 0.0
+    return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
+
+
+def edge_similarity(short: str, long: str) -> float:
+    """How well ``short`` matches the start or end of the longer ``long``."""
+    if not short or len(long) < len(short):
+        return 0.0
+    st, lt = short.split(), long.split()
+    k = len(st)
+    if not k or len(lt) <= k:
+        return 0.0
+    best = 0.0
+    for piece in (" ".join(lt[:k]), " ".join(lt[-k:])):
+        best = max(best, difflib.SequenceMatcher(None, short, piece, autojunk=False).ratio())
+    return best
+
+
+def is_tag_only_dispute(a: str, b: str) -> bool:
+    """True if the two readings differ only in markup / cosmetic spacing."""
+    return plain_text(a) == plain_text(b)
+
+
+def has_greek(s: str) -> bool:
+    return bool(GREEK_RE.search(s))
+
+
+# ---------------------------------------------------------------------------
+# Tesseract TSV
+# ---------------------------------------------------------------------------
+
+
+def _mkline(words: List[dict]) -> dict:
+    words = sorted(words, key=lambda w: w["l"])
+    l = min(w["l"] for w in words)
+    t = min(w["t"] for w in words)
+    r = max(w["r"] for w in words)
+    b = max(w["b"] for w in words)
+    return {
+        "l": l,
+        "t": t,
+        "r": r,
+        "b": b,
+        "cy": (t + b) / 2.0,
+        "lh": max(1, b - t),
+        "text": " ".join(w["text"] for w in words),
+        "words": words,
+    }
+
+
+def parse_tsv(tsv_text: str, x_off: int = 0, y_off: int = 0) -> List[dict]:
+    """Parse Tesseract TSV output into lines (each with its word boxes), top to bottom."""
+    lines_map: Dict[Tuple[int, int, int, int], List[dict]] = {}
+    reader = csv.DictReader(io.StringIO(tsv_text), delimiter="\t", quoting=csv.QUOTE_NONE)
+    for row in reader:
+        txt = (row.get("text") or "").strip()
+        if not txt:
+            continue
+        try:
+            key = (
+                int(row.get("page_num") or 1),
+                int(row["block_num"]),
+                int(row["par_num"]),
+                int(row["line_num"]),
+            )
+            l = int(row["left"]) + x_off
+            t = int(row["top"]) + y_off
+            w = int(row["width"])
+            h = int(row["height"])
+            conf = float(row.get("conf") or -1)
+        except (ValueError, KeyError, TypeError):
+            continue
+        lines_map.setdefault(key, []).append(
+            {"text": txt, "l": l, "t": t, "r": l + w, "b": t + h, "conf": conf}
+        )
+    out = [_mkline(ws) for ws in lines_map.values()]
+    out.sort(key=lambda x: x["cy"])
+    return out
+
+
+def load_tsv(path: Path) -> List[dict]:
+    path = Path(path)
+    if not path.is_file():
+        return []
+    return parse_tsv(path.read_text(encoding="utf-8", errors="replace"))
+
+
+def _shift_tsv(tsv_text: str, x_off: int, y_off: int) -> str:
+    out = []
+    for i, ln in enumerate(tsv_text.splitlines()):
+        cols = ln.split("\t")
+        if i == 0 or len(cols) < 12:
+            out.append(ln)
+            continue
+        try:
+            cols[6] = str(int(cols[6]) + x_off)
+            cols[7] = str(int(cols[7]) + y_off)
+        except ValueError:
+            pass
+        out.append("\t".join(cols))
+    return "\n".join(out) + "\n"
+
+
+def run_tesseract(
+    img: Image.Image,
+    lang: str = DEFAULT_LANG,
+    inner: Tuple[float, float, float, float] = INNER_BOX,
+    psms: Sequence[str] = ("6", "3"),
+    tesseract_bin: str = "tesseract",
+) -> Tuple[str, List[dict]]:
+    """OCR the inner page area; returns (TSV in full-page coordinates, parsed lines)."""
+    w, h = img.size
+    x0, y0 = int(w * inner[0]), int(h * inner[1])
+    x1, y1 = int(w * inner[2]), int(h * inner[3])
+    cropped = img.crop((x0, y0, x1, y1))
+    if cropped.mode not in ("L", "RGB"):
+        cropped = cropped.convert("RGB")
+    with tempfile.NamedTemporaryFile(suffix=".png") as tf:
+        cropped.save(tf.name)
+        for psm in psms:
+            raw = subprocess.check_output(
+                [tesseract_bin, tf.name, "stdout", "-l", lang, "--psm", psm, "tsv"],
+                stderr=subprocess.DEVNULL,
+            ).decode("utf-8", "replace")
+            tsv = _shift_tsv(raw, x0, y0)
+            lines = parse_tsv(tsv)
+            if lines:
+                return tsv, lines
+    return "", []
+
+
+def needs_reocr(page_texts: Iterable[str], tess_lines: List[dict]) -> bool:
+    """True if the TSV is unusable: empty, too sparse, or missing Greek the page has."""
+    texts = [t for t in page_texts if plain_text(t)]
+    if not tess_lines:
+        return True
+    if any(has_greek(t) for t in texts) and not any(has_greek(tl["text"]) for tl in tess_lines):
+        return True
+    if texts and len(tess_lines) < 0.5 * len(texts):
+        return True
+    return False
+
+
+# ---------------------------------------------------------------------------
+# Layout analysis: trimming, noise removal, columns, apparatus
+# ---------------------------------------------------------------------------
+
+
+def _alnum(s: str) -> int:
+    return len(_ALNUM_RE.findall(s))
+
+
+def _is_speck_word(w: dict) -> bool:
+    """Punctuation-only glyphs and lone 1-2 char tokens that are typical scan noise."""
+    n = _alnum(w["text"])
+    if n == 0:
+        return True
+    return n <= 2 and w.get("conf", 100) < 30
+
+
+def _median(vals: Sequence[float], default: float) -> float:
+    vals = [v for v in vals if v > 0]
+    return float(statistics.median(vals)) if vals else default
+
+
+def _word_height(words: List[dict]) -> float:
+    hs = [w["b"] - w["t"] for w in words if _alnum(w["text"]) >= 2]
+    return _median(hs, _median([w["b"] - w["t"] for w in words], 1.0))
+
+
+def _percentile(vals: Sequence[float], q: float) -> float:
+    s = sorted(vals)
+    if not s:
+        return 0.0
+    k = min(len(s) - 1, max(0, int(round(q * (len(s) - 1)))))
+    return s[k]
+
+
+def _trim_line(words: List[dict], lh: float, block_l: float, block_r: float) -> List[dict]:
+    """Drop margin glyphs / specks / marginalia from both ends of a line."""
+    ws = sorted(words, key=lambda w: w["l"])
+    big_gap = max(12.0, 0.8 * lh)
+
+    def droppable(k: int, nb: int) -> bool:
+        w = ws[k]
+        # Gap to the nearest neighbour that has letters/digits (skip punctuation specks).
+        step = 1 if nb > k else -1
+        q = nb
+        while 0 <= q + step < len(ws) and _alnum(ws[q]["text"]) == 0:
+            q += step
+        gap = (ws[q]["l"] - w["r"]) if q > k else (w["l"] - ws[q]["r"])
+        n = _alnum(w["text"])
+        if n == 0:
+            return True  # punctuation-only glyph at a line end: '|', '}', ':', '’' ...
+        outside = w["r"] < block_l - 0.5 * lh or w["l"] > block_r + 0.5 * lh
+        if outside and gap >= big_gap:
+            return True  # marginalia / MS reference / line number beyond the text block
+        if n <= 2 and gap >= big_gap:
+            return True  # stray 1-2 char token separated by a wide gap
+        if _is_speck_word(w) and gap >= 0.5 * big_gap:
+            return True
+        return False
+
+    while len(ws) >= 2 and droppable(0, 1):
+        ws.pop(0)
+    while len(ws) >= 2 and droppable(len(ws) - 1, len(ws) - 2):
+        ws.pop()
+    if len(ws) == 1 and _alnum(ws[0]["text"]) == 0:
+        return []
+    return ws
+
+
+def _find_gutters(lines: List[dict], img_w: int, med_lh: float) -> List[Tuple[float, int, int]]:
+    """Find column gutters: x where non-initial word starts line up over >= 3 lines.
+
+    Returns (gutter_x, first_line_idx, last_line_idx) tuples.
+    """
+    tol = max(6.0, 0.006 * img_w)
+    starts: List[Tuple[float, int]] = []
+    for i, ln in enumerate(lines):
+        ws = ln["words"]
+        width = max(1, ln["r"] - ln["l"])
+        for k in range(1, len(ws)):
+            gap = ws[k]["l"] - ws[k - 1]["r"]
+            x = ws[k]["l"]
+            if gap >= max(10.0, 0.55 * med_lh) and ln["l"] + 0.2 * width < x < ln["r"] - 0.15 * width:
+                if _alnum(ws[k]["text"]) >= 1:
+                    starts.append((x, i))
+    # Tesseract may also return the two columns as separate lines at the same height.
+    for i, ln in enumerate(lines):
+        for i2 in range(max(0, i - 3), min(len(lines), i + 4)):
+            other = lines[i2]
+            if i2 == i or other["r"] > ln["l"] - max(10.0, 0.55 * med_lh):
+                continue
+            overlap = min(ln["b"], other["b"]) - max(ln["t"], other["t"])
+            if overlap >= 0.5 * min(ln["lh"], other["lh"]) and _alnum(ln["text"]) >= 2:
+                starts.append((float(ln["l"]), i))
+                break
+    starts.sort()
+    gutters: List[Tuple[float, int, int]] = []
+    used = set()
+    for a in range(len(starts)):
+        if a in used:
+            continue
+        group = [a]
+        for b in range(a + 1, len(starts)):
+            if starts[b][0] - starts[a][0] > 2 * tol:
+                break
+            group.append(b)
+        line_ids = sorted({starts[g][1] for g in group})
+        # Need >= 3 lines that are close together vertically (no big holes).
+        runs: List[List[int]] = []
+        for li in line_ids:
+            if runs and li - runs[-1][-1] <= 2:
+                runs[-1].append(li)
+            else:
+                runs.append([li])
+        best = max(runs, key=len)
+        if len(best) >= 3:
+            xs = [starts[g][0] for g in group if starts[g][1] in best]
+            gutters.append((statistics.median(xs), best[0], best[-1]))
+            used.update(group)
+    return gutters
+
+
+def _split_columns(lines: List[dict], img_w: int, med_lh: float) -> Tuple[List[dict], bool]:
+    """Split two-column regions into per-column segments in column reading order."""
+    gutters = _find_gutters(lines, img_w, med_lh)
+    if not gutters:
+        return lines, False
+    tol = max(8.0, 0.008 * img_w)
+    region_of: Dict[int, Tuple[float, int]] = {}
+    for gi, (gx, i0, i1) in enumerate(gutters):
+        # Extend the region to neighbouring lines that also have a gap at the gutter
+        # or lie entirely on one side of it.
+        def compatible(ln: dict) -> bool:
+            if ln["r"] <= gx + tol or ln["l"] >= gx - tol:
+                return True
+            for k in range(1, len(ln["words"])):
+                a, b = ln["words"][k - 1], ln["words"][k]
+                if a["r"] <= gx + tol and b["l"] >= gx - tol:
+                    return True
+            return False
+
+        lo, hi = i0, i1
+        while lo - 1 >= 0 and compatible(lines[lo - 1]) and (lines[lo]["cy"] - lines[lo - 1]["cy"]) < 4 * med_lh:
+            lo -= 1
+        while hi + 1 < len(lines) and compatible(lines[hi + 1]) and (lines[hi + 1]["cy"] - lines[hi]["cy"]) < 4 * med_lh:
+            hi += 1
+        if not all(compatible(lines[k]) for k in range(lo, hi + 1)):
+            continue
+        for k in range(lo, hi + 1):
+            region_of.setdefault(k, (gx, gi))
+    if not region_of:
+        return lines, False
+
+    out: List[dict] = []
+    k = 0
+    while k < len(lines):
+        if k not in region_of:
+            out.append(lines[k])
+            k += 1
+            continue
+        # One block per contiguous run of two-column lines (gutters found in
+        # separate stretches may differ slightly); read it column by column.
+        left: List[dict] = []
+        right: List[dict] = []
+        while k < len(lines) and k in region_of:
+            gx = region_of[k][0]
+            lw = [w for w in lines[k]["words"] if (w["l"] + w["r"]) / 2 < gx]
+            rw = [w for w in lines[k]["words"] if (w["l"] + w["r"]) / 2 >= gx]
+            if lw:
+                seg = _mkline(lw)
+                seg["col"] = 0
+                left.append(seg)
+            if rw:
+                seg = _mkline(rw)
+                seg["col"] = 1
+                right.append(seg)
+            k += 1
+        out.extend(left)
+        out.extend(right)
+    return out, True
+
+
+def _detect_rule(img: Image.Image, y_from: int, y_to: int, x_from: int, x_to: int, boxes: List[dict]) -> Optional[int]:
+    """Find a thin horizontal rule between y_from and y_to that isn't inside a text line."""
+    if img is None or y_to - y_from < 3 or x_to - x_from < 50:
+        return None
+    gray = img.convert("L").crop((x_from, y_from, x_to, y_to))
+    cw = max(1, gray.width // 4)
+    small = gray.resize((cw, gray.height), Image.Resampling.BOX)
+    px = small.load()
+    candidates = []
+    for yy in range(small.height):
+        run = best = 0
+        for xx in range(cw):
+            if px[xx, yy] < 150:
+                run += 1
+                best = max(best, run)
+            else:
+                run = 0
+        if best >= 0.15 * cw:
+            candidates.append(yy + y_from)
+    if not candidates:
+        return None
+    # Thin band only, and not overlapping a text line box.
+    bands: List[List[int]] = []
+    for y in candidates:
+        if bands and y - bands[-1][-1] <= 1:
+            bands[-1].append(y)
+        else:
+            bands.append([y])
+    for band in bands:
+        if len(band) > 8:
+            continue
+        y = band[len(band) // 2]
+        if any(b["t"] + 2 <= y <= b["b"] - 2 for b in boxes):
+            continue
+        return y
+    return None
+
+
+def _detect_apparatus(segs: List[dict], img: Optional[Image.Image], img_h: int, med_lh: float) -> Optional[float]:
+    """y of the top of the apparatus/footnote block, or None if none detected."""
+    body = [s for s in segs if _alnum(s["text"]) >= 3]
+    if len(body) < 4:
+        return None
+    # Reference text height from the upper part of the text (the apparatus is at the foot).
+    ref = _median([s["wh"] for s in body[: max(2, int(len(body) * 0.4))]], med_lh)
+    small = [s["wh"] < 0.8 * ref for s in body]
+    # Maximal bottom run where >= 75% of lines are small (and >= 2 small lines).
+    top_idx = None
+    n_small = n_tot = 0
+    for k in range(len(body) - 1, -1, -1):
+        n_tot += 1
+        n_small += 1 if small[k] else 0
+        if small[k] and n_small >= 2 and n_small >= 0.75 * n_tot:
+            top_idx = k
+        if n_tot >= 4 and n_small < 0.5 * n_tot:
+            break
+    if top_idx is None or top_idx < 2:
+        return None
+    if body[top_idx]["cy"] < img_h * 0.15:
+        return None
+    app_top = float(body[top_idx]["t"])
+    prev_b = body[top_idx - 1]["b"]
+    if img is not None:
+        xs_l = int(_percentile([s["l"] for s in body], 0.1))
+        xs_r = int(_percentile([s["r"] for s in body], 0.9))
+        rule = _detect_rule(img, int(prev_b), int(app_top), xs_l, xs_r, body)
+        if rule is not None:
+            return float(rule)
+    return (prev_b + app_top) / 2.0
+
+
+def build_layout(
+    tess_lines: List[dict],
+    img_w: int,
+    img_h: int,
+    img: Optional[Image.Image] = None,
+    split_columns: bool = True,
+) -> dict:
+    """Clean Tesseract lines into text segments in reading order, plus page metrics."""
+    if not tess_lines:
+        return {"segs": [], "med_lh": max(30.0, img_h * 0.025), "block_l": img_w * 0.08,
+                "block_r": img_w * 0.92, "apparatus_top": None, "columns": False}
+    wh_all = [_word_height(tl["words"]) for tl in tess_lines]
+    med_lh = _median([h for h, tl in zip(wh_all, tess_lines) if _alnum(tl["text"]) >= 4], _median(wh_all, 30.0))
+    wide = [tl for tl in tess_lines if len(tl["words"]) >= 3]
+    block_l = _percentile([tl["l"] for tl in wide], 0.25) if wide else img_w * 0.08
+    block_r = _percentile([tl["r"] for tl in wide], 0.75) if wide else img_w * 0.92
+
+    cleaned: List[dict] = []
+    for tl in tess_lines:
+        ws = [w for w in tl["words"] if w["r"] > w["l"] and w["b"] > w["t"]]
+        if not ws:
+            continue
+        ws = _trim_line(ws, med_lh, block_l, block_r)
+        if not ws:
+            continue
+        seg = _mkline(ws)
+        n_alnum = _alnum(seg["text"])
+        if n_alnum == 0:
+            continue
+        # Specks: tiny glyph clusters well below text height, or isolated 1-2 char
+        # tokens in the outer margins.
+        if seg["lh"] < 0.35 * med_lh and n_alnum <= 3:
+            continue
+        if n_alnum <= 2 and (seg["r"] < block_l - med_lh or seg["l"] > block_r + med_lh):
+            continue
+        cleaned.append(seg)
+    cleaned.sort(key=lambda s: s["cy"])
+
+    segs, has_cols = (_split_columns(cleaned, img_w, med_lh) if split_columns else (cleaned, False))
+    for s in segs:
+        s["wh"] = _word_height(s["words"])
+        s["key"] = match_key(s["text"])
+    app_top = _detect_apparatus(sorted(segs, key=lambda s: s["cy"]), img, img_h, med_lh)
+    for s in segs:
+        s["apparatus"] = bool(app_top is not None and s["cy"] > app_top)
+    return {"segs": segs, "med_lh": med_lh, "block_l": block_l, "block_r": block_r,
+            "apparatus_top": app_top, "columns": has_cols}
+
+
+# ---------------------------------------------------------------------------
+# Monotonic alignment
+# ---------------------------------------------------------------------------
+
+
+def _line_weight(key: str) -> float:
+    return 0.3 + 0.7 * min(1.0, len(key) / 25.0)
+
+
+def _match_score(pkey: str, seg: dict) -> Tuple[float, float]:
+    """(alignment score or -inf, raw similarity) for transcribed line vs TSV segment."""
+    skey = seg["key"]
+    if not pkey or not skey:
+        return float("-inf"), 0.0
+    sim = similarity(pkey, skey)
+    if len(skey) >= 1.3 * len(pkey) + 2:
+        # Transcribed line may be part of a merged printed line (e.g. heading + verse).
+        sim = max(sim, 0.8 * edge_similarity(pkey, skey))
+    raw = sim
+    if seg.get("apparatus"):
+        sim -= APPARATUS_PENALTY
+    if sim < MIN_SIM:
+        return float("-inf"), raw
+    return _line_weight(pkey) * (sim - MATCH_THRESHOLD), raw
+
+
+def align_lines(page_keys: List[str], segs: List[dict]) -> Tuple[List[Optional[int]], List[float], float]:
+    """Monotonic alignment of transcribed lines to layout segments.
+
+    Returns (seg index or None per line, similarity per line, total score).
+    Consecutive transcribed lines may map to the same segment.
+    """
+    n, m = len(page_keys), len(segs)
+    NEG = float("-inf")
+    S = [[NEG] * m for _ in range(n)]
+    R = [[0.0] * m for _ in range(n)]
+    for i, pk in enumerate(page_keys):
+        for j, sg in enumerate(segs):
+            S[i][j], R[i][j] = _match_score(pk, sg)
+    # D[i][j]: best for first i lines / first j segs. M[i][j]: line i-1 matched to seg j-1.
+    D = [[0.0] * (m + 1) for _ in range(n + 1)]
+    M = [[NEG] * (m + 1) for _ in range(n + 1)]
+    Dp = [[0] * (m + 1) for _ in range(n + 1)]  # 0 skip line, 1 skip seg, 2 match
+    Mp = [[0] * (m + 1) for _ in range(n + 1)]  # 0 from D[i-1][j-1], 1 shared from M[i-1][j]
+    for j in range(1, m + 1):
+        Dp[0][j] = 1
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            s = S[i - 1][j - 1]
+            if s != NEG:
+                a = D[i - 1][j - 1]
+                b = M[i - 1][j] - SHARE_PENALTY if M[i - 1][j] != NEG else NEG
+                if b > a:
+                    M[i][j], Mp[i][j] = b + s, 1
+                else:
+                    M[i][j], Mp[i][j] = a + s, 0
+            best, ptr = D[i - 1][j], 0
+            if D[i][j - 1] > best:
+                best, ptr = D[i][j - 1], 1
+            if M[i][j] > best:
+                best, ptr = M[i][j], 2
+            D[i][j], Dp[i][j] = best, ptr
+    assign: List[Optional[int]] = [None] * n
+    sims = [0.0] * n
+    i, j, in_m = n, m, False
+    while i > 0 and j > 0:
+        if in_m:
+            assign[i - 1] = j - 1
+            sims[i - 1] = R[i - 1][j - 1]
+            if Mp[i][j] == 1:
+                i -= 1  # shared: previous line also on seg j-1
+                in_m = True
+            else:
+                i, j, in_m = i - 1, j - 1, False
+            continue
+        ptr = Dp[i][j]
+        if ptr == 0:
+            i -= 1
+        elif ptr == 1:
+            j -= 1
+        else:
+            in_m = True
+    return assign, sims, D[n][m]
+
+
+def _anchor_pitch(assign: List[Optional[int]], segs: List[dict], med_lh: float) -> float:
+    """Median vertical distance per transcribed line between nearby matched lines."""
+    known = [(i, segs[j]) for i, j in enumerate(assign) if j is not None]
+    for max_gap in (3, 10):
+        vals = []
+        for (i1, s1), (i2, s2) in zip(known, known[1:]):
+            if 0 < i2 - i1 <= max_gap and s1.get("col") == s2.get("col"):
+                dy = (s2["cy"] - s1["cy"]) / (i2 - i1)
+                if 0.8 * med_lh <= dy <= 4 * med_lh:
+                    vals.append(dy)
+        if vals:
+            return _median(vals, 1.6 * med_lh)
+    return 1.6 * med_lh
+
+
+def _drop_inconsistent(
+    assign: List[Optional[int]], sims: List[float], page_keys: List[str], segs: List[dict], med_lh: float
+) -> None:
+    """Unassign weak matches whose y is far from where the strong matches around them put the line.
+
+    Strong matches (long lines, similarity >= HIGH_CONF_SIM) fix the page
+    geometry; a weak match (short or garbled line) that lands several lines
+    away from the position interpolated between its strong neighbours is
+    almost always a coincidental match, so it is left to gap filling instead.
+    """
+    strong = [i for i, j in enumerate(assign)
+              if j is not None and sims[i] >= HIGH_CONF_SIM and len(page_keys[i]) >= 10]
+    if not strong:
+        return
+    strong_set = set(strong)
+    pitch = _anchor_pitch([j if i in strong_set else None for i, j in enumerate(assign)], segs, med_lh)
+    # A strong match far off the line through its strong neighbours (which agree
+    # with each other) is a verbatim repeat elsewhere on the page, e.g. a quotation.
+    for i in strong:
+        j = assign[i]
+        col = segs[j].get("col")
+        prev_s = max((k for k in strong if k < i and assign[k] is not None and segs[assign[k]].get("col") == col), default=None)
+        next_s = min((k for k in strong if k > i and assign[k] is not None and segs[assign[k]].get("col") == col), default=None)
+        if prev_s is None or next_s is None or next_s - prev_s > 12:
+            continue
+        pc, nc = segs[assign[prev_s]]["cy"], segs[assign[next_s]]["cy"]
+        if not (0.6 * pitch <= (nc - pc) / (next_s - prev_s) <= 1.6 * pitch):
+            continue
+        exp = pc + (nc - pc) * (i - prev_s) / (next_s - prev_s)
+        if abs(segs[j]["cy"] - exp) > 3.0 * pitch:
+            assign[i] = None
+            sims[i] = 0.0
+            strong_set.discard(i)
+    strong = [i for i in strong if i in strong_set]
+    for i, j in enumerate(assign):
+        if j is None or i in strong_set:
+            continue
+        col = segs[j].get("col")
+        prev_s = max((k for k in strong if k < i and segs[assign[k]].get("col") == col), default=None)
+        next_s = min((k for k in strong if k > i and segs[assign[k]].get("col") == col), default=None)
+        if prev_s is not None and next_s is not None:
+            pc, nc = segs[assign[prev_s]]["cy"], segs[assign[next_s]]["cy"]
+            exp = pc + (nc - pc) * (i - prev_s) / (next_s - prev_s)
+            tol = 2.0 * pitch
+        elif prev_s is not None and i - prev_s <= 8:
+            exp = segs[assign[prev_s]]["cy"] + (i - prev_s) * pitch
+            tol = 2.5 * pitch
+        elif next_s is not None and next_s - i <= 8:
+            exp = segs[assign[next_s]]["cy"] - (next_s - i) * pitch
+            tol = 2.5 * pitch
+        else:
+            continue
+        if abs(segs[j]["cy"] - exp) > tol:
+            assign[i] = None
+            sims[i] = 0.0
+
+
+def _fill_gaps(
+    assign: List[Optional[int]],
+    page_keys: List[str],
+    segs: List[dict],
+    pitch: float,
+) -> Dict[int, Tuple[int, float]]:
+    """Assign runs of unmatched lines to the free segments between their matched neighbours.
+
+    Monotonic; prefers one-to-one assignment, then text similarity, and (when
+    the neighbours are in the same column) closeness to the y position
+    interpolated from the neighbours. Segments far from that position are only
+    used when the text agrees reasonably well.
+    """
+    n = len(assign)
+    used = {j for j in assign if j is not None}
+    extra: Dict[int, Tuple[int, float]] = {}
+    i = 0
+    while i < n:
+        if assign[i] is not None:
+            i += 1
+            continue
+        a = i
+        while i < n and assign[i] is None:
+            i += 1
+        b = i  # run is [a, b)
+        prev_j = assign[a - 1] if a > 0 else None
+        next_j = assign[b] if b < n else None
+        if prev_j is None and next_j is None:
+            continue
+        lo = prev_j + 1 if prev_j is not None else 0
+        hi = next_j if next_j is not None else len(segs)
+        cands = [j for j in range(lo, hi) if j not in used and not segs[j].get("apparatus")]
+        run = list(range(a, b))
+        if not cands:
+            continue
+        # Expected y of each line in the run.
+        exp: List[Optional[float]] = []
+        for li in run:
+            if prev_j is not None and next_j is not None:
+                if segs[prev_j].get("col") != segs[next_j].get("col"):
+                    exp.append(None)
+                    continue
+                frac = (li - (a - 1)) / (b - (a - 1))
+                exp.append(segs[prev_j]["cy"] + frac * (segs[next_j]["cy"] - segs[prev_j]["cy"]))
+            elif prev_j is not None:
+                exp.append(segs[prev_j]["cy"] + (li - (a - 1)) * pitch)
+            else:
+                exp.append(segs[next_j]["cy"] - (b - li) * pitch)
+        NEG = float("-inf")
+        nr, nc = len(run), len(cands)
+        sc = [[NEG] * nc for _ in range(nr)]
+        sims = [[0.0] * nc for _ in range(nr)]
+        for x, li in enumerate(run):
+            for y, j in enumerate(cands):
+                sim = similarity(page_keys[li], segs[j]["key"])
+                sims[x][y] = sim
+                if exp[x] is None:
+                    sc[x][y] = 1.0 + sim
+                    continue
+                dist = abs(segs[j]["cy"] - exp[x]) / max(1.0, pitch)
+                if dist > 1.0 + 3.0 * sim:
+                    continue
+                sc[x][y] = 1.0 + sim - 0.3 * dist
+        T = [[0.0] * (nc + 1) for _ in range(nr + 1)]
+        P = [[0] * (nc + 1) for _ in range(nr + 1)]
+        for x in range(1, nr + 1):
+            for y in range(1, nc + 1):
+                best, ptr = T[x - 1][y], 0
+                if T[x][y - 1] > best:
+                    best, ptr = T[x][y - 1], 1
+                if sc[x - 1][y - 1] != NEG and sc[x - 1][y - 1] > 0 and T[x - 1][y - 1] + sc[x - 1][y - 1] > best:
+                    best, ptr = T[x - 1][y - 1] + sc[x - 1][y - 1], 2
+                T[x][y], P[x][y] = best, ptr
+        x, y = nr, nc
+        while x > 0 and y > 0:
+            if P[x][y] == 2:
+                extra[run[x - 1]] = (cands[y - 1], sims[x - 1][y - 1])
+                x, y = x - 1, y - 1
+            elif P[x][y] == 0:
+                x -= 1
+            else:
+                y -= 1
+    return extra
+
+
+def locate_page_lines(
+    page_texts: List[str],
+    tess_lines: List[dict],
+    img_w: int,
+    img_h: int,
+    img: Optional[Image.Image] = None,
+) -> List[dict]:
+    """Locate every transcribed line of a page.
+
+    Returns one dict per input line: ``box`` (l, t, r, b), ``words`` (TSV word
+    boxes of the matched segment, or ``[]``), ``conf`` (``high``/``medium``/
+    ``low``), ``method`` (``match``/``fill``/``interp``/``fallback``) and ``sim``.
+    """
+    n = len(page_texts)
+    page_keys = [match_key(plain_text(t)) for t in page_texts]
+    best = None
+    for split in (False, True):
+        lay = build_layout(tess_lines, img_w, img_h, img=img, split_columns=split)
+        if split and not lay["columns"]:
+            break
+        assign, sims, score = align_lines(page_keys, lay["segs"])
+        if best is None or score > best[3] + 1e-9:
+            best = (lay, assign, sims, score)
+    lay, assign, sims, _score = best
+    segs = lay["segs"]
+    med_lh = lay["med_lh"]
+    _drop_inconsistent(assign, sims, page_keys, segs, med_lh)
+    extra = _fill_gaps(assign, page_keys, segs, _anchor_pitch(assign, segs, med_lh))
+
+    out: List[Optional[dict]] = [None] * n
+    for i in range(n):
+        j = assign[i]
+        if j is not None:
+            sg = segs[j]
+            conf = "high" if sims[i] >= HIGH_CONF_SIM else "medium"
+            out[i] = {"box": (sg["l"], sg["t"], sg["r"], sg["b"]), "words": sg["words"], "conf": conf,
+                      "method": "match", "sim": round(sims[i], 3), "seg": j}
+        elif i in extra:
+            j, s = extra[i]
+            sg = segs[j]
+            out[i] = {"box": (sg["l"], sg["t"], sg["r"], sg["b"]), "words": sg["words"],
+                      "conf": "medium" if s >= 0.3 else "low", "method": "fill", "sim": round(s, 3), "seg": j}
+
+    # Interpolate whatever is left from located neighbours.
+    main_top = min((s["t"] for s in segs if not s.get("apparatus")), default=img_h * 0.08)
+    app_top = lay["apparatus_top"]
+    main_bot = app_top if app_top is not None else max((s["b"] for s in segs), default=img_h * 0.92)
+    known = [i for i in range(n) if out[i] is not None]
+    pitch = _anchor_pitch([out[i]["seg"] if out[i] is not None else None for i in range(n)], segs, med_lh)
+    half = max(10, int(round(med_lh * 0.75)))
+    for i in range(n):
+        if out[i] is not None:
+            continue
+        prev_k = max((k for k in known if k < i), default=None)
+        next_k = min((k for k in known if k > i), default=None)
+        if prev_k is not None and next_k is not None:
+            pc = (out[prev_k]["box"][1] + out[prev_k]["box"][3]) / 2.0
+            nc = (out[next_k]["box"][1] + out[next_k]["box"][3]) / 2.0
+            cy = pc + (nc - pc) * (i - prev_k) / (next_k - prev_k)
+            method = "interp"
+        elif prev_k is not None:
+            cy = (out[prev_k]["box"][1] + out[prev_k]["box"][3]) / 2.0 + (i - prev_k) * pitch
+            cy = min(cy, main_bot - half)
+            method = "interp"
+        elif next_k is not None:
+            cy = (out[next_k]["box"][1] + out[next_k]["box"][3]) / 2.0 - (next_k - i) * pitch
+            cy = max(cy, img_h * 0.02 + half)
+            method = "interp"
+        else:
+            top = main_top if segs else img_h * 0.08
+            bot = main_bot if segs else img_h * 0.92
+            cy = top + half + (bot - top - 2 * half) * (i / max(1, n - 1))
+            method = "fallback"
+        cy = max(half, min(img_h - half, cy))
+        out[i] = {"box": (int(lay["block_l"]), int(cy - half), int(lay["block_r"]), int(cy + half)),
+                  "words": [], "conf": "low", "method": method, "sim": 0.0, "seg": None}
+    return out  # type: ignore[return-value]
+
+
+# ---------------------------------------------------------------------------
+# Rendering
+# ---------------------------------------------------------------------------
+
+
+def render_line_crop(img: Image.Image, box: Box, scale: float = 2.5) -> Image.Image:
+    """Full-width crop around the line, upscaled, with red markers at the line centre."""
+    w, h = img.size
+    _, t, _, b = box
+    lh = max(34, b - t)
+    pad_y = int(lh * 1.4)
+    y0 = max(0, t - pad_y)
+    y1 = min(h, b + pad_y)
+    crop = img.crop((0, y0, w, y1))
+    if crop.mode != "RGB":
+        crop = crop.convert("RGB")
+    nw, nh = int(round(crop.width * scale)), int(round(crop.height * scale))
+    up = crop.resize((nw, nh), Image.Resampling.LANCZOS)
+    draw = ImageDraw.Draw(up)
+    cy_local = int(round(((t + b) / 2.0 - y0) * scale))
+    tri = max(14, int(10 * scale))
+    draw.polygon([(6, cy_local - tri // 2), (6 + tri, cy_local), (6, cy_local + tri // 2)], fill=(210, 20, 20))
+    draw.polygon([(nw - 6, cy_local - tri // 2), (nw - 6 - tri, cy_local), (nw - 6, cy_local + tri // 2)], fill=(210, 20, 20))
+    return up
+
+
+def _word_spans(text: str) -> List[Tuple[int, int, str]]:
+    return [(m.start(), m.end(), m.group(0)) for m in re.finditer(r"\S+", text)]
+
+
+def _map_words_to_boxes(
+    ref_words: List[str], tsv_words: List[dict], line_l: float, line_r: float
+) -> List[Optional[Tuple[float, float]]]:
+    """x-extent on the page for each transcribed word, via word-level alignment.
+
+    Words Tesseract didn't see (dot runs, lacunae) get the space between their
+    located neighbours, or up to the line's edge at either end.
+    """
+    rk = [match_key(w) or w for w in ref_words]
+    tk = [match_key(w["text"]) or w["text"] for w in tsv_words]
+    xs: List[Optional[Tuple[float, float]]] = [None] * len(rk)
+    sm = difflib.SequenceMatcher(None, rk, tk, autojunk=False)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            for k in range(i2 - i1):
+                w = tsv_words[j1 + k]
+                xs[i1 + k] = (w["l"], w["r"])
+        elif tag == "replace":
+            x0 = min(w["l"] for w in tsv_words[j1:j2])
+            x1 = max(w["r"] for w in tsv_words[j1:j2])
+            total = sum(len(rk[k]) + 1 for k in range(i1, i2)) or 1
+            acc = 0
+            for k in range(i1, i2):
+                a = x0 + (x1 - x0) * acc / total
+                acc += len(rk[k]) + 1
+                b = x0 + (x1 - x0) * acc / total
+                xs[k] = (a, b)
+    # Words with no counterpart: interpolate between located neighbours.
+    for k in range(len(xs)):
+        if xs[k] is None:
+            left = next((xs[q][1] for q in range(k - 1, -1, -1) if xs[q] is not None), None)
+            right = next((xs[q][0] for q in range(k + 1, len(xs)) if xs[q] is not None), None)
+            if left is None and right is None:
+                continue
+            if left is None:
+                left = line_l
+            if right is None:
+                right = line_r
+            xs[k] = (min(left, right), max(left, right))
+    return xs
+
+
+_DOTS = ".·…"
+
+
+def zoom_window(
+    img_w: int,
+    img_h: int,
+    loc: dict,
+    ref: str,
+    other: str,
+    max_span_frac: float = 0.55,
+) -> Optional[Box]:
+    """Page-pixel window for the close-up of the disputed span, or None.
+
+    ``ref`` is the reading whose geometry was located (character offsets are
+    taken from it); ``other`` is the competing reading. Returns None for
+    markup-only disputes and for whole-line differences.
+    """
+    if not ref or not other or is_tag_only_dispute(ref, other):
+        return None
+    # Keep the printed spacing (". . ." stays a run of separate dots, as on the page).
+    sa = re.sub(r"\s+", " ", strip_tags(ref)).strip()
+    sb = re.sub(r"\s+", " ", strip_tags(other)).strip()
+    sm = difflib.SequenceMatcher(None, sa, sb, autojunk=False)
+    ops = [(i1, i2, j1, j2) for tag, i1, i2, j1, j2 in sm.get_opcodes() if tag != "equal"]
+    # Ignore incidental spacing changes when there is a real difference; a dispute
+    # about spacing alone (word division) still gets its close-up.
+    real = [(i1, i2) for i1, i2, j1, j2 in ops if (sa[i1:i2] + sb[j1:j2]).strip()]
+    diffs = real or [(i1, i2) for i1, i2, _j1, _j2 in ops]
+    if not diffs or not sa:
+        return None
+    d0, d1 = diffs[0][0], max(diffs[-1][1], diffs[0][0] + 1)
+    d1 = min(d1, len(sa))
+    # A difference in the length of a dot run (". . . ." lacunae) can't be pinned
+    # to one dot: widen the span to the whole run so the close-up shows all of it.
+    while d0 > 0 and (sa[d0 - 1] in _DOTS or (sa[d0 - 1] == " " and d0 > 1 and sa[d0 - 2] in _DOTS)):
+        d0 -= 1
+    while d1 < len(sa) and (sa[d1] in _DOTS or (sa[d1] == " " and d1 + 1 < len(sa) and sa[d1 + 1] in _DOTS)):
+        d1 += 1
+    if (d1 - d0) / len(sa) > max_span_frac:
+        return None
+    l, t, r, b = loc["box"]
+    lh = max(34, b - t)
+    pad = max(50, int(1.5 * lh))
+    words = loc.get("words") or []
+    x0 = x1 = None
+    if words:
+        spans = _word_spans(sa)
+        xs = _map_words_to_boxes([s[2] for s in spans], words, l, r)
+        hit = [k for k, (s0, s1, _w) in enumerate(spans) if s1 > d0 and s0 < max(d1, d0 + 1)]
+        if not hit:  # pure insertion between words
+            hit = [k for k, (s0, s1, _w) in enumerate(spans) if s0 <= d0 <= s1] or []
+        pts = [xs[k] for k in hit if xs[k] is not None]
+        if pts:
+            x0 = min(p[0] for p in pts)
+            x1 = max(p[1] for p in pts)
+    if x0 is None:
+        span_w = max(100, r - l)
+        x0 = l + span_w * max(0.0, (d0 - 6) / len(sa))
+        x1 = l + span_w * min(1.0, (d1 + 6) / len(sa))
+    x0 = max(0, int(x0 - pad))
+    x1 = min(img_w, int(x1 + pad))
+    min_w = 8 * lh
+    if x1 - x0 < min_w:
+        cx = (x0 + x1) / 2.0
+        x0 = max(0, int(cx - min_w / 2))
+        x1 = min(img_w, int(cx + min_w / 2))
+    y0 = max(0, t - int(lh * 0.7))
+    y1 = min(img_h, b + int(lh * 0.7))
+    return (x0, y0, x1, y1)
+
+
+def render_zoom(img: Image.Image, window: Box, scale: int = 4) -> Image.Image:
+    crop = img.crop(window)
+    if crop.mode != "RGB":
+        crop = crop.convert("RGB")
+    return crop.resize((crop.width * scale, crop.height * scale), Image.Resampling.LANCZOS)
+
+
+def jpeg_bytes(img: Image.Image, quality: int = 92) -> bytes:
+    buf = io.BytesIO()
+    img.save(buf, format="JPEG", quality=quality)
+    return buf.getvalue()
+
+
+def jpeg_data_url(img: Image.Image, quality: int = 92) -> str:
+    return "data:image/jpeg;base64," + base64.b64encode(jpeg_bytes(img, quality)).decode("ascii")
+
+
+# ---------------------------------------------------------------------------
+# Page-level convenience
+# ---------------------------------------------------------------------------
+
+
+def page_tess_lines(
+    page_texts: List[str],
+    img: Image.Image,
+    tsv_path: Optional[Path] = None,
+    cache_path: Optional[Path] = None,
+    allow_ocr: bool = True,
+) -> Tuple[List[dict], str]:
+    """Load the best available Tesseract lines for a page.
+
+    Uses ``cache_path`` (a previous ``lat+grc`` inner-area run) if present,
+    else ``tsv_path``; re-runs Tesseract when the TSV is unusable
+    (:func:`needs_reocr`) and writes the result to ``cache_path``.
+    Returns (lines, source) with source in {"cache", "tsv", "ocr", "none"}.
+    """
+    if cache_path is not None and Path(cache_path).is_file():
+        lines = load_tsv(cache_path)
+        if lines:
+            return lines, "cache"
+    lines = load_tsv(tsv_path) if tsv_path is not None else []
+    if not needs_reocr(page_texts, lines):
+        return lines, "tsv"
+    if not allow_ocr:
+        return lines, "tsv" if lines else "none"
+    try:
+        tsv, new_lines = run_tesseract(img)
+    except (OSError, subprocess.CalledProcessError):
+        return lines, "tsv" if lines else "none"
+    if new_lines and cache_path is not None:
+        Path(cache_path).parent.mkdir(parents=True, exist_ok=True)
+        Path(cache_path).write_text(tsv, encoding="utf-8")
+    if len(new_lines) >= len(lines):
+        return new_lines, "ocr"
+    return lines, "tsv"
+
+
+def _cli() -> None:
+    ap = argparse.ArgumentParser(description="Locate transcribed lines on a page image (debug helper).")
+    ap.add_argument("image", type=Path)
+    ap.add_argument("lines", type=Path, help="Text file with one transcribed line per row")
+    ap.add_argument("--tsv", type=Path, help="Tesseract TSV for the page (full-page coordinates)")
+    ap.add_argument("--ocr", action="store_true", help="Run Tesseract (lat+grc, inner area) instead of --tsv")
+    args = ap.parse_args()
+    img = Image.open(args.image)
+    texts = [ln for ln in args.lines.read_text(encoding="utf-8").splitlines() if ln.strip()]
+    tess = run_tesseract(img)[1] if args.ocr else load_tsv(args.tsv) if args.tsv else []
+    for k, (txt, loc) in enumerate(zip(texts, locate_page_lines(texts, tess, img.width, img.height, img)), 1):
+        print(json.dumps({"line": k, "box": loc["box"], "conf": loc["conf"], "method": loc["method"],
+                          "sim": loc["sim"], "text": txt[:60]}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    _cli()
+    sys.exit(0)
