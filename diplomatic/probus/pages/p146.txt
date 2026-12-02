@@ -1,0 +1,34 @@
+<head>Excerpta Probiana</head>
+<head>ex codice Einsidlensi 326 (= C) collecta</head>
+1 I. E. iudex esto
+2 R. S. reciperatores sunto
+3 E. R. A. ea res agitur
+4 Q. D. R. A. qua de re agitur
+5 N. N. Numerius Negidius
+6 O. E. R. ob eam rem
+7 O. O. oportet oportebit
+8 O. E. F. B. oportebit ex fide bona
+9 M. A. E. melius aequius erit
+10 S. D. E. R. Q. D. A. si de ea re qua de agitur
+11 S. P. si parret
+12 S. N. P. A. si non parret, absoluito
+13 T. M. D. F. O. te mihi dare facere oportere
+14 D. M. F. dolo malo fecisti
+15 D. V. M. T. doloue malo tuo
+16 D. V. M. doloue malo
+17 M. T. F. E. malo tuo factum est
+18 N. R. non restituetur
+19 O. C. ope consilio
+20 V. R. urbis Romae
+21 R. R. E. P. Romae recte experiri possit
+22 M. C. F. municipio colonia foro
+23 D. D. decreto decurionum
+24 M. P. D. maiorem partem diei
+25 P. P. D. pro parte dimidia
+26 S. S. S. supra scripti sunt
+27 Q. I. S. S. quae infra scripta sunt
+28 L. E. lege egisse
+29 L. A. E. lege actum est
+30 R. R. recte recipitur
+31 M. M. P. manu mancipio potestate
+32 E. I. Q. ex iure Quiritium

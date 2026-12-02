@@ -1,0 +1,153 @@
+{
+  "work": "probus-de-notis-iuris",
+  "works": [
+    "ocr-probus-de-notis-iuris"
+  ],
+  "pages": 7,
+  "page_range": "142-148",
+  "counts": {
+    "total_lines": 200,
+    "agreed": 198,
+    "s4_auto": 0,
+    "adj_A": 1,
+    "adj_B": 1,
+    "adj_OWN": 0,
+    "adj_UNSURE": 0,
+    "adj_MISSING": 0,
+    "picked_H": 2,
+    "picked_O": 0
+  },
+  "agree_pct": 99.0,
+  "disputes": 2,
+  "agreed_qa_sample_size": 25,
+  "human_review": {
+    "reviewed_at": "2026-12-02",
+    "disputes_reviewed": 2,
+    "agreed_qa_reviewed": 25,
+    "agreed_qa_accepted": 25,
+    "flags_resolved": 0,
+    "human_notes_resolved": 0,
+    "human_overrides": [
+      {
+        "id": "p005-01",
+        "page": "p145",
+        "line_idx": 30,
+        "action": "ACCEPT (print error noted during verification)",
+        "resolution": "Encoded as <sic corr=\"I.\">.I</sic> in diplomatic p145.txt (Krüger's main text prints leading dot '.I' whereas the apparatus prints 'I.'); resolved to I. in works/probus-de-notis-iuris.json.",
+        "final": "24 B. E. E. P. P. V. Q. <sic corr=\"I.\">.I</sic> bona ex edicto possideri proscribi"
+      }
+    ],
+    "pages_covered": "7/7"
+  },
+  "planted_s1": {
+    "right": 6,
+    "total": 6,
+    "wrong": 0,
+    "unsure": 0,
+    "details": [
+      {
+        "id": "p003-01",
+        "page": "p143",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p004-01",
+        "page": "p144",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p005-02",
+        "page": "p145",
+        "expected": "A",
+        "answer": "A",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p006-01",
+        "page": "p146",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p007-01",
+        "page": "p147",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      },
+      {
+        "id": "p008-02",
+        "page": "p148",
+        "expected": "B",
+        "answer": "B",
+        "verdict": "RIGHT"
+      }
+    ]
+  },
+  "morceus_oov": {
+    "total_unique": 536,
+    "oov_count": 28,
+    "oov": [
+      "CL",
+      "COG",
+      "COL",
+      "D",
+      "EQ",
+      "F",
+      "H",
+      "K",
+      "MVN",
+      "N",
+      "Negidius",
+      "OP",
+      "Opiter",
+      "PL",
+      "PR",
+      "R",
+      "S",
+      "SP",
+      "TI",
+      "TR",
+      "V",
+      "W",
+      "cohercendis",
+      "erciscundae",
+      "mediuani",
+      "neempet",
+      "parret",
+      "unusquisque"
+    ],
+    "total_tokens": 1386
+  },
+  "work_rows": 138,
+  "word_count": 1370,
+  "structure_notes": "Sections 1 and 2 follow Krüger's margin section numbers (1: introductory prose; 2: 'publicae sane tenendae...' where Krüger prints margin '2' one line below the colon at 'infinitum est:'). Neither section 1 nor section 2 has printed item numbers, so each uses section + ordinal ['1','1'] and ['2','1']. Sections 3 (1-24), 4 (1-11), 5 (1-24), and the unnumbered Excerpta Probiana (1-77, cited as section 'excerpta') use Krüger's printed item numbers.",
+  "excluded_material": "Krüger's preface and siglum table (pp. [141]-142) and apparatus were omitted from diplomatic transcription; Sexti Pomponii Regula (p. 148, lines 14-16 of p148.txt, PHI LAT1321.002) is preserved in diplomatic/probus/pages/p148.txt but excluded from Probus rows.",
+  "page_coverage": "7/7 (100%)",
+  "status": "human-reviewed",
+  "reviewed_at": "2026-12-02",
+  "phi_edition_note": "PHI LAT0996.002 (De notis iuris (dub.)) uses Johannes Baviera's 1940 FIRA II edition (1,475 words, 204 lines); this public-domain digitization follows Paul Krüger's 1878 edition (pp. 142-148; 138 rows across 6 sections).",
+  "sic": [
+    {
+      "ref": [
+        "5",
+        "24"
+      ],
+      "page": "p145",
+      "line_idx": 30,
+      "printed": ".I",
+      "corr": "I.",
+      "source": "print error"
+    }
+  ],
+  "todo": [
+    "Split each abbreviation lemma (e.g., 'I. D. P. E.') from its Latin expansion ('iure dicundo praeerit') into structured fields in a later refinement pass; abbreviation and expansion are kept together as printed for now.",
+    "Italics are not transcribed (plain-text diplomatic prompt omitted italics on conjectured/expanded letters; deferred to a later pass).",
+    "Page layout, exact line coordinates, printed margin numbers, and apparatus regions below the horizontal rules (pp. 142-148) are recoverable from the committed Tesseract TSVs (diplomatic/probus/tesseract/) and page_geometry.jsonl without re-OCR."
+  ]
+}

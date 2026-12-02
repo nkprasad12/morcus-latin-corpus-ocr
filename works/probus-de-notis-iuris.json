@@ -1,0 +1,1031 @@
+{
+  "workId": "ocr-probus-de-notis-iuris",
+  "phiId": "LAT0996.002",
+  "author": "Marcus Valerius Probus",
+  "title": "De Notis Iuris (dub.)",
+  "subtitle": "Krüger 1878 (Collectio II, pp. 142–148)",
+  "language": "la",
+  "meter": "prose",
+  "edition": {
+    "editor": "Paul Krüger",
+    "title": "Collectio librorum iuris anteiustiniani, Vol. II: Ulpiani liber singularis regularum, Pauli libri quinque sententiarum, fragmenta minora",
+    "publisher": "Weidmann (Berlin)",
+    "year": 1878,
+    "pages": "142-148",
+    "sourceUrl": "https://archive.org/details/BRes010550",
+    "publicDomain": true,
+    "phiComparison": {
+      "phiId": "LAT0996.002",
+      "phiEdition": "Johannes Baviera, FIRA II (1940)",
+      "note": "PHI LAT0996.002 uses Baviera's 1940 FIRA II edition (1,475 words, 204 lines); this public-domain text follows Paul Krüger's 1878 edition (based on Mommsen's 1864 Keil GL IV text) with Krüger's section and item numbering."
+    }
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-12-02",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.0,
+    "disputes": 2,
+    "agreedQaSampleSize": 25,
+    "pageCoverage": "7/7 (100%)"
+  },
+  "textParts": [
+    "section",
+    "item"
+  ],
+  "sectionHeadings": {
+    "1": {
+      "title": "De iuris notarum (origin and private vs. public notae)",
+      "startPage": "p142"
+    },
+    "2": {
+      "title": "Publicae notae (praenomina, magistrates, etc.)",
+      "startPage": "p142"
+    },
+    "3": {
+      "title": "Litterae singulares in iure civili de legibus et plebiscitis",
+      "startPage": "p143"
+    },
+    "4": {
+      "title": "In legis actionibus haec",
+      "startPage": "p144"
+    },
+    "5": {
+      "title": "In edictis perpetuis haec",
+      "startPage": "p145"
+    },
+    "excerpta": {
+      "title": "Excerpta Probiana ex codice Einsidlensi 326 (= C) collecta",
+      "startPage": "p146"
+    }
+  },
+  "rows": [
+    [
+      [
+        "1",
+        "1"
+      ],
+      "Est etiam circa perscribendas uel paucioribus litteris notandas uoces studium necessarium. quod partim pro uoluntate cuiusque fit, partim pro usu publico et obseruatione communi. namque apud ueteres cum usus notarum nullus esset, propter scribendi difficultatem, maxime in senatu qui scribendo aderant, ut celeriter dicta comprehenderent, quaedam uerba atque nomina ex communi consensu primis litteris notabant, et singulae litterae quid significarent, in promptu erat. quod in praenominibus legibus publicis pontificumque monumentis et in iuris ciuilis libris etiam nunc manet. ad quas notationes publicas accedit etiam studiosorum uoluntas. sed unusquisque familiares sibi notas pro uoluntate quas signarit, comprehendere infinitum est:"
+    ],
+    [
+      [
+        "2",
+        "1"
+      ],
+      "publicae sane tenendae, quae in monumentis plurimis et in historiarum libris sacrisque publicis reperiuntur, ut P. Publius: C. Gaius: M. Marcus: CN. Gnaeus: Q. Quintus: W. Manius: TI. Tiberius: CL. Claudius: SP. Spurius: SEX. Sextus: SER. Seruius: OP. Opiter: A. V. C. ab urbe condita: P. R. E. post reges exactos: P. C. patres conscripti: S. P. Q. R. senatus populusque Romanus: EQ. R. eques Romanus: V. R. urbs Roma: C. R. ciuis Romanus: COL. coloniae uel coloni: MVN. municipia uel municipes: N. L. nominis Latini: L. C. Latini colonarii: S. N. L. socii nominis Latini: et similia. secundum haec curiarum nomina, tribuum, comitiorum, sacerdotiorum, potestatum, magistratuum, praefecturarum, sacrorum, ludorum, rerum urbanarum, rerum militarium, collegiorum, decuriarum, fastorum, numerorum, mensurarum, [iuris ciuilis] et similium ceterorum notationes proprias habent."
+    ],
+    [
+      [
+        "3",
+        "1"
+      ],
+      "P. I. R. P. Q. I. S. I. F. P. R. E. A. D. P. populum iure rogauit populusque iure sciuit in foro pro rostris ex ante diem pridie"
+    ],
+    [
+      [
+        "3",
+        "2"
+      ],
+      "E. H. O. L. N. R. eius hac †omnibus lege nihilum rogatur"
+    ],
+    [
+      [
+        "3",
+        "3"
+      ],
+      "S. R. L. R. I. C. Q. O. R. E. siremps lex res ius causaque omnium rerum esto"
+    ],
+    [
+      [
+        "3",
+        "4"
+      ],
+      "S. N. L. socii nominis Latini"
+    ],
+    [
+      [
+        "3",
+        "5"
+      ],
+      "L. P. C. R. Latini prisci ciues Romani"
+    ],
+    [
+      [
+        "3",
+        "6"
+      ],
+      "M. E. M. D. D. E. municipibus eius municipii dare damnas esto"
+    ],
+    [
+      [
+        "3",
+        "7"
+      ],
+      "C. E. C. colonis eius coloniae"
+    ],
+    [
+      [
+        "3",
+        "8"
+      ],
+      "Q. E. R. F. E. D. quod eius recte factum esse dicetur"
+    ],
+    [
+      [
+        "3",
+        "9"
+      ],
+      "L. I. D. A. C. lex Iulia de adulteriis cohercendis"
+    ],
+    [
+      [
+        "3",
+        "10"
+      ],
+      "V. D. P. R. L. P. unde de plano recte legi possit"
+    ],
+    [
+      [
+        "3",
+        "11"
+      ],
+      "A. A. A. F. F. aere argento auro flando feriundo"
+    ],
+    [
+      [
+        "3",
+        "12"
+      ],
+      "I. N. Q. Q. iustis nuptiis quaesitos quaesitas"
+    ],
+    [
+      [
+        "3",
+        "13"
+      ],
+      "S. Q. S. S. E. Q. N. I. S. R. E. H. L. N. R. si quid sacri sancti est, quod non iure sit rogatum, eius hac lege nihil rogatur"
+    ],
+    [
+      [
+        "3",
+        "14"
+      ],
+      "V. P. R. ueteri possessori redditum"
+    ],
+    [
+      [
+        "3",
+        "15"
+      ],
+      "V. A. ueterano adsignatum"
+    ],
+    [
+      [
+        "3",
+        "16"
+      ],
+      "V. F. usus fructus"
+    ],
+    [
+      [
+        "3",
+        "17"
+      ],
+      "S. C. senatus consultum"
+    ],
+    [
+      [
+        "3",
+        "18"
+      ],
+      "P. S. plebi scitum"
+    ],
+    [
+      [
+        "3",
+        "19"
+      ],
+      "Q. D. E. R. F. P. D. E. R. V. I. C. quid de ea re fieri placeret, de ea re uniuersi ita censuerunt"
+    ],
+    [
+      [
+        "3",
+        "20"
+      ],
+      "Q. F. E. quod factum est"
+    ],
+    [
+      [
+        "3",
+        "21"
+      ],
+      "I. S. F. in senatu fuerunt"
+    ],
+    [
+      [
+        "3",
+        "22"
+      ],
+      "D. C. S. de consilii sententia"
+    ],
+    [
+      [
+        "3",
+        "23"
+      ],
+      "S. Q. M. D. E. R. A. P. P. V. L. O. E. COS. PR. TR. PL. Q. N. S. Q. E. V. A. P. P. V. F. Q. S. N. T. COS. PR. TR. PL. Q. D. E. Q. E. V. A. P. P. V. F. si quid †mee de ea re ad populum plebemue lato opus est, cos. praetores tribuni plebis qui nunc sunt, quod eis uidebitur, ad populum plebemue ferant: quod si non tulerint, cos. praetores tribuni plebis qui deinceps erunt, quod eis uidebitur, ad populum plebemue ferant"
+    ],
+    [
+      [
+        "3",
+        "24"
+      ],
+      "S. F. S. sine fraude sua"
+    ],
+    [
+      [
+        "4",
+        "1"
+      ],
+      "A. T. M. D. O. aio te mihi dare oportere"
+    ],
+    [
+      [
+        "4",
+        "2"
+      ],
+      "Q. N. T. S. Q. P. quando negas, te sacramento quingenario prouoco"
+    ],
+    [
+      [
+        "4",
+        "3"
+      ],
+      "Q. N. Q. A. N. Q. N. quando neque ais neque negas"
+    ],
+    [
+      [
+        "4",
+        "4"
+      ],
+      "E. I. M. C. V. ex iure manum consertum uocauit"
+    ],
+    [
+      [
+        "4",
+        "5"
+      ],
+      "S. N. S. Q. si negat, sacramento quaerito"
+    ],
+    [
+      [
+        "4",
+        "6"
+      ],
+      "S. S. C. S. D. E. T. V. secundum suam causam sicut dixi ecce tibi uindicta"
+    ],
+    [
+      [
+        "4",
+        "7"
+      ],
+      "Q. I. I. T. C. P. A. F. A. quando in iure te conspicio, postulo, anne far auctor"
+    ],
+    [
+      [
+        "4",
+        "8"
+      ],
+      "T. PR. I. A. V. P. V. D. te praetor iudicem arbitrumue postulo uti des"
+    ],
+    [
+      [
+        "4",
+        "9"
+      ],
+      "I. D. T. S. P. in diem tertium siue perendinum"
+    ],
+    [
+      [
+        "4",
+        "10"
+      ],
+      "A. L. A. arbitrum liti aestimandae"
+    ],
+    [
+      [
+        "4",
+        "11"
+      ],
+      "Q. B. F. quare bonum factum"
+    ],
+    [
+      [
+        "5",
+        "1"
+      ],
+      "I. D. P. E. iure dicundo praeerit"
+    ],
+    [
+      [
+        "5",
+        "2"
+      ],
+      "I. D. C. iuris dicundi causa"
+    ],
+    [
+      [
+        "5",
+        "3"
+      ],
+      "Q. R. F. E. V. quod recte factum esse uidebitur"
+    ],
+    [
+      [
+        "5",
+        "4"
+      ],
+      "V. B. A. uiri boni arbitratu"
+    ],
+    [
+      [
+        "5",
+        "5"
+      ],
+      "D. M. F. V. C. dolo malo fraudisue causa"
+    ],
+    [
+      [
+        "5",
+        "6"
+      ],
+      "I. D. iudicium dabo"
+    ],
+    [
+      [
+        "5",
+        "7"
+      ],
+      "I. D. iurisdictio"
+    ],
+    [
+      [
+        "5",
+        "8"
+      ],
+      "Q. E. R. E. T. P. I. R. D. T. Q. P. D. T. D. D. P. F. quanti ea res erit, tantae pecuniae iudicium recuperatorium dabo testibusque publice dumtaxat decem denuntiandi potestatem faciam"
+    ],
+    [
+      [
+        "5",
+        "9"
+      ],
+      "Q. S. S. S. quae supra scripta sunt"
+    ],
+    [
+      [
+        "5",
+        "10"
+      ],
+      "I. C. E. V. iusta causa esse uidebitur"
+    ],
+    [
+      [
+        "5",
+        "11"
+      ],
+      "N. K. C. non calumniae causa"
+    ],
+    [
+      [
+        "5",
+        "12"
+      ],
+      "C. C. consilium cepit uel causa cognita"
+    ],
+    [
+      [
+        "5",
+        "13"
+      ],
+      "F. C. fraudare creditores uel fiduciae causa uel fideicommissum"
+    ],
+    [
+      [
+        "5",
+        "14"
+      ],
+      "P. C. [patres conscripti uel] pactum conuentum uel pecunia constituta"
+    ],
+    [
+      [
+        "5",
+        "15"
+      ],
+      "C. V. centum uiri [uel clarissimi uiri]"
+    ],
+    [
+      [
+        "5",
+        "16"
+      ],
+      "S. T. A. sine tutoris auctoritate"
+    ],
+    [
+      [
+        "5",
+        "17"
+      ],
+      "T. A. tutore auctore"
+    ],
+    [
+      [
+        "5",
+        "18"
+      ],
+      "F. E. D. factum esse dicetur"
+    ],
+    [
+      [
+        "5",
+        "19"
+      ],
+      "H. S. haec sic [uel hora secunda]"
+    ],
+    [
+      [
+        "5",
+        "20"
+      ],
+      "Q. A. M. quemadmodum"
+    ],
+    [
+      [
+        "5",
+        "21"
+      ],
+      "Q. M. quo modo uel quo magis"
+    ],
+    [
+      [
+        "5",
+        "22"
+      ],
+      "P. P. L. V. pro praede litis uindiciarum"
+    ],
+    [
+      [
+        "5",
+        "23"
+      ],
+      "I. S. iudicatum solui"
+    ],
+    [
+      [
+        "5",
+        "24"
+      ],
+      "B. E. E. P. P. V. Q. I. bona ex edicto possideri proscribi uenirique iubebo"
+    ],
+    [
+      [
+        "excerpta",
+        "1"
+      ],
+      "I. E. iudex esto"
+    ],
+    [
+      [
+        "excerpta",
+        "2"
+      ],
+      "R. S. reciperatores sunto"
+    ],
+    [
+      [
+        "excerpta",
+        "3"
+      ],
+      "E. R. A. ea res agitur"
+    ],
+    [
+      [
+        "excerpta",
+        "4"
+      ],
+      "Q. D. R. A. qua de re agitur"
+    ],
+    [
+      [
+        "excerpta",
+        "5"
+      ],
+      "N. N. Numerius Negidius"
+    ],
+    [
+      [
+        "excerpta",
+        "6"
+      ],
+      "O. E. R. ob eam rem"
+    ],
+    [
+      [
+        "excerpta",
+        "7"
+      ],
+      "O. O. oportet oportebit"
+    ],
+    [
+      [
+        "excerpta",
+        "8"
+      ],
+      "O. E. F. B. oportebit ex fide bona"
+    ],
+    [
+      [
+        "excerpta",
+        "9"
+      ],
+      "M. A. E. melius aequius erit"
+    ],
+    [
+      [
+        "excerpta",
+        "10"
+      ],
+      "S. D. E. R. Q. D. A. si de ea re qua de agitur"
+    ],
+    [
+      [
+        "excerpta",
+        "11"
+      ],
+      "S. P. si parret"
+    ],
+    [
+      [
+        "excerpta",
+        "12"
+      ],
+      "S. N. P. A. si non parret, absoluito"
+    ],
+    [
+      [
+        "excerpta",
+        "13"
+      ],
+      "T. M. D. F. O. te mihi dare facere oportere"
+    ],
+    [
+      [
+        "excerpta",
+        "14"
+      ],
+      "D. M. F. dolo malo fecisti"
+    ],
+    [
+      [
+        "excerpta",
+        "15"
+      ],
+      "D. V. M. T. doloue malo tuo"
+    ],
+    [
+      [
+        "excerpta",
+        "16"
+      ],
+      "D. V. M. doloue malo"
+    ],
+    [
+      [
+        "excerpta",
+        "17"
+      ],
+      "M. T. F. E. malo tuo factum est"
+    ],
+    [
+      [
+        "excerpta",
+        "18"
+      ],
+      "N. R. non restituetur"
+    ],
+    [
+      [
+        "excerpta",
+        "19"
+      ],
+      "O. C. ope consilio"
+    ],
+    [
+      [
+        "excerpta",
+        "20"
+      ],
+      "V. R. urbis Romae"
+    ],
+    [
+      [
+        "excerpta",
+        "21"
+      ],
+      "R. R. E. P. Romae recte experiri possit"
+    ],
+    [
+      [
+        "excerpta",
+        "22"
+      ],
+      "M. C. F. municipio colonia foro"
+    ],
+    [
+      [
+        "excerpta",
+        "23"
+      ],
+      "D. D. decreto decurionum"
+    ],
+    [
+      [
+        "excerpta",
+        "24"
+      ],
+      "M. P. D. maiorem partem diei"
+    ],
+    [
+      [
+        "excerpta",
+        "25"
+      ],
+      "P. P. D. pro parte dimidia"
+    ],
+    [
+      [
+        "excerpta",
+        "26"
+      ],
+      "S. S. S. supra scripti sunt"
+    ],
+    [
+      [
+        "excerpta",
+        "27"
+      ],
+      "Q. I. S. S. quae infra scripta sunt"
+    ],
+    [
+      [
+        "excerpta",
+        "28"
+      ],
+      "L. E. lege egisse"
+    ],
+    [
+      [
+        "excerpta",
+        "29"
+      ],
+      "L. A. E. lege actum est"
+    ],
+    [
+      [
+        "excerpta",
+        "30"
+      ],
+      "R. R. recte recipitur"
+    ],
+    [
+      [
+        "excerpta",
+        "31"
+      ],
+      "M. M. P. manu mancipio potestate"
+    ],
+    [
+      [
+        "excerpta",
+        "32"
+      ],
+      "E. I. Q. ex iure Quiritium"
+    ],
+    [
+      [
+        "excerpta",
+        "33"
+      ],
+      "P. D. E. possessio data est"
+    ],
+    [
+      [
+        "excerpta",
+        "34"
+      ],
+      "S. L. P. H. A. secundum legem publicam hoc aere"
+    ],
+    [
+      [
+        "excerpta",
+        "35"
+      ],
+      "H. B. V. P. heres bonorumue possessor"
+    ],
+    [
+      [
+        "excerpta",
+        "36"
+      ],
+      "M. H. E. mihi heres erit"
+    ],
+    [
+      [
+        "excerpta",
+        "37"
+      ],
+      "H. Q. M. heredemque meum"
+    ],
+    [
+      [
+        "excerpta",
+        "38"
+      ],
+      "E. H. E. exheres esto"
+    ],
+    [
+      [
+        "excerpta",
+        "39"
+      ],
+      "V. V. C. uolo uos curare"
+    ],
+    [
+      [
+        "excerpta",
+        "40"
+      ],
+      "†S. N. P. M. S. R. S. [S.] Q. H. sine praesumere sibique habere"
+    ],
+    [
+      [
+        "excerpta",
+        "41"
+      ],
+      "P. S. T. Q. H. praecipito sumito tibique habeto"
+    ],
+    [
+      [
+        "excerpta",
+        "42"
+      ],
+      "T. Q. H. tibique habeto"
+    ],
+    [
+      [
+        "excerpta",
+        "43"
+      ],
+      "O. O. O. T. omnia ornamenta, omnia texta"
+    ],
+    [
+      [
+        "excerpta",
+        "44"
+      ],
+      "V. M. M. uestem mundum muliebrem"
+    ],
+    [
+      [
+        "excerpta",
+        "45"
+      ],
+      "T. T. A. A. A. tegulas testas aurum argentum aes"
+    ],
+    [
+      [
+        "excerpta",
+        "46"
+      ],
+      "F. T. C. familiam testamenti causa"
+    ],
+    [
+      [
+        "excerpta",
+        "47"
+      ],
+      "T. C. testamenti causa"
+    ],
+    [
+      [
+        "excerpta",
+        "48"
+      ],
+      "L. C. libertatis causa"
+    ],
+    [
+      [
+        "excerpta",
+        "49"
+      ],
+      "M. C. M. M. mortis causa manumissa"
+    ],
+    [
+      [
+        "excerpta",
+        "50"
+      ],
+      "V. R. C. uindicta recte †neempet"
+    ],
+    [
+      [
+        "excerpta",
+        "51"
+      ],
+      "S. Q. M. M. M. M. M. si quis manumissus manumissa moritur"
+    ],
+    [
+      [
+        "excerpta",
+        "52"
+      ],
+      "D. D. D. [M.] deinde deperit deminutum"
+    ],
+    [
+      [
+        "excerpta",
+        "53"
+      ],
+      "H. COG. herede cognitore"
+    ],
+    [
+      [
+        "excerpta",
+        "54"
+      ],
+      "D. M. O. donum munus operas"
+    ],
+    [
+      [
+        "excerpta",
+        "55"
+      ],
+      "O. D. M. operas donum munus"
+    ],
+    [
+      [
+        "excerpta",
+        "56"
+      ],
+      "Q. P. N. M. C. quod pondere numero mensura continetur"
+    ],
+    [
+      [
+        "excerpta",
+        "57"
+      ],
+      "F. P. P. R. forma publica populi Romani"
+    ],
+    [
+      [
+        "excerpta",
+        "58"
+      ],
+      "R. R. P. rebus recte praestari"
+    ],
+    [
+      [
+        "excerpta",
+        "59"
+      ],
+      "F. P. fidei promissor"
+    ],
+    [
+      [
+        "excerpta",
+        "60"
+      ],
+      "P. A. pluuiae arcendae"
+    ],
+    [
+      [
+        "excerpta",
+        "61"
+      ],
+      "F. E. familiae erciscundae"
+    ],
+    [
+      [
+        "excerpta",
+        "62"
+      ],
+      "F. R. finibus regundis"
+    ],
+    [
+      [
+        "excerpta",
+        "63"
+      ],
+      "V. F. I. uadimonium fieri iubere"
+    ],
+    [
+      [
+        "excerpta",
+        "64"
+      ],
+      "N. C. N. P. nec clam nec precario"
+    ],
+    [
+      [
+        "excerpta",
+        "65"
+      ],
+      "V. F. V. uim fieri ueto"
+    ],
+    [
+      [
+        "excerpta",
+        "66"
+      ],
+      "F. C. L. fraudationis causa latitat"
+    ],
+    [
+      [
+        "excerpta",
+        "67"
+      ],
+      "P. P. V. pupillus pupillaue"
+    ],
+    [
+      [
+        "excerpta",
+        "68"
+      ],
+      "R. P. C. S. D. M. rei publicae causa se dolo malo"
+    ],
+    [
+      [
+        "excerpta",
+        "69"
+      ],
+      "V. I. I. uidebitur in integrum"
+    ],
+    [
+      [
+        "excerpta",
+        "70"
+      ],
+      "R. A. Q. E. I. E. restituas antequam ex iure exeas"
+    ],
+    [
+      [
+        "excerpta",
+        "71"
+      ],
+      "E. C. ex consuetudine"
+    ],
+    [
+      [
+        "excerpta",
+        "72"
+      ],
+      "O. A. Q. omnes ad quos"
+    ],
+    [
+      [
+        "excerpta",
+        "73"
+      ],
+      "O. F. fenestrae"
+    ],
+    [
+      [
+        "excerpta",
+        "74"
+      ],
+      "Q. M. E. quae mea est"
+    ],
+    [
+      [
+        "excerpta",
+        "75"
+      ],
+      "R. N. rerum nouarum"
+    ],
+    [
+      [
+        "excerpta",
+        "76"
+      ],
+      "S. N. P. Q. Λ. Đ si non plus quam †magnus"
+    ],
+    [
+      [
+        "excerpta",
+        "77"
+      ],
+      "S. P. M. Sexti Pedii †mediuani"
+    ]
+  ],
+  "editorialNote": "Krüger's Latin preface and siglum table (pp. [141]–142), critical apparatus at the foot of each page, and the separate trailing fragment Sexti Pomponii Regula on the lower half of p. 148 (PHI LAT1321.002, separated by a horizontal rule in the print and preserved in diplomatic/probus/pages/p148.txt) are excluded from rows."
+}

@@ -272,6 +272,22 @@
       "wordCount": 2161,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "workId": "ocr-probus-de-notis-iuris",
+      "phiId": "LAT0996.002",
+      "author": "Marcus Valerius Probus",
+      "title": "De Notis Iuris (dub.)",
+      "path": "works/probus-de-notis-iuris.json",
+      "diplomaticDir": "diplomatic/probus",
+      "editionYear": 1878,
+      "editor": "Paul Krüger",
+      "sourceUrl": "https://archive.org/details/BRes010550",
+      "pages": "142-148",
+      "rowCount": 138,
+      "wordCount": 1370,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-12-02"
     }
   ]
 }
