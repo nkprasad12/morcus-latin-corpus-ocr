@@ -1027,5 +1027,5 @@
       "S. P. M. Sexti Pedii †mediuani"
     ]
   ],
-  "editorialNote": "Krüger's Latin preface and siglum table (pp. [141]–142), critical apparatus at the foot of each page, and the separate trailing fragment Sexti Pomponii Regula on the lower half of p. 148 (PHI LAT1321.002, separated by a horizontal rule in the print and preserved in diplomatic/probus/pages/p148.txt) are excluded from rows."
+  "editorialNote": "Krüger's Latin preface and siglum table (pp. [141]–142), critical apparatus at the foot of each page, and the separate trailing fragment Sexti Pomponii Regula on the lower half of p. 148 (PHI LAT1321.002, separated by a horizontal rule in the print and preserved in diplomatic/probus/pages/p148.txt) are excluded from Probus rows; the Pomponius fragment now lives in its own work file, works/pomponius-liber-regularum-fragmentum.json (ocr-pomponius-liber-regularum-fragmentum)."
 }

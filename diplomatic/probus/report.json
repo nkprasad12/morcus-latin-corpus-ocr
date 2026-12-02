@@ -1,7 +1,8 @@
 {
   "work": "probus-de-notis-iuris",
   "works": [
-    "ocr-probus-de-notis-iuris"
+    "ocr-probus-de-notis-iuris",
+    "ocr-pomponius-liber-regularum-fragmentum"
   ],
   "pages": 7,
   "page_range": "142-148",
@@ -124,14 +125,29 @@
     ],
     "total_tokens": 1386
   },
-  "work_rows": 138,
-  "word_count": 1370,
-  "structure_notes": "Sections 1 and 2 follow Krüger's margin section numbers (1: introductory prose; 2: 'publicae sane tenendae...' where Krüger prints margin '2' one line below the colon at 'infinitum est:'). Neither section 1 nor section 2 has printed item numbers, so each uses section + ordinal ['1','1'] and ['2','1']. Sections 3 (1-24), 4 (1-11), 5 (1-24), and the unnumbered Excerpta Probiana (1-77, cited as section 'excerpta') use Krüger's printed item numbers.",
-  "excluded_material": "Krüger's preface and siglum table (pp. [141]-142) and apparatus were omitted from diplomatic transcription; Sexti Pomponii Regula (p. 148, lines 14-16 of p148.txt, PHI LAT1321.002) is preserved in diplomatic/probus/pages/p148.txt but excluded from Probus rows.",
+  "work_rows": 139,
+  "word_count": 1388,
+  "work_breakdown": {
+    "ocr-probus-de-notis-iuris": {
+      "phiId": "LAT0996.002",
+      "rows": 138,
+      "words": 1370,
+      "pages": "142-148"
+    },
+    "ocr-pomponius-liber-regularum-fragmentum": {
+      "phiId": "LAT1321.002",
+      "rows": 1,
+      "words": 18,
+      "pages": "148",
+      "diplomatic_lines": "p148.txt lines 14-16 (provenance.jsonl lines 198-200; 3/3 AGREE)"
+    }
+  },
+  "structure_notes": "Sections 1 and 2 follow Krüger's margin section numbers (1: introductory prose; 2: 'publicae sane tenendae...' where Krüger prints margin '2' one line below the colon at 'infinitum est:'). Neither section 1 nor section 2 has printed item numbers, so each uses section + ordinal ['1','1'] and ['2','1']. Sections 3 (1-24), 4 (1-11), 5 (1-24), and the unnumbered Excerpta Probiana (1-77, cited as section 'excerpta') use Krüger's printed item numbers. Sexti Pomponii Regula on p. 148 (lines 14-16) is split into its own work (ocr-pomponius-liber-regularum-fragmentum) as a single prose fragment ['1'].",
+  "excluded_material": "Krüger's preface and siglum table (pp. [141]-142), critical apparatus, and the 8-line editorial note beneath Sexti Pomponii Regula on p. 148 ('De hac regula...') were omitted from diplomatic transcription. Sexti Pomponii Regula (p. 148, lines 14-16 of p148.txt, PHI LAT1321.002) is excluded from Probus rows and now lives in works/pomponius-liber-regularum-fragmentum.json (ocr-pomponius-liber-regularum-fragmentum).",
   "page_coverage": "7/7 (100%)",
   "status": "human-reviewed",
   "reviewed_at": "2026-12-02",
-  "phi_edition_note": "PHI LAT0996.002 (De notis iuris (dub.)) uses Johannes Baviera's 1940 FIRA II edition (1,475 words, 204 lines); this public-domain digitization follows Paul Krüger's 1878 edition (pp. 142-148; 138 rows across 6 sections).",
+  "phi_edition_note": "PHI LAT0996.002 (De notis iuris (dub.)) uses Johannes Baviera's 1940 FIRA II edition (1,475 words, 204 lines); this public-domain digitization follows Paul Krüger's 1878 edition (pp. 142-148; 138 rows across 6 sections). PHI LAT1321.002 (Sextus Pomponius, Liber regularum, fragmentum) uses Baviera's 1940 FIRA II edition (21 words, 4 lines); Krüger's 1878 text (p. 148) has 18 body words in 1 row (plus the 3-word heading 'SEXTI POMPONII REGVLA', accounting for the 21-word PHI count). Verified against p. 149 (pdfPage 156) of BRes010550, where a new work ('Fragmentum regularum incerti auctoris interpretamentis Dosithei insertum') begins; the Pomponius fragment does not continue past p. 148.",
   "sic": [
     {
       "ref": [

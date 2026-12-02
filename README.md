@@ -39,3 +39,4 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 | Pseudo-Ovid, *Tetrasticha in Vergilii Bucolica et Georgica* (partial) | `LAT3211.003` | Riese 1894 (*AL* I.1², c. 2, pp. 16–17) | 24 | 144 | 99.48% | Human-reviewed (2026-12-01) |
 | M. Terentius Varro, *De Vita Populi Romani* (Libri I–IIII) | `LAT0684.007` | Kettner 1863 (pp. 21–42) | 122 | 2,161 | 99.44% | Human-reviewed (2026-12-01) |
 | Marcus Valerius Probus, *De Notis Iuris* (dub.) | `LAT0996.002` | Krüger 1878 (*Collectio* II, pp. 142–148) | 138 | 1,370 | 99.00% | Human-reviewed (2026-12-02) |
+| Sextus Pomponius, *Liber Regularum, fragmentum* | `LAT1321.002` | Krüger 1878 (*Collectio* II, p. 148) | 1 | 18 | 99.00% | Human-reviewed (2026-12-02) |

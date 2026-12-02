@@ -288,6 +288,22 @@
       "wordCount": 1370,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-12-02"
+    },
+    {
+      "workId": "ocr-pomponius-liber-regularum-fragmentum",
+      "phiId": "LAT1321.002",
+      "author": "Sextus Pomponius",
+      "title": "Liber Regularum, fragmentum",
+      "path": "works/pomponius-liber-regularum-fragmentum.json",
+      "diplomaticDir": "diplomatic/probus",
+      "editionYear": 1878,
+      "editor": "Paul Krüger",
+      "sourceUrl": "https://archive.org/details/BRes010550",
+      "pages": "148",
+      "rowCount": 1,
+      "wordCount": 18,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-12-02"
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "workId": "ocr-pomponius-liber-regularum-fragmentum",
+  "phiId": "LAT1321.002",
+  "author": "Sextus Pomponius",
+  "title": "Liber Regularum, fragmentum",
+  "subtitle": "Sexti Pomponii Regula — Krüger 1878 (Collectio II, p. 148)",
+  "language": "la",
+  "meter": "prose",
+  "edition": {
+    "editor": "Paul Krüger",
+    "title": "Collectio librorum iuris anteiustiniani, Vol. II: Ulpiani liber singularis regularum, Pauli libri quinque sententiarum, fragmenta minora",
+    "publisher": "Weidmann (Berlin)",
+    "year": 1878,
+    "pages": "148",
+    "sourceUrl": "https://archive.org/details/BRes010550",
+    "publicDomain": true,
+    "phiComparison": {
+      "phiId": "LAT1321.002",
+      "phiEdition": "Johannes Baviera, FIRA II (1940)",
+      "note": "PHI LAT1321.002 (Liber regularum, fragmentum) uses Baviera's 1940 FIRA II edition (21 words, 4 lines); this public-domain text follows Paul Krüger's 1878 edition (p. 148, printed under the heading 'SEXTI POMPONII REGVLA'), whose body sentence is 18 words (the 3-word heading accounts for the 21-word PHI count). Verified against p. 149 (pdfPage 156) of the same scan, where a new work ('Fragmentum regularum incerti auctoris interpretamentis Dosithei insertum') begins."
+    }
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-12-02",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.0,
+    "disputes": 2,
+    "agreedQaSampleSize": 25,
+    "pageCoverage": "7/7 (100%)"
+  },
+  "textParts": [
+    "fragment"
+  ],
+  "sectionHeadings": {
+    "1": {
+      "title": "Sexti Pomponii Regula",
+      "startPage": "p148"
+    }
+  },
+  "rows": [
+    [
+      [
+        "1"
+      ],
+      "Et seruitutes diuidi non possunt: nam earum usus ita conexus est, ut qui eum partiatur, naturam eius corrumpat."
+    ]
+  ],
+  "editorialNote": "Diplomatic transcript and provenance live in the shared Probus run: diplomatic/probus/pages/p148.txt (lines 14–16, 3/3 AGREE between blind passes), diplomatic/probus/provenance.jsonl (lines 198–200), diplomatic/probus/tesseract/p148.tsv, and diplomatic/probus/page_geometry.jsonl (p148, pdfPage 155). Excluded from rows: the printed heading 'SEXTI POMPONII REGVLA' and Krüger's 8-line editorial note beneath the fragment ('De hac regula, quam debemus solis Consuetudinum Burdigalensium commentariis ab Arnoldo Ferrando publici iuris factis (Lugd. ap. Seb. Gryph. 1536. 4), ipse Ferrandus p. 72 haec rettulit ... eam ad Pomponii librum singularem regularum pertinere censuit A. G. Cramer.')."
+}
