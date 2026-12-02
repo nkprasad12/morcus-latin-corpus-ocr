@@ -448,7 +448,7 @@ def main() -> None:
         if pid not in page_imgs:
             page_imgs = {pid: Image.open(img_path)}  # samples are page-ordered: keep one page open
             page_imgs[pid].load()
-            page_locs[pid] = locate_page(pid, [rec["o"] or rec["h"] for rec in alignment[pid]], page_imgs[pid])
+            page_locs[pid] = locate_page(pid, alignment[pid], page_imgs[pid])
         img = page_imgs[pid]
         loc = page_locs[pid][lidx]
         cpath = agreed_sample_dir / f"agreed_{k:02d}_{pid}_L{lidx+1:02d}.jpg"

@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from PIL import Image
+from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import line_locator as LL  # noqa: E402
@@ -411,6 +411,79 @@ class ReviewFixesTest(unittest.TestCase):
         self.assertTrue(LL.is_tag_only_dispute("<p/>Gallia est", "<p/> Gallia est"))
         loc = {"box": (100, 200, 900, 230), "words": [], "conf": "high"}
         self.assertIsNone(LL.zoom_window(IMG_W, IMG_H, loc, a, b))
+
+
+class DotRunAndAltReadingTest(unittest.TestCase):
+    """Zoom over dot runs Tesseract didn't read; headings printed on the next line's row."""
+
+    PROSE = ["Linea prima textus pleni per totam paginae latitudinem currit",
+             "Linea secunda textus pleni per totam paginae latitudinem currit"]
+
+    def _page(self, words, dot_xs):
+        """Two full-width prose lines (the text block) above a line with dots Tesseract missed."""
+        img = Image.new("RGB", (IMG_W, 400), (235, 230, 215))
+        d = ImageDraw.Draw(img)
+        rows = [(100 + 50 * k, 30, words_from_text(t, left=100)) for k, t in enumerate(self.PROSE)]
+        for _top, _h, ws in rows:
+            for x, w in ws:
+                d.rectangle([x, _top + 2, x + 18 * len(w) - 4, _top + 28], fill=(40, 40, 40))
+        for x, w in words:
+            d.rectangle([x, 202, x + 18 * len(w) - 4, 228], fill=(40, 40, 40))
+        for x in dot_xs:
+            d.ellipse([x, 222, x + 5, 227], fill=(30, 30, 30))
+        tess = LL.parse_tsv(make_tsv(rows + [(200, 30, words)]))
+        return img, tess
+
+    def _page_with_dots(self, dot_xs, words_left):
+        return self._page(words_from_text("t scelera nefaria fie", left=words_left), dot_xs)
+
+    def test_leading_dot_run_zoom_covers_the_whole_run(self):
+        dots = [100 + 36 * k for k in range(11)]
+        img, tess = self._page_with_dots(dots, words_left=520)
+        ref = " ".join(["."] * 11) + " t scelera nefaria fie"
+        other = " ".join(["."] * 9) + " t scelera nefaria fie"
+        loc = LL.locate_page_lines(self.PROSE + [ref], tess, IMG_W, 400, img)[2]
+        self.assertGreaterEqual(loc["box"][0], 500)  # Tesseract's line starts after the dots
+        win = LL.zoom_window(IMG_W, 400, loc, ref, other, img=img)
+        self.assertIsNotNone(win)
+        self.assertLessEqual(win[0], dots[0])
+        self.assertGreaterEqual(win[2], 520)
+        # Without the image the window would stop near the words.
+        blind = LL.zoom_window(IMG_W, 400, loc, ref, other)
+        self.assertGreater(blind[0], dots[0])
+
+    def test_trailing_dot_run_zoom_covers_the_whole_run(self):
+        dots = [560 + 40 * k for k in range(9)]
+        img, tess = self._page(words_from_text("Naides et Latii Faunus", left=100), dots)
+        ref = "Naides et Latii Faunus " + " ".join(["."] * 9)
+        other = "Naides et Latii Faunus " + " ".join(["."] * 8)
+        loc = LL.locate_page_lines(self.PROSE + [ref], tess, IMG_W, 400, img)[2]
+        win = LL.zoom_window(IMG_W, 400, loc, ref, other, img=img)
+        self.assertIsNotNone(win)
+        self.assertGreaterEqual(win[2], dots[-1] + 5)
+        self.assertLessEqual(win[0], dots[0])
+
+    def test_full_stop_next_to_a_quote_difference_is_not_a_dot_run(self):
+        img, tess = self._page(words_from_text("gentiam.’ Cf. XXX.", left=100), [])
+        loc = LL.locate_page_lines(self.PROSE + ["gentiam.’ Cf. XXX."], tess, IMG_W, 400, img)[2]
+        win = LL.zoom_window(IMG_W, 400, loc, "gentiam.' Cf. XXX.", "gentiam.’ Cf. XXX.", img=img)
+        self.assertIsNotNone(win)
+
+    def test_heading_printed_with_the_next_line_is_found_through_the_other_reading(self):
+        texts = ["RELIQVIAE CARMINUM", "<head>[V]</head>", "[Astrorumque globos et sidera maximus Atlans",
+                 "protulit in populos, humeris uirtutis et omnes"]
+        alts = [None, "[V] [Astrorumque globos et sidera maximus Atlans", None, None]
+        printed = [texts[0], texts[2], texts[3]]
+        tess = LL.parse_tsv(make_tsv(body_lines(printed)))
+        without = LL.locate_page_lines(texts, tess, IMG_W, IMG_H)
+        self.assertEqual(without[1]["method"], "interp")  # between rows: neither line
+        locs = LL.locate_page_lines(texts, tess, IMG_W, IMG_H, alt_texts=alts)
+        self.assertEqual(cy_of(locs[1]), cy_of(locs[2]))
+        self.assertEqual(cy_of(locs[1]), 265)
+        self.assertTrue(locs[1]["matched_alt"])
+        self.assertFalse(locs[2]["matched_alt"])
+        # The readings differ by a whole verse: the line crop shows it, no close-up.
+        self.assertIsNone(LL.zoom_window(IMG_W, IMG_H, locs[1], texts[1], alts[1]))
 
 
 if __name__ == "__main__":

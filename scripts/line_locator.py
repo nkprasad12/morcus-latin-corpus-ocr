@@ -702,19 +702,31 @@ def _match_score(pkey: str, seg: dict) -> Tuple[float, float]:
     return _line_weight(pkey) * (sim - MATCH_THRESHOLD), raw
 
 
-def align_lines(page_keys: List[str], segs: List[dict]) -> Tuple[List[Optional[int]], List[float], float]:
+def align_lines(
+    page_keys: List[str], segs: List[dict], variants: Optional[List[List[str]]] = None
+) -> Tuple[List[Optional[int]], List[float], float]:
     """Monotonic alignment of transcribed lines to layout segments.
 
-    Returns (seg index or None per line, similarity per line, total score).
-    Consecutive transcribed lines may map to the same segment.
+    ``variants[i]`` optionally lists line i's own reading followed by other
+    readings (e.g. the other OCR pass), used only if the line's own reading
+    matches no segment at all. Returns (seg index or None per
+    line, similarity per line, total score). Consecutive transcribed lines may
+    map to the same segment.
     """
     n, m = len(page_keys), len(segs)
     NEG = float("-inf")
     S = [[NEG] * m for _ in range(n)]
     R = [[0.0] * m for _ in range(n)]
     for i, pk in enumerate(page_keys):
+        alts = variants[i][1:] if variants else []
         for j, sg in enumerate(segs):
             S[i][j], R[i][j] = _match_score(pk, sg)
+        # The other reading is only a fallback for lines whose own reading matches
+        # nothing on the page (the card's crop follows the line's own reading).
+        for ak in alts:
+            if all(v == NEG for v in S[i]):
+                for j, sg in enumerate(segs):
+                    S[i][j], R[i][j] = _match_score(ak, sg)
     # D[i][j]: best for first i lines / first j segs. M[i][j]: line i-1 matched to seg j-1.
     D = [[0.0] * (m + 1) for _ in range(n + 1)]
     M = [[NEG] * (m + 1) for _ in range(n + 1)]
@@ -838,6 +850,7 @@ def _fill_gaps(
     page_keys: List[str],
     segs: List[dict],
     pitch: float,
+    variants: Optional[List[List[str]]] = None,
 ) -> Dict[int, Tuple[int, float]]:
     """Assign runs of unmatched lines to the free segments between their matched neighbours.
 
@@ -887,7 +900,8 @@ def _fill_gaps(
         sims = [[0.0] * nc for _ in range(nr)]
         for x, li in enumerate(run):
             for y, j in enumerate(cands):
-                sim = similarity(page_keys[li], segs[j]["key"])
+                keys = variants[li] if variants else [page_keys[li]]
+                sim = max(similarity(k, segs[j]["key"]) for k in keys)
                 sims[x][y] = sim
                 if exp[x] is None:
                     sc[x][y] = 1.0 + sim
@@ -925,6 +939,18 @@ def _seg_of(loc: dict, segs: List[dict]) -> dict:
     return segs[loc["seg"]] if loc.get("seg") is not None else _NO_SEG
 
 
+def _text_extent(segs: List[dict], seg: dict, lay: dict) -> Tuple[float, float]:
+    """x-extent of the text the segment belongs to: its column, or the main text block."""
+    if seg.get("col") is not None:
+        same = [s for s in segs if s.get("block") == seg.get("block") and s.get("col") == seg.get("col")]
+    else:
+        same = [s for s in segs if s.get("col") is None and not s.get("apparatus") and len(s["words"]) >= 3]
+    if not same:
+        return lay["block_l"], lay["block_r"]
+    return (min(seg["l"], _percentile([s["l"] for s in same], 0.1)),
+            max(seg["r"], _percentile([s["r"] for s in same], 0.95)))
+
+
 def _column_extent(segs: List[dict], seg: dict) -> Tuple[float, float]:
     same = [s for s in segs if s.get("block") == seg.get("block") and s.get("col") == seg.get("col")]
     return min(s["l"] for s in same), max(s["r"] for s in same)
@@ -936,28 +962,46 @@ def locate_page_lines(
     img_w: int,
     img_h: int,
     img: Optional[Image.Image] = None,
+    alt_texts: Optional[List[Optional[str]]] = None,
 ) -> List[dict]:
     """Locate every transcribed line of a page.
 
+    ``alt_texts[i]``, if given, is another reading of line i (e.g. the other
+    OCR pass). It helps when the two disagree on layout, e.g. one pass puts a
+    heading on its own line and the other prints it with the verse it
+    precedes.
+
     Returns one dict per input line: ``box`` (l, t, r, b), ``words`` (TSV word
-    boxes of the matched segment, or ``[]``), ``conf`` (``high``/``medium``/
+    boxes of the matched segment, or ``[]``), ``text_l``/``text_r`` (x-extent
+    of the text block or column the line is in), ``conf`` (``high``/``medium``/
     ``low``), ``method`` (``match``/``fill``/``interp``/``fallback``) and ``sim``.
     """
     n = len(page_texts)
     page_keys = [match_key(plain_text(t)) for t in page_texts]
+    variants: List[List[str]] = []
+    for i, pk in enumerate(page_keys):
+        alt = alt_texts[i] if alt_texts and i < len(alt_texts) else None
+        ak = match_key(plain_text(alt)) if alt else ""
+        variants.append([pk, ak] if ak and ak != pk else [pk])
     best = None
     for split in (False, True):
         lay = build_layout(tess_lines, img_w, img_h, img=img, split_columns=split)
         if split and not lay["columns"]:
             break
-        assign, sims, score = align_lines(page_keys, lay["segs"])
+        assign, sims, score = align_lines(page_keys, lay["segs"], variants)
         if best is None or score > best[3] + 1e-9:
             best = (lay, assign, sims, score)
     lay, assign, sims, _score = best
     segs = lay["segs"]
     med_lh = lay["med_lh"]
-    _drop_inconsistent(assign, sims, page_keys, segs, med_lh)
-    extra = _fill_gaps(assign, page_keys, segs, _anchor_pitch(assign, segs, med_lh))
+    # Key of the reading that matched (the alternative reading, if that matched better).
+    match_keys = [
+        page_keys[i] if assign[i] is None or _match_score(page_keys[i], segs[assign[i]])[0] != float("-inf")
+        else variants[i][-1]
+        for i in range(n)
+    ]
+    _drop_inconsistent(assign, sims, match_keys, segs, med_lh)
+    extra = _fill_gaps(assign, page_keys, segs, _anchor_pitch(assign, segs, med_lh), variants)
 
     out: List[Optional[dict]] = [None] * n
     for i in range(n):
@@ -965,9 +1009,10 @@ def locate_page_lines(
         if j is not None:
             sg = segs[j]
             # Very short lines (headings, numerals) match too easily to be "high".
-            conf = "high" if sims[i] >= HIGH_CONF_SIM and len(page_keys[i]) >= 6 else "medium"
+            conf = "high" if sims[i] >= HIGH_CONF_SIM and len(match_keys[i]) >= 6 else "medium"
             out[i] = {"box": (sg["l"], sg["t"], sg["r"], sg["b"]), "words": sg["words"], "conf": conf,
-                      "method": "match", "sim": round(sims[i], 3), "seg": j}
+                      "method": "match", "sim": round(sims[i], 3), "seg": j,
+                      "matched_alt": match_keys[i] != page_keys[i]}
         elif i in extra:
             j, s = extra[i]
             sg = segs[j]
@@ -1027,7 +1072,11 @@ def locate_page_lines(
             method = "fallback"
         cy = max(half, min(img_h - half, cy))
         out[i] = {"box": (int(hl), int(cy - half), int(hr), int(cy + half)),
-                  "words": [], "conf": "low", "method": method, "sim": 0.0, "seg": None}
+                  "words": [], "conf": "low", "method": method, "sim": 0.0, "seg": None,
+                  "text_l": hl, "text_r": hr}
+    for o in out:
+        if "text_l" not in o:
+            o["text_l"], o["text_r"] = _text_extent(segs, segs[o["seg"]], lay)
     return out  # type: ignore[return-value]
 
 
@@ -1061,13 +1110,24 @@ def _word_spans(text: str) -> List[Tuple[int, int, str]]:
     return [(m.start(), m.end(), m.group(0)) for m in re.finditer(r"\S+", text)]
 
 
+def _is_dot_token(w: str) -> bool:
+    core = w.strip("[]()⟨⟩")
+    return bool(core) and not core.strip(_DOTS)
+
+
 def _map_words_to_boxes(
-    ref_words: List[str], tsv_words: List[dict], line_l: float, line_r: float
+    ref_words: List[str], tsv_words: List[dict], line_l: float, line_r: float,
+    anchored: Optional[List[bool]] = None,
 ) -> List[Optional[Tuple[float, float]]]:
     """x-extent on the page for each transcribed word, via word-level alignment.
 
-    Words Tesseract didn't see (dot runs, lacunae) get the space between their
-    located neighbours, or up to the line's edge at either end.
+    Words Tesseract didn't see share the space between their located
+    neighbours. Before the first or after the last located word they get a
+    width estimated from the line's pixels per character, up to ``line_l`` /
+    ``line_r``. Dots are never trusted to Tesseract (it reads a few of them,
+    or none), so dot runs are always placed this way. If ``anchored`` is a
+    list, it is filled with whether each word's position came from a TSV word
+    of its own (exact match, or a one-to-one substitution).
     """
     rk = [match_key(w) or w for w in ref_words]
     tk = [match_key(w["text"]) or w["text"] for w in tsv_words]
@@ -1078,20 +1138,30 @@ def _map_words_to_boxes(
             for k in range(i2 - i1):
                 w = tsv_words[j1 + k]
                 xs[i1 + k] = (w["l"], w["r"])
+                if anchored is not None:
+                    anchored[i1 + k] = True
         elif tag == "replace":
+            # Spread the words over the TSV words' extent; dots take no share.
             x0 = min(w["l"] for w in tsv_words[j1:j2])
             x1 = max(w["r"] for w in tsv_words[j1:j2])
-            total = sum(len(rk[k]) + 1 for k in range(i1, i2)) or 1
+            ks = [k for k in range(i1, i2) if not _is_dot_token(ref_words[k])]
+            if anchored is not None and len(ks) == j2 - j1:
+                for k in ks:
+                    anchored[k] = True
+            total = sum(len(rk[k]) + 1 for k in ks) or 1
             acc = 0
-            for k in range(i1, i2):
+            for k in ks:
                 a = x0 + (x1 - x0) * acc / total
                 acc += len(rk[k]) + 1
                 b = x0 + (x1 - x0) * acc / total
                 xs[k] = (a, b)
-    # Runs of words with no counterpart share the gap between their located
-    # neighbours (or the line edge), split in proportion to their length.
-    if all(x is None for x in xs):
+    for k, w in enumerate(ref_words):
+        if _is_dot_token(w):
+            xs[k] = None
+    located = [(k, x) for k, x in enumerate(xs) if x is not None]
+    if not located:
         return xs
+    ppc = sum(x[1] - x[0] for _k, x in located) / max(1, sum(len(ref_words[k]) + 1 for k, _x in located))
     k = 0
     while k < len(xs):
         if xs[k] is not None:
@@ -1100,19 +1170,37 @@ def _map_words_to_boxes(
         a = k
         while k < len(xs) and xs[k] is None:
             k += 1
-        left = xs[a - 1][1] if a > 0 else line_l
-        right = xs[k][0] if k < len(xs) else line_r
+        chars = sum(len(ref_words[q]) + 1 for q in range(a, k))
+        right = xs[k][0] if k < len(xs) else None
+        left = xs[a - 1][1] if a > 0 else None
+        if left is None:
+            left = max(line_l, right - ppc * chars)
+        if right is None:
+            right = min(line_r, left + ppc * chars)
         left, right = min(left, right), max(left, right)
-        total = sum(len(rk[q]) + 1 for q in range(a, k)) or 1
         acc = 0
         for q in range(a, k):
-            x0 = left + (right - left) * acc / total
-            acc += len(rk[q]) + 1
-            xs[q] = (x0, left + (right - left) * acc / total)
+            x0 = left + (right - left) * acc / chars
+            acc += len(ref_words[q]) + 1
+            xs[q] = (x0, left + (right - left) * acc / chars)
     return xs
 
 
 _DOTS = ".·…"
+
+
+def _ink_columns(img: Image.Image, x_from: float, x_to: float, y0: int, y1: int) -> Optional[Tuple[int, int]]:
+    """Leftmost and rightmost columns with dark pixels in a horizontal band, or None."""
+    x_from, x_to = max(0, int(x_from)), min(img.width, int(x_to))
+    y0, y1 = max(0, y0), min(img.height, y1)
+    if x_to - x_from < 3 or y1 - y0 < 3:
+        return None
+    band = img.crop((x_from, y0, x_to, y1)).convert("L")
+    px = band.load()
+    bg = sorted(px[x, y] for x in range(0, band.width, 4) for y in range(0, band.height, 4))
+    thr = min(130, bg[len(bg) // 2] - 60)  # well below the paper tone
+    dark = [x for x in range(band.width) if min(px[x, y] for y in range(band.height)) < thr]
+    return (x_from + dark[0], x_from + dark[-1]) if dark else None
 
 
 def zoom_window(
@@ -1122,6 +1210,7 @@ def zoom_window(
     ref: str,
     other: str,
     max_span_frac: float = 0.55,
+    img: Optional[Image.Image] = None,
 ) -> Optional[Box]:
     """Page-pixel window for the close-up of the disputed span, or None.
 
@@ -1131,6 +1220,8 @@ def zoom_window(
     """
     if not ref or not other or is_tag_only_dispute(ref, other):
         return None
+    if loc.get("matched_alt"):
+        ref, other = other, ref  # the line was found through the other reading: take offsets from it
     # Keep the printed spacing (". . ." stays a run of separate dots, as on the page).
     sa = re.sub(r"\s+", " ", strip_tags(ref)).strip()
     sb = re.sub(r"\s+", " ", strip_tags(other)).strip()
@@ -1146,20 +1237,32 @@ def zoom_window(
     d1 = min(d1, len(sa))
     # A difference in the length of a dot run (". . . ." lacunae) can't be pinned
     # to one dot: widen the span to the whole run so the close-up shows all of it.
+    e0, e1 = d0, d1
     while d0 > 0 and (sa[d0 - 1] in _DOTS or (sa[d0 - 1] == " " and d0 > 1 and sa[d0 - 2] in _DOTS)):
         d0 -= 1
     while d1 < len(sa) and (sa[d1] in _DOTS or (sa[d1] == " " and d1 + 1 < len(sa) and sa[d1 + 1] in _DOTS)):
         d1 += 1
-    if (d1 - d0) / len(sa) > max_span_frac:
-        return None
+    # A single full stop next to the difference is punctuation, not a run.
+    dot_run = sum(sa[d0:d1].count(ch) for ch in _DOTS) >= 2 and (
+        (d0, d1) != (e0, e1) or not sa[d0:d1].replace(" ", "").strip(_DOTS))
+    if not dot_run:
+        d0, d1 = e0, e1
     l, t, r, b = loc["box"]
+    # Tesseract rarely reads dots, so the matched line box can stop where a dot
+    # run starts: words it missed at either end may reach the text block's edge.
+    edge_l = min(l, loc.get("text_l", l))
+    edge_r = max(r, loc.get("text_r", r))
+    # Word boxes only help if Tesseract read this line recognisably.
+    words = (loc.get("words") or []) if loc.get("sim", 1.0) >= 0.5 else []
+    if not (dot_run and words) and (d1 - d0) / len(sa) > max_span_frac:
+        return None
     lh = max(34, b - t)
     pad = max(50, int(1.5 * lh))
-    words = loc.get("words") or []
     x0 = x1 = None
     if words:
         spans = _word_spans(sa)
-        xs = _map_words_to_boxes([s[2] for s in spans], words, l, r)
+        anchored = [False] * len(spans)
+        xs = _map_words_to_boxes([s[2] for s in spans], words, 0, img_w, anchored)
         hit = [k for k, (s0, s1, _w) in enumerate(spans) if s1 > d0 and s0 < max(d1, d0 + 1)]
         if not hit:  # pure insertion between words
             hit = [k for k, (s0, s1, _w) in enumerate(spans) if s0 <= d0 <= s1] or []
@@ -1167,10 +1270,39 @@ def zoom_window(
         if pts:
             x0 = min(p[0] for p in pts)
             x1 = max(p[1] for p in pts)
+            if dot_run and img is not None:
+                # Dots are spaced unlike letters and Tesseract barely reads them: take
+                # the run's extent from the ink between the nearest words it did read.
+                toks = [sp[2] for sp in spans]
+                lh_ = max(10, b - t)
+                left_a = max((xs[k][1] for k in range(hit[0]) if anchored[k] and not _is_dot_token(toks[k])),
+                             default=None)
+                right_a = min((xs[k][0] for k in range(hit[-1] + 1, len(toks)) if anchored[k] and not _is_dot_token(toks[k])),
+                              default=None)
+                lo = left_a if left_a is not None else edge_l - lh_
+                hi = right_a if right_a is not None else edge_r + lh_
+                ink = _ink_columns(img, lo + 2, hi - 2, t, b)
+                if ink:
+                    # The run, plus the start/end of the words around it for orientation.
+                    x0 = ink[0] if left_a is None else min(ink[0], left_a - lh_)
+                    x1 = ink[1] if right_a is None else max(ink[1], right_a + lh_)
+            if dot_run and x1 - x0 > 0.85 * max(1.0, max(edge_r, x1) - min(edge_l, x0)):
+                return None  # the run fills the line: the line crop already shows all of it
     if x0 is None:
         span_w = max(100, r - l)
         x0 = l + span_w * max(0.0, (d0 - 6) / len(sa))
         x1 = l + span_w * min(1.0, (d1 + 6) / len(sa))
+        if dot_run and img is not None:
+            # Without usable word boxes, at least keep a run at the start/end of the line whole.
+            lh_ = max(10, b - t)
+            if not sa[d1:].strip(" " + _DOTS):
+                ink = _ink_columns(img, x0, edge_r + lh_, t, b)
+                if ink:
+                    x1 = max(x1, ink[1])
+            if not sa[:d0].strip(" " + _DOTS):
+                ink = _ink_columns(img, edge_l - lh_, x1, t, b)
+                if ink:
+                    x0 = min(x0, ink[0])
     x0 = max(0, int(x0 - pad))
     x1 = min(img_w, int(x1 + pad))
     min_w = 8 * lh

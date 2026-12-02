@@ -96,10 +96,18 @@ def page_tess(pid: str, page_texts: List[str], img: Image.Image) -> List[dict]:
     return tess_lines
 
 
-def locate_page(pid: str, page_texts: List[str], img: Image.Image) -> List[dict]:
-    """Locate every transcribed line of a page (see line_locator.locate_page_lines)."""
-    tess_lines = page_tess(pid, page_texts, img)
-    return line_locator.locate_page_lines(page_texts, tess_lines, img.width, img.height, img)
+def page_readings(recs: List[dict]) -> Tuple[List[str], List[Optional[str]]]:
+    """Per aligned line: the reading to locate (Pass B, else A) and the other pass's reading if different."""
+    texts = [rec["o"] or rec["h"] for rec in recs]
+    alts = [rec["h"] if rec["o"] and rec["h"] and rec["h"] != rec["o"] else None for rec in recs]
+    return texts, alts
+
+
+def locate_page(pid: str, recs: List[dict], img: Image.Image) -> List[dict]:
+    """Locate every aligned line of a page (see line_locator.locate_page_lines)."""
+    texts, alts = page_readings(recs)
+    tess_lines = page_tess(pid, texts, img)
+    return line_locator.locate_page_lines(texts, tess_lines, img.width, img.height, img, alt_texts=alts)
 
 
 def save_line_crop(img: Image.Image, bbox: Tuple[int, int, int, int], out_path: Path, scale: float = 2.5) -> None:
@@ -112,7 +120,7 @@ def save_diff_zoom(img: Image.Image, loc: dict, ref: str, other: str, out_path: 
 
     Returns False (no zoom) for markup-only disputes and whole-line differences.
     """
-    window = line_locator.zoom_window(img.width, img.height, loc, ref, other)
+    window = line_locator.zoom_window(img.width, img.height, loc, ref, other, img=img)
     if window is None:
         return False
     line_locator.render_zoom(img, window).save(out_path, format="JPEG", quality=93)
@@ -208,9 +216,11 @@ def main() -> None:
         img_h = img.height
         # Locate all aligned lines at once (monotonic page-level alignment), so
         # duplicate short lines and apparatus quotations can't match out of order.
-        page_texts = [rec["o"] or rec["h"] for rec in aligned]
+        page_texts, page_alts = page_readings(aligned)
         tess_lines = page_tess(pid, page_texts, img)
-        page_locs = line_locator.locate_page_lines(page_texts, tess_lines, img.width, img.height, img)
+        page_locs = line_locator.locate_page_lines(
+            page_texts, tess_lines, img.width, img.height, img, alt_texts=page_alts
+        )
         locs_by_page[pid] = page_locs
 
         page_items = []
