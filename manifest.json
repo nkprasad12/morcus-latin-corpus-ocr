@@ -304,6 +304,22 @@
       "wordCount": 18,
       "reviewStatus": "human-reviewed",
       "reviewedAt": "2026-12-02"
+    },
+    {
+      "workId": "ocr-crassus-orationes",
+      "phiId": "LAT0500.001",
+      "author": "L. Licinius Crassus",
+      "title": "Orationes",
+      "path": "works/crassus-orationes.json",
+      "diplomaticDir": "diplomatic/crassus",
+      "editionYear": 1842,
+      "editor": "Heinrich Meyer",
+      "sourceUrl": "https://archive.org/details/oratorumromanor02meyegoog",
+      "pages": "291-317",
+      "rowCount": 29,
+      "wordCount": 592,
+      "reviewStatus": "human-reviewed",
+      "reviewedAt": "2026-12-06"
     }
   ]
 }

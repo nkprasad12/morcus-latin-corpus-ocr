@@ -40,3 +40,4 @@ Each work is digitized from verified public-domain editions (e.g., 19th-century 
 | M. Terentius Varro, *De Vita Populi Romani* (Libri I–IIII) | `LAT0684.007` | Kettner 1863 (pp. 21–42) | 122 | 2,161 | 99.44% | Human-reviewed (2026-12-01) |
 | Marcus Valerius Probus, *De Notis Iuris* (dub.) | `LAT0996.002` | Krüger 1878 (*Collectio* II, pp. 142–148) | 138 | 1,370 | 99.00% | Human-reviewed (2026-12-02) |
 | Sextus Pomponius, *Liber Regularum, fragmentum* | `LAT1321.002` | Krüger 1878 (*Collectio* II, p. 148) | 1 | 18 | 99.00% | Human-reviewed (2026-12-02) |
+| L. Licinius Crassus, *Orationes* | `LAT0500.001` | Meyer 1842 (*ORF*², pp. 291–317) | 29 | 592 | 99.06% | Human-reviewed (2026-12-06) |

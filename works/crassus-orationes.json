@@ -1,0 +1,1573 @@
+{
+  "workId": "ocr-crassus-orationes",
+  "phiId": "LAT0500.001",
+  "author": "L. Licinius Crassus",
+  "title": "Orationes",
+  "subtitle": "Orationes et Testimonia (Meyer ORF² 1842)",
+  "language": "la",
+  "meter": "prose",
+  "edition": {
+    "editor": "Heinrich Meyer",
+    "title": "Oratorum Romanorum Fragmenta ab Appio inde Caeco et M. Porcio Catone usque ad Q. Aurelium Symmachum (editio altera)",
+    "publisher": "Impensis Orellii, Fuesslini et Soc. (Zurich)",
+    "year": 1842,
+    "pages": "291-317",
+    "sourceUrl": "https://archive.org/details/oratorumromanor02meyegoog",
+    "publicDomain": true,
+    "phiComparison": {
+      "phiId": "LAT0500.001",
+      "phiEdition": "Enrica Malcovati (ORFLRP, 1953)",
+      "note": "PHI LAT0500.001 uses Malcovati 1953 (595 words, 100 lines). Meyer 1842 (pp. 291-317; 5827 words total) interleaves (1) Crassus's speech fragments and dicta, (2) ancient biographical/rhetorical testimonia, and (3) Meyer's 19th-century editorial prose. Here canonical rows hold Crassus's speech fragments (29 rows, 592 words: 24 oratio recta fragments [501 words] and 5 oratio obliqua speech reports [91 words]), ancient testimonia and full witness frames live in `testimonia` (75 items, 4570 words), and Meyer's 1842 commentary lives in `editorialAppendix` (22 items, 1167 words)."
+    }
+  },
+  "review": {
+    "status": "human-reviewed",
+    "reviewedAt": "2026-12-06",
+    "method": "Dual-pass blind VLM transcription, blind crop adjudication, and human review",
+    "blindPassAgreementPct": 99.06,
+    "disputes": 8,
+    "agreedQaSampleSize": 27,
+    "humanFlagsResolved": 0,
+    "pageCoverage": "27/27 (100%)"
+  },
+  "textParts": [
+    "speech",
+    "fragment"
+  ],
+  "sectionHeadings": {
+    "1": {
+      "title": "1. Oratio in C. Papirium Carbonem.",
+      "startPage": "p294",
+      "hasFragments": true
+    },
+    "2": {
+      "title": "2. Oratio de colonia Narbonensi.",
+      "startPage": "p296",
+      "hasFragments": false
+    },
+    "3": {
+      "title": "3. Oratio pro Licinia virgine Vestali.",
+      "startPage": "p298",
+      "hasFragments": false
+    },
+    "4": {
+      "title": "4. Suasio legis Serviliae.",
+      "startPage": "p299",
+      "hasFragments": true
+    },
+    "5": {
+      "title": "5. Oratio pro C. Aculeone.",
+      "startPage": "p302",
+      "hasFragments": true
+    },
+    "6": {
+      "title": "6. Oratio pro Q. Servilio Caepione contra C. Norbanum.",
+      "startPage": "p302",
+      "hasFragments": false
+    },
+    "7": {
+      "title": "7. Oratio pro Manio Curio apud centumviros contra Q. Mucium Scaevolam.",
+      "startPage": "p303",
+      "hasFragments": true
+    },
+    "8": {
+      "title": "8. Oratio censoria contra Cn. Domitium Ahenobarbum.",
+      "startPage": "p306",
+      "hasFragments": true
+    },
+    "9": {
+      "title": "9. Oratio pro Cn. Plancio contra M. Brutum.",
+      "startPage": "p309",
+      "hasFragments": true
+    },
+    "10": {
+      "title": "10. Oratio adversus L. Marcium Philippum consulem.",
+      "startPage": "p312",
+      "hasFragments": true
+    },
+    "11": {
+      "title": "11 Oratio pro Pisone.",
+      "startPage": "p314",
+      "hasFragments": true
+    },
+    "12": {
+      "title": "12. Oratio pro C. Sergio Orata contra Considium.",
+      "startPage": "p314",
+      "hasFragments": true
+    },
+    "13": {
+      "title": "13. Oratio pro C. Sergio Orata contra M. Antonium.",
+      "startPage": "p315",
+      "hasFragments": false
+    },
+    "14": {
+      "title": "14. Concio in Memmium.",
+      "startPage": "p316",
+      "hasFragments": false
+    },
+    "15": {
+      "title": "15. Orationes graecae in latinum versae.",
+      "startPage": "p316",
+      "hasFragments": false
+    },
+    "incerta": {
+      "title": "Fragmenta incerta.",
+      "startPage": "p316",
+      "hasFragments": true
+    }
+  },
+  "rows": [
+    [
+      [
+        "1",
+        "1"
+      ],
+      "Non si Opimium defendisti, Carbo, idcirco te isti bonum civem putabunt. Simulasse te et aliquid quaesisse perspicuum est, quod Ti. Gracchi mortem saepe in concionibus deplorasti, quod P. Africani necis socius fuisti, quod eam legem in tribunatu tulisti, quod semper a bonis dissedisti.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. de Orat. 2, 40, 170",
+        "testimoniumId": "T18",
+        "page": "p296"
+      }
+    ],
+    [
+      [
+        "4",
+        "1"
+      ],
+      "Eripite nos ex miseriis, eripite ex faucibus eorum, quorum crudelitas nostro sanguine non potest expleri, nolite sinere nos cuiquam servire, nisi vobis universis, quibus et possumus et debemus.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. de Orat. 1, 52",
+        "parallelWitnesses": [
+          {
+            "witness": "Cic. Paradox. 5, 3",
+            "testimoniumId": "T33",
+            "page": "p300"
+          },
+          {
+            "witness": "Auctor ad Herennium 4, 3, 5",
+            "testimoniumId": "T34",
+            "page": "p301"
+          }
+        ],
+        "testimoniumId": "T32",
+        "page": "p300"
+      }
+    ],
+    [
+      [
+        "4",
+        "2"
+      ],
+      "Nam ubi libido dominatur, innocentiae leve praesidium est.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. Orator c. 65",
+        "parallelWitnesses": [
+          {
+            "witness": "Quintil. 9, 4, 109",
+            "testimoniumId": "T36",
+            "page": "p301"
+          }
+        ],
+        "testimoniumId": "T35",
+        "page": "p301"
+      }
+    ],
+    [
+      [
+        "4",
+        "3"
+      ],
+      "Neque me minus vestri quam mei miserebitur.",
+      {
+        "kind": "fragment",
+        "witness": "Priscian t. 1. p. 411",
+        "testimoniumId": "T37",
+        "page": "p301"
+      }
+    ],
+    [
+      [
+        "4",
+        "4"
+      ],
+      "ita sibi ipsum magnum videri Memmium, ut in forum descendens caput ad fornicem Fabianum demitteret.",
+      {
+        "kind": "fragment",
+        "oratioObliqua": true,
+        "witness": "Cic. de Orat. 2, 66, 267",
+        "testimoniumId": "T38",
+        "page": "p301"
+      }
+    ],
+    [
+      [
+        "4",
+        "5"
+      ],
+      "lacerat lacertum Largi mordax Memmius.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. de Orat. 2, 59, 240",
+        "testimoniumId": "T39",
+        "page": "p302"
+      }
+    ],
+    [
+      [
+        "5",
+        "1"
+      ],
+      "Audiamus pulcellum puerum.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. de Orat. 2, 65",
+        "testimoniumId": "T40",
+        "page": "p302",
+        "note": "Witness-embedded altercation ('Audiamus, inquit, pulcellum puerum, Crassus.'); see testimonium for Lamia's reply."
+      }
+    ],
+    [
+      [
+        "5",
+        "2"
+      ],
+      "Audiamus disertum.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. de Orat. 2, 65",
+        "testimoniumId": "T40",
+        "page": "p302",
+        "note": "Witness-embedded retort ('Audiamus, inquit, disertum.'); see testimonium for Lamia's preceding remark."
+      }
+    ],
+    [
+      [
+        "7",
+        "1"
+      ],
+      "Nam si, Scaevola, nullum erit testamentum recte factum nisi quod tu scripseris, omnes ad te cives cum tabulis veniemus, omnium testamenta tu scribes unus. Quid igitur? Quando ages negotium publicum? quando amicorum? quando tuum? quando denique nihil ages? Mihi enim liber esse non videtur, qui non aliquando nihil agit.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. de Orat. 2, 6",
+        "testimoniumId": "T46",
+        "page": "p305",
+        "note": "Witness inserts 'inquam' after 'Nam si,'."
+      }
+    ],
+    [
+      [
+        "8",
+        "1"
+      ],
+      "Quae natura aut fortuna darentur hominibus, in iis rebus se vinci posse animo aequo pati, quae ipsi sibi homines parare possent, in iis rebus se vinci pati non posse.",
+      {
+        "kind": "fragment",
+        "oratioObliqua": true,
+        "witness": "Cic. de Orat. 2, 11",
+        "testimoniumId": "T49",
+        "page": "p306"
+      }
+    ],
+    [
+      [
+        "8",
+        "2"
+      ],
+      "utrumne igitur ego sum, quaeso, Domitii exemplo gravis, ab ipsa mea Censura notandus, qui in domo, quae mihi hereditate obvenit, comiter habitem an tu, qui sestertium millies sex arbores aestimes?",
+      {
+        "kind": "fragment",
+        "witness": "Plinius Hist. 17, 1",
+        "testimoniumId": "T50",
+        "page": "p307",
+        "note": "Witness inserts 'inquit,' after 'ego sum,'."
+      }
+    ],
+    [
+      [
+        "8",
+        "3"
+      ],
+      "Quanto ergo eam minoris fore existimas, si decem arbusculas inde succidero?",
+      {
+        "kind": "fragment",
+        "witness": "Valer. Max. 9, 1, 4",
+        "testimoniumId": "T51",
+        "page": "p308",
+        "note": "Witness inserts 'inquit,' after 'Quanto ergo eam,'."
+      }
+    ],
+    [
+      [
+        "8",
+        "4"
+      ],
+      "uter igitur luxuriosior est? Egone, qui decem columnas centum millibus nummum emi, an tu, qui decem arbuscularum umbram tricies sestertium summa compensas?",
+      {
+        "kind": "fragment",
+        "witness": "Valer. Max. 9, 1, 4",
+        "testimoniumId": "T51",
+        "page": "p308"
+      }
+    ],
+    [
+      [
+        "8",
+        "5"
+      ],
+      "non esse mirandum, quod aeneam barbam haberet, cui os ferreum, cor plumbeum esset.",
+      {
+        "kind": "fragment",
+        "oratioObliqua": true,
+        "witness": "Suetonius in Nerone c. 2",
+        "testimoniumId": "T52",
+        "page": "p308"
+      }
+    ],
+    [
+      [
+        "8",
+        "6"
+      ],
+      "Per tuam nobilitatem, per vestram familiam, per tuas statuas!",
+      {
+        "kind": "fragment",
+        "witness": "Cic. de Orat. 2, 59, 242",
+        "testimoniumId": "T53",
+        "page": "p308"
+      }
+    ],
+    [
+      [
+        "9",
+        "1"
+      ],
+      "Minime mirum, modo enim existi de balneis.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. De Orat. 2, 55",
+        "testimoniumId": "T60",
+        "page": "p310",
+        "note": "Witness inserts 'inquit,' after 'Minime mirum,'."
+      }
+    ],
+    [
+      [
+        "9",
+        "2"
+      ],
+      "Brute, testificatur pater, se tibi Privernatem fundum reliquisse.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. De Orat. 2, 55",
+        "testimoniumId": "T60",
+        "page": "p310"
+      }
+    ],
+    [
+      [
+        "9",
+        "3"
+      ],
+      "Ubi sunt ii fundi, Brute, quos tibi pater publicis commentariis consignatos reliquit?",
+      {
+        "kind": "fragment",
+        "witness": "Cic. De Orat. 2, 55",
+        "testimoniumId": "T60",
+        "page": "p310"
+      }
+    ],
+    [
+      [
+        "9",
+        "4"
+      ],
+      "Brute, quid sedes? quid illam anum patri nuntiare vis tuo, quid illis omnibus, quorum imagines duci vides, quid maioribus tuis? quid L. Bruto, qui hunc populum dominatu regio liberavit, quid te facere, cui rei, cui gloriae, cui virtuti studere? patrimonione augendo? at id non est nobilitatis. Sed fac esse, nihil superest, libidines totum dissipaverunt. An iuri civili? est paternum. Sed dicet te, cum aedes venderes, ne in rutis quidem et caesis solium tibi paternum recepisse. An rei militari? Qui numquam castra videris! An eloquentiae? quae nulla est in te, et quicquid est vocis ac linguae, omne in istum turpissimum calumniae quaestum contulisti. Tu lucem adspicere audes, tu hos intueri? tu in foro, tu in urbe, tu in civium esse conspectu? tu illam mortuam, tu imagines ipsas non perhorrescis? quibus non modo imitandis sed ne collocandis quidem tibi ullum locum reliquisti.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. De Orat. 2, 55",
+        "testimoniumId": "T60",
+        "page": "p310-p311"
+      }
+    ],
+    [
+      [
+        "10",
+        "1"
+      ],
+      "An tu, cum omnem auctoritatem universi ordinis pro pignore putaris eamque in conspectu populi romani concideris, me his existimas pignoribus terreri? Non tibi illa sunt caedenda, si L. Crassum vis coercere; haec tibi est excidenda lingua, qua vel evulsa spiritu ipso libidinem tuam libertas mea refutabit.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. de Orat. 3, 1",
+        "testimoniumId": "T63",
+        "page": "p313"
+      }
+    ],
+    [
+      [
+        "10",
+        "2"
+      ],
+      "ut populo romano satisfieret, numquam senatus neque consilium reipub. neque fidem defuisse",
+      {
+        "kind": "fragment",
+        "oratioObliqua": true,
+        "witness": "Cic. de Orat. 3, 1",
+        "testimoniumId": "T63",
+        "page": "p313"
+      }
+    ],
+    [
+      [
+        "10",
+        "3"
+      ],
+      "Ego te consulem putem, cum tu me non putes senatorem?",
+      {
+        "kind": "fragment",
+        "witness": "Quintil. 8, 3, 89",
+        "parallelWitnesses": [
+          {
+            "witness": "Quintil. 11, 1, 37",
+            "testimoniumId": "T65",
+            "page": "p313"
+          }
+        ],
+        "testimoniumId": "T64",
+        "page": "p313"
+      }
+    ],
+    [
+      [
+        "10",
+        "4"
+      ],
+      "Non es mihi, Philippe, consul, quia ne ego quidem tibi senator sum.",
+      {
+        "kind": "fragment",
+        "witness": "Valer. Max. 6, 2, 2",
+        "parallelWitnesses": [
+          {
+            "witness": "Io. Saresberiensis Nug. Cur. 7, 25",
+            "testimoniumId": "T67",
+            "page": "p314"
+          }
+        ],
+        "testimoniumId": "T66",
+        "page": "p314",
+        "note": "Witness inserts 'inquit,' after 'Non es,'."
+      }
+    ],
+    [
+      [
+        "11",
+        "1"
+      ],
+      "Potest fieri, Sile, ut is, unde te audisse dicis, iratus dixerit.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. de Orat. 2, 70, 285",
+        "testimoniumId": "T68",
+        "page": "p314",
+        "note": "Witness inserts 'inquit,' after 'Potest fieri,'."
+      }
+    ],
+    [
+      [
+        "11",
+        "2"
+      ],
+      "Potest etiam, ut tu non recte intellexeris.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. de Orat. 2, 70, 285",
+        "testimoniumId": "T68",
+        "page": "p314"
+      }
+    ],
+    [
+      [
+        "11",
+        "3"
+      ],
+      "Potest etiam fieri, ut omnino, quod te audisse dicis, numquam audieris.",
+      {
+        "kind": "fragment",
+        "witness": "Cic. de Orat. 2, 70, 285",
+        "testimoniumId": "T68",
+        "page": "p314",
+        "note": "Witness inserts 'inquit,' after 'Potest etiam fieri,'."
+      }
+    ],
+    [
+      [
+        "12",
+        "1"
+      ],
+      "errare amicum suum Considium, quod putaret, Oratam, remotum a lacu, cariturum ostreis. namque ea, si inde petere non licuisset, in tegulis reperturum.",
+      {
+        "kind": "fragment",
+        "oratioObliqua": true,
+        "witness": "Valer. Max. 9, 1, 1",
+        "testimoniumId": "T69",
+        "page": "p315",
+        "note": "Witness inserts 'dixit,' after 'Considium'."
+      }
+    ],
+    [
+      [
+        "incerta",
+        "1"
+      ],
+      "Missos faciant patronos, ipsi prodeant. Cur clandestinis consiliis nos oppugnant? cur de perfugis nostris copias comparat is contra nos?",
+      {
+        "kind": "fragment",
+        "witness": "Cic. Orator c. 66",
+        "testimoniumId": "T74",
+        "page": "p316"
+      }
+    ],
+    [
+      [
+        "incerta",
+        "2"
+      ],
+      "Talem.",
+      {
+        "kind": "fragment",
+        "witness": "Plinius Hist. Nat. 35, 4",
+        "testimoniumId": "T75",
+        "page": "p317",
+        "note": "Witness-dependent repartee ('Dic ergo, Crasse, qualem me reris? Talem, inquit, ostendens in tabula pictum inficetissime Gallum exerentem linguam.'); see testimonium for full anecdote."
+      }
+    ]
+  ],
+  "testimonia": [
+    {
+      "id": "T1",
+      "section": "general",
+      "witness": "Cic. Brut. 26, 102",
+      "pages": "p291",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. Brut. 26, 102. L. Coelius Antipater scriptor fuit ut temporibus illis luculentus, iuris valde peritus, multorum etiam ut L. Crassi magister."
+    },
+    {
+      "id": "T2",
+      "section": "general",
+      "witness": "Cicero Bruto c. 36",
+      "pages": "p292",
+      "language": "la+grc",
+      "hasFragment": false,
+      "text": "Cicero Bruto c. 36. Ego sic existimo, Antonium Crassumque oratores fuisse maximos, et in his primum cum graecorum gloria latine dicendi copiam aequatam. c. 38. Erat (in Crasso) summa gravitas, erat cum gravitate iunctus facetiarum et urbanitatis oratorius, non scurrilis lepos, latine loquendi accurata et sine molestia diligens elegantia, in disserendo mira explicatio; cum de iure civili, cum de aequo et bono disputaretur, argumentorum et similitudinum copia. c. 39. Nam ut Antonius coniectura movenda aut sedanda suspicione aut excitanda incredibilem vim habebat, sic in interpretando, in definiendo, in explicanda aequitate nihil erat Crasso copiosius. c. 43. Paratus veniebat Crassus, expectabatur, audiebatur. a principio statim, quod erat apud eum semper accuratum, expectatione dignus videbatur, non multa iactatio corporis, non inclinatio vocis, nulla inambulatio, non crebra supplosio pedis; vehemens et interdum irata et plena iusti doloris oratio, multae et cum gravitate facetiae; quodque difficile est, idem et perornatus et perbrevis. Iam in altercando invenit parem neminem. Versatus est in omni fere genere causarum, mature in locum principum oratorum venit. c. 44. In omnibus orationibus Crassi inest quidam sine ullo fuco veritatis color, quinetiam comprehensio et ambitus ille verborum erat apud illum contractus et brevis, et in membra quaedam, quae κῶλα graeci vocant, dispertiebat orationem lubentius. Vellem plura Crasso libuisset scribere. — Fuit in hoc etiam popularis dictio excellens, Antonii genus dicendi multo aptius iudiciis quam concionibus."
+    },
+    {
+      "id": "T3",
+      "section": "general",
+      "witness": "ibid. c. 86",
+      "pages": "p292-p293",
+      "language": "la",
+      "hasFragment": false,
+      "text": "ibid. c. 86. Venio ad eos, in quibus iam perfectam putas esse eloquentiam, quos ego audivi sine controversia magnos oratores Crassum et Antonium. De horum laudibus tibi prorsus assentior, sed tamen non isto modo, ut Polycleti Doryphorum sibi Lysippus aiebat, sic tu suasionem legis Serviliae tibi magistram fuisse: haec germana ironia est."
+    },
+    {
+      "id": "T4",
+      "section": "general",
+      "witness": "ibid. c. 97, 333",
+      "pages": "p293",
+      "language": "la",
+      "hasFragment": false,
+      "text": "ibid. c. 97, 333. Nonne cernimus, vix singulis aetatibus binos oratores laudabiles constitisse? Galba fuit inter tot aequales unus excellens, Lepidus postea, deinde Carbo, Antonius, Crassus."
+    },
+    {
+      "id": "T5",
+      "section": "general",
+      "witness": "Velleius 2, 9",
+      "pages": "p293",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Velleius 2, 9. Eodem tractu temporum nituerunt oratores Scipio Aemilianus Laeliusque, Ser. Galba, duo Gracchi, C. Fannius, Carbo Papirius, nec praetereundus Metellus Numidicus et Scaurus, et ante omnes L. Crassus et M. Antonius, quorum aetati ingeniisque successere C. Caesar Strabo, P. Sulpicius."
+    },
+    {
+      "id": "T6",
+      "section": "general",
+      "witness": "Taciti Dial. de Oratt. 18",
+      "pages": "p293",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Taciti Dial. de Oratt. 18. Agere enim fortius iam et audentius volo, si illud ante praedixero, mutari cum temporibus formas quoque et genera dicendi, sic Catoni seni comparatus C. Gracchus plenior et uberior, sic Graccho politior et ornatior Crassus, sic utroque distinctior et urbanior et altior Cicero."
+    },
+    {
+      "id": "T7",
+      "section": "general",
+      "witness": "Seneca Epist. 114",
+      "pages": "p293",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Seneca Epist. 114. Multi ex alieno seculo petunt verba, duodecim tabulas loquuntur, Gracchus illis et Crassus et Curio nimis culti et recentes sunt, ad Appium usque et ad Coruncanium redeunt."
+    },
+    {
+      "id": "T8",
+      "section": "general",
+      "witness": "Quintil. 12, 10, 10",
+      "pages": "p293",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Quintil. 12, 10, 10. In oratione si species intueri velis, totidem pene reperias ingeniorum quot corporum formas, sed fuere quaedam genera dicendi conditione temporum horridiora, alioqui magnam iam ingenii vim prae se ferentia, hinc sint Laelii, Africani, Catones etiam Gracchique. Mediam illam formam teneant L. Crassus, Q. Hortensius. tum deinde efflorescat non multum inter se distantium tempore oratorum ingens proventus; at M. Tullium habemus in omnibus, quae in quoque laudantur, eminentissimum."
+    },
+    {
+      "id": "T9",
+      "section": "general",
+      "witness": "ibid. 12, 11, 27",
+      "pages": "p293-p294",
+      "language": "la",
+      "hasFragment": false,
+      "text": "ibid. 12, 11, 27. Quin imo si hanc cogitationem homines habuissent, ut nemo se meliorem fere eo, qui optimus fuisset, arbitraretur, hi ipsi, qui sunt optimi, non fuissent: nec post Lucretium et Macrum Virgilius, nec post Crassum et Hortensium Cicero, sed nec illi, qui post eos fuerunt."
+    },
+    {
+      "id": "T10",
+      "section": "general",
+      "witness": "Macrobius Saturnal. 5, 1",
+      "pages": "p294",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Macrobius Saturnal. 5, 1. Sunt stili dicendi duo, dispare moralitate diversi, unus est maturus et gravis, qualis Crasso assignatur, alter huic contrarius ardens et erectus et infensus, quali est usus Antonius."
+    },
+    {
+      "id": "T11",
+      "section": "general",
+      "witness": "Cicero in Oratore c. 38",
+      "pages": "p294",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cicero in Oratore c. 38. Uterer exemplis domesticis, nisi ea legisses, uterer alienis vel latinis, si ulla reperirem, vel graecis, si deceret. Sed Crassi perpauca sunt, nec ea iudiciorum; nihil Antonii, nihil Cottae, nihil Sulpicii."
+    },
+    {
+      "id": "T12",
+      "section": "1",
+      "witness": "Cic. de Oratore 3, 20, 74",
+      "pages": "p295",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. de Oratore 3, 20, 74. Omnium maturrime ad publicas causas accessi, annosque natus unum et viginti nobilissimum hominem et eloquentissimum in iudicium vocavi."
+    },
+    {
+      "id": "T13",
+      "section": "1",
+      "witness": "Cic. Brut. 43",
+      "pages": "p295",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. Brut. 43. (Crassus) accusavit C. Carbonem eloquentissimum hominem admodum adolescens, summam ingenii non laudem modo, sed etiam admirationem est consecutus."
+    },
+    {
+      "id": "T14",
+      "section": "1",
+      "witness": "Tacitus de Oratoribus 34",
+      "pages": "p295",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Tacitus de Oratoribus 34. Nonodecimo aetatis anno L. Crassus Gaium Carbonem, uno et vicesimo Caesar Dolabellam, altero et vicesimo Asinius Pollio Gaium Catonem, non multo aetate antecedens Calvus Vatinium iis orationibus insecuti sunt, quas hodieque cum admiratione legimus."
+    },
+    {
+      "id": "T15",
+      "section": "1",
+      "witness": "Cic. de Offic. 2, 13, 47",
+      "pages": "p295",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. de Offic. 2, 13, 47. L. Crassus, cum esset admodum adolescens, non aliunde mutuatus est, sed sibi ipse peperit maximam laudem ex illa accusatione nobili et gloriosa, et qua aetate qui exercentur, laude affici solent, ut Demosthenem accepimus, ea aetate L. Crassus ostendit, id se in foro optime iam facere, quod etiam tum poterat domi cum laude meditari."
+    },
+    {
+      "id": "T16",
+      "section": "1",
+      "witness": "Cic. de Orat. 1, 10",
+      "pages": "p295",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. de Orat. 1, 10. Carbonem adolescentulus perculisti."
+    },
+    {
+      "id": "T17",
+      "section": "1",
+      "witness": "Cic. Brut. 27, 103",
+      "pages": "p295",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. Brut. 27, 103. Carbo propter perpetuam in populari ratione levitatem morte voluntaria se a severitate iudicum vindicavit."
+    },
+    {
+      "id": "T18",
+      "section": "1",
+      "witness": "Cic. de Orat. 2, 40, 170",
+      "pages": "p296",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Cic. de Orat. 2, 40, 170. Ex consentaneis et praecurrentibus et repugnantibus argumenta ducuntur, ut olim Crassus adolescens: Non si Opimium defendisti, Carbo, idcirco te isti bonum civem putabunt. Simulasse te et aliquid quaesisse perspicuum est, quod Ti. Gracchi mortem saepe in concionibus deplorasti, quod P. Africani necis socius fuisti, quod eam legem in tribunatu tulisti, quod semper a bonis dissedisti.",
+      "fragmentRefs": [
+        [
+          "1",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "T19",
+      "section": "2",
+      "witness": "Velleius 1, 15",
+      "pages": "p296",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Velleius 1, 15. Narbo Martius in Gallia Porcio Marcioque coss. abhinc annos circiter CLIII. deducta colonia est."
+    },
+    {
+      "id": "T20",
+      "section": "2",
+      "witness": "Cicero Bruto 43",
+      "pages": "p296-p297",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cicero Bruto 43. Voluit Crassus adolescens in colonia Narbonensi causae popularis aliquid attingere, eamque coloniam, ut fecit, ipse deducere. Extat in eam legem senior, ut ita dicam, quam aetas illa ferebat, oratio."
+    },
+    {
+      "id": "T21",
+      "section": "2",
+      "witness": "Cic. p. Cluentio c. 51",
+      "pages": "p297",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. p. Cluentio c. 51. Ego vero in isto genere lubentius cum multorum tum hominis eloquentissimi et sapientissimi, L. Crassi, auctoritatem sequor, qui cum Cn. Plancum defenderet accusante M. Bruto, homine in dicendo vehementi et callido, cum Brutus duobus recitatoribus constitutis ex duabus eius orationibus capita alterna inter se contraria recitanda curasset: quod in dissuasione rogationis eius, quae contra coloniam Narbonensem ferebatur, quantum potest, de auctoritate senatus detrahit, in suasione legis Serviliae summis ornat senatum laudibus, et multa in equites romanos cum ex ea oratione asperius dicta recitasset, quo animi illorum iudicum in Crassum incenderentur: aliquantum esse commotus dicitur."
+    },
+    {
+      "id": "T22",
+      "section": "2",
+      "witness": "Cic. de Orat. 2, 55",
+      "pages": "p297",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. de Orat. 2, 55. Cum Brutus duos lectores excitasset, et alteri de colonia Narbonensi Crassi orationem legendam dedisset, alteri de lege Servilia, et cum contraria inter sese de republica capita contulisset, noster hic (Crassus) facetissime tres patris Bruti de iure civili libellos tribus legendos dedit."
+    },
+    {
+      "id": "T23",
+      "section": "2",
+      "witness": "Quintil. 6, 3, 44",
+      "pages": "p297",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Quintil. 6, 3, 44. Cum Brutus in accusatione Cn. Planci ex duobus lectoribus ostendisset, contraria L. Crassum patronum eius in oratione, quam de colonia Narbonensi habuerat, suasisse iis, quae de lege Servilia dixerat: tres excitavit et ipse lectores, hisque patris eius dialogos dedit legendos."
+    },
+    {
+      "id": "T24",
+      "section": "2",
+      "witness": "Cic. de Officiis 2, 18, 63",
+      "pages": "p297",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. de Officiis 2, 18, 63. Haec benignitas etiam rei publicae est utilis, redimi e servitute captos, locupletari tenuiores, quod quidem vulgo solitum fieri ab ordine nostro in oratione Crassi scriptum copiose videmus."
+    },
+    {
+      "id": "T25",
+      "section": "3",
+      "witness": "Livius Epit. 63",
+      "pages": "p298",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Livius Epit. 63. Aemilia, Licinia, Marcia virgines Vestales, incesti damnatae sunt, idque incestum quemadmodum et commissum et deprehensum et vindicatum sit, refertur."
+    },
+    {
+      "id": "T26",
+      "section": "3",
+      "witness": "Macrob. Saturn. 1, 10",
+      "pages": "p298",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Macrob. Saturn. 1, 10. Fenestella dicens Aemiliam virginem XV Kal. Ianuar. esse damnatam — deinde adiecit: „Sequebantur eum diem Saturnalia.“ Mox ait, postero autem die, qui fuit XIII Kal. Ian. Liciniam virginem, ut causam diceret, iussam."
+    },
+    {
+      "id": "T27",
+      "section": "3",
+      "witness": "Iul. Obsequens c. 97",
+      "pages": "p298",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Iul. Obsequens c. 97. Tres uno tempore virgines Vestales nobilissimae cum aliquot equitibus romanis incesti poenas subierant."
+    },
+    {
+      "id": "T28",
+      "section": "3",
+      "witness": "Asconius in Milonianam p. 46",
+      "pages": "p298",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Asconius in Milonianam p. 46. Quo tempore Sex. Peducaeus tribunus pl. criminatus est, L. Metellum pontificem max. totumque collegium pontificum male iudicasse de incesto virginum Vestalium, quod unam modo Aemiliam damnaverat, absolverat autem duas, Marciam et Liciniam: populus L. Cassium creavit, qui de eisdem virginibus quaereret, isque et utrasque eas et praeterea complures alias nimia etiam, ut existimatio est, asperitate usus damnavit."
+    },
+    {
+      "id": "T29",
+      "section": "3",
+      "witness": "Cic. Brut. 43",
+      "pages": "p299",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. Brut. 43. Defendit Crassus Liciniam Virginem, cum annos viginti et septem natus esset; in ea ipsa causa fuit eloquentissimus, orationisque eius scriptas quasdem partes reliquit."
+    },
+    {
+      "id": "T30",
+      "section": "4",
+      "witness": "Cic. Brut. 43",
+      "pages": "p299-p300",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. Brut. 43. Eo (Q. Mucio Scaevola) in rostris sedente suasit Serviliam legem Crassus. — Sed haec Crassi cum edita oratio est, quam te saepe legisse certo scio, quattuor et triginta tum habebat annos, totidemque annis mihi aetate praestabat. iis enim consulibus eam legem suasit, quibus nati sumus. c. 44. Mihi quidem a pueritia quasi magistra fuit illa in legem Caepionis oratio, in qua et auctoritas ornatur senatus, quo pro ordine illa dicuntur, et invidia concitatur in iudicum et in accusatorum factionem, contra quorum potentiam populariter tum dicendum fuit. Multa in illa oratione graviter, multa leniter, multa aspere, multa facete dicta sunt, plura etiam dicta quam scripta, quod ex quibusdam capitibus expositis nec explicatis intelligi potest."
+    },
+    {
+      "id": "T31",
+      "section": "4",
+      "witness": "ibid. c. 86",
+      "pages": "p300",
+      "language": "la",
+      "hasFragment": false,
+      "text": "ibid. c. 86. Venio ad Crassum et Antonium. de horum laudibus tibi prorsus assentior, sed tamen non isto modo, ut Polycleti Doryphorum sibi Lysippus aiebat, sic tu suasionem legis Serviliae tibi magistram fuisse. haec germana ironia est."
+    },
+    {
+      "id": "T32",
+      "section": "4",
+      "witness": "Cic. de Orat. 1, 52",
+      "pages": "p300",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Cic. de Orat. 1, 52. Illa, quae dicenda de iustitia putabat (Plato), a vitae consuetudine et a civitatum moribus abhorrebant. Quod si ea probarentur in populis atque in civitatibus, quis tibi, Crasse, concessisset, clarissimo viro et amplissimo principi civitatis, ut illa diceres in maxima concione tuorum civium, quae dixisti? „Eripite nos ex miseriis, eripite ex faucibus eorum, quorum crudelitas nostro sanguine non potest expleri, nolite sinere nos cuiquam servire, nisi vobis universis, quibus et possumus et debemus.“ —",
+      "fragmentRefs": [
+        [
+          "4",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "T33",
+      "section": "4",
+      "witness": "Paradox. 5, 3",
+      "pages": "p300",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Paradox. 5, 3. Quid valet igitur illa eloquentissimi viri L. Crassi copiosa magis quam sapiens oratio? „Eripite nos ex servitute! Nolite sinere nos cuiquam servire nisi vobis universis, quibus et possumus et debemus.“ —",
+      "fragmentRefs": [
+        [
+          "4",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "T34",
+      "section": "4",
+      "witness": "Auctor ad Herennium 4, 3, 5",
+      "pages": "p301",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Auctor ad Herennium 4, 3, 5. Ponimus hoc exemplum a Crasso „quibus possumus et debemus.“",
+      "fragmentRefs": [
+        [
+          "4",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "T35",
+      "section": "4",
+      "witness": "Orator c. 65",
+      "pages": "p301",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Orator c. 65. Apud Crassum: Nam ubi libido dominatur, innocentiae leve praesidium est.“",
+      "fragmentRefs": [
+        [
+          "4",
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "T36",
+      "section": "4",
+      "witness": "Quintil. 9, 4, 109",
+      "pages": "p301",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Quintil. 9, 4, 109. Optime est sibi iunctus anapaestus, ut qui sit pentametri finis vel rhythmus, qui nomen ab eo traxit: Nam ubi libido dominatur, innocentiae leve praesidium est.",
+      "fragmentRefs": [
+        [
+          "4",
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "T37",
+      "section": "4",
+      "witness": "Priscian t. 1. p. 411",
+      "pages": "p301",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Priscian t. 1. p. 411. L. Crassus in legis Serviliae suasione: Neque me minus vestri quam mei miserebitur.",
+      "fragmentRefs": [
+        [
+          "4",
+          "3"
+        ]
+      ]
+    },
+    {
+      "id": "T38",
+      "section": "4",
+      "witness": "Cic. de Orat. 2, 66, 267",
+      "pages": "p301",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Cic. de Orat. 2, 66, 267. Etiam illa, quae minuendi aut augendi causa ad incredibilem admirationem efferuntur, velut tu, Crasse, in concione: ita sibi ipsum magnum videri Memmium, ut in forum descendens caput ad fornicem Fabianum demitteret.",
+      "fragmentRefs": [
+        [
+          "4",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "T39",
+      "section": "4",
+      "witness": "Cic. de Orat. 2, 59, 240",
+      "pages": "p302",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Cic. de Orat. 2, 59, 240. Duo sunt genera facetiarum, quarum alterum re tractatur, alterum dicto. Re, si quando quid tamquam aliqua fabella narratur, ut olim tu, Crasse, in Memmium, comedisse eum lacertum Largii, cum esset cum eo Terracinae de amicula rixatus. Salsa ac tamen a te ipso ficta tota narratio. Addidisti clausulam, tota Terracina tum omnibus in parietibus inscriptas fuisse literas LLLMM. Cum quaereres id quid esset, senem tibi quendam oppidanum dixisse: lacerat lacertum Largi mordax Memmius.",
+      "fragmentRefs": [
+        [
+          "4",
+          "5"
+        ]
+      ]
+    },
+    {
+      "id": "T40",
+      "section": "5",
+      "witness": "Cic. de Orat. 2, 65",
+      "pages": "p302",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Cic. de Orat. 2, 65. Invertuntur verba, ut Crassus apud M. Perpernam iudicem pro Aculeone cum diceret, aderat contra Aculeonem Gratidiano L. Aelius Lamia, deformis ut nostis; qui cum interpellaret odiose, Audiamus, inquit, pulcellum puerum, Crassus. Cum esset adrisum: Non potui mihi, inquit Lamia, formam ipse fingere, ingenium potui. Tum hic, Audiamus, inquit, disertum. Multo etiam adrisum est vehementius.",
+      "fragmentRefs": [
+        [
+          "5",
+          "1"
+        ],
+        [
+          "5",
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "T41",
+      "section": "6",
+      "witness": "Cic. Bruto 44",
+      "pages": "p303",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. Bruto 44. Est etiam L. Crassi in consulatu pro Q. Caepione defensione iuncta; non brevis, ut laudatio, ut oratio autem, brevis."
+    },
+    {
+      "id": "T42",
+      "section": "7",
+      "witness": "Boethius Commentar. in Cic. Topica l. 4. p. 311. ed Orell.",
+      "pages": "p303",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Boethius Commentar. in Cic. Topica l. 4. p. 311. ed Orell. Causa Curiana fuit huiusmodi. Quidam praegnantem uxorem relinquens scripsit heredem postumum, eique alium substituit secundum, qui Curius vocabatur, ea conditione, ut, si postumus, qui intra menses decem proximos nasceretur, ante moreretur, quam in suam tutelam pervenisset, id est, ante obiret diem, quam testamentum iure facere posset, secundus heres succederet; quod si ad id tempus pervenisset, quo iam firmo iudicio in suam tutelam receptus iure civili instituto posset herede defungi, secundus heres, id est Curius non succederet: quae vocatur substitutio pupillaris. Quaesitum est, an valeret ita instituta ratio. Crassus igitur plurima protulit exempla, quibus ita institutus heres obtinuisset hereditatem, quae exemplorum commemoratio iudices movit."
+    },
+    {
+      "id": "T43",
+      "section": "7",
+      "witness": "Cic. Bruto c. 39",
+      "pages": "p304",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. Bruto c. 39. In interpretando, in definiendo, in explicanda aequitate nihil erat Crasso copiosius, idque cum saepe alias, tum apud centumviros in Manii Curii causa cognitum est. ita enim multa tum contra scriptum pro aequo et bono dixit, ut hominem acutissimum Q. Scaevolam et in iure, in quo illa causa vertebatur, paratissimum obrueret argumentorum exemplorumque copia, atque ita tum ab his patronis aequalibus et iam consularibus causa illa dicta est, cum uterque ex contraria parte ius civile defenderet, ut eloquentium iurisperitissimus Crassus, iurisperitorum eloquentissimus Scaevola putaretur."
+    },
+    {
+      "id": "T44",
+      "section": "7",
+      "witness": "ibid. c. 73",
+      "pages": "p304",
+      "language": "la",
+      "hasFragment": false,
+      "text": "ibid. c. 73. Malim mihi Crassi unam pro Manio Curio dictionem quam castellanos triumphos duo."
+    },
+    {
+      "id": "T45",
+      "section": "7",
+      "witness": "ibid. 52",
+      "pages": "p304-p305",
+      "language": "la",
+      "hasFragment": false,
+      "text": "ibid. 52. Quis ex populo, cum Q. Scaevolam pro M. Coponio dicentem audiret, quidquam politius aut elegantius aut omnino melius aut expectaret aut fieri posse putaret? Cum is hoc probare vellet, Manium Curium, cum ita heres institutus esset, si pupillus ante mortuus esset, quam in suam tutelam venisset, pupillo non nato heredem esse non posse: quid ille non dixit de testamentorum iure, de antiquis formulis? quid quemadmodum scribi oportuisset, si etiam filio non nato heres institueretur. Quam captiosum esse populo, quod scriptum esset, negligi, et opinione quaeri voluntates et interpretatione disertorum scripta simplicium hominum pervertere? Quam ille multa de auctoritate patris sui, qui semper ius illud esse defenderat? quam omnino multa de conservando iure civili? quae quidem omnia cum perite et scienter tum ita breviter et presse et satis ornate et pereleganter diceret, quis esset in populo, qui aut expectaret aut fieri posse quidquam melius putaret? c. 53. At vero, ut contra Crassus ab adolescente delicato, qui in litore ambulans scalmum reperisset, ob eamque rem aedificare navem concupivisset, exorsus est, similiter Scaevolam ex uno scalmo captionis centumvirale iudicium hereditatis effecisse, hoc ille initio consecutus, multis eiusdem generis sententiis delectavit animosque omnium qui aderant in hilaritatem a severitate traduxit. Deinde hoc voluisse eum, qui testamentum fecisset, hoc sensisse, quoquo modo filius non esset, qui in suam tutelam veniret, sive non natus sive ante mortuus, Curius heres ut esset: ita scribere plerosque et id valere et valuisse semper. Deinde aequum bonum, testamentorum sententias voluntatesque tutatus est, quanta esset in verbis captio cum in ceteris rebus tum in testamentis, si negligerentur voluntates; quantam sibi potentiam Scaevola assumeret, si nemo auderet testamentum facere postea nisi de illius sententia."
+    },
+    {
+      "id": "T46",
+      "section": "7",
+      "witness": "Cic. de Orat. 2, 6",
+      "pages": "p305",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Cic. de Orat. 2, 6. Illud, ego quod in causa Curiana Scaevolae dixi, non dixi secus ac sentiebam. Nam si, inquam, Scaevola, nullum erit testamentum recte factum nisi quod tu scripseris, omnes ad te cives cum tabulis veniemus, omnium testamenta tu scribes unus. Quid igitur? Quando ages negotium publicum? quando amicorum? quando tuum? quando denique nihil ages? Mihi enim liber esse non videtur, qui non aliquando nihil agit.",
+      "fragmentRefs": [
+        [
+          "7",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "T47",
+      "section": "8",
+      "witness": "Cic. Brut. c. 44",
+      "pages": "p306",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. Brut. c. 44. Postrema Crassi censoris oratio, qua anno duodequinquagesimo usus est. — Ipsa illa censoria contra Cn. Domitium collegam non est oratio, sed quasi capita rerum et orationis commentarium paulo plenius. nulla est enim altercatio clamoribus umquam habita maioribus, et vere fuit in hoc etiam popularis dictio excellens."
+    },
+    {
+      "id": "T48",
+      "section": "8",
+      "witness": "Cic. de Orat. 2, 56, 227",
+      "pages": "p306",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. de Orat. 2, 56, 227. Faceta et urbana innumerabilia ex una concione meministis. Nec enim contentio maior umquam fuit, nec apud populum gravior oratio, quam huius contra collegam in censura nuper, neque lepore et festivitate conditior."
+    },
+    {
+      "id": "T49",
+      "section": "8",
+      "witness": "Ibid. 2, 11",
+      "pages": "p306",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Ibid. 2, 11. Crassus in illius orationis suae, quam contra collegam censor habuit, principio dixit: Quae natura aut fortuna darentur hominibus, in iis rebus se vinci posse animo aequo pati, quae ipsi sibi homines parare possent, in iis rebus se vinci pati non posse.",
+      "fragmentRefs": [
+        [
+          "8",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "T50",
+      "section": "8",
+      "witness": "Plinius Hist. 17, 1",
+      "pages": "p306-p307",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Plinius Hist. 17, 1. Natura arborum terra marique sponte sua provenientium dicta est, restat earum, quae arte et humanis ingeniis fiunt verius quam nascuntur. Sed prius mirari succurrit, qua retulimus penuria pro indiviso possessa a feris, depugnante cum iis homine circa caducos fructus, circa pendentes vero cum alitibus in tanta deliciarum pretia venisse, clarissimo (ut equidem arbitror) exemplo L. Crassi atque Cn. Domitii Ahenobarbi. Crassus orator fuit in primis nominis romani, domus ei magnifica, sed aliquanto praestantior in eodem Palatio Q. Catuli, multo vero pulcherrima consensu omnium aetate ea in colle Viminali C. Aquilli equitis romani, clarioris illa etiam quam iuris civilis scientia, cum tamen obiecta Crasso sua est. Nobilissimarum gentium ambo, Crassus atque Domitius, censuram post consulatus simul gessere anno conditae urbis DCLXII frequentem iurgiis propter dissimilitudinem morum. Tum Cn. Domitius, ut erat vehemens natura, praeterea accensus odio, quod ex aemulatione avidissimum est, graviter increpuit tanti censorem habitare, pro domo eius sestertium millies identidem promittens. Et Crassus, ut praesens ingenio semper et faceto lepore solers, addicere se respondit, exceptis sex arboribus. Ac ne uno quidem denario, si adimerentur, emtam volente Domitio, Crassus utrumne igitur ego sum, inquit, quaeso, Domitii exemplo gravis, ab ipsa mea Censura notandus, qui in domo, quae mihi hereditate obvenit, comiter habitem an tu, qui sestertium millies sex arbores aestimes? Eae fuere loti, patula ramorum opacitate lascivae. Ac ne quis vilem de cetero Crassi domum nihilque in ea iurgante Domitio fuisse dicendum praeter arbores iudicet, iam columnas quatuor Hymettii marmoris aedilitatis gratia ad scenam ornandam advectas, in atrio eius domus statuerat, cum in publico nondum essent ullae marmoreae.",
+      "fragmentRefs": [
+        [
+          "8",
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "T51",
+      "section": "8",
+      "witness": "Valer. Max. 9, 1, 4",
+      "pages": "p307-p308",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Valer. Max. 9, 1, 4. Cn. Domitius L. Crasso collegae suo altercatione orta obiecit, quod columnas Hymettias in porticu domus haberet. Quem continuo Crassus, quanti ipse suam domum aestimaret, interrogavit, atque ut respondit sexagies sestertio, Quanto ergo eam, inquit, minoris fore existimas, si decem arbusculas inde succidero? Ipso tricies sestertio, ait Domitius. Tunc Crassus, uter igitur luxuriosior est? Egone, qui decem columnas centum millibus nummum emi, an tu, qui decem arbuscularum umbram tricies sestertium summa compensas?",
+      "fragmentRefs": [
+        [
+          "8",
+          "3"
+        ],
+        [
+          "8",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "T52",
+      "section": "8",
+      "witness": "Suetonius in Nerone c. 2",
+      "pages": "p308",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Suetonius in Nerone c. 2. In Cn. Domitium Aenobarbum dixit Licinius Crassus orator, non esse mirandum, quod aeneam barbam haberet, cui os ferreum, cor plumbeum esset.",
+      "fragmentRefs": [
+        [
+          "8",
+          "5"
+        ]
+      ]
+    },
+    {
+      "id": "T53",
+      "section": "8",
+      "witness": "Cic. de Orat. 2, 59, 242",
+      "pages": "p308",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Cic. de Orat. 2, 59, 242. In re inest item ridiculum, quod ex quadam depravata imitatione sumi solet, ut idem Crassus: Per tuam nobilitatem, per vestram familiam, per tuas statuas!",
+      "fragmentRefs": [
+        [
+          "8",
+          "6"
+        ]
+      ]
+    },
+    {
+      "id": "T54",
+      "section": "8",
+      "witness": "Macrobius Saturnal. 2, 11",
+      "pages": "p308",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Macrobius Saturnal. 2, 11. Is Crassus vir censorius (nam cum Cn. Domitio censor fuit) cum supra ceteros disertus haberetur essetque inter clarissimos cives princeps, tamen muraenam in piscina domus suae mortuam atratus tamquam filiam luxit; neque id obscurum fuit, quippe collega Domitius in senatu hoc ei quasi deforme crimen obiecit. Neque id confiteri Crassus erubuit, sed ultro etiam, si dis placet, gloriatus est censor, piam affectuosamque rem fecisse se iactitans."
+    },
+    {
+      "id": "T55",
+      "section": "8",
+      "witness": "Plutarchus de capienda ex hostibus utilitate T. 7. p. 276 ed. Hutten",
+      "pages": "p308",
+      "language": "la+grc",
+      "hasFragment": false,
+      "text": "Plutarchus de capienda ex hostibus utilitate T. 7. p. 276 ed. Hutten. Πρὸς τὸν Κράσσον ὁ Δομίτιος· Οὐ σὺ μυραίνης ἐν ζωγρείῳ σοι τρεφομένης, εἶτα ἀποθανούσης ἔκλαυσας; καὶ ὁ ἕτερος· Οὐ σὺ τρεῖς γυναῖκας ἐκκομίσας οὐκ ἐδάκρυσας;"
+    },
+    {
+      "id": "T56",
+      "section": "8",
+      "witness": "Plut. Praecepta Politica t. 12, p. 167",
+      "pages": "p309",
+      "language": "la+grc",
+      "hasFragment": false,
+      "text": "Plut. Praecepta Politica t. 12, p. 167. Κράσσος ὁ ῥήτωρ Δομιτίου πρὸς αὐτὸν εἰπόντος· Οὐ σὺ μυραίνης ἐν κολυμβήθρᾳ σοι τρεφομένης, εἶτ’ ἀποθανούσης ἔκλαυσας; ἀντηρώτησεν· οὐ σὺ τρεῖς γυναῖκας θάψας οὐκ ἐδάκρυσας;"
+    },
+    {
+      "id": "T57",
+      "section": "8",
+      "witness": "Plut. De Solertia animalium cap. 23. T. 13. p. 180",
+      "pages": "p309",
+      "language": "la+grc",
+      "hasFragment": false,
+      "text": "Plut. De Solertia animalium cap. 23. T. 13. p. 180. ἡ γὰρ φύσις ὅσον ἐξικνεῖται μαθήσεως ἐπ’ αὐτὴν, δεχομένη καὶ στέγουσα, παρέχει — πολλαχοῦ ἰχθῦς ὑπακούοντας αὐτῶν ὀνόμασιν· ὥσπερ τὴν Κράσσου μύραιναν ἱστοροῦσιν, ἧς ἀποθανούσης ἔκλαυσεν ὁ Κράσσος· καίποτε Δομιτίου πρὸς αὐτὸν εἰπόντος· Οὐ σὺ μυραίνης ἀποθανούσης ἔκλαυσας; ἀπήντησεν· οὐ σὺ τρεῖς θάψας γυναῖκας οὐκ ἐδάκρυσας;"
+    },
+    {
+      "id": "T58",
+      "section": "8",
+      "witness": "Aelianus Hist. Animal. VIII. 4",
+      "pages": "p309",
+      "language": "la+grc",
+      "hasFragment": false,
+      "text": "Aelianus Hist. Animal. VIII. 4. idem dictum affert. Καί ποτε Δομιτίου πρὸς αὐτὸν εἰπόντος, ὦ μωρὲ, μύραιναν ἔκλαυσας τεθνεῶσαν, ὅδε ὑπολαβὼν, ἐγὼ θηρίον, ἔφατο, σὺ δὲ τρεῖς γυναῖκας θάψας οὐκ ἔκλαυσας."
+    },
+    {
+      "id": "T59",
+      "section": "8",
+      "witness": "Porphyrius De Abstinentia III, 5",
+      "pages": "p309",
+      "language": "la+grc",
+      "hasFragment": false,
+      "text": "Porphyrius De Abstinentia III, 5. ἡ γοῦν Κράσσου τοῦ Ῥωμαϊκοῦ μύραινα ὀνομαστὶ καλουμένη προσῄει τῷ Κράσσῳ, ὃν καὶ οὕτως διέθηκεν, ὡς πενθῆσαι ἀποθανοῦσαν, τριῶν τέκνων ἀποβολὴν πρότερον μετρίως ἐνεγκόντα."
+    },
+    {
+      "id": "T60",
+      "section": "9",
+      "witness": "Cic. De Orat. 2, 54",
+      "pages": "p310-p311",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Cic. De Orat. 2, 54. Quid in omni oratione Crassus ab arte adiuvari potuit contra accusatorem Brutum, cum pro Cn. Plancio diceret? c. 55. Sed in Bruto, quem oderat et quem dignum contumelia iudicabat, utroque genere leporis pugnavit. Quam multa de balneis, quas nuper ille vendiderat, quam multa de amisso patrimonio dixit! Atque illa brevia; cum ille diceret, se sine causa sudare, Minime mirum, inquit, modo enim existi de balneis. Innumerabilia huiuscemodi fuerunt, sed non minus iucunda illa perpetua. Cum enim Brutus duos lectores excitasset et alteri de colonia Narbonensi Crassi orationem legendam dedisset, alteri de lege Servilia, et cum contraria inter se de re publica capita contulisset, noster hic facetissime tres patris Bruti de iure civili libellos tribus legendos dedit. Ex libro primo: Forte evenit, ut in Privernati essemus. Brute, testificatur pater, se tibi Privernatem fundum reliquisse. Deinde ex libro secundo In Albano eramus ego et M. filius. Sapiens videlicet homo cum primis nostrae civitatis norat hunc gurgitem; metuebat, ne, cum is nihil haberet, nihil esse ei relictum putaretur. Tum ex libro tertio: In Tiburti forte assedimus ego et M. filius. Ubi sunt ii fundi, Brute, quos tibi pater publicis commentariis consignatos reliquit? Quod nisi puberem te iam haberet, quartum librum composuisset, et se etiam in balneis locutum cum filio scriptum reliquisset. Quis est igitur, qui non fateatur, hoc lepore atque his facetiis non minus refutatum esse Brutum quam illis tragoediis, quas egit idem, cum casu in eadem causa efferretur anus Iunia? Brute, quid sedes? quid illam anum patri nuntiare vis tuo, quid illis omnibus, quorum imagines duci vides, quid maioribus tuis? quid L. Bruto, qui hunc populum dominatu regio liberavit, quid te facere, cui rei, cui gloriae, cui virtuti studere? patrimonione augendo? at id non est nobilitatis. Sed fac esse, nihil superest, libidines totum dissipaverunt. An iuri civili? est paternum. Sed dicet te, cum aedes venderes, ne in rutis quidem et caesis solium tibi paternum recepisse. An rei militari? Qui numquam castra videris! An eloquentiae? quae nulla est in te, et quicquid est vocis ac linguae, omne in istum turpissimum calumniae quaestum contulisti. Tu lucem adspicere audes, tu hos intueri? tu in foro, tu in urbe, tu in civium esse conspectu? tu illam mortuam, tu imagines ipsas non perhorrescis? quibus non modo imitandis sed ne collocandis quidem tibi ullum locum reliquisti.",
+      "fragmentRefs": [
+        [
+          "9",
+          "1"
+        ],
+        [
+          "9",
+          "2"
+        ],
+        [
+          "9",
+          "3"
+        ],
+        [
+          "9",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "T61",
+      "section": "9",
+      "witness": "Cic. p. Cluentio c. 51",
+      "pages": "p311-p312",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. p. Cluentio c. 51. Ego L. Crassi auctoritatem sequor, qui cum Cn. Plancium defenderet, accusante M. Bruto, homine in dicendo vehementi et callido, cum Brutus duobus recitatoribus constitutis ex duabus eius orationibus capita alterna inter se contraria recitanda curasset, quod in dissuasione rogationis eius, quae contra coloniam Narbonensem ferebatur, quantum potest, de auctoritate senatus detrahit; in suasione legis Serviliae summis ornat senatum laudibus, et multa in equites romanos cum ex ea oratione asperius dicta recitasset, quo animi illorum iudicum in Crassum incenderentur, aliquantum esse commotus dicitur. Itaque in respondendo primum exposuit utriusque rationem temporis, ut oratio ex re et ex causa habita videretur, deinde ut intelligere posset Brutus, quem hominem et non solum qua eloquentia, verum etiam quo lepore et quibus facetiis praeditum lacessisset, tris ipse excitavit recitatores cum singulis libellis, quos M. Brutus pater illius accusatoris de iure civili reliquit. Eorum initia cum recitarentur, Forte evenit, ut ruri in Privernati essemus, ego et Brutus filius, fundum Privernatem flagitabat: In Albano eramus ego et Brutus filius: Albanum poscebat: in Tiburti forte cum assedissemus ego et filius, Tiburtem fundum requirebat: Brutum autem hominem sapientem, quod fili nequitiam videret, quae praedia ei relinqueret, testificari voluisse dicebat. Quod si potuisset honeste scribere, se in balneis cum id aetatis filio fuisse, non praeterisset, eas se tamen ab eo balneas non ex patris libris sed ex tabulis et ex censu quaerere. Crassus tum ita Brutum ultus est, ut illum recitationis suae poeniteret."
+    },
+    {
+      "id": "T62",
+      "section": "9",
+      "witness": "Quintil. 6, 3, 44",
+      "pages": "p312",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Quintil. 6, 3, 44. Cum Brutus in accusatione Cn. Planci ex duobus lectoribus ostendisset, contraria L. Crassum patronum eius in oratione, quam de colonia Narbonensi habuerat, suasisse iis, quae de lege Servilia dixerat, tres excitavit et ipse lectores hisque patris eius dialogos dedit legendos: quorum cum in Privernati unus, alter in Albano, tertius in Tiburti sermonem habitum complecteretur, requirebat, ubi essent eae possessiones. Omnes autem illas Brutus vendiderat et tum paterna emancipare praedia turpius habebatur."
+    },
+    {
+      "id": "T63",
+      "section": "10",
+      "witness": "Cic. de Orat. 3, 1",
+      "pages": "p312-p313",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Cic. de Orat. 3, 1. Crassus vehementer commotus ea oratione, quae ferebatur habita esse in concione a Philippo, quem dixisse constabat: videndum sibi esse aliud consilium, illo senatu se rem publicam gerere non posse: mane Idibus Septembribus et ille et senatus frequens vocatu Drusi in curiam venit. Ibi cum Drusus multa de Philippo questus esset, retulit ad senatum de illo ipso, quod consul in eum ordinem tam graviter in concione esset invectus. Hic quamquam hoc Crasso semper fere contigisset, ut numquam dixisse melius putaretur, tamen omnium consensu sic esse tum iudicatum, ceteros a Crasso semper omnes, illo autem die etiam ipsum a sese superatum. Deploravit enim casum atque orbitatem senatus, cuius ordinis a consule, qui quasi parens bonus aut tutor fidelis esse deberet, tamquam ab aliquo nefario praedone diriperetur patrimonium dignitatis, neque vero esse mirandum, si, cum suis consiliis rem publicam profligasset, consilium senatus a republica repudiaret. Hic cum homini et vehementi et diserto et in primis forti ad resistendum Philippo, quasi quasdam verborum faces admovisset, non tulit ille et graviter exarsit pignoribusque ablatis Crassum instituit coercere. Quo quidem ipso in loco multa a Crasso divinitus dicta ferebantur, cum sibi illum consulem esse negaret, cui senator ipse non esset. An tu, cum omnem auctoritatem universi ordinis pro pignore putaris eamque in conspectu populi romani concideris, me his existimas pignoribus terreri? Non tibi illa sunt caedenda, si L. Crassum vis coercere; haec tibi est excidenda lingua, qua vel evulsa spiritu ipso libidinem tuam libertas mea refutabit. Permulta tum vehementissima contentione animi ingenii virium ab eo dicta esse constabat, sententiamque eam, quam senatus frequens secutus est ornatissimis et gravissimis verbis: ut populo romano satisfieret, numquam senatus neque consilium reipub. neque fidem defuisse, ab eo dictam, et eundem scribendo affuisse.",
+      "fragmentRefs": [
+        [
+          "10",
+          "1"
+        ],
+        [
+          "10",
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "T64",
+      "section": "10",
+      "witness": "Quintil. 8, 3, 89",
+      "pages": "p313",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Quintil. 8, 3, 89. Est et acre quiddam, ut illud Crassi: Ego te consulem putem, cum tu me non putes senatorem?",
+      "fragmentRefs": [
+        [
+          "10",
+          "3"
+        ]
+      ]
+    },
+    {
+      "id": "T65",
+      "section": "10",
+      "witness": "Quintil. 11, 1, 37",
+      "pages": "p313",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Quintil. 11, 1, 37. Ego te consulem putem, inquit L. Crassus Philippo, cum tu me non putes senatorem? Vox honestissimae libertatis.",
+      "fragmentRefs": [
+        [
+          "10",
+          "3"
+        ]
+      ]
+    },
+    {
+      "id": "T66",
+      "section": "10",
+      "witness": "Valer. Max. 6, 2, 2",
+      "pages": "p313-p314",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Valer. Max. 6, 2, 2. L. Philippus consul adversus senatum libertatem exercere non dubitavit. Nam segnitiem pro rostris exprobrans, alio sibi senatu opus esse dixit, tantumque a poenitentia dicti abfuit, ut etiam L. Crasso, summae dignitatis et eloquentiae viro, id in curia graviter ferenti manum iniici iuberet. Ille reiecto lictore, Non es, inquit, mihi, Philippe, consul, quia ne ego quidem tibi senator sum.",
+      "fragmentRefs": [
+        [
+          "10",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "T67",
+      "section": "10",
+      "witness": "Io. Saresberiensis Nug. Cur. 7, 25",
+      "pages": "p314",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Io. Saresberiensis Nug. Cur. 7, 25. Non es, inquit, Philippe, mihi consul, quia nec ego tibi senator sum.",
+      "fragmentRefs": [
+        [
+          "10",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "T68",
+      "section": "11",
+      "witness": "Cic. de Orat. 2, 70, 285",
+      "pages": "p314",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Cic. de Orat. 2, 70, 285. Ab hoc vero Crasso nihil facetius. Cum laesisset testis Silus Pisonem, quod se in eum audisse dixisset: Potest fieri, inquit, Sile, ut is, unde te audisse dicis, iratus dixerit. Annuit Silus. Potest etiam, ut tu non recte intellexeris. Id quoque toto capite annuit, ut se Crasso daret. Potest etiam fieri, inquit, ut omnino, quod te audisse dicis, numquam audieris. Hoc ita praeter exspectationem accidit, ut testem omnium risus obrueret.",
+      "fragmentRefs": [
+        [
+          "11",
+          "1"
+        ],
+        [
+          "11",
+          "2"
+        ],
+        [
+          "11",
+          "3"
+        ]
+      ]
+    },
+    {
+      "id": "T69",
+      "section": "12",
+      "witness": "Valer. Max. 9, 1, 1",
+      "pages": "p314-p315",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Valer. Max. 9, 1, 1. C. Sergius Orata, ne gulam Neptuni arbitrio subiectam haberet, peculiaria sibi maria excogitavit, aestuariis intercipiendo fluctus, pisciumque diversos greges separatis molibus includendo, ut nulla tam saeva tempestas incideret, qua non Oratae mensae varietate ferculorum abundarent. Aedificiis etiam spatiosis et excelsis deserta ad id tempus ora Lucrini lacus pressit, quo recentiore usu conchyliorum frueretur. Ubi dum se publicae aquae cupidius immergit, cum Considio publicano iudicium nactus est. In quo L. Crassus adversus illum causam agens errare amicum suum Considium dixit, quod putaret, Oratam, remotum a lacu, cariturum ostreis. namque ea, si inde petere non licuisset, in tegulis reperturum.",
+      "fragmentRefs": [
+        [
+          "12",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "T70",
+      "section": "13",
+      "witness": "Cic. de Offic. 3, 16",
+      "pages": "p315",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. de Offic. 3, 16. M. Marius Gratidianus C. Sergio Oratae vendiderat aedes eas, quas ab eodem ipse paucis ante annis emerat. Eae serviebant, sed hoc in mancipio Marius non dixerat. Adducta res in iudicium est. Oratam Crassus, Gratidianum defendebat Antonius. Ius Crassus urgebat, quod vitii venditor non dixisset sciens id oportere praestari, aequitatem Antonius, quoniam id vitium ignotum Sergio non fuisset, qui illas aedes vendidisset, nihil fuisse necesse dici nec eum esse deceptum, qui id, quod emerat, quo iure esset, teneret."
+    },
+    {
+      "id": "T71",
+      "section": "13",
+      "witness": "Cic. de Orat. 1, 39",
+      "pages": "p315-p316",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. de Orat. 1, 39. Nuper cum ego C. Sergii Oratae contra Antonium iudicio privato causam defenderem, nonne omnis nostra in iure versata defensio est? Cum enim M. Marius Gratidianus aedes Oratae vendidisset, neque servire quandam earum aedium partem in mancipii lege dixisset; defendebamus, quidquid fuisset incommodi in mancipio, id si venditor scisset nec declarasset, praestare debere."
+    },
+    {
+      "id": "T72",
+      "section": "15",
+      "witness": "Cic. de Orat. 1, 34",
+      "pages": "p316",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Cic. de Orat. 1, 34. Postea mihi placuit eoque sum usus adolescens, ut summorum oratorum graecas orationes explicarem. Quibus lectis hoc assequebar, ut, cum ea, quae legeram graece, latine redderem, non solum optimis verbis uterer, et tamen usitatis, sed etiam exprimerem quaedam verba imitando quae nova nostris essent, dummodo essent idonea."
+    },
+    {
+      "id": "T73",
+      "section": "15",
+      "witness": "Quintil. 10, 5, 2",
+      "pages": "p316",
+      "language": "la",
+      "hasFragment": false,
+      "text": "Quintil. 10, 5, 2. Vertere graeca in latinum veteres nostri oratores optimum iudicabant. Id se L. Crassus in illis Ciceronis de Oratore libris dicit factitasse."
+    },
+    {
+      "id": "T74",
+      "section": "incerta",
+      "witness": "Cic. Orator c. 66",
+      "pages": "p316",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Cic. Orator c. 66. Illud est Crassi: Missos faciant patronos, ipsi prodeant. Cur clandestinis consiliis nos oppugnant? cur de perfugis nostris copias comparat is contra nos?",
+      "fragmentRefs": [
+        [
+          "incerta",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "T75",
+      "section": "incerta",
+      "witness": "Plinius Hist. Nat. 35, 4",
+      "pages": "p316-p317",
+      "language": "la",
+      "hasFragment": true,
+      "text": "Plinius Hist. Nat. 35, 4. Deinde video et in foro positas vulgo tabulas. Hinc enim ille Crassi oratoris lepos agentis sub Veteribus, cum testis compellatus instaret: Dic ergo, Crasse, qualem me reris? Talem, inquit, ostendens in tabula pictum inficetissime Gallum exerentem linguam.",
+      "fragmentRefs": [
+        [
+          "incerta",
+          "2"
+        ]
+      ]
+    }
+  ],
+  "editorialAppendix": {
+    "title": "Henrici Meieri Commentarius et Introductio (ORF² 1842)",
+    "pages": "291-316",
+    "note": "Meyer's 1842 biographical introduction, speech dating/historical introductions, cross-references, and modern scholarly citations (including Drumann's German summary on p. 304), excluded from canonical Crassus rows.",
+    "items": [
+      {
+        "ref": "E1",
+        "section": "general",
+        "pages": "p291",
+        "language": "la",
+        "text": "Natus est a. 614 (140). Cic. Brut. c. 43. Tribunus pl. a. 647 (107), aedilis curulis a. 651 (103), praetor a. 655 (99). Consul a. 659 (95), censor a. 662 (92). Mortuus est a. 663 (91). Vid. Drumann t. 4. p. 62."
+      },
+      {
+        "ref": "E2",
+        "section": "general",
+        "pages": "p291",
+        "language": "la",
+        "text": "Eius magister dicendi erat Coelius Antipater."
+      },
+      {
+        "ref": "E3",
+        "section": "general",
+        "pages": "p294",
+        "language": "la",
+        "text": "Crassus multas orationes dixit, paucas edidit, et fragmenta pene cuncta ex orationibus senatoriis vel concionibus, non ex actionibus iudiciariis sumta. Laus eius maior, quam Antonii, et memoria apud posteros celebrior."
+      },
+      {
+        "ref": "E4",
+        "section": "1",
+        "pages": "p294-p295",
+        "language": "la",
+        "text": "Ea dicta est a. 635 (119). C. Papirius Carbo, homo popularis, optimatium adeo adversarius et inimicus fuit, ut a. 625 (129) P. Scipionis Africani minoris interfector esse crederetur. Cic. ad Famil. 9, 21. Cum vero deinde consulatum adeptus esset a. 634 (120), a plebe ad optimates transire cupiebat, et, ut gratiam eorum captaret, defensionem L. Opimii, interfectoris Gracchi, suscepit. Sed frustra. Optimates enim iniurias ulcisci studebant eumque L. Crassus adolescens in ius vocavit. Cicero auctor est, voluntaria eum morte poenam effugisse, Valerius autem Maximus 3, 7, 6, scribit, exilio damnatum esse. Cicero scribit, Crassum anno aetatis vicesimo uno accusavisse Carbonem, Tacitus in Dialogo de Orator. c. 34. nonodecimo. Sed Ciceronis opinionem veram et rationi annorum magis consentaneam esse, docuere Pighius t. 3. p. 80. Beier ad Cic. de Off. 2, 13., Ellendt p. LXXI. Weichert de Calvo p. 109. Clinton in Fastis ad a. 635."
+      },
+      {
+        "ref": "E5",
+        "section": "2",
+        "pages": "p296",
+        "language": "la",
+        "text": "Ea habita est a. 636 (118). Cum lex ferretur, ut nova colonia in Galliam deduceretur, senatus eam dissuasit, ne aerarium reditibus ex agro publico privaretur, ut Ellendt scribit ad Cic. de Orat. 2, 55, 223. Crassus autem legem popularem suasit, ut agro assignato paupertati civium subveniretur, contraque senatum multa et acerba dixit. Conf. Madwig Opusc. p. 290. Cum vero postea orationem habuisset, in qua summis senatum ornaverat laudibus, id Bruto veteratori occasionem dedit ipsum perstringendi et lacessendi, ut qui nunc pro senatu, nunc contra eum staret."
+      },
+      {
+        "ref": "E6",
+        "section": "3",
+        "pages": "p298",
+        "language": "la",
+        "text": "Ea causa habita est a. 640 (114) mense Decembre. Vid. Clinton Fasti. Drumann t. 4. p. 59. Tres virgines Vestales anno 640 (114) incestus atque stupri arguuntur. L. Caecilius Metellus pontifex maximus totumque Collegium pontificum unam Aemiliam damnat, duas absolvit. Sed cum Sex. Peducaeus tribunus pl. in concione questus esset, Metellum ceterosque pontifices male et improbe in ea causa iudicasse, populo persuasit, ut iterum haec causa ageretur et L. Cassius iudex crearetur, cui cognomen scopuli reorum inditum erat. Cassius damnat et Liciniam et Marciam, et frustra Crassus defensionem Liciniae susceperat. Antonium quoque oratorem huius criminis participem fuisse, supra vidimus pag. 282."
+      },
+      {
+        "ref": "E7",
+        "section": "3",
+        "pages": "p299",
+        "language": "la",
+        "text": "Conf. Dio Cassius Fragment. 92. Orosius 5, 15. Plutarchus Quaest. Roman. p. 360. ed. Hutten. (Notemus Plutarchi errorem, qui quamvis damnatarum nomina Aemiliam, Marciam, Liciniam habeat, tamen rem ad Punica tempora refert. Ellendt p. LXXI.)"
+      },
+      {
+        "ref": "E8",
+        "section": "4",
+        "pages": "p299",
+        "language": "la",
+        "text": "Ea oratio dicta est a. 648 (106). Q. Servilius Caepio consul a. 648 (106) legem iudiciariam tulit, qua iudicia, quae penes equestrem ordinem erant, senatoribus restituerentur. Crassus eam suasit, et Caepio inde patronus senatus appellabatur. Cic. de Invent. 1, 49. Tacit. Annal. 12, 60. Drumann t. 2, p. 490. Baiter in Indice legum Tulliano s. v. lex Servilia. Sed non diu ea mansit valuitque lex: nam duobus fere annis post, anno circiter 650 (104) C. Servilius Glaucia legem promulgavit, qua iudicia senatoribus denuo erepta, equitibusque reddita sunt. Cic. p. Scaur. init. Cic. Brut. 62. Drumann t. 2. p. 489. Extabant igitur duae leges Serviliae iudiciariae, altera, a Q. Servilio Caepione consule, altera, a C. Servilio Glaucia tribuno pl. lata. Caepio et Crassus eam, de qua hoc loco dicimus, legem suasere."
+      },
+      {
+        "ref": "E9",
+        "section": "4",
+        "pages": "p301",
+        "language": "la",
+        "text": "Eiusdem orationis de lege Servilia fit mentio ap. Cic. de Orat. 2, 55. p. Cluent. 51. Quintil. 6, 3, 44."
+      },
+      {
+        "ref": "E10",
+        "section": "4",
+        "pages": "p301",
+        "language": "la",
+        "text": "Fortasse etiam ea, quae de Oratore 2, 59 et 66 leguntur, et adversus Memmium dicta sunt, ex eadem oratione sumta arbitratur Ellendt p. LXXIII, cum Memmius legis Serviliae dissuasor fuisset. Nec aliter iudicat Drumann t. 4, p. 63. De C. Memmio supra diximus p. 277., sed unde constet, eum contra eam legem dixisse, nescio."
+      },
+      {
+        "ref": "E11",
+        "section": "5",
+        "pages": "p302",
+        "language": "la",
+        "text": "Ea causa acta est a. 657 (97), quo anno M. Perperna praeturam urbanam gessit. Gratidianus reum fecerat Aculeonem equitem romanum. (Cic. de Orat. 1, 43. 2, 1.) Gratidiani patronus L. Aelius Lamia, Aculeonis Crassus."
+      },
+      {
+        "ref": "E12",
+        "section": "6",
+        "pages": "p302-p303",
+        "language": "la",
+        "text": "Ea est habita a. 659 (95). Q. Servilius Caepio, qui a. 648 (106) consul Tolosae, oppido Galliae, magnas pecunias rapuerat, et a. 649 (105) a Cimbris cladem acceperat, et praeterea plebi ob legem iudiciariam, a. 648 (106) latam, invisus erat, a C. Norbano tribuno pl. a. 659 (95) maiestatis postulatus et in exilium missus est. L. Crassus, qui Caepionem antea in roganda lege iudiciaria adiuverat, ut supra vidimus p. 299., in hoc quoque periculo, etsi frustra, eum defendit."
+      },
+      {
+        "ref": "E13",
+        "section": "7",
+        "pages": "p303",
+        "language": "la",
+        "text": "Haec causa hereditaria est acta a. 661 (93), quo anno T. Manilius praetor iurisdictioni urbanae praeerat. Lis erat inter Manium Curium et M. Coponium. Crassus Curii patronus erat, Q. Mucius Scaevola pontifex maximus Coponio aderat."
+      },
+      {
+        "ref": "E14",
+        "section": "7",
+        "pages": "p304",
+        "language": "la+de",
+        "text": "Drumannus t. 4. p. 65. sic enarrat argumentum. Curius war von einem andern Coponius zum zweiten Erben eingesetzt, für den Fall, dass ihm nicht binnen zehn Monaten nach seinem Tode ein Sohn geboren werden, oder dieser sterben werde, ehe Curius die Vormundschaft für ihn übernehme. Der Sohn wurde nicht geboren, und Scaevola verlangte die Erbschaft für M. Coponius, weil Curius nicht den Vater sondern den Sohn habe beerben sollen, wogegen Crassus bemerkte, man verkenne die Absicht des Testators, welcher Curius sein Vermögen bestimmt, und nur wenn er selbst nach seinem Ableben einen Erben erhalte, diesem den Vorzug gegeben habe. Seine Gründe befriedigten und der Spruch war ihm günstig."
+      },
+      {
+        "ref": "E15",
+        "section": "7",
+        "pages": "p306",
+        "language": "la",
+        "text": "Eiusdem causae mentio est facta De Orat. 1, 39, 180. 57, 242. II, 32, 140. pro Caecina c. 18. Topica c. 10. De Invent. 2, 42. Quintil. 7, 6, 9."
+      },
+      {
+        "ref": "E16",
+        "section": "8",
+        "pages": "p306",
+        "language": "la",
+        "text": "Ea est habita a. 662 (92), quo anno L. Crassus et Cn. Domitius censores fuerunt. Constat, Crassum et Domitium collegam multas inter se exercuisse inimicitias, sed argumentum orationis, quam Crassus contra collegam habuisse traditur, incertum, nec tamen a verisimilitudine abhorret, a Cn. Domitio notatum esse Crassum propter luxuriam, qua in vita domestica, in aedibus suis, in villis atque piscinis uti solebat, eumque hac se apud populum defendisse oratione."
+      },
+      {
+        "ref": "E17",
+        "section": "9",
+        "pages": "p309",
+        "language": "la",
+        "text": "Eam orationem a. 663 (91), non multo ante mortem L. Crassi, habitam scribit Drumannus t. 4. p. 66. Causa prorsus incerta; nam ex fragmentis quae supersunt nonnisi ridiculum orationis genus, quo in hac causa Brutus accusator et Crassus patronus Plancii usi sunt, cognoscimus. Brutus obiecerat Crasso levitatem et inconstantiam, ut qui modo optimatium, modo populi secutus sit partes: id enim apparere ex orationibus de lege Servilia et de colonia Narbonensi, cum in altera pro optimatibus, in altera contra eos pugnasset. Crassus deinde simili utens ratione omnium inconstantissimum Brutum esse probavit, qui ex homine divite et honesto in paupertatem et infamiam incidisset."
+      },
+      {
+        "ref": "E18",
+        "section": "10",
+        "pages": "p312",
+        "language": "la",
+        "text": "Ea a. 663 (91) in senatu contra L. Marcium Philippum est dicta, non multum ante mortem Crassi. L. Marcius Philippus homo popularis erat et optimatium adversarius, unde consiliis senatus resistere solebat. Conf. Ahrens, Die drei Volkstribunen p. 90. sqq. Cum igitur M. Livius Drusus tribunus pl. a. 663 (91) novis legibus plebem senatui reconciliare studeret, atque Philippus consul acri oratione adversus Drusum et senatum in concione usus esset, Crassus in senatu sententiam dixit et in consulem invectus est."
+      },
+      {
+        "ref": "E19",
+        "section": "11",
+        "pages": "p314",
+        "language": "la",
+        "text": "Causa privata: quo anno sit acta, non constat. Henrichsen ad Cic. de Orat. 2, 70, 285 putat, L. Calpurnium Pisonem, consulem a. 642 (112), esse intelligendum. Atque Drumannus t. 4. p. 63 scribit, si L. Piso consul a. 642 (112) reus sit, causam ante annum 647 (107) actam esse, cum illo anno a Tigurinis caesus esset."
+      },
+      {
+        "ref": "E20",
+        "section": "12",
+        "pages": "p314",
+        "language": "la",
+        "text": "Causa privata. C. Sergius Orata in fundo suo ad lacum Lucrinum aquam publicam in suum usum vertere coepit, unde Considio publicano, qui lacum locaverat, damnum exortum. Res in controversiam venit. Crassus Sergio aderat, ambo familiares, et uterque luxuria ac delicatissimo vitae genere celebris."
+      },
+      {
+        "ref": "E21",
+        "section": "13",
+        "pages": "p315",
+        "language": "la",
+        "text": "Causa privata. Vid. oratt. Antonii p. 291."
+      },
+      {
+        "ref": "E22",
+        "section": "14",
+        "pages": "p316",
+        "language": "la",
+        "text": "Vid. Orat. pro lege Servilia p. 299. Vulgo enim putant, Memmium legem dissuasisse Serviliam, pro qua oravit Crassus."
+      }
+    ]
+  }
+}
